@@ -9,13 +9,16 @@ export function normalise(text: string): string {
     .trim()
 }
 
-/** "Named" means the brand is in the answer text (SPEC decision 5). */
-export function mentionsBrand(text: string, spellings: string[]): boolean {
+/** True when any of `names` is in `text` as whole words, ignoring case and punctuation. */
+export function mentionsName(text: string, names: string[]): boolean {
   // Padding with spaces matches whole words only: "specsavers", not "specsaversplus".
   const padded = ` ${normalise(text)} `
-  return spellings.some((spelling) =>
-    padded.includes(` ${normalise(spelling)} `),
-  )
+  return names.some((name) => padded.includes(` ${normalise(name)} `))
+}
+
+/** "Named" means the brand is in the answer text (SPEC decision 5). */
+export function mentionsBrand(text: string, spellings: string[]): boolean {
+  return mentionsName(text, spellings)
 }
 
 /** A brand domain in the citations. Saved and shown, never counted as named. */

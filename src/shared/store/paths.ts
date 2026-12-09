@@ -2,10 +2,12 @@ import { join } from "node:path"
 import { paths } from "../config"
 import type { CityRef, RunRef } from "../domain"
 
-/** data/audits/<brand>-<service>/<city>/: keywords.json, questions.json */
+/** data/audits/<brand>-<service>/<city>/: keywords.json, keywords.raw.json, questions.json */
 export interface CityPaths {
   cityDir: string
   keywords: string
+  /** The keyword source's reply as received, saved before it is mapped. */
+  keywordsRaw: string
   questions: string
 }
 
@@ -37,6 +39,7 @@ export function cityPaths(ref: CityRef): CityPaths {
   return {
     cityDir,
     keywords: join(cityDir, "keywords.json"),
+    keywordsRaw: join(cityDir, "keywords.raw.json"),
     questions: join(cityDir, "questions.json"),
   }
 }

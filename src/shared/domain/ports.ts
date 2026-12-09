@@ -4,6 +4,8 @@ import type { FxRate, KeywordMetric } from "./keywords"
 
 /** Search volume and CPC for keywords in one location. */
 export interface KeywordVolumeSource {
+  /** "saved" replays a stored response instead of making a paid call. */
+  kind: "live" | "saved"
   fetch(
     keywords: string[],
     locationCode: number,
