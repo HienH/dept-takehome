@@ -4,15 +4,23 @@ export { specsaversEyeTestLondon } from "./audits/specsavers-eye-test-london"
 
 /** Exact model ids, never "latest". */
 export const models = {
-  engines: {
-    chatgpt: "gpt-6-luna",
-    gemini: "gemini-4-hydrogen",
-  } satisfies Record<EngineId, string>,
+  engines: { chatgpt: "gpt-6-luna", gemini: "gemini-4-hydrogen" },
   drafter: "gpt-6.2-astra",
   labeller: "claude-sonnet-5-5",
   merger: "claude-sonnet-5-5",
   planner: "claude-opus-5-5",
+} as const satisfies {
+  engines: Record<EngineId, string>
+  drafter: string
+  labeller: string
+  merger: string
+  planner: string
 }
+
+/** Every model id above; `prices` must cover exactly these. */
+export type ModelId =
+  | (typeof models.engines)[EngineId]
+  | (typeof models)["drafter" | "labeller" | "merger" | "planner"]
 
 export interface ModelPrice {
   inputPerMTok: number
@@ -22,7 +30,7 @@ export interface ModelPrice {
 }
 
 /** USD, standard tier, checked on 2026-12-09. */
-export const prices: Record<string, ModelPrice> = {
+export const prices: Record<ModelId, ModelPrice> = {
   // https://developers.openai.com/api/docs/pricing
   "gpt-6-luna": {
     inputPerMTok: 0.1,

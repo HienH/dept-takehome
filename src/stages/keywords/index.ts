@@ -1,6 +1,6 @@
 import type {
   AuditConfig,
-  AuditRef,
+  CityRef,
   FxRateSource,
   KeywordsFile,
   KeywordVolumeSource,
@@ -9,7 +9,7 @@ import type {
 /** KEYWORDS and FILTER: writes `keywords.json`. */
 export function runKeywordsStage(_input: {
   audit: AuditConfig
-  ref: AuditRef
+  ref: CityRef
   source: KeywordVolumeSource
   fx: FxRateSource
 }): Promise<KeywordsFile> {

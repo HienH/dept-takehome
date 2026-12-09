@@ -35,10 +35,13 @@ export const AuditConfigSchema = z.object({
 })
 export type AuditConfig = z.infer<typeof AuditConfigSchema>
 
-/** Points at one audit folder; `date` is the UK date the run started (YYYY-MM-DD). */
-export const AuditRefSchema = z.object({
+/** Points at one city folder: `<auditSlug>/<city>/`, home of keywords and questions. */
+export const CityRefSchema = z.object({
   auditSlug: z.string(),
   city: z.string(),
-  date: z.iso.date(),
 })
-export type AuditRef = z.infer<typeof AuditRefSchema>
+export type CityRef = z.infer<typeof CityRefSchema>
+
+/** Points at one run folder; `date` is the UK date the run started (YYYY-MM-DD). */
+export const RunRefSchema = CityRefSchema.extend({ date: z.iso.date() })
+export type RunRef = z.infer<typeof RunRefSchema>

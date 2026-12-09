@@ -1,6 +1,6 @@
 import type {
   AuditConfig,
-  AuditRef,
+  RunRef,
   LabelFile,
   StructuredModel,
 } from "../../shared/domain"
@@ -10,7 +10,7 @@ export { runEvalStage } from "./eval"
 /** LABEL: rebuilds every label from the raw files. */
 export function runLabelStage(_input: {
   audit: AuditConfig
-  ref: AuditRef
+  ref: RunRef
   labeller: StructuredModel
 }): Promise<LabelFile[]> {
   throw new Error("not implemented")

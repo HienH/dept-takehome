@@ -1,5 +1,4 @@
-import type { AnswerEngine, AuditRef } from "../../shared/domain"
-import type { CallBudget } from "../../shared/lib/call-budget"
+import type { AnswerEngine, RunRef } from "../../shared/domain"
 
 export interface RunSummary {
   saved: number
@@ -7,11 +6,13 @@ export interface RunSummary {
   calls: number
 }
 
-/** RUN and SAVE: every question x engine x run, two turns, resumable. */
+/**
+ * RUN and SAVE: every question x engine x run, two turns, resumable. Builds
+ * its call budget from the attempts already saved in raw/ and failures/.
+ */
 export function runAnswersStage(_input: {
-  ref: AuditRef
+  ref: RunRef
   engines: AnswerEngine[]
-  budget: CallBudget
   confirmOutsideWindow: () => Promise<boolean>
 }): Promise<RunSummary> {
   throw new Error("not implemented")

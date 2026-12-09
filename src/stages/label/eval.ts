@@ -1,6 +1,6 @@
 import type {
   AuditConfig,
-  AuditRef,
+  RunRef,
   EvalResult,
   StructuredModel,
 } from "../../shared/domain"
@@ -8,7 +8,7 @@ import type {
 /** Reruns `labelAnswer` against `answer-key.json` and writes `eval.json`. */
 export function runEvalStage(_input: {
   audit: AuditConfig
-  ref: AuditRef
+  ref: RunRef
   labeller: StructuredModel
 }): Promise<EvalResult> {
   throw new Error("not implemented")

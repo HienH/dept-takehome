@@ -1,12 +1,12 @@
 import type {
   AuditConfig,
-  AuditRef,
+  RunRef,
   MetricsFile,
   RunManifest,
 } from "../../shared/domain"
 
 /** COUNT: writes `metrics.json` and `report.json`. No AI. */
-export function runCountStage(_input: { audit: AuditConfig; ref: AuditRef }): {
+export function runCountStage(_input: { audit: AuditConfig; ref: RunRef }): {
   metrics: MetricsFile
   manifest: RunManifest
 } {

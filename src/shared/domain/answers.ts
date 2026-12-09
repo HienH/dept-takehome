@@ -93,6 +93,7 @@ export function failureFileName(
   turn: TurnNumber,
   ukDateTime: string,
 ) {
-  const stamp = ukDateTime.replace(/[^0-9]/g, "")
+  // "2026-12-09T10:00:00+00:00" becomes "2026-12-09T10-00-00" (UK local time).
+  const stamp = ukDateTime.slice(0, 19).replaceAll(":", "-")
   return `${answerId(questionId, engine, run)}--turn${turn}--${stamp}.json`
 }

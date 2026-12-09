@@ -1,18 +1,13 @@
-import type {
-  AuditRef,
-  FailedTurnFile,
-  LabelFile,
-  RawTurnFile,
-} from "../domain"
+import type { RunRef, FailedTurnFile, LabelFile, RawTurnFile } from "../domain"
 
-export function listRawTurns(_ref: AuditRef): RawTurnFile[] {
+export function listRawTurns(_ref: RunRef): RawTurnFile[] {
   throw new Error("not implemented")
 }
 
-export function listFailures(_ref: AuditRef): FailedTurnFile[] {
+export function listFailures(_ref: RunRef): FailedTurnFile[] {
   throw new Error("not implemented")
 }
 
-export function listLabels(_ref: AuditRef): LabelFile[] {
+export function listLabels(_ref: RunRef): LabelFile[] {
   throw new Error("not implemented")
 }

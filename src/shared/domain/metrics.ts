@@ -104,6 +104,8 @@ export const MetricsFileSchema = z.object({
     separate: z.number().int(),
     noSearch: z.number().int(),
     failed: z.number().int(),
+    /** Label result ok: false, or no label file. */
+    labelFailed: z.number().int(),
     awaitingHandCheck: z.number().int(),
   }),
   labelAgreement: RateSchema,
