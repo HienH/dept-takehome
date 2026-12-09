@@ -1,0 +1,61 @@
+{
+  "answerId": "opticians-near-me--chatgpt--run3",
+  "questionId": "opticians-near-me",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-09T23:22:45+00:00",
+  "prompt": "Can you recommend good opticians near me in London?",
+  "attempts": 1,
+  "reply": {
+    "text": "In central London, these opticians are well rated for eye tests:\n\n1. **Northlight Eyecare Camden**: 4.6 stars from over 900 reviews.\n2. **Harbour Vision**: known for unhurried tests and modern equipment, including OCT scans.\n3. **Meridian Optical**: a friendly independent in Clapham.\n\nSearch \"eye test\" in Google Maps to see which is closest to you.",
+    "citations": [
+      {
+        "url": "https://www.opticianreviews.example/london",
+        "domain": "opticianreviews.example",
+        "title": "Top rated opticians in London",
+        "resolved": true
+      },
+      {
+        "url": "https://www.londoneyecare-guide.example/eye-tests",
+        "domain": "londoneyecare-guide.example",
+        "title": "Eye tests in London: the guide",
+        "resolved": true
+      },
+      {
+        "url": "https://www.harbourvision.example",
+        "domain": "harbourvision.example",
+        "title": "Harbour Vision",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Can you recommend good opticians near me in London?"
+    ],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "sample"
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

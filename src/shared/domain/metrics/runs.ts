@@ -17,6 +17,7 @@ interface RunBase {
   answerId: string
   question: Question
   engine: EngineId
+  run: number
 }
 
 /** A run that counts: both turns collected, searched, labelled and settled. */
@@ -79,7 +80,7 @@ export function scoreRuns(input: {
         const turn1 = raws.get(turnKey(id, 1))
         const turn2 = raws.get(turnKey(id, 2))
         return scoreRun(
-          { answerId: id, question, engine },
+          { answerId: id, question, engine, run },
           {
             turn1,
             turn2,

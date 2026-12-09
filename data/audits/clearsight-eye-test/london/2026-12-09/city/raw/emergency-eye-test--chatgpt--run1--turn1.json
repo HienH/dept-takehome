@@ -1,0 +1,55 @@
+{
+  "answerId": "emergency-eye-test--chatgpt--run1",
+  "questionId": "emergency-eye-test",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-09T23:22:45+00:00",
+  "prompt": "I need an emergency eye test in London, my eye is red and sore. Where can I go?",
+  "attempts": 1,
+  "reply": {
+    "text": "A red, sore eye can be serious. If you have sudden vision loss, severe pain or a chemical injury, go to A&E or an eye casualty now.\n\nFor anything less urgent, many London opticians run an urgent eye care service on the NHS. **Meridian Optical** in Clapham offers same day urgent appointments; call before you go.",
+    "citations": [
+      {
+        "url": "https://www.londoneyecare-guide.example/eye-tests",
+        "domain": "londoneyecare-guide.example",
+        "title": "Eye tests in London: the guide",
+        "resolved": true
+      },
+      {
+        "url": "https://www.meridian-optical.example",
+        "domain": "meridian-optical.example",
+        "title": "Meridian Optical",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "I need an emergency eye test in London, my eye is red and sore. Where can I go?"
+    ],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "sample"
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

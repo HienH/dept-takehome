@@ -49,6 +49,7 @@ export function createChatGptEngine(apiKey: string, city: City): AnswerEngine {
 
   return {
     id: "chatgpt",
+    modelId,
     firstTurn: (question) => ask(question, null),
     followUp: async (previous, text) => {
       if (previous.continuation.engine !== "chatgpt") {

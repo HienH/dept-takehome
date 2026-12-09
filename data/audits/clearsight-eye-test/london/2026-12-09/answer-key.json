@@ -1,0 +1,38 @@
+[
+  {
+    "answerId": "book-eye-test--chatgpt--run1",
+    "brandNamed": true,
+    "pick": "Clearsight Opticians",
+    "bookability": 2
+  },
+  {
+    "answerId": "book-eye-test--gemini--run1",
+    "brandNamed": true,
+    "pick": "Northlight Eyecare",
+    "bookability": 1
+  },
+  {
+    "answerId": "eye-test-near-me--chatgpt--run2",
+    "brandNamed": true,
+    "pick": "Northlight Eyecare",
+    "bookability": 0
+  },
+  {
+    "answerId": "free-eye-test--gemini--run1",
+    "brandNamed": false,
+    "pick": "Northlight Eyecare",
+    "bookability": "n/a"
+  },
+  {
+    "answerId": "contact-lens-check--gemini--run2",
+    "brandNamed": true,
+    "pick": "Harbour Vision",
+    "bookability": 2
+  },
+  {
+    "answerId": "emergency-eye-test--chatgpt--run1",
+    "brandNamed": false,
+    "pick": "Meridian Optical",
+    "bookability": "n/a"
+  }
+]
