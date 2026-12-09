@@ -13,7 +13,6 @@ Pipeline scripts over JSON files. Shared code at the bottom, providers wrap outs
 - `src/stages/` - one folder per pipeline stage (keywords, questions, run, label, competitors, count, plan, eval). Each takes its ports as arguments, reads the previous stage's files through the store and writes its own. Stages never import each other or providers. May import: shared.
 - `scripts/` - thin CLI entry per stage; the only place that picks adapters and passes them to stages. May import: stages, providers, shared.
 - `data/` - saved audits and the reused keyword check. Not code.
-- `plans/` - slice plans while a build runs. Deleted after.
 
 ## Rules that bite
 - Keys live in `.env.local` (gitignored). Never print, log or echo them.

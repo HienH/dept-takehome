@@ -51,7 +51,7 @@ export async function runKeywordsStage(input: {
 
   const file: KeywordsFile = {
     source: source.kind,
-    fetchedAt: new Date().toISOString(),
+    fetchedAt: fetched.fetchedAt,
     locationCode: dataForSeoLocationCode,
     fx: rate,
     groups,
