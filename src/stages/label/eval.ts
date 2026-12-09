@@ -3,8 +3,10 @@ import { run } from "../../shared/config"
 import {
   AnswerKeyFileSchema,
   CompetitorsFileSchema,
+  chainOf,
   EvalResultSchema,
   normalise,
+  rate,
   type AnswerKeyFile,
   type AuditConfig,
   type CompetitorsFile,
@@ -26,6 +28,7 @@ import { addUsage, noUsage } from "./usage"
 
 type KeyEntry = AnswerKeyFile[number]
 type Chains = CompetitorsFile["chains"]
+type Check = (entry: KeyEntry, label: LabelFile, chains: Chains) => boolean
 
 /**
  * Reruns `labelAnswer` against `answer-key.json` and writes `eval.json`.
@@ -67,12 +70,12 @@ export async function runEvalStage(input: {
     })
   })
 
+  const count = (matches: Check) =>
+    scored.filter(({ entry, label }) => matches(entry, label, chains)).length
   const result: EvalResult = {
-    brandNamed: rate(scored, ({ entry, label }) => namedMatches(entry, label)),
-    pick: rate(scored, ({ entry, label }) => pickMatches(entry, label, chains)),
-    bookability: rate(scored, ({ entry, label }) =>
-      bookabilityMatches(entry, label),
-    ),
+    brandNamed: rate(count(namedMatches), scored.length),
+    pick: rate(count(pickMatches), scored.length),
+    bookability: rate(count(bookabilityMatches), scored.length),
     labellerModel: labeller.modelId,
     promptVersion: labellerPromptVersion,
     ranAt: ukNow().iso,
@@ -84,24 +87,11 @@ export async function runEvalStage(input: {
 }
 
 /**
- * The labeller's own "named": the value code and Claude agree on. Undefined
- * when the label failed or the two disagree, which would wait for a hand check.
+ * Each check scores the labeller's own answer (Claude's "named" and pick, the
+ * code's bookability). A label that failed has no answer, so it misses.
  */
-function finalNamed(label: LabelFile): boolean | undefined {
-  if (!label.result.ok || label.result.turn1.needsHandCheck) return undefined
-  return label.result.turn1.brandNamedCode
-}
-
 function namedMatches(entry: KeyEntry, label: LabelFile): boolean {
-  return finalNamed(label) === entry.brandNamed
-}
-
-/** "n/a" applies when the final "named" is false, and matches only "n/a". */
-function bookabilityMatches(entry: KeyEntry, label: LabelFile): boolean {
-  const named = finalNamed(label)
-  if (named === undefined || !label.result.ok) return false
-  const labelled = named ? label.result.turn1.bookabilityFromUrls : "n/a"
-  return labelled === entry.bookability
+  return label.result.ok && label.result.turn1.brandNamedAi === entry.brandNamed
 }
 
 /** Picks are compared after the chain merge (SPEC decision 12). */
@@ -111,24 +101,16 @@ function pickMatches(
   chains: Chains,
 ): boolean {
   if (!label.result.ok || !label.result.turn2) return false
-  return (
-    chainOf(label.result.turn2.pick, chains) === chainOf(entry.pick, chains)
-  )
+  const sameChain = (a: string, b: string) =>
+    normalise(chainOf(a, chains)) === normalise(chainOf(b, chains))
+  return sameChain(label.result.turn2.pick, entry.pick)
 }
 
-/** The normalised chain a name belongs to; a name no chain lists stands alone. */
-function chainOf(name: string, chains: Chains): string {
-  const key = normalise(name)
-  const chain = chains.find((candidate) =>
-    candidate.spellings.some((spelling) => normalise(spelling) === key),
-  )
-  return chain ? normalise(chain.name) : key
-}
-
-function rate<T>(items: T[], matches: (item: T) => boolean): Rate {
-  const count = items.filter(matches).length
-  const total = items.length
-  return { count, total, share: total === 0 ? null : count / total }
+/** "n/a" when the labeller says the brand is not named; it matches only "n/a". */
+function bookabilityMatches(entry: KeyEntry, label: LabelFile): boolean {
+  if (!label.result.ok) return false
+  const { brandNamedAi, bookabilityFromUrls } = label.result.turn1
+  return (brandNamedAi ? bookabilityFromUrls : "n/a") === entry.bookability
 }
 
 function printResult(result: EvalResult): void {

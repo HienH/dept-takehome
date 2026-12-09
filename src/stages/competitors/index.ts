@@ -1,5 +1,6 @@
 import {
   CompetitorsFileSchema,
+  normalise,
   type CompetitorsFile,
   type LabelFile,
   type RunRef,
@@ -9,7 +10,12 @@ import { withRetry } from "../../shared/lib/retry"
 import { listLabels } from "../../shared/store/audit-store"
 import { writeJson } from "../../shared/store/json-file"
 import { runPaths } from "../../shared/store/paths"
-import { MergeSchema, mergerPrompt, mergerSystem } from "./prompt"
+import {
+  MergeSchema,
+  mergerPrompt,
+  mergerPromptVersion,
+  mergerSystem,
+} from "./prompt"
 
 /** Merges every business the labeller found at chain level. */
 export async function runCompetitorsStage(input: {
@@ -17,11 +23,13 @@ export async function runCompetitorsStage(input: {
   merger: StructuredModel
 }): Promise<CompetitorsFile> {
   const { ref, merger } = input
-  const names = businessNames(listLabels(ref))
+  const labels = listLabels(ref)
+  if (labels.length === 0) {
+    throw new Error("No labels found. Run label before competitors.")
+  }
+  const names = businessNames(labels)
   if (names.length === 0) {
-    throw new Error(
-      "No businesses in the labels. Run label before competitors.",
-    )
+    throw new Error(`No businesses found in ${labels.length} labels.`)
   }
 
   // A merge that loses, repeats or invents a name is rejected and retried.
@@ -39,6 +47,7 @@ export async function runCompetitorsStage(input: {
   const competitors: CompetitorsFile = {
     chains: value.chains,
     mergeModel: merger.modelId,
+    promptVersion: mergerPromptVersion,
     usage,
   }
   writeJson(runPaths(ref).competitors, CompetitorsFileSchema, competitors)
@@ -50,7 +59,7 @@ function businessNames(labels: LabelFile[]): string[] {
   const names = labels.flatMap(({ result }) => {
     if (!result.ok) return []
     const pick = result.turn2?.pick
-    return pick && pick !== "none"
+    return pick && normalise(pick) !== "none"
       ? [...result.turn1.businesses, pick]
       : result.turn1.businesses
   })

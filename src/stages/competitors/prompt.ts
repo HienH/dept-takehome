@@ -1,5 +1,8 @@
 import { z } from "zod"
+import { promptVersions } from "../../shared/config"
 import { CompetitorsFileSchema } from "../../shared/domain"
+
+export const mergerPromptVersion = promptVersions.merger
 
 /** What Claude returns: the chains part of `competitors.json`. */
 export const MergeSchema = z.object({
