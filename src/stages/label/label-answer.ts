@@ -3,6 +3,7 @@ import {
   citesBrandDomain,
   extractUrls,
   mentionsBrand,
+  noUsage,
   scoreBookabilityFromUrls,
   type AiLabel,
   type AuditConfig,
@@ -15,7 +16,6 @@ import {
 import { withRetry } from "../../shared/lib/retry"
 import { ukNow } from "../../shared/lib/run-window"
 import { labellerPrompt, labellerPromptVersion, labellerSystem } from "./prompt"
-import { noUsage } from "./usage"
 
 /** Labels one answer with code and Claude, each blind to the other. */
 export async function labelAnswer(input: {
