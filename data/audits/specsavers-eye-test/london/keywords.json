@@ -1,0 +1,219 @@
+{
+  "source": "saved",
+  "fetchedAt": "2026-12-09T22:41:13.675Z",
+  "locationCode": 1006886,
+  "fx": {
+    "usdToGbp": 0.76645,
+    "date": "2026-12-09",
+    "source": "Frankfurter (ECB)"
+  },
+  "groups": [
+    {
+      "id": "book-eye-test",
+      "label": "book eye test",
+      "keywords": [
+        {
+          "keyword": "book eye test",
+          "volume": 880,
+          "cpcUsd": 7.69,
+          "competition": "HIGH"
+        },
+        {
+          "keyword": "eye test appointment",
+          "volume": 50,
+          "cpcUsd": 11.98,
+          "competition": "HIGH"
+        }
+      ],
+      "volume": 930,
+      "cpcUsd": 7.92,
+      "cpcGbp": 6.07,
+      "lowConfidence": false
+    },
+    {
+      "id": "eye-test-near-me",
+      "label": "eye test near me",
+      "keywords": [
+        {
+          "keyword": "eye test near me",
+          "volume": 2400,
+          "cpcUsd": 8.77,
+          "competition": "HIGH"
+        }
+      ],
+      "volume": 2400,
+      "cpcUsd": 8.77,
+      "cpcGbp": 6.72,
+      "lowConfidence": false
+    },
+    {
+      "id": "free-eye-test",
+      "label": "free eye test",
+      "keywords": [
+        {
+          "keyword": "free eye test",
+          "volume": 2400,
+          "cpcUsd": 6.58,
+          "competition": "HIGH"
+        }
+      ],
+      "volume": 2400,
+      "cpcUsd": 6.58,
+      "cpcGbp": 5.04,
+      "lowConfidence": false
+    },
+    {
+      "id": "childrens-eye-test",
+      "label": "childrens eye test",
+      "keywords": [
+        {
+          "keyword": "childrens eye test",
+          "volume": 390,
+          "cpcUsd": 7.15,
+          "competition": "HIGH"
+        }
+      ],
+      "volume": 390,
+      "cpcUsd": 7.15,
+      "cpcGbp": 5.48,
+      "lowConfidence": false
+    },
+    {
+      "id": "contact-lens-check",
+      "label": "contact lens check",
+      "keywords": [
+        {
+          "keyword": "contact lens check",
+          "volume": 140,
+          "cpcUsd": 7.65,
+          "competition": "HIGH"
+        }
+      ],
+      "volume": 140,
+      "cpcUsd": 7.65,
+      "cpcGbp": 5.86,
+      "lowConfidence": false
+    },
+    {
+      "id": "eye-test-today",
+      "label": "eye test today",
+      "keywords": [
+        {
+          "keyword": "eye test today",
+          "volume": 20,
+          "cpcUsd": 6.72,
+          "competition": "HIGH"
+        },
+        {
+          "keyword": "same day eye test",
+          "volume": 10,
+          "cpcUsd": 5.53,
+          "competition": "HIGH"
+        }
+      ],
+      "volume": 30,
+      "cpcUsd": 6.32,
+      "cpcGbp": 4.85,
+      "lowConfidence": false
+    },
+    {
+      "id": "eye-test-sunday",
+      "label": "eye test sunday",
+      "keywords": [
+        {
+          "keyword": "eye test sunday",
+          "volume": 10,
+          "cpcUsd": 8.66,
+          "competition": "HIGH"
+        }
+      ],
+      "volume": 10,
+      "cpcUsd": 8.66,
+      "cpcGbp": 6.64,
+      "lowConfidence": true
+    },
+    {
+      "id": "emergency-eye-test",
+      "label": "emergency eye test",
+      "keywords": [
+        {
+          "keyword": "emergency eye test",
+          "volume": 10,
+          "cpcUsd": 4.94,
+          "competition": "HIGH"
+        }
+      ],
+      "volume": 10,
+      "cpcUsd": 4.94,
+      "cpcGbp": 3.79,
+      "lowConfidence": true
+    },
+    {
+      "id": "opticians-near-me",
+      "label": "opticians near me",
+      "keywords": [
+        {
+          "keyword": "opticians near me",
+          "volume": 8100,
+          "cpcUsd": 3.71,
+          "competition": "HIGH"
+        }
+      ],
+      "volume": 8100,
+      "cpcUsd": 3.71,
+      "cpcGbp": 2.84,
+      "lowConfidence": false
+    }
+  ],
+  "leftOut": [
+    {
+      "keyword": "nhs eye test",
+      "volume": 590,
+      "reason": "price or eligibility research, not ready to book"
+    },
+    {
+      "keyword": "eye test cost",
+      "volume": 590,
+      "reason": "price or eligibility research, not ready to book"
+    },
+    {
+      "keyword": "walk in eye test",
+      "volume": 10,
+      "reason": "low booking intent"
+    },
+    {
+      "keyword": "urgent optician appointment",
+      "volume": 10,
+      "reason": "low booking intent"
+    },
+    {
+      "keyword": "opticians open now",
+      "volume": 10,
+      "reason": "low booking intent"
+    },
+    {
+      "keyword": "late night opticians",
+      "volume": 10,
+      "reason": "low booking intent"
+    },
+    {
+      "keyword": "broken glasses repair",
+      "volume": 10,
+      "reason": "low booking intent"
+    },
+    {
+      "keyword": "eye test for headaches",
+      "volume": 10,
+      "reason": "low booking intent"
+    },
+    {
+      "keyword": "eye test saturday",
+      "volume": null,
+      "reason": "no data"
+    }
+  ],
+  "usage": {
+    "dataForSeoUsd": 0,
+    "fxCalls": 1
+  }
+}
