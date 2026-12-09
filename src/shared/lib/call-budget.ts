@@ -12,6 +12,13 @@ export interface CallBudget {
 }
 
 /** Counts calls to the two tested models, retries included. */
-export function createCallBudget(_cap: number, _used: number): CallBudget {
-  throw new Error("not implemented")
+export function createCallBudget(cap: number, used: number): CallBudget {
+  let count = used
+  return {
+    take() {
+      if (count >= cap) throw new CallCapReached(cap)
+      count++
+    },
+    used: () => count,
+  }
 }

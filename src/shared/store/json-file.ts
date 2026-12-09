@@ -1,32 +1,62 @@
-import type { z } from "zod"
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
+import { dirname } from "node:path"
+import { z } from "zod"
 
 /** Every read and write is validated with its schema. */
-export function readJson<T>(_path: string, _schema: z.ZodType<T>): T {
-  throw new Error("not implemented")
+export function readJson<T>(path: string, schema: z.ZodType<T>): T {
+  return validate(path, schema, parseJson(path, readFileSync(path, "utf8")))
 }
 
 /** Like readJson, but a missing file returns `fallback`. */
 export function readJsonOr<T>(
-  _path: string,
-  _schema: z.ZodType<T>,
-  _fallback: T,
+  path: string,
+  schema: z.ZodType<T>,
+  fallback: T,
 ): T {
-  throw new Error("not implemented")
+  return existsSync(path) ? readJson(path, schema) : fallback
 }
 
 export function writeJson<T>(
-  _path: string,
-  _schema: z.ZodType<T>,
-  _value: T,
+  path: string,
+  schema: z.ZodType<T>,
+  value: T,
 ): void {
-  throw new Error("not implemented")
+  write(path, schema, value, "w")
 }
 
 /** For raw files: throws if the file already exists. */
 export function writeOnce<T>(
-  _path: string,
-  _schema: z.ZodType<T>,
-  _value: T,
+  path: string,
+  schema: z.ZodType<T>,
+  value: T,
 ): void {
-  throw new Error("not implemented")
+  // "wx" fails with EEXIST instead of overwriting.
+  write(path, schema, value, "wx")
+}
+
+function write<T>(
+  path: string,
+  schema: z.ZodType<T>,
+  value: T,
+  flag: "w" | "wx",
+): void {
+  const valid = validate(path, schema, value)
+  mkdirSync(dirname(path), { recursive: true })
+  writeFileSync(path, `${JSON.stringify(valid, null, 2)}\n`, { flag })
+}
+
+function parseJson(path: string, text: string): unknown {
+  try {
+    return JSON.parse(text)
+  } catch (error) {
+    throw new Error(`${path} is not valid JSON`, { cause: error })
+  }
+}
+
+function validate<T>(path: string, schema: z.ZodType<T>, data: unknown): T {
+  const result = schema.safeParse(data)
+  if (!result.success) {
+    throw new Error(`${path} is invalid:\n${z.prettifyError(result.error)}`)
+  }
+  return result.data
 }
