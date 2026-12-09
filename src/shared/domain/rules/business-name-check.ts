@@ -1,4 +1,10 @@
+import type { AuditConfig } from "../audit"
 import { mentionsBrand } from "./brand-match"
+
+/** Names no keyword or question may contain: the brand spellings and known businesses. */
+export function namesToKeepOut(audit: AuditConfig): string[] {
+  return [...audit.brandSpellings, ...audit.knownBusinessNames]
+}
 
 /** Every name from `names` that appears in `text`. */
 export function findBusinessNames(text: string, names: string[]): string[] {
