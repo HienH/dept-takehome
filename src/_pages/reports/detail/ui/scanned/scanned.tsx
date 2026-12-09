@@ -4,6 +4,7 @@ import { Panel } from "@/shared/ui/panel"
 import { Section } from "@/shared/ui/section"
 import { engineNames } from "../../config/engine-names"
 import { exclusionLabels, exclusions } from "../../config/exclusion-labels"
+import { LocationSent } from "./location-sent"
 import styles from "./scanned.module.css"
 import type { ScannedProps } from "./scanned.types"
 
@@ -26,7 +27,7 @@ const usd = new Intl.NumberFormat("en-GB", {
   currency: "USD",
 })
 
-export function Scanned({ audit, manifest, excluded }: ScannedProps) {
+export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
   const { collected, engines, runsPerQuestion, questionCount } = manifest
   const leftOut = exclusions.filter((reason) => excluded[reason] > 0)
 
@@ -43,7 +44,11 @@ export function Scanned({ audit, manifest, excluded }: ScannedProps) {
           <dt>Run date</dt>
           <dd>{ukDate.format(new Date(manifest.runRef.date))}</dd>
           <dt>Run window</dt>
-          <dd>{formatRunWindow(manifest.runWindow)}</dd>
+          <dd>
+            {formatRunWindow(manifest.runWindow)}
+            {sample &&
+              `, built offline, not inside the ${formatScanWindow()} scan window`}
+          </dd>
           <dt>Models</dt>
           <dd>
             <ul className={styles.list}>
@@ -56,17 +61,11 @@ export function Scanned({ audit, manifest, excluded }: ScannedProps) {
           </dd>
           <dt>Location given</dt>
           <dd>
-            <ul className={styles.list}>
+            <ul className={styles.locations}>
               {engines.map(({ engine, locationSent }) => (
                 <li key={engine}>
-                  {engineNames[engine]}:{" "}
-                  {locationSent === null ? (
-                    `none. This API has no location setting, so the city in the question is the only location signal.`
-                  ) : (
-                    <pre className={styles.payload}>
-                      {JSON.stringify(locationSent, null, 2)}
-                    </pre>
-                  )}
+                  <span className={styles.engine}>{engineNames[engine]}</span>
+                  <LocationSent payload={locationSent} />
                 </li>
               ))}
             </ul>
@@ -105,14 +104,26 @@ export function Scanned({ audit, manifest, excluded }: ScannedProps) {
   )
 }
 
-/** "10:02 to 15:41 UK time", with dates when the run spans more than one day. */
+/**
+ * "10:02 to 15:41 UK time": one time when the first and last answers share a
+ * minute, and dates when the run spans more than one day.
+ */
 function formatRunWindow(window: RunManifest["runWindow"]): string {
   if (!window) return "No answers collected"
   const first = new Date(window.firstUk)
   const last = new Date(window.lastUk)
+  const sameDay = ukDate.format(first) === ukDate.format(last)
+  const at = (time: Date) =>
+    sameDay
+      ? ukTime.format(time)
+      : `${ukDate.format(time)} ${ukTime.format(time)}`
   const range =
-    ukDate.format(first) === ukDate.format(last)
-      ? `${ukTime.format(first)} to ${ukTime.format(last)}`
-      : `${ukDate.format(first)} ${ukTime.format(first)} to ${ukDate.format(last)} ${ukTime.format(last)}`
+    at(first) === at(last) ? at(first) : `${at(first)} to ${at(last)}`
   return `${range} UK time`
+}
+
+/** The weekday scan window from config, "10:00 to 16:00". */
+function formatScanWindow(): string {
+  const hour = (value: number) => `${String(value).padStart(2, "0")}:00`
+  return `${hour(runWindow.startHour)} to ${hour(runWindow.endHour)}`
 }

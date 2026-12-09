@@ -4,12 +4,12 @@
   max-width: none;
 }
 
-.facts dt {
+.facts > dt {
   color: var(--color-heading);
   font-weight: 600;
 }
 
-.facts dd {
+.facts > dd {
   margin: 0 0 var(--space-3);
   min-width: 0;
 }
@@ -19,7 +19,7 @@
     grid-template-columns: 12rem 1fr;
   }
 
-  .facts dd {
+  .facts > dd {
     margin-block-end: var(--space-2);
   }
 }
@@ -29,9 +29,34 @@
   list-style: none;
 }
 
+.locations {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+.engine {
+  display: block;
+  color: var(--color-heading);
+}
+
+.location > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-2);
+}
+
+.location dt {
+  min-width: 5.5rem;
+  color: var(--color-muted);
+}
+
+.location dd {
+  margin: 0;
+}
+
 .payload {
-  margin: var(--space-1) 0 var(--space-2);
-  font-size: var(--text-sm);
-  white-space: pre-wrap;
   overflow-wrap: anywhere;
 }

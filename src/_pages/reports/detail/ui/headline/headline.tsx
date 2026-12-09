@@ -58,5 +58,6 @@ function findingSentence({ brand, city }: AuditNames, named: Rate): string {
     return `No ready-to-book answers about ${brand} in ${city} counted yet.`
   }
   const leftOut = named.total - named.count
-  return `${brand} is left out of ${leftOut} of ${named.total} ready-to-book answers in ${city}.`
+  // Non-breaking hyphens keep "ready-to-book" on one line.
+  return `${brand} is left out of ${leftOut} of ${named.total} ready\u2011to\u2011book answers in ${city}.`
 }

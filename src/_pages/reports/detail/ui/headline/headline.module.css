@@ -12,7 +12,7 @@
 }
 
 .sentence {
-  max-width: 24ch;
+  max-width: 32ch;
   font-size: var(--text-xl);
 }
 
@@ -61,12 +61,39 @@
   font-weight: 600;
 }
 
-/* Both rows hold the same number of dots at the same width, so their columns line up. */
+/*
+ * The column counts come from dot-rows.tsx, one per breakpoint, so the dots
+ * fill even rows. Each breakpoint's maximum fits the narrowest panel it serves.
+ */
 .dots {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, var(--dot));
-  gap: var(--space-2);
   --dot: 0.875rem;
+  display: grid;
+  grid-template-columns: repeat(var(--columns-base), var(--dot));
+  gap: var(--space-2);
+}
+
+@media (min-width: 22rem) {
+  .dots {
+    grid-template-columns: repeat(var(--columns-sm), var(--dot));
+  }
+}
+
+@media (min-width: 30rem) {
+  .dots {
+    grid-template-columns: repeat(var(--columns-md), var(--dot));
+  }
+}
+
+@media (min-width: 48rem) {
+  .dots {
+    grid-template-columns: repeat(var(--columns-lg), var(--dot));
+  }
+}
+
+@media (min-width: 64rem) {
+  .dots {
+    grid-template-columns: repeat(var(--columns-xl), var(--dot));
+  }
 }
 
 .dot {
@@ -101,10 +128,17 @@
   font-size: var(--text-sm);
 }
 
+/* A swatch and its label wrap as one unit. */
 .key {
   display: inline-flex;
   align-items: flex-start;
   gap: var(--space-2);
+  white-space: nowrap;
+}
+
+/* The left-out reasons are a sentence, so they wrap beside their swatch. */
+.keyLong {
+  white-space: normal;
 }
 
 .key > .dot {
