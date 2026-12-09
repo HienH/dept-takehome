@@ -1,3 +1,5 @@
+import { join } from "node:path"
+import { paths } from "../config"
 import type { CityRef, RunRef } from "../domain"
 
 /** data/audits/<brand>-<service>/<city>/: keywords.json, questions.json */
@@ -30,10 +32,32 @@ export interface RunPaths {
   eval: string
 }
 
-export function cityPaths(_ref: CityRef): CityPaths {
-  throw new Error("not implemented")
+export function cityPaths(ref: CityRef): CityPaths {
+  const cityDir = join(paths.auditsDir, ref.auditSlug, ref.city)
+  return {
+    cityDir,
+    keywords: join(cityDir, "keywords.json"),
+    questions: join(cityDir, "questions.json"),
+  }
 }
 
-export function runPaths(_ref: RunRef): RunPaths {
-  throw new Error("not implemented")
+export function runPaths(ref: RunRef): RunPaths {
+  const runDir = join(cityPaths(ref).cityDir, ref.date)
+  // City-wide results; a neighbourhoods folder can sit beside it later.
+  const resultsDir = join(runDir, "city")
+  return {
+    runDir,
+    runQuestions: join(runDir, "questions.json"),
+    rawDir: join(resultsDir, "raw"),
+    labelsDir: join(resultsDir, "labels"),
+    metrics: join(resultsDir, "metrics.json"),
+    failuresDir: join(runDir, "failures"),
+    competitors: join(runDir, "competitors.json"),
+    appCheck: join(runDir, "app-check.json"),
+    plan: join(runDir, "plan.json"),
+    report: join(runDir, "report.json"),
+    handChecks: join(runDir, "hand-checks.json"),
+    answerKey: join(runDir, "answer-key.json"),
+    eval: join(runDir, "eval.json"),
+  }
 }

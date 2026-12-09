@@ -90,8 +90,6 @@ export const runWindow = {
 export const questionLimits = {
   maxFromSearch: 10,
   maxOwn: 5,
-  weightedMinVolume: 50,
-  lowConfidenceVolume: 10,
 }
 
 export const promptVersions = {
