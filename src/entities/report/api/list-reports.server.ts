@@ -28,9 +28,9 @@ export function listReports(): ReportSummary[] {
 function findRunRefs(): RunRef[] {
   return subfolders(paths.auditsDir).flatMap((auditSlug) =>
     subfolders(join(paths.auditsDir, auditSlug)).flatMap((city) =>
-      subfolders(join(paths.auditsDir, auditSlug, city)).map((date) =>
-        parseRunRef({ auditSlug, city, date }),
-      ),
+      subfolders(join(paths.auditsDir, auditSlug, city))
+        .filter((date) => !date.startsWith("."))
+        .map((date) => parseRunRef({ auditSlug, city, date })),
     ),
   )
 }
