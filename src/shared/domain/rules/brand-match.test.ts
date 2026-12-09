@@ -56,10 +56,12 @@ describe("citesBrandDomain", () => {
     ).toBe(false)
   })
 
-  it("is separate from named: the text alone decides named", () => {
-    expect(mentionsBrand("Book an eye test online.", spellings)).toBe(false)
-    expect(
-      citesBrandDomain([citation("specsavers.co.uk")], ["specsavers.co.uk"]),
-    ).toBe(true)
+  it("is separate from named: a cited brand domain alone is not named", () => {
+    const answer = {
+      text: "Book an eye test online with a local optician.",
+      citations: [citation("www.specsavers.co.uk")],
+    }
+    expect(mentionsBrand(answer.text, spellings)).toBe(false)
+    expect(citesBrandDomain(answer.citations, ["specsavers.co.uk"])).toBe(true)
   })
 })

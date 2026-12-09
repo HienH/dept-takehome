@@ -31,7 +31,22 @@ export function scoreBookabilityFromUrls(input: {
 
 /** Every http(s) URL written in an answer's text, plain or as a Markdown link. */
 export function extractUrls(text: string): string[] {
-  const found = text.match(/https?:\/\/[^\s<>()[\]"']+/g) ?? []
-  // A sentence can end right after a URL: drop the trailing punctuation.
-  return found.map((url) => url.replace(/[.,;:!?]+$/, ""))
+  const found = text.match(/https?:\/\/[^\s<>[\]"']+/g) ?? []
+  return found.map(trimUrlEnd)
+}
+
+/**
+ * Drops what text puts right after a URL: sentence punctuation, Markdown bold
+ * or code marks, and the ")" closing a Markdown link. A ")" that closes a "("
+ * inside the URL stays, so "?x=(1)" is kept whole.
+ */
+function trimUrlEnd(url: string): string {
+  const count = (char: string) => url.split(char).length - 1
+  while (
+    /[.,;:!?*`]$/.test(url) ||
+    (url.endsWith(")") && count(")") > count("("))
+  ) {
+    url = url.slice(0, -1)
+  }
+  return url
 }
