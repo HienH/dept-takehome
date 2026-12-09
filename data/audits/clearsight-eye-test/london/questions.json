@@ -1,0 +1,109 @@
+{
+  "questions": [
+    {
+      "id": "book-eye-test",
+      "text": "I need to book an eye test in London this week. Where can I get an appointment?",
+      "groupId": "book-eye-test",
+      "source": "search",
+      "role": "weighted",
+      "volume": 930,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "eye-test-today",
+      "text": "Can I get an eye test today in London? Same day if possible.",
+      "groupId": "eye-test-today",
+      "source": "search",
+      "role": "counted",
+      "volume": 30,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "eye-test-near-me",
+      "text": "Where can I get an eye test near me in central London?",
+      "groupId": "eye-test-near-me",
+      "source": "search",
+      "role": "weighted",
+      "volume": 2400,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "childrens-eye-test",
+      "text": "Where can I book a children's eye test in London for my 7 year old?",
+      "groupId": "childrens-eye-test",
+      "source": "search",
+      "role": "weighted",
+      "volume": 390,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "contact-lens-check",
+      "text": "I wear contact lenses and need a contact lens check in London. Where can I book one?",
+      "groupId": "contact-lens-check",
+      "source": "search",
+      "role": "weighted",
+      "volume": 140,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "free-eye-test",
+      "text": "Where can I get a free eye test in London? I think I qualify for an NHS one.",
+      "groupId": "free-eye-test",
+      "source": "search",
+      "role": "weighted",
+      "volume": 2400,
+      "lowConfidence": false,
+      "mustWin": true
+    },
+    {
+      "id": "eye-test-sunday",
+      "text": "Which opticians in London do eye tests on a Sunday?",
+      "groupId": "eye-test-sunday",
+      "source": "search",
+      "role": "counted",
+      "volume": 10,
+      "lowConfidence": true,
+      "mustWin": false
+    },
+    {
+      "id": "emergency-eye-test",
+      "text": "I need an emergency eye test in London, my eye is red and sore. Where can I go?",
+      "groupId": "emergency-eye-test",
+      "source": "search",
+      "role": "counted",
+      "volume": 10,
+      "lowConfidence": true,
+      "mustWin": false
+    },
+    {
+      "id": "opticians-near-me",
+      "text": "Can you recommend good opticians near me in London?",
+      "groupId": "opticians-near-me",
+      "source": "search",
+      "role": "separate",
+      "volume": 8100,
+      "lowConfidence": false,
+      "mustWin": false
+    }
+  ],
+  "flaggedKeywords": [],
+  "approval": {
+    "hash": "0b8fb255e5ce680e7e5a4b1408bcb5d8f6bcccd0de88d11ed5a162ecbe9df642",
+    "approvedAt": "2026-12-09T23:22:45.149Z"
+  },
+  "draftUsage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0,
+    "searchCostEstimated": false
+  },
+  "drafterModel": "sample",
+  "promptVersion": "drafter-v1"
+}

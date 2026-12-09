@@ -1,0 +1,40 @@
+{
+  "answerId": "contact-lens-check--chatgpt--run2",
+  "questionId": "contact-lens-check",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 2,
+  "ukDateTime": "2026-12-09T23:22:45+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "Honestly, either is fine for a routine check. Pick whichever is closer to you; I can't tell which without your location.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "sample"
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

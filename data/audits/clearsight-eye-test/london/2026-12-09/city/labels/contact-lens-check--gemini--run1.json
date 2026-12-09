@@ -1,0 +1,43 @@
+{
+  "answerId": "contact-lens-check--gemini--run1",
+  "labellerModel": "sample",
+  "promptVersion": "labeller-v1",
+  "labelledAt": "2026-12-09T23:22:49+00:00",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Clearsight Opticians",
+        "Harbour Vision"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "runs contact lens checks at all branches",
+          "kind": "service"
+        },
+        {
+          "text": "costs about £30 if it's not part of a lens plan",
+          "kind": "price"
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}
