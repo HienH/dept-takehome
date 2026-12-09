@@ -1,0 +1,123 @@
+import { z } from "zod"
+import { EngineIdSchema } from "./answers"
+import { QuestionRoleSchema } from "./questions"
+
+/** A share always travels with its counts. `share` is null when total is 0. */
+export const RateSchema = z.object({
+  count: z.number().int(),
+  total: z.number().int(),
+  share: z.number().nullable(),
+})
+export type Rate = z.infer<typeof RateSchema>
+
+/** SPEC decision 3: sum(volume x rate) / sum(volume), weighted questions only. */
+export const WeightedRateSchema = z.object({
+  share: z.number().nullable(),
+  totalVolume: z.number().int(),
+  largestQuestionId: z.string().nullable(),
+  largestWeightShare: z.number().nullable(),
+})
+export type WeightedRate = z.infer<typeof WeightedRateSchema>
+
+const PlainAndWeightedSchema = z.object({
+  plain: RateSchema,
+  weighted: WeightedRateSchema,
+})
+
+export const StabilitySchema = z.enum(["always", "unstable", "never"])
+export type Stability = z.infer<typeof StabilitySchema>
+
+export const MetricsFileSchema = z.object({
+  headline: z.object({
+    named: PlainAndWeightedSchema,
+    picked: PlainAndWeightedSchema,
+  }),
+  perEngine: z.array(
+    z.object({
+      engine: EngineIdSchema,
+      named: PlainAndWeightedSchema,
+      picked: PlainAndWeightedSchema,
+    }),
+  ),
+  perQuestion: z.array(
+    z.object({
+      questionId: z.string(),
+      role: QuestionRoleSchema,
+      engines: z.array(
+        z.object({
+          engine: EngineIdSchema,
+          named: RateSchema,
+          stability: StabilitySchema,
+        }),
+      ),
+    }),
+  ),
+  baseline: z.object({
+    picked: z.number().int(),
+    total: z.number().int(),
+    winners: z.array(z.object({ name: z.string(), count: z.number().int() })),
+  }),
+  whoWonInstead: z.array(
+    z.object({
+      name: z.string(),
+      count: z.number().int(),
+      reasons: z.array(z.string()),
+      domains: z.array(z.string()),
+    }),
+  ),
+  /** Score 0 to 2 from the API answers, "what the API answer showed". */
+  bookability: z.object({
+    noLink: z.number().int(),
+    brandSite: z.number().int(),
+    bookingPage: z.number().int(),
+    notNamed: z.number().int(),
+  }),
+  /** Estimates: volume x left-out rate, weighted questions only. */
+  demandAtRisk: z.object({
+    perQuestion: z.array(
+      z.object({
+        questionId: z.string(),
+        volume: z.number().int(),
+        leftOut: RateSchema,
+        searchesAtRisk: z.number(),
+        cpcGbp: z.number().nullable(),
+        gbpAtRisk: z.number().nullable(),
+      }),
+    ),
+    total: z.object({ searchesAtRisk: z.number(), gbpAtRisk: z.number() }),
+  }),
+  /** Separate questions ("opticians near me"), never in the headline. */
+  widerDemand: z.array(
+    z.object({
+      questionId: z.string(),
+      volume: z.number().int().nullable(),
+      named: RateSchema,
+      picked: RateSchema,
+    }),
+  ),
+  mustWinMisses: z.array(z.string()),
+  collected: z.object({
+    expectedRuns: z.number().int(),
+    collectedRuns: z.number().int(),
+  }),
+  excluded: z.object({
+    separate: z.number().int(),
+    noSearch: z.number().int(),
+    failed: z.number().int(),
+    awaitingHandCheck: z.number().int(),
+  }),
+  labelAgreement: RateSchema,
+  evalScore: z
+    .object({
+      brandNamed: RateSchema,
+      pick: RateSchema,
+      bookability: RateSchema,
+    })
+    .nullable(),
+  cost: z.object({
+    testedUsd: z.number(),
+    helperUsd: z.number(),
+    calls: z.object({ tested: z.number().int(), helper: z.number().int() }),
+  }),
+})
+export type MetricsFile = z.infer<typeof MetricsFileSchema>
