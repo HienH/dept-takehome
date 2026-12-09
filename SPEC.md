@@ -177,6 +177,30 @@ Saved reports stay available, so the same city on two dates can be compared late
 
 Look: calm and light. Background #fbfaf6, panels #f0eee6, navy #14213d, body text #33415c, one teal accent #0f766e. Space Grotesk headings, Inter body.
 
+## Step 2: the report page (decisions made 2026-12-09, overnight, by Claude with the operator's blanket go)
+
+These settle what the brief leaves open for step 2. Review them in the morning; any can change.
+
+1. Sample data until the real scan runs. The real London scan needs paid calls inside the run window, so it cannot run overnight. Step 2 ships with one sample audit made by running the real pipeline stages with fake engines and a fake labeller. The sample uses a fictional brand and fictional competitors ("Clearsight Opticians", "Northlight Eyecare", "Harbour Vision", "Meridian Optical") and the real London keyword volumes, so no real business is shown saying or doing anything it did not. Every page of a sample audit shows a fixed banner: "Sample data. These answers were generated offline by fake models about fictional businesses. Not a real scan." Fake models report model id "sample" and zero cost.The real Specsavers report replaces it after the operator runs the scan.
+2. The run folder records what the report needs to name itself: `run-settings.json` gains `audit: { brand, service, city }` (display names) and `sample: boolean`, written by the run stage.
+3. Pages (hosted and local, read-only, statically generated from the committed `data/audits` files at build time; no API routes, no keys):
+   - `/` lists saved reports (brand, service, city, date, sample or real), filterable by brand, service and city, newest first.
+   - `/reports/<audit>/<city>/<date>` is one report, sections in the order of "The report" above.
+4. The headline dots and every per-answer result reuse the domain's `scoreRuns`, exported for the read model; no scoring rule is copied into the frontend.
+5. Frontend layout follows Feature-Sliced Design: `app/` holds one-line route re-exports; `src/_pages/reports/{list,detail}` own each route; `src/entities/report` owns the read model (`ReportData`) and its server-only loader; `src/shared/ui` holds the few primitives both pages use. Server components by default; the only client components are the filters (report list, raw answers).
+6. Styling: CSS Modules plus CSS custom properties for the brief's tokens. No Tailwind, no UI kit. Fonts via `next/font` (Space Grotesk headings, Inter body).
+7. Quality floor: mobile first (320px up, 16px gutters, no horizontal scroll except inside wide tables, which scroll in their own container), visible keyboard focus, semantic headings, every chart has a text equivalent, colour never the only signal, contrast AA, `prefers-reduced-motion` respected. Playwright with axe runs in CI against the built sample report (list and detail pages).
+
+### Report design
+
+Reader: a commercial colleague. Lead with the finding, then the proof.
+
+Tokens (from the brief, to match the deck): background #fbfaf6, panel #f0eee6, navy #14213d, body text #33415c, teal accent #0f766e. Derived only where needed: a hairline (#14213d at 12% alpha), muted text (#33415c at 72%), a light teal for marks on the navy panel (#7fd1c1, as the deck uses on navy; at least 3:1 against navy). Space Grotesk for headings and figures, Inter for body. One type scale (16px base, 1.25 ratio). Sentence-case headings; no all-caps eyebrows, no middle-dot meta strings, no arrow glyphs on links.
+
+The one memorable element: the headline is a navy panel (as on deck slide 3) stating the finding in words (for example "Clearsight is left out of 31 of 48 ready-to-book answers in London"), and under it two rows of dots, one dot per answer. Row one fills light teal where the brand was named; row two fills light teal where it was picked when asked to choose; an empty dot is an outline, so fill, not colour alone, carries the meaning. The gap between the rows is the story, visible without reading a number. Counts and percentages sit next to each row; the dots are `aria-hidden`, and the sentence carries the meaning for screen readers. Excluded answers show as hollow dots with a legend line ("2 answers left out: no web search").
+
+Everything else stays quiet: panels on the cream background, left-aligned text, tables for per-question and who-won data, plain links from each action-plan fix to the raw answers it cites (anchors on the same page). No entrance animations. The raw answers section is a filterable list (question, engine, named or not) with both turns, citations and labels.
+
 ## Decisions from the spec check (2026-12-09)
 1. "10 questions from search data" is a cap. London has 9 groups (8 plus "opticians near me" as separate).
 2. Headline rates count turn 1 answers (named) and runs (picked) from weighted and counted questions. They leave out: separate questions, runs flagged for no search on turn 1, failed runs, and answers waiting for a hand check. Each exclusion is counted and shown.

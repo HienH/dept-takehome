@@ -1,5 +1,5 @@
 import { run as runConfig, runWindow } from "../../shared/config"
-import type { AnswerEngine, RunRef } from "../../shared/domain"
+import type { AnswerEngine, AuditNames, RunRef } from "../../shared/domain"
 import { createCallBudget } from "../../shared/lib/call-budget"
 import { runPool } from "../../shared/lib/pool"
 import { ukNow } from "../../shared/lib/run-window"
@@ -25,11 +25,15 @@ export interface RunSummary {
 export async function runAnswersStage(input: {
   ref: RunRef
   engines: AnswerEngine[]
+  /** Saved in the run folder so the report can name what was scanned. */
+  audit: AuditNames
+  /** True only for the offline sample made by fake models. */
+  sample: boolean
   confirmOutsideWindow: () => Promise<boolean>
 }): Promise<RunSummary> {
   const { ref } = input
   const questions = loadApprovedQuestions(ref)
-  const settings = loadRunSettings(ref, input.engines)
+  const settings = loadRunSettings(input)
   const saved = listRawTurns(ref)
   const used = attemptsUsed([...saved, ...listFailures(ref)])
   const jobs = pendingJobs(

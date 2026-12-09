@@ -1,0 +1,24 @@
+.panel {
+  border-radius: var(--radius);
+  padding: var(--space-5);
+}
+
+@media (min-width: 48rem) {
+  .panel {
+    padding: var(--space-6);
+  }
+}
+
+.plain {
+  background: var(--color-panel);
+}
+
+/* Light text and marks on navy; the focus ring switches to light teal to stay visible. */
+.navy {
+  --color-heading: var(--color-cream);
+  --color-text: var(--color-cream);
+  --color-link: var(--color-teal-light);
+  --color-focus: var(--color-teal-light);
+  background: var(--color-navy);
+  color: var(--color-text);
+}
