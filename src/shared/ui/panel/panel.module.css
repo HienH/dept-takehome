@@ -1,0 +1,27 @@
+.panel {
+  border-radius: var(--radius);
+  padding: var(--space-5);
+}
+
+@media (min-width: 48rem) {
+  .panel {
+    padding: var(--space-6);
+  }
+}
+
+.plain {
+  background: var(--color-panel);
+}
+
+/* Light text and marks on navy; the focus ring switches to light teal to stay visible. */
+.navy {
+  --color-heading: var(--color-cream);
+  --color-text: var(--color-cream);
+  /* Cream at 72% is 8.5:1 on navy. */
+  --color-muted: rgb(251 250 246 / 0.72);
+  --color-hairline: rgb(251 250 246 / 0.16);
+  --color-link: var(--color-teal-light);
+  --color-focus: var(--color-teal-light);
+  background: var(--color-navy);
+  color: var(--color-text);
+}

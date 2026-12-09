@@ -19,6 +19,12 @@ await main(async () => {
       createChatGptEngine(env.OPENAI_API_KEY, audit.city),
       createGeminiEngine(env.GEMINI_API_KEY),
     ],
+    audit: {
+      brand: audit.brand,
+      service: audit.service,
+      city: audit.city.name,
+    },
+    sample: false,
     confirmOutsideWindow: () => confirm("Start the run anyway?"),
   })
 

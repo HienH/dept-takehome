@@ -1,0 +1,143 @@
+/* Tokens from SPEC "Report design". Fonts arrive as --font-space-grotesk and --font-inter. */
+:root {
+  --color-cream: #fbfaf6;
+  --color-panel: #f0eee6;
+  --color-navy: #14213d;
+  --color-body: #33415c;
+  --color-teal: #0f766e;
+  /* Marks on the navy panel, at least 3:1 against navy. */
+  --color-teal-light: #7fd1c1;
+  --color-hairline: rgb(20 33 61 / 0.12);
+  /* 78%, not 72%: comfortably above 4.5:1 on both cream and panel (72% fails AA). */
+  --color-muted: rgb(51 65 92 / 0.78);
+
+  /* Roles; a navy panel swaps these for light ones. */
+  --color-heading: var(--color-navy);
+  --color-text: var(--color-body);
+  --color-link: var(--color-teal);
+  --color-focus: var(--color-teal);
+
+  --font-heading: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+
+  /* One scale: 16px base, ratio 1.25. */
+  --text-sm: 0.8rem;
+  --text-base: 1rem;
+  --text-md: 1.25rem;
+  --text-lg: 1.563rem;
+  --text-xl: 1.953rem;
+  --text-2xl: 2.441rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  --radius: 0.5rem;
+  --measure: 42rem;
+  --page-width: 64rem;
+  --gutter: 1rem;
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --gutter: 2rem;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-cream);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  color: var(--color-heading);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--text-xl);
+}
+
+h2 {
+  font-size: var(--text-lg);
+}
+
+h3 {
+  font-size: var(--text-md);
+}
+
+h4 {
+  font-size: var(--text-base);
+}
+
+@media (min-width: 48rem) {
+  h1 {
+    font-size: var(--text-2xl);
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+  }
+}
+
+p,
+ul,
+ol,
+dl {
+  margin: 0;
+  max-width: var(--measure);
+}
+
+a {
+  color: var(--color-link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

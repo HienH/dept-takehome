@@ -1,3 +1,7 @@
 data
 *.md
 package-lock.json
+.next
+next-env.d.ts
+playwright-report
+test-results

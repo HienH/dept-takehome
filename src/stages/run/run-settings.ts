@@ -4,6 +4,7 @@ import {
   KeywordsFileSchema,
   RunSettingsFileSchema,
   type AnswerEngine,
+  type AuditNames,
   type RunRef,
   type RunSettingsFile,
 } from "../../shared/domain"
@@ -12,15 +13,19 @@ import { readJson, writeOnce } from "../../shared/store/json-file"
 import { cityPaths, runPaths } from "../../shared/store/paths"
 
 /** The settings this run folder started with, or today's config for a new run. */
-export function loadRunSettings(
-  ref: RunRef,
-  engines: AnswerEngine[],
-): RunSettingsFile {
-  const path = runPaths(ref).runSettings
+export function loadRunSettings(input: {
+  ref: RunRef
+  engines: AnswerEngine[]
+  audit: AuditNames
+  sample: boolean
+}): RunSettingsFile {
+  const path = runPaths(input.ref).runSettings
   if (existsSync(path)) return readJson(path, RunSettingsFileSchema)
   return {
+    audit: input.audit,
+    sample: input.sample,
     runsPerQuestion: runConfig.runsPerQuestion,
-    engines: engines.map((engine) => ({
+    engines: input.engines.map((engine) => ({
       engine: engine.id,
       modelId: models.engines[engine.id],
     })),
