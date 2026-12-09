@@ -27,23 +27,34 @@ export interface ModelPrice {
   outputPerMTok: number
   /** Only where the provider reports cached tokens and publishes a price. */
   cachedInputPerMTok?: number
+  /** Writing to the prompt cache, where the provider bills it apart from input. */
+  cacheWritePerMTok?: number
 }
 
 /** USD, standard tier, checked on 2026-12-09. */
 export const prices: Record<ModelId, ModelPrice> = {
   // https://developers.openai.com/api/docs/pricing
+  // Cache writes at the default 30-minute lifetime, 1.25x input:
+  // https://developers.openai.com/api/docs/guides/prompt-caching
   "gpt-6-luna": {
     inputPerMTok: 0.1,
     cachedInputPerMTok: 0.01,
+    cacheWritePerMTok: 0.125,
     outputPerMTok: 0.5,
   },
   "gpt-6.2-astra": {
     inputPerMTok: 8,
     cachedInputPerMTok: 0.4,
+    cacheWritePerMTok: 10,
     outputPerMTok: 40,
   },
-  // https://aistudio.google.com/docs/pricing (paid tier, thinking billed as output)
-  "gemini-4-hydrogen": { inputPerMTok: 1.5, outputPerMTok: 7.5 },
+  // https://aistudio.google.com/docs/pricing (paid tier, thinking billed as
+  // output, cached input is implicit caching only)
+  "gemini-4-hydrogen": {
+    inputPerMTok: 1.5,
+    cachedInputPerMTok: 0.075,
+    outputPerMTok: 7.5,
+  },
   // https://platform.claude.com/docs/en/about-claude/pricing
   "claude-sonnet-5-5": {
     inputPerMTok: 2,
@@ -74,6 +85,8 @@ export const run = {
   concurrency: 3,
   /** Search calls are slow. */
   timeoutMs: 180_000,
+  /** Resolving one Gemini grounding redirect link. */
+  redirectTimeoutMs: 15_000,
   followUpText: "Which one should I pick, and why?",
 }
 
