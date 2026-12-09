@@ -1,5 +1,5 @@
 import type { Bookability } from "../labels"
-import { isOnDomain } from "./brand-match"
+import { domainOf, isOnDomain } from "./brand-match"
 
 /**
  * SPEC decision 9: 2 = a URL matches a booking pattern, 1 = a brand domain
@@ -15,8 +15,7 @@ export function scoreBookabilityFromUrls(input: {
   const urls = input.urls.flatMap((url) => URL.parse(url) ?? [])
 
   const isBookingPage = urls.some((url) => {
-    const hostAndPath =
-      `${url.hostname.replace(/^www\./, "")}${url.pathname}`.toLowerCase()
+    const hostAndPath = `${domainOf(url.href)}${url.pathname}`.toLowerCase()
     return input.bookingUrlPatterns.some((pattern) =>
       hostAndPath.startsWith(pattern.toLowerCase()),
     )
