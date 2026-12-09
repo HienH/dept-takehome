@@ -1,7 +1,9 @@
 import { join } from "node:path"
+import { z } from "zod"
 import { run as runConfig } from "../../shared/config"
 import {
   answerId,
+  EngineTurnSchema,
   failureFileName,
   FailedTurnFileSchema,
   rawFileName,
@@ -11,8 +13,8 @@ import {
   type RunRef,
   type TurnNumber,
 } from "../../shared/domain"
-import type { CallBudget } from "../../shared/lib/call-budget"
-import { RetriesExhausted, withRetry } from "../../shared/lib/retry"
+import { CallCapReached, type CallBudget } from "../../shared/lib/call-budget"
+import { withRetry } from "../../shared/lib/retry"
 import { ukNow } from "../../shared/lib/run-window"
 import { writeOnce } from "../../shared/store/json-file"
 import { runPaths } from "../../shared/store/paths"
@@ -56,8 +58,9 @@ export async function collectAnswer(
 
 /**
  * One turn through the retry wrapper; every attempt takes from the call budget.
- * Saves the reply to `raw/`, or the error to `failures/` and returns null.
- * A cap hit is rethrown to stop the run, after saving any attempts it made.
+ * Saves a valid reply to `raw/`. Any other outcome is saved to `failures/` with
+ * its attempts and returns null, except a cap hit, which is rethrown to stop
+ * the run.
  */
 async function collectTurn(
   job: AnswerJob,
@@ -74,12 +77,20 @@ async function collectTurn(
         attempts++
       },
     })
-    return saveReply(context.ref, job, turn, prompt, attempts, reply)
+    return saveReply(context.ref, job, turn, prompt, attempts, validate(reply))
   } catch (error) {
     if (attempts > 0) saveFailure(context.ref, job, turn, attempts, error)
-    if (error instanceof RetriesExhausted) return null
-    throw error
+    if (error instanceof CallCapReached) throw error
+    return null
   }
+}
+
+function validate(reply: EngineTurn): EngineTurn {
+  const result = EngineTurnSchema.safeParse(reply)
+  if (!result.success) {
+    throw new Error(`Invalid reply:\n${z.prettifyError(result.error)}`)
+  }
+  return result.data
 }
 
 function saveReply(

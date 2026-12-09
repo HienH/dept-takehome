@@ -5,7 +5,7 @@ import { runPool } from "../../shared/lib/pool"
 import { ukNow } from "../../shared/lib/run-window"
 import { listFailures, listRawTurns } from "../../shared/store/audit-store"
 import { attemptsUsed, expectedCalls, pendingJobs } from "./answer-jobs"
-import { loadApprovedQuestions } from "./approved-questions"
+import { loadApprovedQuestions, saveRunCopy } from "./approved-questions"
 import { collectAnswer, type TurnOutcome } from "./collect-answer"
 
 export interface RunSummary {
@@ -30,9 +30,14 @@ export async function runAnswersStage(input: {
   const questions = loadApprovedQuestions(ref)
   const saved = listRawTurns(ref)
   const used = attemptsUsed([...saved, ...listFailures(ref)])
-  const jobs = pendingJobs(questions, input.engines, saved)
+  const jobs = pendingJobs(questions.questions, input.engines, saved)
+  if (jobs.length === 0) {
+    console.log(`Nothing to run: every turn in ${ref.date} is already saved.`)
+    return { saved: 0, failed: 0, calls: used }
+  }
   checkCap(used, expectedCalls(jobs))
   await checkWindow(input.confirmOutsideWindow)
+  saveRunCopy(ref, questions)
 
   const budget = createCallBudget(runConfig.callCap, used)
   const outcomes: TurnOutcome[] = []
