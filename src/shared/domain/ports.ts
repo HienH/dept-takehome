@@ -10,7 +10,13 @@ export interface KeywordVolumeSource {
     keywords: string[],
     locationCode: number,
     languageCode: string,
-  ): Promise<{ metrics: KeywordMetric[]; costUsd: number; raw: unknown }>
+  ): Promise<{
+    metrics: KeywordMetric[]
+    costUsd: number
+    /** When the data was fetched from DataForSEO, not when it was replayed. */
+    fetchedAt: string
+    raw: unknown
+  }>
 }
 
 /** One two-turn conversation with web search. */

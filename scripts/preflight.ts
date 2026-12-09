@@ -74,18 +74,38 @@ await main(async () => {
   if (!live) return
 
   let failed = 0
-  for (const { name, request } of liveChecks) {
-    try {
-      await withRetry(async () => {
-        const res = await fetch(request(env))
-        if (!res.ok) throw new Error(`HTTP ${res.status} ${res.statusText}`)
-      })
-      console.log(`ok    ${name}`)
-    } catch (error) {
-      failed++
-      console.log(`FAIL  ${name}: ${(error as Error).message}`)
-    }
+  for (const check of liveChecks) {
+    const outcome = await runLiveCheck(check, env)
+    if (outcome !== "ok") failed++
+    console.log(
+      outcome === "ok"
+        ? `ok    ${check.name}`
+        : `FAIL  ${check.name}: ${outcome}`,
+    )
   }
   if (failed > 0) throw new Error(`${failed} live checks failed.`)
   console.log("Every key works.")
 })
+
+/**
+ * A fixed message per outcome, never an error's own message: a malformed key
+ * can appear in the error a request or header throws.
+ */
+async function runLiveCheck(
+  check: (typeof liveChecks)[number],
+  env: Keys,
+): Promise<string> {
+  let request: Request
+  try {
+    request = check.request(env)
+  } catch {
+    return "request could not be built (is the key malformed?)"
+  }
+  try {
+    // One try: a lookup that fails is a wrong key or id, not a blip.
+    const res = await withRetry(() => fetch(request), { tries: 1 })
+    return res.ok ? "ok" : `HTTP ${res.status}`
+  } catch {
+    return "no response (network error)"
+  }
+}

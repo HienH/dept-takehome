@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises"
+import { basename } from "node:path"
 import type { KeywordVolumeSource } from "../../shared/domain"
 import { parseResponse, statusMessageOf, toKeywordMetrics } from "./response"
 
@@ -42,6 +43,7 @@ export function createDataForSeoLive(creds: {
       return {
         metrics: toKeywordMetrics(response, keywords),
         costUsd: response.cost,
+        fetchedAt: new Date().toISOString(),
         raw,
       }
     },
@@ -76,8 +78,22 @@ export function createDataForSeoSaved(filePath: string): KeywordVolumeSource {
       return {
         metrics: toKeywordMetrics(response, keywords),
         costUsd: 0,
+        fetchedAt: savedOn(filePath),
         raw,
       }
     },
   }
+}
+
+/**
+ * The response holds no fetch time, so the date comes from the file name
+ * (london-2026-12-09.json), at midnight UTC. A replay then always writes the
+ * same keywords.json.
+ */
+function savedOn(filePath: string): string {
+  const date = /\d{4}-\d{2}-\d{2}/.exec(basename(filePath))?.[0]
+  if (!date) {
+    throw new Error(`${filePath} needs its fetch date in the file name`)
+  }
+  return `${date}T00:00:00Z`
 }
