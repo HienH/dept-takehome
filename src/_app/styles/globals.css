@@ -8,7 +8,7 @@
   /* Marks on the navy panel, at least 3:1 against navy. */
   --color-teal-light: #7fd1c1;
   --color-hairline: rgb(20 33 61 / 0.12);
-  /* 78%, not 72%: the lowest share that keeps 4.5:1 on both cream and panel. */
+  /* 78%, not 72%: comfortably above 4.5:1 on both cream and panel (72% fails AA). */
   --color-muted: rgb(51 65 92 / 0.78);
 
   /* Roles; a navy panel swaps these for light ones. */

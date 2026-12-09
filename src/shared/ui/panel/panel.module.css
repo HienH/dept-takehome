@@ -17,6 +17,9 @@
 .navy {
   --color-heading: var(--color-cream);
   --color-text: var(--color-cream);
+  /* Cream at 72% is 8.5:1 on navy. */
+  --color-muted: rgb(251 250 246 / 0.72);
+  --color-hairline: rgb(251 250 246 / 0.16);
   --color-link: var(--color-teal-light);
   --color-focus: var(--color-teal-light);
   background: var(--color-navy);

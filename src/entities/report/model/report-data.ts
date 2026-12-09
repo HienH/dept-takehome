@@ -1,14 +1,15 @@
 import type {
   AppCheckFile,
   AuditNames,
-  Citation,
   CompetitorsFile,
+  EngineTurn,
   FailedTurnFile,
   KeywordsFile,
   LabelFile,
   MetricsFile,
   PlanFile,
   QuestionsFile,
+  RawTurnFile,
   RunManifest,
   RunRef,
   RunResult,
@@ -22,15 +23,11 @@ export interface ReportSummary {
 }
 
 /** One saved turn, without the raw reply. */
-export interface ReportTurn {
-  prompt: string
-  text: string
-  citations: Citation[]
-  searchRan: boolean
-  ukDateTime: string
-  modelId: string
-  modelReported: string
-}
+export type ReportTurn = Pick<RawTurnFile, "prompt" | "ukDateTime"> &
+  Pick<
+    EngineTurn,
+    "text" | "citations" | "searchRan" | "modelId" | "modelReported"
+  >
 
 /**
  * One answer: one run of one question on one engine, both turns. `result`
