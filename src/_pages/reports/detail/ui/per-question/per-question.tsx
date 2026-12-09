@@ -1,4 +1,5 @@
 import type { MetricsFile, Question, Stability } from "@/shared/domain"
+import { formatWhole } from "@/shared/lib/format-number"
 import { DataTable } from "@/shared/ui/data-table"
 import { Section } from "@/shared/ui/section"
 import { engineNames } from "../../config/engine-names"
@@ -82,7 +83,7 @@ export function PerQuestion({ questions, perQuestion }: PerQuestionProps) {
 function formatVolume(question: Question): string {
   if (question.source === "ours") return "Written by us, no search volume"
   if (question.volume === null) return "No data"
-  const volume = question.volume.toLocaleString("en-GB")
+  const volume = formatWhole(question.volume)
   return question.lowConfidence ? `${volume}, too small to measure` : volume
 }
 

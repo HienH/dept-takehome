@@ -1,26 +1,49 @@
-const dateFormat = new Intl.DateTimeFormat("en-GB", {
+import { runWindow } from "../config"
+
+/** Every date-time in a run is shown in the run's own timezone (UK time). */
+const timeZone = runWindow.timezone
+
+const dayFormat = new Intl.DateTimeFormat("en-GB", {
+  timeZone,
   day: "numeric",
   month: "long",
   year: "numeric",
-  timeZone: "UTC",
 })
 
-const ukDateTimeFormat = new Intl.DateTimeFormat("en-GB", {
-  day: "numeric",
-  month: "long",
-  year: "numeric",
+const timeFormat = new Intl.DateTimeFormat("en-GB", {
+  timeZone,
   hour: "2-digit",
   minute: "2-digit",
   hourCycle: "h23",
-  timeZone: "Europe/London",
+})
+
+/**
+ * A calendar date has no timezone, so "2026-12-09" is read and shown as UTC
+ * and always stays 9 December, whatever the run's timezone.
+ */
+const calendarFormat = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "UTC",
+  day: "numeric",
+  month: "long",
+  year: "numeric",
 })
 
 /** "2026-12-09" becomes "9 December 2026". */
 export function formatDate(isoDate: string): string {
-  return dateFormat.format(new Date(`${isoDate}T00:00:00Z`))
+  return calendarFormat.format(new Date(`${isoDate}T00:00:00Z`))
 }
 
-/** "2026-12-09T10:04:00+00:00" becomes "9 December 2026 at 10:04", in UK time. */
-export function formatUkDateTime(isoDateTime: string): string {
-  return ukDateTimeFormat.format(new Date(isoDateTime))
+/** The run-timezone day of a date-time: "9 December 2026". */
+export function formatDayOf(isoDateTime: string): string {
+  return dayFormat.format(new Date(isoDateTime))
+}
+
+/** The run-timezone time of a date-time: "10:04". */
+export function formatTime(isoDateTime: string): string {
+  return timeFormat.format(new Date(isoDateTime))
+}
+
+/** "9 December 2026 at 10:04", in the run's timezone. */
+export function formatDateTime(isoDateTime: string): string {
+  return `${formatDayOf(isoDateTime)} at ${formatTime(isoDateTime)}`
 }

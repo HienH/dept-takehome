@@ -1,4 +1,4 @@
-import { formatUkDateTime } from "@/shared/lib/format-date"
+import { formatDateTime } from "@/shared/lib/format-date"
 import { AnswerText } from "../answer-text"
 import styles from "./answer-turn.module.css"
 import type { AnswerTurnProps } from "./answer-turn.types"
@@ -10,7 +10,7 @@ export function AnswerTurn({ turn, saved, failures }: AnswerTurnProps) {
       <h4>Turn {turn}</h4>
       {failures.map((failure) => (
         <p key={failure.ukDateTime} className={styles.failure}>
-          Failed on {formatUkDateTime(failure.ukDateTime)} UK time after{" "}
+          Failed on {formatDateTime(failure.ukDateTime)} UK time after{" "}
           {failure.attempts} tries: {failure.error}
         </p>
       ))}
@@ -20,7 +20,7 @@ export function AnswerTurn({ turn, saved, failures }: AnswerTurnProps) {
             Asked: <q>{saved.prompt}</q>
           </p>
           <p className={styles.meta}>
-            {formatUkDateTime(saved.ukDateTime)} UK time, model{" "}
+            {formatDateTime(saved.ukDateTime)} UK time, model{" "}
             {saved.modelReported}, web search{" "}
             {saved.searchRan ? "ran" : "did not run"}
           </p>

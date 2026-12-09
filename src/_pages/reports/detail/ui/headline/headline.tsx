@@ -1,4 +1,5 @@
 import type { AuditNames, Rate } from "@/shared/domain"
+import { formatWhole } from "@/shared/lib/format-number"
 import { formatPercent } from "@/shared/lib/format-percent"
 import { Panel } from "@/shared/ui/panel"
 import { DotRows } from "./dot-rows"
@@ -42,8 +43,8 @@ export function Headline({
           {largest && weighted.largestWeightShare !== null && (
             <p className={styles.note}>
               Weighted figures count each question by its monthly searches in{" "}
-              {audit.city}, {weighted.totalVolume.toLocaleString("en-GB")} in
-              all. The largest, &ldquo;{largest.text}&rdquo;, carries{" "}
+              {audit.city}, {formatWhole(weighted.totalVolume)} in all. The
+              largest, &ldquo;{largest.text}&rdquo;, carries{" "}
               {formatPercent(weighted.largestWeightShare)} of that weight.
             </p>
           )}

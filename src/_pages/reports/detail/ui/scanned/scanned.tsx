@@ -1,5 +1,7 @@
 import { runWindow } from "@/shared/config"
 import type { RunManifest } from "@/shared/domain"
+import { formatDate, formatDayOf, formatTime } from "@/shared/lib/format-date"
+import { formatUsd } from "@/shared/lib/format-number"
 import { Panel } from "@/shared/ui/panel"
 import { Section } from "@/shared/ui/section"
 import { engineNames } from "../../config/engine-names"
@@ -7,25 +9,6 @@ import { exclusionLabels, exclusions } from "../../config/exclusion-labels"
 import { LocationSent } from "./location-sent"
 import styles from "./scanned.module.css"
 import type { ScannedProps } from "./scanned.types"
-
-const ukDate = new Intl.DateTimeFormat("en-GB", {
-  timeZone: runWindow.timezone,
-  day: "numeric",
-  month: "long",
-  year: "numeric",
-})
-
-const ukTime = new Intl.DateTimeFormat("en-GB", {
-  timeZone: runWindow.timezone,
-  hour: "2-digit",
-  minute: "2-digit",
-  hourCycle: "h23",
-})
-
-const usd = new Intl.NumberFormat("en-GB", {
-  style: "currency",
-  currency: "USD",
-})
 
 export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
   const { collected, engines, runsPerQuestion, questionCount } = manifest
@@ -42,7 +25,7 @@ export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
           <dt>City</dt>
           <dd>{audit.city}</dd>
           <dt>Run date</dt>
-          <dd>{ukDate.format(new Date(manifest.runRef.date))}</dd>
+          <dd>{formatDate(manifest.runRef.date)}</dd>
           <dt>Run window</dt>
           <dd>
             {formatRunWindow(manifest.runWindow)}
@@ -97,7 +80,7 @@ export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
             )}
           </dd>
           <dt>Total cost</dt>
-          <dd>{usd.format(manifest.costs.totalUsd)}</dd>
+          <dd>{formatUsd(manifest.costs.totalUsd)}</dd>
         </dl>
       </Panel>
     </Section>
@@ -110,15 +93,12 @@ export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
  */
 function formatRunWindow(window: RunManifest["runWindow"]): string {
   if (!window) return "No answers collected"
-  const first = new Date(window.firstUk)
-  const last = new Date(window.lastUk)
-  const sameDay = ukDate.format(first) === ukDate.format(last)
-  const at = (time: Date) =>
-    sameDay
-      ? ukTime.format(time)
-      : `${ukDate.format(time)} ${ukTime.format(time)}`
+  const { firstUk, lastUk } = window
+  const sameDay = formatDayOf(firstUk) === formatDayOf(lastUk)
+  const at = (time: string) =>
+    sameDay ? formatTime(time) : `${formatDayOf(time)} ${formatTime(time)}`
   const range =
-    at(first) === at(last) ? at(first) : `${at(first)} to ${at(last)}`
+    at(firstUk) === at(lastUk) ? at(firstUk) : `${at(firstUk)} to ${at(lastUk)}`
   return `${range} UK time`
 }
 
