@@ -34,3 +34,10 @@ export function isOnDomain(host: string, domain: string): boolean {
   const d = domain.toLowerCase()
   return h === d || h.endsWith(`.${d}`)
 }
+
+/** The host without "www.": "https://www.specsavers.co.uk/book" gives "specsavers.co.uk". */
+export function domainOf(url: string): string {
+  const parsed = URL.parse(url)
+  if (!parsed) throw new Error(`Not a valid URL: ${url}`)
+  return parsed.hostname.replace(/^www\./, "")
+}
