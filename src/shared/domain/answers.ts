@@ -97,3 +97,24 @@ export function failureFileName(
   const stamp = ukDateTime.slice(0, 19).replaceAll(":", "-")
   return `${answerId(questionId, engine, run)}--turn${turn}--${stamp}.json`
 }
+
+/** Zero usage, the start of a sum. */
+export const noUsage: TurnUsage = {
+  inputTokens: 0,
+  outputTokens: 0,
+  reasoningTokens: 0,
+  searchCalls: 0,
+  costUsd: 0,
+  searchCostEstimated: false,
+}
+
+export function addUsage(a: TurnUsage, b: TurnUsage): TurnUsage {
+  return {
+    inputTokens: a.inputTokens + b.inputTokens,
+    outputTokens: a.outputTokens + b.outputTokens,
+    reasoningTokens: a.reasoningTokens + b.reasoningTokens,
+    searchCalls: a.searchCalls + b.searchCalls,
+    costUsd: a.costUsd + b.costUsd,
+    searchCostEstimated: a.searchCostEstimated || b.searchCostEstimated,
+  }
+}

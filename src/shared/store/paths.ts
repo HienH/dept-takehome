@@ -13,14 +13,16 @@ export interface CityPaths {
 
 /**
  * <city folder>/<date>/
- *   questions.json (the approved copy)
+ *   questions.json, keywords.json, run-settings.json (frozen at run start)
  *   city/  raw/  labels/  metrics.json
- *   failures/, competitors.json, app-check.json, plan.json, report.json,
- *   hand-checks.json, answer-key.json, eval.json
+ *   failures/, competitors.json, app-check.json, plan.json, plan-failure.json,
+ *   report.json, hand-checks.json, answer-key.json, eval.json
  */
 export interface RunPaths {
   runDir: string
   runQuestions: string
+  runKeywords: string
+  runSettings: string
   rawDir: string
   labelsDir: string
   failuresDir: string
@@ -28,6 +30,7 @@ export interface RunPaths {
   competitors: string
   appCheck: string
   plan: string
+  planFailure: string
   report: string
   handChecks: string
   answerKey: string
@@ -51,6 +54,8 @@ export function runPaths(ref: RunRef): RunPaths {
   return {
     runDir,
     runQuestions: join(runDir, "questions.json"),
+    runKeywords: join(runDir, "keywords.json"),
+    runSettings: join(runDir, "run-settings.json"),
     rawDir: join(resultsDir, "raw"),
     labelsDir: join(resultsDir, "labels"),
     metrics: join(resultsDir, "metrics.json"),
@@ -58,6 +63,7 @@ export function runPaths(ref: RunRef): RunPaths {
     competitors: join(runDir, "competitors.json"),
     appCheck: join(runDir, "app-check.json"),
     plan: join(runDir, "plan.json"),
+    planFailure: join(runDir, "plan-failure.json"),
     report: join(runDir, "report.json"),
     handChecks: join(runDir, "hand-checks.json"),
     answerKey: join(runDir, "answer-key.json"),

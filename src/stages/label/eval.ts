@@ -1,11 +1,13 @@
 import { existsSync } from "node:fs"
 import { run } from "../../shared/config"
 import {
+  addUsage,
   AnswerKeyFileSchema,
   CompetitorsFileSchema,
   chainOf,
   EvalResultSchema,
   normalise,
+  noUsage,
   rate,
   type AnswerKeyFile,
   type AuditConfig,
@@ -24,7 +26,6 @@ import { runPaths } from "../../shared/store/paths"
 import { groupAnswers } from "./answers"
 import { labelAnswer } from "./label-answer"
 import { labellerPromptVersion } from "./prompt"
-import { addUsage, noUsage } from "./usage"
 
 type KeyEntry = AnswerKeyFile[number]
 type Chains = CompetitorsFile["chains"]

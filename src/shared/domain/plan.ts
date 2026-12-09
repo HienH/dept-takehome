@@ -19,3 +19,14 @@ export const PlanFileSchema = z.object({
   usage: TurnUsageSchema,
 })
 export type PlanFile = z.infer<typeof PlanFileSchema>
+
+/**
+ * `plan-failure.json`: a plan that failed after retries. Its replies were paid
+ * for, so the summed usage of every failed attempt is kept and counted.
+ */
+export const PlanFailureFileSchema = z.object({
+  error: z.string(),
+  failedAt: z.iso.datetime({ offset: true }),
+  usage: TurnUsageSchema,
+})
+export type PlanFailureFile = z.infer<typeof PlanFailureFileSchema>

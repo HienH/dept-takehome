@@ -1,4 +1,3 @@
-import { run as runConfig } from "../../shared/config"
 import {
   rawFileName,
   type AnswerEngine,
@@ -23,6 +22,7 @@ export function pendingJobs(
   questions: Question[],
   engines: AnswerEngine[],
   saved: RawTurnFile[],
+  runsPerQuestion: number,
 ): AnswerJob[] {
   const byName = new Map(
     saved.map((file) => [
@@ -31,7 +31,7 @@ export function pendingJobs(
     ]),
   )
   const jobs: AnswerJob[] = []
-  for (let run = 1; run <= runConfig.runsPerQuestion; run++) {
+  for (let run = 1; run <= runsPerQuestion; run++) {
     for (const question of questions) {
       for (const engine of engines) {
         if (byName.has(rawFileName(question.id, engine.id, run, 2))) continue
