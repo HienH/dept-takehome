@@ -1,19 +1,43 @@
 import type { Citation } from "../answers"
 
 /** Lowercase and strip punctuation, so spellings match regardless of format. */
-export function normalise(_text: string): string {
-  throw new Error("not implemented")
+export function normalise(text: string): string {
+  // Punctuation becomes a space, so "Specsavers's" keeps "specsavers" as a word.
+  return text
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim()
 }
 
 /** "Named" means the brand is in the answer text (SPEC decision 5). */
-export function mentionsBrand(_text: string, _spellings: string[]): boolean {
-  throw new Error("not implemented")
+export function mentionsBrand(text: string, spellings: string[]): boolean {
+  // Padding with spaces matches whole words only: "specsavers", not "specsaversplus".
+  const padded = ` ${normalise(text)} `
+  return spellings.some((spelling) =>
+    padded.includes(` ${normalise(spelling)} `),
+  )
 }
 
 /** A brand domain in the citations. Saved and shown, never counted as named. */
 export function citesBrandDomain(
-  _citations: Citation[],
-  _domains: string[],
+  citations: Citation[],
+  domains: string[],
 ): boolean {
-  throw new Error("not implemented")
+  return citations.some((citation) =>
+    domains.some((domain) => isOnDomain(citation.domain, domain)),
+  )
+}
+
+/** True for the domain itself and any subdomain of it, such as "www.". */
+export function isOnDomain(host: string, domain: string): boolean {
+  const h = host.toLowerCase()
+  const d = domain.toLowerCase()
+  return h === d || h.endsWith(`.${d}`)
+}
+
+/** The host without "www.": "https://www.specsavers.co.uk/book" gives "specsavers.co.uk". */
+export function domainOf(url: string): string {
+  const parsed = URL.parse(url)
+  if (!parsed) throw new Error(`Not a valid URL: ${url}`)
+  return parsed.hostname.replace(/^www\./, "")
 }
