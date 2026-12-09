@@ -1,4 +1,4 @@
-import { engineNames } from "@/shared/config"
+import { engineNames } from "../../config/engine-names"
 import { answerAnchorId } from "./answer-anchor"
 import type { AnswerLinkProps } from "./answer-link.types"
 

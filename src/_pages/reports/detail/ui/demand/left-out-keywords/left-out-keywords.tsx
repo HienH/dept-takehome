@@ -1,5 +1,6 @@
 import { formatWhole } from "@/shared/lib/format-number"
 import { DataTable } from "@/shared/ui/data-table"
+import styles from "./left-out-keywords.module.css"
 import type { LeftOutKeywordsProps } from "./left-out-keywords.types"
 
 /** The searches kept out of every number, each with its reason. */
@@ -29,7 +30,7 @@ export function LeftOutKeywords({
                   ? "No data"
                   : formatWhole(keyword.volume)}
               </td>
-              <td>{keyword.reason}</td>
+              <td className={styles.reason}>{keyword.reason}</td>
             </tr>
           ))}
           {flaggedKeywords.map((keyword) => (

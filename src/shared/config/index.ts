@@ -17,12 +17,6 @@ export const models = {
   planner: string
 }
 
-/** How the report names each tested engine. */
-export const engineNames: Record<EngineId, string> = {
-  chatgpt: "ChatGPT",
-  gemini: "Gemini",
-}
-
 /** Every model id above; `prices` must cover exactly these. */
 export type ModelId =
   | (typeof models.engines)[EngineId]

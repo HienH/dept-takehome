@@ -1,4 +1,4 @@
-import { engineNames } from "@/shared/config"
+import { engineNames } from "../../config/engine-names"
 import { Section } from "@/shared/ui/section"
 import { AnswerCard } from "./answer-card"
 import { AnswerFilter } from "./answer-filter"

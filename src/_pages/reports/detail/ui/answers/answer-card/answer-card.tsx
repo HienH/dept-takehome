@@ -1,4 +1,4 @@
-import { engineNames } from "@/shared/config"
+import { engineNames } from "../../../config/engine-names"
 import { answerAnchorId } from "../../answer-link"
 import styles from "./answer-card.module.css"
 import type { AnswerCardProps } from "./answer-card.types"
