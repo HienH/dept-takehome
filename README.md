@@ -21,3 +21,14 @@ npm run count -- --date YYYY-MM-DD   # again, so report.json includes the plan's
 ```
 
 Start `run` between 10:00 and 16:00 UK time, Monday to Friday; outside that window it asks before starting. `npm run run -- --date YYYY-MM-DD` resumes a run folder and redoes only failed or missing turns.
+
+## See the report
+
+The site is built from the saved files in `data/audits`; it needs no keys.
+
+```sh
+npm run sample                   # optional: rebuilds the committed sample report
+npm run build && npm start
+```
+
+Then open http://localhost:3000 for the saved reports. A new run appears after the next build.

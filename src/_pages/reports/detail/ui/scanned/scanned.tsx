@@ -1,3 +1,4 @@
+import { sections } from "../../config/sections"
 import { runWindow } from "@/shared/config"
 import type { RunManifest } from "@/shared/domain"
 import { formatDate, formatDayOf, formatTime } from "@/shared/lib/format-date"
@@ -15,7 +16,7 @@ export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
   const leftOut = exclusions.filter((reason) => excluded[reason] > 0)
 
   return (
-    <Section id="scanned" title="What was scanned">
+    <Section {...sections.scanned}>
       <Panel>
         <dl className={styles.facts}>
           <dt>Brand</dt>

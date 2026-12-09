@@ -1,3 +1,4 @@
+import { sections } from "../../config/sections"
 import { Section } from "@/shared/ui/section"
 import { AnswerLinks } from "../answer-link"
 import styles from "./claims.module.css"
@@ -10,7 +11,7 @@ export function Claims({ answers }: ClaimsProps) {
   const claims = groupClaims(answers)
 
   return (
-    <Section id="claims" title="What the AI may have got wrong">
+    <Section {...sections.claims}>
       <p>
         Hours, prices and services the answers stated. They are shown as the AI
         said them, not as fact: each one needs a person to check it.

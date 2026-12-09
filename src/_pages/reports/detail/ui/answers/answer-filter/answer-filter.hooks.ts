@@ -1,4 +1,4 @@
-import { useEffect, useState, useSyncExternalStore } from "react"
+import { useEffect, useState } from "react"
 import { flushSync } from "react-dom"
 import { noFilters } from "./filters"
 import type { Filters } from "./filters"
@@ -28,15 +28,4 @@ export function useAnswerFilters() {
   const clearFilters = () => setFilters(noFilters)
 
   return { filters, setFilter, clearFilters }
-}
-
-const subscribeNever = () => () => {}
-
-/** False in the server render and before hydration, true once React runs here. */
-export function useIsHydrated(): boolean {
-  return useSyncExternalStore(
-    subscribeNever,
-    () => true,
-    () => false,
-  )
 }

@@ -1,3 +1,4 @@
+import { sections } from "../../config/sections"
 import type { AuditNames, Rate } from "@/shared/domain"
 import { formatWhole } from "@/shared/lib/format-number"
 import { formatPercent } from "@/shared/lib/format-percent"
@@ -24,15 +25,17 @@ export function Headline({
     (question) => question.id === weighted.largestQuestionId,
   )
 
+  const headingId = `${sections.headline.id}-heading`
+
   return (
     <section
-      id="headline"
-      aria-labelledby="headline-heading"
+      id={sections.headline.id}
+      aria-labelledby={headingId}
       className={styles.section}
     >
       <Panel variant="navy">
         <div className={styles.finding}>
-          <h2 id="headline-heading" className={styles.sentence}>
+          <h2 id={headingId} className={styles.sentence}>
             {findingSentence(audit, headline.named.plain)}
           </h2>
           <DotRows
@@ -61,6 +64,7 @@ function findingSentence({ brand, city }: AuditNames, named: Rate): string {
     return `No ready-to-book answers about ${brand} in ${city} counted yet.`
   }
   const leftOut = named.total - named.count
-  // Non-breaking hyphens keep "ready-to-book" on one line.
-  return `${brand} is left out of ${leftOut} of ${named.total} ready\u2011to\u2011book answers in ${city}.`
+  // Non-breaking spaces keep "31 of 48" together; non-breaking hyphens keep
+  // "ready-to-book" on one line.
+  return `${brand} is left out of ${leftOut}\u00a0of\u00a0${named.total} ready\u2011to\u2011book answers in ${city}.`
 }

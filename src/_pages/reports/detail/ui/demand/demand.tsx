@@ -1,3 +1,4 @@
+import { sections } from "../../config/sections"
 import { formatDate } from "@/shared/lib/format-date"
 import { formatGbp, formatWhole } from "@/shared/lib/format-number"
 import { Count } from "@/shared/ui/count"
@@ -31,7 +32,7 @@ export function Demand({
   const { total } = demandAtRisk
 
   return (
-    <Section id="demand" title="Demand at risk">
+    <Section {...sections.demand}>
       <p>
         Searches at risk are the monthly Google searches for each question times
         the share of answers that left {audit.brand} out. The pounds are those

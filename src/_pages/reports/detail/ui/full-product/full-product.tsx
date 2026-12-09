@@ -1,9 +1,10 @@
+import { sections } from "../../config/sections"
 import { Section } from "@/shared/ui/section"
 import styles from "./full-product.module.css"
 
 export function FullProduct() {
   return (
-    <Section id="full-product" title="What a full product would add">
+    <Section {...sections.fullProduct}>
       <ul className={styles.list}>
         <li>A re-scan every month, to show the trend.</li>
         <li>A second city to compare against.</li>

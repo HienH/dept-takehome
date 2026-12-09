@@ -1,3 +1,4 @@
+import { sections } from "../../config/sections"
 import type { MetricsFile, Question, Stability } from "@/shared/domain"
 import { formatWhole } from "@/shared/lib/format-number"
 import { DataTable } from "@/shared/ui/data-table"
@@ -25,7 +26,7 @@ export function PerQuestion({ questions, perQuestion }: PerQuestionProps) {
   const engines = perQuestion[0]?.engines.map(({ engine }) => engine) ?? []
 
   return (
-    <Section id="per-question" title="Question by question">
+    <Section {...sections.perQuestion}>
       <p>
         Was the brand named in every run of a question (always), in some
         (unstable) or in none (never)?

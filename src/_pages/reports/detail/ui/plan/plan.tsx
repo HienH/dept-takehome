@@ -1,3 +1,4 @@
+import { sections } from "../../config/sections"
 import { Section } from "@/shared/ui/section"
 import { findAnswers } from "../../lib/answer-anchor"
 import { AnswerLinks } from "../answer-link"
@@ -13,7 +14,7 @@ const horizonNames = {
 export function Plan({ plan, answers }: PlanProps) {
   if (!plan) {
     return (
-      <Section id="plan" title="Action plan">
+      <Section {...sections.plan}>
         <p className={styles.muted}>
           No action plan yet. It is drafted once the numbers are counted.
         </p>
@@ -24,7 +25,7 @@ export function Plan({ plan, answers }: PlanProps) {
   const fixes = plan.fixes.toSorted((a, b) => a.rank - b.rank)
 
   return (
-    <Section id="plan" title="Action plan">
+    <Section {...sections.plan}>
       <p>
         Drafted by an AI model ({plan.model}) from the counted findings only,
         most important first. Each fix links to the answers that support it.

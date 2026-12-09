@@ -1,3 +1,4 @@
+import { sections } from "../../config/sections"
 import { engineNames } from "../../config/engine-names"
 import { Section } from "@/shared/ui/section"
 import { AnswerCard } from "./answer-card"
@@ -22,7 +23,7 @@ export function Answers({ brand, answers }: AnswersProps) {
   }))
 
   return (
-    <Section id="answers" title="Every answer">
+    <Section {...sections.answers}>
       <p>
         Each run asked the question, then asked which business to pick, in the
         same conversation. Both turns are here as the engine wrote them, with
