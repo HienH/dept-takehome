@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto"
 import { z } from "zod"
 import { TurnUsageSchema } from "./answers"
 
@@ -32,10 +33,25 @@ export const QuestionsFileSchema = z.object({
     .object({ hash: z.string(), approvedAt: z.iso.datetime({ offset: true }) })
     .nullable(),
   draftUsage: TurnUsageSchema.nullable(),
+  drafterModel: z.string(),
+  promptVersion: z.string(),
 })
 export type QuestionsFile = z.infer<typeof QuestionsFileSchema>
 
-/** A stable hash of the questions, saved on approval (SPEC decision 14). */
-export function hashQuestions(_questions: Question[]): string {
-  throw new Error("not implemented")
+/**
+ * A stable hash of the questions, saved on approval (SPEC decision 14). It
+ * covers, in a fixed order, every field that changes what a run asks or how it
+ * counts, so any edit after approval changes the hash.
+ */
+export function hashQuestions(questions: Question[]): string {
+  const fields = questions.map((q) => [
+    q.id,
+    q.text,
+    q.groupId,
+    q.source,
+    q.role,
+    q.volume,
+    q.mustWin,
+  ])
+  return createHash("sha256").update(JSON.stringify(fields)).digest("hex")
 }

@@ -14,6 +14,7 @@ export function createDataForSeoLive(creds: {
     "base64",
   )
   return {
+    kind: "live",
     async fetch(keywords, locationCode, languageCode) {
       const res = await fetch(ENDPOINT, {
         method: "POST",
@@ -54,6 +55,7 @@ export function createDataForSeoLive(creds: {
  */
 export function createDataForSeoSaved(filePath: string): KeywordVolumeSource {
   return {
+    kind: "saved",
     async fetch(keywords, locationCode, languageCode) {
       const raw: unknown = JSON.parse(await readFile(filePath, "utf8"))
       const response = parseResponse(raw)
