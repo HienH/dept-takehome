@@ -1,0 +1,44 @@
+import { existsSync } from "node:fs"
+import { models, run as runConfig } from "../../shared/config"
+import {
+  KeywordsFileSchema,
+  RunSettingsFileSchema,
+  type AnswerEngine,
+  type RunRef,
+  type RunSettingsFile,
+} from "../../shared/domain"
+import { ukNow } from "../../shared/lib/run-window"
+import { readJson, writeOnce } from "../../shared/store/json-file"
+import { cityPaths, runPaths } from "../../shared/store/paths"
+
+/** The settings this run folder started with, or today's config for a new run. */
+export function loadRunSettings(
+  ref: RunRef,
+  engines: AnswerEngine[],
+): RunSettingsFile {
+  const path = runPaths(ref).runSettings
+  if (existsSync(path)) return readJson(path, RunSettingsFileSchema)
+  return {
+    runsPerQuestion: runConfig.runsPerQuestion,
+    engines: engines.map((engine) => ({
+      engine: engine.id,
+      modelId: models.engines[engine.id],
+    })),
+    startedAt: ukNow().iso,
+  }
+}
+
+/**
+ * Freezes the run settings and a copy of the city keywords in the run folder,
+ * once, so later stages count from what this run started with.
+ */
+export function freezeRunInputs(ref: RunRef, settings: RunSettingsFile): void {
+  const paths = runPaths(ref)
+  if (!existsSync(paths.runSettings)) {
+    writeOnce(paths.runSettings, RunSettingsFileSchema, settings)
+  }
+  if (!existsSync(paths.runKeywords)) {
+    const keywords = readJson(cityPaths(ref).keywords, KeywordsFileSchema)
+    writeOnce(paths.runKeywords, KeywordsFileSchema, keywords)
+  }
+}

@@ -1,4 +1,3 @@
-import { run } from "../../shared/config"
 import { EngineIdSchema } from "../../shared/domain"
 import type {
   KeywordsFile,
@@ -12,6 +11,7 @@ import type {
 export function buildManifest(input: {
   ref: RunRef
   raws: RawTurnFile[]
+  runsPerQuestion: number
   questionCount: number
   keywords: KeywordsFile
   metrics: MetricsFile
@@ -22,7 +22,7 @@ export function buildManifest(input: {
     runRef: input.ref,
     runWindow: runWindow(input.raws),
     engines: engines(input.raws),
-    runsPerQuestion: run.runsPerQuestion,
+    runsPerQuestion: input.runsPerQuestion,
     questionCount: input.questionCount,
     fx: input.keywords.fx,
     collected,

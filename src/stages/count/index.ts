@@ -1,4 +1,3 @@
-import { run } from "../../shared/config"
 import {
   CompetitorsFileSchema,
   computeMetrics,
@@ -6,9 +5,11 @@ import {
   HandChecksFileSchema,
   KeywordsFileSchema,
   MetricsFileSchema,
+  PlanFailureFileSchema,
   PlanFileSchema,
   QuestionsFileSchema,
   RunManifestSchema,
+  RunSettingsFileSchema,
 } from "../../shared/domain"
 import type {
   MetricsFile,
@@ -22,27 +23,31 @@ import {
   listRawTurns,
 } from "../../shared/store/audit-store"
 import { readJson, readJsonOr, writeJson } from "../../shared/store/json-file"
-import { cityPaths, runPaths } from "../../shared/store/paths"
+import { runPaths } from "../../shared/store/paths"
 import { buildManifest } from "./manifest"
 
 /**
- * COUNT: turns every saved file of the run into `metrics.json` and
- * `report.json`. No AI; pure apart from reading and writing files.
+ * COUNT: turns the saved files of one run folder into `metrics.json` and
+ * `report.json`. Reads only the run folder, never config or the city level,
+ * so a rebuild always counts what the run started with. No AI; pure apart
+ * from reading and writing files.
  */
 export function runCountStage({ ref }: { ref: RunRef }): {
   metrics: MetricsFile
   manifest: RunManifest
 } {
   const paths = runPaths(ref)
-  const keywords = readJson(cityPaths(ref).keywords, KeywordsFileSchema)
+  const settings = readJson(paths.runSettings, RunSettingsFileSchema)
+  const keywords = readJson(paths.runKeywords, KeywordsFileSchema)
   const questionsFile = readJson(paths.runQuestions, QuestionsFileSchema)
   const raws = listRawTurns(ref)
   const failures = listFailures(ref)
   const plan = readJsonOr(paths.plan, PlanFileSchema, null)
+  const planFailure = readJsonOr(paths.planFailure, PlanFailureFileSchema, null)
 
   const metrics = computeMetrics({
     questions: questionsFile.questions,
-    runsPerQuestion: run.runsPerQuestion,
+    runsPerQuestion: settings.runsPerQuestion,
     labels: listLabels(ref),
     raws,
     failures,
@@ -50,13 +55,16 @@ export function runCountStage({ ref }: { ref: RunRef }): {
     competitors: readJson(paths.competitors, CompetitorsFileSchema),
     groups: keywords.groups,
     evalResult: readJsonOr(paths.eval, EvalResultSchema, null),
-    otherHelperUsage: [questionsFile.draftUsage, plan?.usage].filter(
-      (usage): usage is TurnUsage => usage != null,
-    ),
+    otherHelperUsage: [
+      questionsFile.draftUsage,
+      plan?.usage,
+      planFailure?.usage,
+    ].filter((usage): usage is TurnUsage => usage != null),
   })
   const manifest = buildManifest({
     ref,
     raws,
+    runsPerQuestion: settings.runsPerQuestion,
     questionCount: questionsFile.questions.length,
     keywords,
     metrics,

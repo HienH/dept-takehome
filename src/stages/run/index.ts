@@ -7,6 +7,7 @@ import { listFailures, listRawTurns } from "../../shared/store/audit-store"
 import { attemptsUsed, expectedCalls, pendingJobs } from "./answer-jobs"
 import { loadApprovedQuestions, saveRunCopy } from "./approved-questions"
 import { collectAnswer, type TurnOutcome } from "./collect-answer"
+import { freezeRunInputs, loadRunSettings } from "./run-settings"
 
 export interface RunSummary {
   /** Turns saved to `raw/` by this call. */
@@ -28,9 +29,15 @@ export async function runAnswersStage(input: {
 }): Promise<RunSummary> {
   const { ref } = input
   const questions = loadApprovedQuestions(ref)
+  const settings = loadRunSettings(ref, input.engines)
   const saved = listRawTurns(ref)
   const used = attemptsUsed([...saved, ...listFailures(ref)])
-  const jobs = pendingJobs(questions.questions, input.engines, saved)
+  const jobs = pendingJobs(
+    questions.questions,
+    input.engines,
+    saved,
+    settings.runsPerQuestion,
+  )
   if (jobs.length === 0) {
     console.log(`Nothing to run: every turn in ${ref.date} is already saved.`)
     return { saved: 0, failed: 0, calls: used }
@@ -38,6 +45,7 @@ export async function runAnswersStage(input: {
   checkCap(used, expectedCalls(jobs))
   await checkWindow(input.confirmOutsideWindow)
   saveRunCopy(ref, questions)
+  freezeRunInputs(ref, settings)
 
   const budget = createCallBudget(runConfig.callCap, used)
   const outcomes: TurnOutcome[] = []

@@ -1,5 +1,12 @@
 import { promptVersions } from "../../shared/config"
-import { MetricsFileSchema, PlanFileSchema } from "../../shared/domain"
+import {
+  addUsage,
+  MetricsFileSchema,
+  noUsage,
+  PlanFailureFileSchema,
+  PlanFileSchema,
+  RunSettingsFileSchema,
+} from "../../shared/domain"
 import type {
   Fix,
   PlanFile,
@@ -10,7 +17,7 @@ import type {
 import { withRetry } from "../../shared/lib/retry"
 import { ukNow } from "../../shared/lib/run-window"
 import { listRawTurns } from "../../shared/store/audit-store"
-import { readJson, writeJson } from "../../shared/store/json-file"
+import { readJson, readJsonOr, writeJson } from "../../shared/store/json-file"
 import { runPaths } from "../../shared/store/paths"
 import { planPrompt, plannerSystem } from "./prompt"
 
@@ -30,29 +37,37 @@ export async function runPlanStage({
 }): Promise<PlanFile> {
   const paths = runPaths(ref)
   const metrics = readJson(paths.metrics, MetricsFileSchema)
+  const settings = readJson(paths.runSettings, RunSettingsFileSchema)
   const answerIds = [...new Set(listRawTurns(ref).map((raw) => raw.answerId))]
 
   // A reply citing an unknown answer id is rejected and retried. Every reply
-  // was paid for, so the usage of rejected ones is kept too.
-  const usages: TurnUsage[] = []
-  const fixes = await withRetry(async () => {
-    const reply = await planner.generate({
-      system: plannerSystem,
-      prompt: planPrompt(metrics, answerIds),
-      schema: PlanReplySchema,
-      name: "action_plan",
+  // was paid for, so the usage of rejected ones is kept too, and saved in
+  // `plan-failure.json` when retries run out.
+  let usage = noUsage
+  let fixes: Fix[]
+  try {
+    fixes = await withRetry(async () => {
+      const reply = await planner.generate({
+        system: plannerSystem(settings.runsPerQuestion),
+        prompt: planPrompt(metrics, answerIds),
+        schema: PlanReplySchema,
+        name: "action_plan",
+      })
+      usage = addUsage(usage, reply.usage)
+      assertEvidenceExists(reply.value.fixes, new Set(answerIds))
+      return reply.value.fixes
     })
-    usages.push(reply.usage)
-    assertEvidenceExists(reply.value.fixes, new Set(answerIds))
-    return reply.value.fixes
-  })
+  } catch (error) {
+    saveFailure(ref, error, usage)
+    throw error
+  }
 
   const plan: PlanFile = {
     fixes,
     model: planner.modelId,
     promptVersion: promptVersions.planner,
     createdAt: ukNow().iso,
-    usage: sumUsage(usages),
+    usage,
   }
   writeJson(paths.plan, PlanFileSchema, plan)
   return plan
@@ -67,13 +82,13 @@ function assertEvidenceExists(fixes: Fix[], answerIds: Set<string>): void {
   }
 }
 
-function sumUsage(usages: TurnUsage[]): TurnUsage {
-  return usages.reduce((total, usage) => ({
-    inputTokens: total.inputTokens + usage.inputTokens,
-    outputTokens: total.outputTokens + usage.outputTokens,
-    reasoningTokens: total.reasoningTokens + usage.reasoningTokens,
-    searchCalls: total.searchCalls + usage.searchCalls,
-    costUsd: total.costUsd + usage.costUsd,
-    searchCostEstimated: total.searchCostEstimated || usage.searchCostEstimated,
-  }))
+/** Adds to any earlier failure, so the cost of every failed attempt is kept. */
+function saveFailure(ref: RunRef, error: unknown, usage: TurnUsage): void {
+  const path = runPaths(ref).planFailure
+  const earlier = readJsonOr(path, PlanFailureFileSchema, null)
+  writeJson(path, PlanFailureFileSchema, {
+    error: error instanceof Error ? error.message : String(error),
+    failedAt: ukNow().iso,
+    usage: addUsage(earlier?.usage ?? noUsage, usage),
+  })
 }
