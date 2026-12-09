@@ -3,17 +3,23 @@ import type {
   ResponseFunctionWebSearch,
   WebSearchTool,
 } from "openai/resources/responses/responses"
-import type {
-  AnswerEngine,
-  Citation,
-  City,
-  EngineTurn,
+import {
+  domainOf,
+  type AnswerEngine,
+  type Citation,
+  type City,
+  type EngineTurn,
 } from "../../shared/domain"
 import { chatGptUserLocation, models, searchPrices } from "../../shared/config"
 import { createClient } from "./client"
 import { toTurnUsage } from "./usage"
 
 const modelId = models.engines.chatgpt
+
+/** A `web_search_call` that searched, rather than opening or reading a page. */
+type SearchCall = ResponseFunctionWebSearch & {
+  action: ResponseFunctionWebSearch.Search
+}
 
 /** ChatGPT through the Responses API, with web search located in `city`. */
 export function createChatGptEngine(apiKey: string, city: City): AnswerEngine {
@@ -59,7 +65,7 @@ function toEngineTurn(response: Response, locationSent: unknown): EngineTurn {
       `ChatGPT reply ${response.id} is ${response.status}: ${replyProblem(response)}`,
     )
   }
-  const searches = webSearchCalls(response)
+  const searches = searchCalls(response)
 
   return {
     text: response.output_text,
@@ -86,16 +92,16 @@ function replyProblem(response: Response): string {
   )
 }
 
-function webSearchCalls(response: Response): ResponseFunctionWebSearch[] {
+/** Only search actions are counted and billed as search calls. */
+function searchCalls(response: Response): SearchCall[] {
   return response.output.filter(
-    (item): item is ResponseFunctionWebSearch =>
-      item.type === "web_search_call",
+    (item): item is SearchCall =>
+      item.type === "web_search_call" && item.action.type === "search",
   )
 }
 
-function searchQueries(call: ResponseFunctionWebSearch): string[] {
-  if (call.action.type !== "search") return []
-  return call.action.queries ?? (call.action.query ? [call.action.query] : [])
+function searchQueries({ action }: SearchCall): string[] {
+  return action.queries ?? (action.query ? [action.query] : [])
 }
 
 /** Every `url_citation` in the answer, once per URL, in the order cited. */
@@ -119,9 +125,4 @@ function urlCitations(response: Response): Citation[] {
     }
   }
   return [...byUrl.values()]
-}
-
-/** "https://www.specsavers.co.uk/book" becomes "specsavers.co.uk". */
-function domainOf(url: string): string {
-  return new URL(url).hostname.replace(/^www\./, "")
 }
