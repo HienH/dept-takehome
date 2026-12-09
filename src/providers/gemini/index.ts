@@ -35,6 +35,7 @@ export function createGeminiEngine(apiKey: string): AnswerEngine {
 
   return {
     id: "gemini",
+    modelId,
     firstTurn: (question) => send([], question),
     followUp: (previous, text) => send(historyOf(previous), text),
   }

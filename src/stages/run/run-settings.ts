@@ -1,5 +1,5 @@
 import { existsSync } from "node:fs"
-import { models, run as runConfig } from "../../shared/config"
+import { run as runConfig } from "../../shared/config"
 import {
   KeywordsFileSchema,
   RunSettingsFileSchema,
@@ -27,7 +27,7 @@ export function loadRunSettings(input: {
     runsPerQuestion: runConfig.runsPerQuestion,
     engines: input.engines.map((engine) => ({
       engine: engine.id,
-      modelId: models.engines[engine.id],
+      modelId: engine.modelId,
     })),
     startedAt: ukNow().iso,
   }

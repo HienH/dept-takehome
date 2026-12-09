@@ -22,6 +22,8 @@ export interface KeywordVolumeSource {
 /** One two-turn conversation with web search. */
 export interface AnswerEngine {
   id: EngineId
+  /** The exact model id this engine sends, saved with the run settings. */
+  modelId: string
   firstTurn(question: string): Promise<EngineTurn>
   followUp(previous: EngineTurn, text: string): Promise<EngineTurn>
 }

@@ -14,6 +14,8 @@ import {
 } from "./answers"
 import { sampleAudit } from "./audit"
 
+const sampleModelId = "sample"
+
 /**
  * A fake engine that plays the scenario `schedule` sets for each question and
  * run. The port does not pass the run number, so the engine counts the first
@@ -23,6 +25,7 @@ export function createSampleEngine(id: EngineId): AnswerEngine {
   const asked = new Map<string, number>()
   return {
     id,
+    modelId: sampleModelId,
     firstTurn(question) {
       const run = (asked.get(question) ?? 0) + 1
       asked.set(question, run)
@@ -69,8 +72,8 @@ function turn(
     // What the real ChatGPT adapter sends; Gemini has no location setting.
     locationSent:
       engine === "chatgpt" ? chatGptUserLocation(sampleAudit.city) : null,
-    modelId: "sample",
-    modelReported: "sample",
+    modelId: sampleModelId,
+    modelReported: sampleModelId,
     continuation:
       engine === "chatgpt"
         ? { engine, responseId: "sample" }
