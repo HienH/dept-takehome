@@ -1,0 +1,121 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  scroll-margin-top: var(--space-5);
+}
+
+.finding {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.sentence {
+  max-width: 24ch;
+  font-size: var(--text-xl);
+}
+
+@media (min-width: 48rem) {
+  .sentence {
+    font-size: var(--text-2xl);
+  }
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.rowHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-5);
+}
+
+.rowLabel {
+  color: var(--color-heading);
+  font-family: var(--font-heading);
+  font-size: var(--text-md);
+  font-weight: 600;
+}
+
+.figures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  color: var(--color-muted);
+}
+
+.figures > :first-child {
+  color: var(--color-heading);
+  font-weight: 600;
+}
+
+/* Both rows hold the same number of dots at the same width, so their columns line up. */
+.dots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, var(--dot));
+  gap: var(--space-2);
+  --dot: 0.875rem;
+}
+
+.dot {
+  display: inline-block;
+  width: var(--dot, 0.75rem);
+  height: var(--dot, 0.75rem);
+  flex-shrink: 0;
+  border: 2px solid var(--color-teal-light);
+  border-radius: 50%;
+}
+
+.hit {
+  background: var(--color-teal-light);
+}
+
+/* Left out of the numbers: a muted ring crossed by one line, so shape, not colour, tells it apart. */
+.excluded {
+  border-color: var(--color-muted);
+  background: linear-gradient(
+    135deg,
+    transparent calc(50% - 1px),
+    var(--color-muted) calc(50% - 1px) calc(50% + 1px),
+    transparent calc(50% + 1px)
+  );
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.key {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.key > .dot {
+  margin-block-start: 0.2em;
+}
+
+.note {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.nowrap > * {
+  white-space: nowrap;
+}
