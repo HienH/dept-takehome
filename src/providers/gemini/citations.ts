@@ -1,12 +1,16 @@
 import type { GroundingChunk } from "@google/genai"
-import type { Citation } from "../../shared/domain"
-import { withRetry } from "../../shared/lib/retry"
+import { run } from "../../shared/config"
+import { domainOf, type Citation } from "../../shared/domain"
+import { runPool } from "../../shared/lib/pool"
+import { RetriesExhausted, withRetry } from "../../shared/lib/retry"
 
-/** A redirect answers fast; a hung request should not hold up the turn. */
-const redirectTimeoutMs = 15_000
+interface Source {
+  uri: string
+  title: string | null
+}
 
-/** One citation per web source, with each grounding redirect link resolved. */
-export function resolveCitations(
+/** One citation per web source, in order, with each redirect link resolved. */
+export async function resolveCitations(
   chunks: GroundingChunk[],
 ): Promise<Citation[]> {
   const sources = chunks.flatMap((chunk) =>
@@ -14,19 +18,23 @@ export function resolveCitations(
       ? [{ uri: chunk.web.uri, title: chunk.web.title ?? null }]
       : [],
   )
-  return Promise.all(
-    sources.map(({ uri, title }) => resolveCitation(uri, title)),
+  const citations: Citation[] = []
+  await runPool(
+    [...sources.entries()],
+    run.concurrency,
+    async ([i, source]) => {
+      citations[i] = await resolveCitation(source)
+    },
   )
+  return citations
 }
 
-async function resolveCitation(
-  uri: string,
-  title: string | null,
-): Promise<Citation> {
+async function resolveCitation({ uri, title }: Source): Promise<Citation> {
   try {
     const url = await withRetry(() => followRedirect(uri))
-    return { url, domain: new URL(url).hostname, title, resolved: true }
-  } catch {
+    return { url, domain: domainOf(url), title, resolved: true }
+  } catch (error) {
+    if (!(error instanceof RetriesExhausted)) throw error
     // SPEC decision 11: keep the raw link, take the domain from the chunk
     // title (Gemini sets it to the source's domain) and mark it unresolved.
     return { url: uri, domain: title ?? "", title, resolved: false }
@@ -40,7 +48,7 @@ async function resolveCitation(
 async function followRedirect(uri: string): Promise<string> {
   const response = await fetch(uri, {
     redirect: "manual",
-    signal: AbortSignal.timeout(redirectTimeoutMs),
+    signal: AbortSignal.timeout(run.redirectTimeoutMs),
   })
   await response.body?.cancel()
   const location = response.headers.get("location")

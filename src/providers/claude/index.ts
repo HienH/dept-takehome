@@ -1,6 +1,6 @@
 import Anthropic from "@anthropic-ai/sdk"
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod"
-import { prices, type ModelId, type ModelPrice } from "../../shared/config"
+import { priceOf, tokenCostUsd } from "../../shared/config/pricing"
 import type { StructuredModel, TurnUsage } from "../../shared/domain"
 
 /** Room for the longest reply (the plan) without streaming. */
@@ -11,7 +11,8 @@ export function createClaudeStructured(
   apiKey: string,
   modelId: string,
 ): StructuredModel {
-  const price = priceOf(modelId)
+  // Fail at start, not after a paid call, when config has no price.
+  priceOf(modelId)
   // Retries belong to the stages, so the SDK makes one attempt.
   const client = new Anthropic({ apiKey, maxRetries: 0 })
 
@@ -26,38 +27,32 @@ export function createClaudeStructured(
         messages: [{ role: "user", content: prompt }],
         output_config: { format: zodOutputFormat(schema) },
       })
-      if (
-        message.stop_reason !== "end_turn" ||
-        message.parsed_output === null
-      ) {
-        throw new Error(
-          `Claude gave no complete reply (${message.stop_reason})`,
-        )
+      if (message.parsed_output === null) {
+        throw new Error("Claude reply has no text to parse")
       }
-      return { value: message.parsed_output, usage: usageOf(message, price) }
+      return {
+        value: message.parsed_output,
+        usage: toTurnUsage(modelId, message.usage),
+      }
     },
   }
 }
 
-function priceOf(modelId: string): ModelPrice {
-  if (!(modelId in prices)) {
-    throw new Error(`No price in config for ${modelId}`)
-  }
-  return prices[modelId as ModelId]
-}
-
-/** No prompt caching is requested, so every input token is billed in full. */
-function usageOf(message: Anthropic.Message, price: ModelPrice): TurnUsage {
-  const { input_tokens, output_tokens, output_tokens_details } = message.usage
+/** `input_tokens` excludes cache reads and writes, which are billed apart. */
+function toTurnUsage(modelId: string, usage: Anthropic.Usage): TurnUsage {
+  const cachedInput = usage.cache_read_input_tokens ?? 0
+  const cacheWrite = usage.cache_creation_input_tokens ?? 0
   return {
-    inputTokens: input_tokens,
-    outputTokens: output_tokens,
-    reasoningTokens: output_tokens_details?.thinking_tokens ?? 0,
+    inputTokens: usage.input_tokens + cachedInput + cacheWrite,
+    outputTokens: usage.output_tokens,
+    reasoningTokens: usage.output_tokens_details?.thinking_tokens ?? 0,
     searchCalls: 0,
-    costUsd:
-      (input_tokens * price.inputPerMTok +
-        output_tokens * price.outputPerMTok) /
-      1_000_000,
+    costUsd: tokenCostUsd(modelId, {
+      input: usage.input_tokens,
+      cachedInput,
+      cacheWrite,
+      output: usage.output_tokens,
+    }),
     searchCostEstimated: false,
   }
 }

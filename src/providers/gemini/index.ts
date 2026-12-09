@@ -1,9 +1,12 @@
 import {
+  FinishReason,
   GoogleGenAI,
   type Content,
   type GenerateContentResponse,
+  type GenerateContentResponseUsageMetadata,
 } from "@google/genai"
-import { models, prices, run, searchPrices } from "../../shared/config"
+import { models, run, searchPrices } from "../../shared/config"
+import { tokenCostUsd } from "../../shared/config/pricing"
 import type { AnswerEngine, EngineTurn, TurnUsage } from "../../shared/domain"
 import { resolveCitations } from "./citations"
 
@@ -51,18 +54,25 @@ async function toEngineTurn(
   contents: Content[],
 ): Promise<EngineTurn> {
   const candidate = response.candidates?.[0]
-  if (!candidate?.content) {
+  // `text` joins the text parts and leaves out thought parts.
+  const text = response.text ?? ""
+  // Anything but a normal stop (SAFETY, MAX_TOKENS, RECITATION...) is a failed turn.
+  if (
+    candidate?.finishReason !== FinishReason.STOP ||
+    !candidate.content ||
+    !text
+  ) {
     const reason = candidate?.finishReason ?? "no candidate"
-    throw new Error(`Gemini returned no answer (${reason})`)
+    throw new Error(`Gemini gave no complete answer (${reason})`)
   }
   const grounding = candidate.groundingMetadata
   const searchQueries = grounding?.webSearchQueries ?? []
   return {
-    text: response.text ?? "",
+    text,
     citations: await resolveCitations(grounding?.groundingChunks ?? []),
     searchRan: searchQueries.length > 0,
     searchQueries,
-    usage: usageOf(response, searchQueries.length),
+    usage: toTurnUsage(response.usageMetadata, searchQueries.length),
     locationSent: null,
     modelId,
     modelReported: response.modelVersion ?? "not reported",
@@ -76,30 +86,33 @@ async function toEngineTurn(
 }
 
 /**
+ * `promptTokenCount` includes the implicit cache hits (`cachedContentTokenCount`).
  * Tool-use prompt tokens are billed as input and thinking as output. The
  * billed search count is not in the response, so every query in
  * `webSearchQueries` is priced at the paid rate (the monthly free allowance is
  * ignored) and the cost is marked estimated.
  */
-function usageOf(
-  response: GenerateContentResponse,
+function toTurnUsage(
+  usage: GenerateContentResponseUsageMetadata | undefined,
   searchCalls: number,
 ): TurnUsage {
-  const usage = response.usageMetadata
+  if (!usage) throw new Error("Gemini reply has no usage")
+  const cachedInput = usage.cachedContentTokenCount ?? 0
   const inputTokens =
-    (usage?.promptTokenCount ?? 0) + (usage?.toolUsePromptTokenCount ?? 0)
-  const reasoningTokens = usage?.thoughtsTokenCount ?? 0
-  const outputTokens = (usage?.candidatesTokenCount ?? 0) + reasoningTokens
-  const price = prices[modelId]
-  const tokenCostUsd =
-    (inputTokens * price.inputPerMTok + outputTokens * price.outputPerMTok) /
-    1_000_000
+    (usage.promptTokenCount ?? 0) + (usage.toolUsePromptTokenCount ?? 0)
+  const reasoningTokens = usage.thoughtsTokenCount ?? 0
+  const outputTokens = (usage.candidatesTokenCount ?? 0) + reasoningTokens
+  const tokenCost = tokenCostUsd(modelId, {
+    input: inputTokens - cachedInput,
+    cachedInput,
+    output: outputTokens,
+  })
   return {
     inputTokens,
     outputTokens,
     reasoningTokens,
     searchCalls,
-    costUsd: tokenCostUsd + searchCalls * searchPrices.geminiPerQueryUsd,
+    costUsd: tokenCost + searchCalls * searchPrices.geminiPerQueryUsd,
     searchCostEstimated: true,
   }
 }

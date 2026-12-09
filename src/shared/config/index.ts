@@ -48,8 +48,13 @@ export const prices: Record<ModelId, ModelPrice> = {
     cacheWritePerMTok: 10,
     outputPerMTok: 40,
   },
-  // https://aistudio.google.com/docs/pricing (paid tier, thinking billed as output)
-  "gemini-4-hydrogen": { inputPerMTok: 1.5, outputPerMTok: 7.5 },
+  // https://aistudio.google.com/docs/pricing (paid tier, thinking billed as
+  // output, cached input is implicit caching only)
+  "gemini-4-hydrogen": {
+    inputPerMTok: 1.5,
+    cachedInputPerMTok: 0.075,
+    outputPerMTok: 7.5,
+  },
   // https://platform.claude.com/docs/en/about-claude/pricing
   "claude-sonnet-5-5": {
     inputPerMTok: 2,
@@ -80,6 +85,8 @@ export const run = {
   concurrency: 3,
   /** Search calls are slow. */
   timeoutMs: 180_000,
+  /** Resolving one Gemini grounding redirect link. */
+  redirectTimeoutMs: 15_000,
   followUpText: "Which one should I pick, and why?",
 }
 
