@@ -32,22 +32,44 @@ const responseSchema = z.object({
 
 export type SearchVolumeResponse = z.infer<typeof responseSchema>
 
-/** Validates a raw response and rejects a non-OK status, top level or task. */
+/** Present on every DataForSEO body, error bodies included (where `tasks` may be null). */
+const statusSchema = z.object({
+  status_code: z.number(),
+  status_message: z.string(),
+})
+
+/** The top-level status message of any body, or null when it has none. */
+export function statusMessageOf(raw: unknown): string | null {
+  const status = statusSchema.safeParse(raw)
+  return status.success
+    ? `${status.data.status_code} ${status.data.status_message}`
+    : null
+}
+
+/**
+ * Validates a raw response and rejects a non-OK status, top level or task.
+ * The top-level status is checked first, so an error body reports its own
+ * message rather than a schema error.
+ */
 export function parseResponse(raw: unknown): SearchVolumeResponse {
+  const status = statusSchema.parse(raw)
+  if (status.status_code !== OK) {
+    throw new Error(`DataForSEO: ${statusMessageOf(raw)}`)
+  }
   const response = responseSchema.parse(raw)
   const [task] = response.tasks
-  if (response.status_code !== OK || task.status_code !== OK) {
+  if (task.status_code !== OK) {
     throw new Error(
-      `DataForSEO: ${response.status_code} ${response.status_message} / ` +
-        `${task.status_code} ${task.status_message}`,
+      `DataForSEO task: ${task.status_code} ${task.status_message}`,
     )
   }
   return response
 }
 
 /**
- * One metric per requested keyword, in request order. A keyword absent from
- * the result has no data (null), never 0.
+ * One metric per requested keyword, in request order. A keyword missing from
+ * the response and a null from Google both map to null ("no data") on purpose,
+ * never 0.
  */
 export function toKeywordMetrics(
   response: SearchVolumeResponse,

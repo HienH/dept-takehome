@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises"
 import type { KeywordVolumeSource } from "../../shared/domain"
-import { parseResponse, toKeywordMetrics } from "./response"
+import { parseResponse, statusMessageOf, toKeywordMetrics } from "./response"
 
 const ENDPOINT =
   "https://api.dataforseo.com/v3/keywords_data/google_ads/search_volume/live"
@@ -30,7 +30,11 @@ export function createDataForSeoLive(creds: {
         ]),
       })
       if (!res.ok) {
-        throw new Error(`DataForSEO: HTTP ${res.status} ${res.statusText}`)
+        // A non-JSON error body falls back to the HTTP status text.
+        const body: unknown = await res.json().catch(() => null)
+        throw new Error(
+          `DataForSEO: HTTP ${res.status} ${statusMessageOf(body) ?? res.statusText}`,
+        )
       }
       const raw: unknown = await res.json()
       const response = parseResponse(raw)
