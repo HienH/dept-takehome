@@ -1,5 +1,5 @@
 import { engineNames } from "../../config/engine-names"
-import { answerAnchorId } from "./answer-anchor"
+import { answerAnchorId } from "../../lib/answer-anchor"
 import styles from "./answer-links.module.css"
 import type { RunLinksProps } from "./answer-links.types"
 

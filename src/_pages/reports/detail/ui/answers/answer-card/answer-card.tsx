@@ -1,5 +1,5 @@
 import { engineNames } from "../../../config/engine-names"
-import { answerAnchorId } from "../../answer-link"
+import { answerAnchorId } from "../../../lib/answer-anchor"
 import styles from "./answer-card.module.css"
 import type { AnswerCardProps } from "./answer-card.types"
 import { AnswerLabels } from "./answer-labels"

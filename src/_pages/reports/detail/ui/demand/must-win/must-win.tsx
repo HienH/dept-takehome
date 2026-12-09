@@ -1,6 +1,6 @@
-import { rate } from "@/shared/domain"
 import { Count } from "@/shared/ui/count"
-import { findAnswers, RunLinks } from "../../answer-link"
+import { findAnswers } from "../../../lib/answer-anchor"
+import { RunLinks } from "../../answer-link"
 import styles from "./must-win.module.css"
 import type { MustWinProps } from "./must-win.types"
 
@@ -9,6 +9,7 @@ export function MustWin({
   brand,
   questions,
   mustWinMisses,
+  demandRows,
   answers,
 }: MustWinProps) {
   const misses = findAnswers(answers, mustWinMisses)
@@ -17,18 +18,21 @@ export function MustWin({
     const questionMisses = misses.filter(
       ({ result }) => result.question.id === question.id,
     )
-    const counted = answers.filter(
-      ({ result }) =>
-        result.question.id === question.id && result.kind === "scored",
-    ).length
+    const leftOut = demandRows.find(
+      (row) => row.questionId === question.id,
+    )?.leftOut
 
     return (
       <div key={question.id} className={styles.mustWin}>
         <h3>Must win: {question.text}</h3>
         <p>
-          {brand} should be in every answer to this question. It was left out of{" "}
-          <Count {...rate(questionMisses.length, counted)} /> counted answers
-          {questionMisses.length > 0 ? ":" : "."}
+          {brand} should be in every answer to this question.{" "}
+          {leftOut && (
+            <>
+              It was left out of <Count {...leftOut} /> counted answers
+              {questionMisses.length > 0 ? ":" : "."}
+            </>
+          )}
         </p>
         {questionMisses.length > 0 && <RunLinks answers={questionMisses} />}
         <p className={styles.note}>

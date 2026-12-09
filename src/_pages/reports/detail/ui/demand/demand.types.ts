@@ -10,6 +10,8 @@ import type {
 export interface DemandProps {
   audit: AuditNames
   demandAtRisk: MetricsFile["demandAtRisk"]
+  /** Monthly searches behind the weighted questions, from the metrics. */
+  weightedVolume: MetricsFile["headline"]["named"]["weighted"]["totalVolume"]
   widerDemand: MetricsFile["widerDemand"]
   /** Answer ids of must-win questions that left the brand out. */
   mustWinMisses: MetricsFile["mustWinMisses"]

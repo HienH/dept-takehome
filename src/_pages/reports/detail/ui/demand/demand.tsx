@@ -11,6 +11,7 @@ import { MustWin } from "./must-win"
 export function Demand({
   audit,
   demandAtRisk,
+  weightedVolume,
   widerDemand,
   mustWinMisses,
   questions,
@@ -28,10 +29,6 @@ export function Demand({
     return group?.label ?? question.text
   }
   const { total } = demandAtRisk
-  const totalVolume = demandAtRisk.perQuestion.reduce(
-    (sum, row) => sum + row.volume,
-    0,
-  )
 
   return (
     <Section id="demand" title="Demand at risk">
@@ -77,10 +74,10 @@ export function Demand({
         <tfoot>
           <tr>
             <th scope="row">Total</th>
-            <td>{formatWhole(totalVolume)}</td>
-            <td />
+            <td>{formatWhole(weightedVolume)}</td>
+            <td>n/a</td>
             <td>{formatWhole(total.searchesAtRisk)}</td>
-            <td />
+            <td>n/a</td>
             <td>
               {total.gbpAtRisk === null
                 ? "Unknown"
@@ -113,6 +110,7 @@ export function Demand({
         brand={audit.brand}
         questions={questions.filter((question) => question.mustWin)}
         mustWinMisses={mustWinMisses}
+        demandRows={demandAtRisk.perQuestion}
         answers={answers}
       />
 

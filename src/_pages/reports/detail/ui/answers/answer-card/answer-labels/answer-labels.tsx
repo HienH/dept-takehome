@@ -1,4 +1,4 @@
-import { bookabilityLabels } from "../../../bookability"
+import { bookabilityLabels } from "../../../../config/bookability-labels"
 import styles from "./answer-labels.module.css"
 import type { AnswerLabelsProps } from "./answer-labels.types"
 
@@ -61,8 +61,8 @@ export function AnswerLabels({ brand, answer }: AnswerLabelsProps) {
           <dt>Reasons given</dt>
           <dd>
             <ul className={styles.items}>
-              {turn2.reasons.map((reason) => (
-                <li key={reason}>{reason}</li>
+              {turn2.reasons.map((reason, index) => (
+                <li key={`${index}-${reason}`}>{reason}</li>
               ))}
             </ul>
           </dd>
@@ -73,8 +73,8 @@ export function AnswerLabels({ brand, answer }: AnswerLabelsProps) {
           <dt>Claims to check</dt>
           <dd>
             <ul className={styles.items}>
-              {turn1.claims.map((claim) => (
-                <li key={claim.text}>
+              {turn1.claims.map((claim, index) => (
+                <li key={`${index}-${claim.text}`}>
                   <q>{claim.text}</q>
                 </li>
               ))}

@@ -1,4 +1,4 @@
-import { groupByQuestion } from "./answer-anchor"
+import { groupByQuestion } from "../../lib/answer-anchor"
 import styles from "./answer-links.module.css"
 import type { AnswerLinksProps } from "./answer-links.types"
 import { RunLinks } from "./run-links"

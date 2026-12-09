@@ -17,8 +17,8 @@ export function Claims({ answers }: ClaimsProps) {
       </p>
       {claims.length > 0 ? (
         <ul className={styles.list}>
-          {claims.map((claim) => (
-            <li key={`${claim.kind}:${claim.text}`} className={styles.item}>
+          {claims.map((claim, index) => (
+            <li key={`${index}-${claim.text}`} className={styles.item}>
               <q className={styles.claim}>{claim.text}</q>
               <p className={styles.source}>
                 {kindNames[claim.kind]}, said in {claim.answers.length}{" "}

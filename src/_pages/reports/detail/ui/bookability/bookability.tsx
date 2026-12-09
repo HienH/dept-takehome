@@ -3,7 +3,7 @@ import { Count } from "@/shared/ui/count"
 import { DataTable } from "@/shared/ui/data-table"
 import { Section } from "@/shared/ui/section"
 import { rate } from "@/shared/domain"
-import { bookabilityLabels } from "./bookability-labels"
+import { bookabilityLabels } from "../../config/bookability-labels"
 import styles from "./bookability.module.css"
 import type { BookabilityProps } from "./bookability.types"
 

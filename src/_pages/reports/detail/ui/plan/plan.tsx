@@ -1,5 +1,6 @@
 import { Section } from "@/shared/ui/section"
-import { AnswerLinks, findAnswers } from "../answer-link"
+import { findAnswers } from "../../lib/answer-anchor"
+import { AnswerLinks } from "../answer-link"
 import styles from "./plan.module.css"
 import type { PlanProps } from "./plan.types"
 

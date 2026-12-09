@@ -6,5 +6,7 @@ export interface MustWinProps {
   /** The must-win questions only. */
   questions: Question[]
   mustWinMisses: MetricsFile["mustWinMisses"]
+  /** Each weighted question's left-out count, as counted by the metrics. */
+  demandRows: MetricsFile["demandAtRisk"]["perQuestion"]
   answers: ReportAnswer[]
 }
