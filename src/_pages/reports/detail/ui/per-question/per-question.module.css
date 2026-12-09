@@ -1,0 +1,20 @@
+.question {
+  display: block;
+  min-width: 12rem;
+  font-weight: 400;
+}
+
+.mustWin {
+  display: block;
+  color: var(--color-teal);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.volume {
+  min-width: 8rem;
+}
+
+.stability {
+  white-space: nowrap;
+}
