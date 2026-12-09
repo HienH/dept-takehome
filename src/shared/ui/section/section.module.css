@@ -4,3 +4,8 @@
   gap: var(--space-4);
   scroll-margin-top: var(--space-5);
 }
+
+/* A subheading inside a section starts a new group, so it needs more room above. */
+.section > h3 {
+  margin-block-start: var(--space-4);
+}

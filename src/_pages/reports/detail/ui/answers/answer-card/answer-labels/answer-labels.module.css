@@ -1,0 +1,30 @@
+.labels {
+  display: grid;
+  gap: var(--space-3);
+  max-width: none;
+}
+
+@media (min-width: 40rem) {
+  .labels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.labels dt {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.labels dd {
+  margin: 0;
+}
+
+.items {
+  padding-inline-start: var(--space-5);
+}
+
+.missing {
+  font-weight: 600;
+  color: var(--color-heading);
+}
