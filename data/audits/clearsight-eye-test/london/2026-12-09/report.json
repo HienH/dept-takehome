@@ -1,0 +1,46 @@
+{
+  "runRef": {
+    "auditSlug": "clearsight-eye-test",
+    "city": "london",
+    "date": "2026-12-09"
+  },
+  "runWindow": {
+    "firstUk": "2026-12-09T23:17:06+00:00",
+    "lastUk": "2026-12-09T23:17:06+00:00"
+  },
+  "engines": [
+    {
+      "engine": "chatgpt",
+      "modelId": "sample",
+      "locationSent": {
+        "type": "approximate",
+        "country": "GB",
+        "city": "London",
+        "region": "London",
+        "timezone": "Europe/London"
+      }
+    },
+    {
+      "engine": "gemini",
+      "modelId": "sample",
+      "locationSent": null
+    }
+  ],
+  "runsPerQuestion": 3,
+  "questionCount": 9,
+  "fx": {
+    "usdToGbp": 0.76645,
+    "date": "2026-12-09",
+    "source": "Frankfurter (ECB)"
+  },
+  "collected": {
+    "expectedRuns": 54,
+    "collectedRuns": 53
+  },
+  "costs": {
+    "keywordsUsd": 0,
+    "testedUsd": 0,
+    "helperUsd": 0,
+    "totalUsd": 0
+  }
+}

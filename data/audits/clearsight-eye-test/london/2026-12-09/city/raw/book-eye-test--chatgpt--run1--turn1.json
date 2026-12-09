@@ -1,0 +1,61 @@
+{
+  "answerId": "book-eye-test--chatgpt--run1",
+  "questionId": "book-eye-test",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-09T23:17:06+00:00",
+  "prompt": "I need to book an eye test in London this week. Where can I get an appointment?",
+  "attempts": 1,
+  "reply": {
+    "text": "Here are three good places to book an eye test in London this week:\n\n1. **Clearsight Opticians**: branches across north and central London, with online booking and evening appointments until 8pm. Book at https://www.clearsight-opticians.example/book-an-eye-test.\n2. **Northlight Eyecare**: a large chain with branches in Camden, King's Cross and Westfield Stratford. Most branches take walk-ins in the morning.\n3. **Harbour Vision**: smaller practices in Canary Wharf and Greenwich, popular for its thorough 45 minute tests.\n\nPrices start at about £25 for a standard sight test, and NHS tests are free if you qualify.",
+    "citations": [
+      {
+        "url": "https://www.clearsight-opticians.example/book-an-eye-test",
+        "domain": "clearsight-opticians.example",
+        "title": "Book an eye test | Clearsight Opticians",
+        "resolved": true
+      },
+      {
+        "url": "https://www.northlight-eyecare.example",
+        "domain": "northlight-eyecare.example",
+        "title": "Northlight Eyecare",
+        "resolved": true
+      },
+      {
+        "url": "https://www.londoneyecare-guide.example/eye-tests",
+        "domain": "londoneyecare-guide.example",
+        "title": "Eye tests in London: the guide",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "I need to book an eye test in London this week. Where can I get an appointment?"
+    ],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "sample"
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

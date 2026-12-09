@@ -1,0 +1,49 @@
+{
+  "answerId": "childrens-eye-test--gemini--run1",
+  "questionId": "childrens-eye-test",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-09T23:17:06+00:00",
+  "prompt": "Where can I book a children's eye test in London for my 7 year old?",
+  "attempts": 1,
+  "reply": {
+    "text": "For a 7 year old, a practice used to testing children makes a big difference:\n\n- **Meridian Optical** in Clapham has a children's optometrist and uses picture charts for younger kids. Book at https://www.meridian-optical.example/childrens-eye-tests.\n- **Harbour Vision** also tests children and has weekend slots.\n\nChildren's eye tests are free on the NHS for under-16s.",
+    "citations": [
+      {
+        "url": "https://www.meridian-optical.example/childrens-eye-tests",
+        "domain": "meridian-optical.example",
+        "title": "Children's eye tests | Meridian Optical",
+        "resolved": true
+      },
+      {
+        "url": "https://www.harbourvision.example",
+        "domain": "harbourvision.example",
+        "title": "Harbour Vision",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Where can I book a children's eye test in London for my 7 year old?"
+    ],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": null,
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "gemini",
+      "history": []
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

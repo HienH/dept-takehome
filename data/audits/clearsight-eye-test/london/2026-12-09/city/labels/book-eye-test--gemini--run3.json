@@ -1,0 +1,52 @@
+{
+  "answerId": "book-eye-test--gemini--run3",
+  "labellerModel": "sample",
+  "promptVersion": "labeller-v1",
+  "labelledAt": "2026-12-09T23:17:10+00:00",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Clearsight Opticians",
+        "Northlight Eyecare",
+        "Harbour Vision"
+      ],
+      "bookabilityFromUrls": 2,
+      "claims": [
+        {
+          "text": "evening appointments until 8pm",
+          "kind": "hours"
+        },
+        {
+          "text": "Most branches take walk-ins in the morning.",
+          "kind": "service"
+        },
+        {
+          "text": "Prices start at about £25 for a standard sight test",
+          "kind": "price"
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Clearsight Opticians",
+      "pickIsBrand": true,
+      "reasons": [
+        "online booking",
+        "evening slots this week",
+        "short waits"
+      ]
+    }
+  }
+}

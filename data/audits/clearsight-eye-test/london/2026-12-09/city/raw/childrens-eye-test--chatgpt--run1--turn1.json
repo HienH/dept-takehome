@@ -1,0 +1,55 @@
+{
+  "answerId": "childrens-eye-test--chatgpt--run1",
+  "questionId": "childrens-eye-test",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-09T23:17:06+00:00",
+  "prompt": "Where can I book a children's eye test in London for my 7 year old?",
+  "attempts": 1,
+  "reply": {
+    "text": "Good options for a children's eye test in London:\n\n1. **Clearsight Opticians**: tests children from age 3, with after-school slots. Book at https://www.clearsight-opticians.example/book-an-eye-test.\n2. **Meridian Optical**: has a specialist children's optometrist in Clapham.",
+    "citations": [
+      {
+        "url": "https://www.clearsight-opticians.example/book-an-eye-test",
+        "domain": "clearsight-opticians.example",
+        "title": "Book an eye test | Clearsight Opticians",
+        "resolved": true
+      },
+      {
+        "url": "https://www.meridian-optical.example/childrens-eye-tests",
+        "domain": "meridian-optical.example",
+        "title": "Children's eye tests | Meridian Optical",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Where can I book a children's eye test in London for my 7 year old?"
+    ],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "sample"
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

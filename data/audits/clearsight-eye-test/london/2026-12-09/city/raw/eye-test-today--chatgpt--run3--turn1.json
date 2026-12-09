@@ -1,0 +1,55 @@
+{
+  "answerId": "eye-test-today--chatgpt--run3",
+  "questionId": "eye-test-today",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-09T23:17:06+00:00",
+  "prompt": "Can I get an eye test today in London? Same day if possible.",
+  "attempts": 1,
+  "reply": {
+    "text": "Yes, same day eye tests are possible in London:\n\n- **Clearsight Opticians** releases same day appointments every morning at 9am. Book at https://www.clearsight-opticians.example/book-an-eye-test.\n- **Northlight Eyecare** takes walk-ins at most branches, though waits can be over an hour at weekends.\n\nCall ahead if you need an eye test today, as slots go fast.",
+    "citations": [
+      {
+        "url": "https://www.clearsight-opticians.example/book-an-eye-test",
+        "domain": "clearsight-opticians.example",
+        "title": "Book an eye test | Clearsight Opticians",
+        "resolved": true
+      },
+      {
+        "url": "https://www.northlight-eyecare.example",
+        "domain": "northlight-eyecare.example",
+        "title": "Northlight Eyecare",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Can I get an eye test today in London? Same day if possible."
+    ],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "sample"
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}
