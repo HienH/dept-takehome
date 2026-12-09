@@ -47,7 +47,8 @@ export const MetricsFileSchema = z.object({
         z.object({
           engine: EngineIdSchema,
           named: RateSchema,
-          stability: StabilitySchema,
+          /** Null when no run of this question counted on this engine. */
+          stability: StabilitySchema.nullable(),
         }),
       ),
     }),
