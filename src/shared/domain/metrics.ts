@@ -80,12 +80,19 @@ export const MetricsFileSchema = z.object({
         questionId: z.string(),
         volume: z.number().int(),
         leftOut: RateSchema,
-        searchesAtRisk: z.number(),
+        /** Null when no run of this question counted. */
+        searchesAtRisk: z.number().nullable(),
         cpcGbp: z.number().nullable(),
         gbpAtRisk: z.number().nullable(),
       }),
     ),
-    total: z.object({ searchesAtRisk: z.number(), gbpAtRisk: z.number() }),
+    total: z.object({
+      /** Sum over the questions with a measured left-out rate. */
+      searchesAtRisk: z.number(),
+      /** Null when a question with searches at risk has no CPC. */
+      gbpAtRisk: z.number().nullable(),
+      questionsWithoutCpc: z.number().int(),
+    }),
   }),
   /** Separate questions ("opticians near me"), never in the headline. */
   widerDemand: z.array(
@@ -104,7 +111,10 @@ export const MetricsFileSchema = z.object({
   excluded: z.object({
     separate: z.number().int(),
     noSearch: z.number().int(),
+    /** A turn failed after retries and has a failure file. */
     failed: z.number().int(),
+    /** A turn has neither a raw nor a failure file, e.g. the call cap stopped the run. */
+    notCollected: z.number().int(),
     /** Label result ok: false, or no label file. */
     labelFailed: z.number().int(),
     awaitingHandCheck: z.number().int(),

@@ -1,12 +1,17 @@
 import { answerId, EngineIdSchema } from "../answers"
-import type { EngineId, RawTurnFile, TurnNumber } from "../answers"
+import type {
+  EngineId,
+  FailedTurnFile,
+  RawTurnFile,
+  TurnNumber,
+} from "../answers"
 import type { Bookability, HandChecksFile, LabelFile } from "../labels"
 import type { MetricsFile } from "../metrics"
 import type { Question } from "../questions"
 
 /** Why a run is left out of the numbers (SPEC decision 2), apart from its question's role. */
 export type ExclusionReason =
-  "failed" | "noSearch" | "labelFailed" | "awaitingHandCheck"
+  "failed" | "notCollected" | "noSearch" | "labelFailed" | "awaitingHandCheck"
 
 interface RunBase {
   answerId: string
@@ -34,16 +39,29 @@ export interface ExcludedRun extends RunBase {
 
 export type RunResult = ScoredRun | ExcludedRun
 
+interface RunFiles {
+  turn1: RawTurnFile | undefined
+  turn2: RawTurnFile | undefined
+  /** The first missing turn has a failure file. */
+  failed: boolean
+  label: LabelFile | undefined
+  handCheck: boolean | undefined
+}
+
 /** Every expected run (question x engine x run number), scored or excluded. */
 export function scoreRuns(input: {
   questions: Question[]
   runsPerQuestion: number
   raws: RawTurnFile[]
+  failures: FailedTurnFile[]
   labels: LabelFile[]
   handChecks: HandChecksFile
 }): RunResult[] {
   const raws = new Map(
     input.raws.map((raw) => [turnKey(raw.answerId, raw.turn), raw]),
+  )
+  const failedTurns = new Set(
+    input.failures.map((failure) => turnKey(failure.answerId, failure.turn)),
   )
   const labels = new Map(input.labels.map((label) => [label.answerId, label]))
   const handChecks = new Map(
@@ -58,12 +76,17 @@ export function scoreRuns(input: {
     EngineIdSchema.options.flatMap((engine) =>
       runNumbers.map((run) => {
         const id = answerId(question.id, engine, run)
+        const turn1 = raws.get(turnKey(id, 1))
+        const turn2 = raws.get(turnKey(id, 2))
         return scoreRun(
           { answerId: id, question, engine },
-          raws.get(turnKey(id, 1)),
-          raws.get(turnKey(id, 2)),
-          labels.get(id),
-          handChecks.get(id),
+          {
+            turn1,
+            turn2,
+            failed: failedTurns.has(turnKey(id, turn1 ? 2 : 1)),
+            label: labels.get(id),
+            handCheck: handChecks.get(id),
+          },
         )
       }),
     ),
@@ -71,25 +94,20 @@ export function scoreRuns(input: {
 }
 
 /** Exclusions are checked in this order, so each run has exactly one reason. */
-function scoreRun(
-  base: RunBase,
-  turn1: RawTurnFile | undefined,
-  turn2: RawTurnFile | undefined,
-  label: LabelFile | undefined,
-  handCheck: boolean | undefined,
-): RunResult {
+function scoreRun(base: RunBase, files: RunFiles): RunResult {
   const exclude = (reason: ExclusionReason): ExcludedRun => ({
     ...base,
     kind: "excluded",
     reason,
   })
-  if (!turn1 || !turn2) return exclude("failed")
+  const { turn1, turn2, label } = files
+  if (!turn1 || !turn2) return exclude(files.failed ? "failed" : "notCollected")
   if (!turn1.reply.searchRan) return exclude("noSearch")
   if (!label?.result.ok || !label.result.turn2) return exclude("labelFailed")
 
   const { turn1: first, turn2: second } = label.result
   const named =
-    handCheck ?? (first.needsHandCheck ? undefined : first.brandNamedCode)
+    files.handCheck ?? (first.needsHandCheck ? undefined : first.brandNamedCode)
   if (named === undefined) return exclude("awaitingHandCheck")
 
   const citations = [...turn1.reply.citations, ...turn2.reply.citations]
@@ -115,6 +133,7 @@ export function countExclusions(runs: RunResult[]): MetricsFile["excluded"] {
     separate: 0,
     noSearch: 0,
     failed: 0,
+    notCollected: 0,
     labelFailed: 0,
     awaitingHandCheck: 0,
   }
@@ -123,17 +142,4 @@ export function countExclusions(runs: RunResult[]): MetricsFile["excluded"] {
     else if (run.kind === "excluded") excluded[run.reason]++
   }
   return excluded
-}
-
-/** Scored runs grouped by question, in first-seen order. */
-export function byQuestion(
-  runs: ScoredRun[],
-): { question: Question; runs: ScoredRun[] }[] {
-  const groups = new Map<string, { question: Question; runs: ScoredRun[] }>()
-  for (const run of runs) {
-    const group = groups.get(run.question.id)
-    if (group) group.runs.push(run)
-    else groups.set(run.question.id, { question: run.question, runs: [run] })
-  }
-  return [...groups.values()]
 }

@@ -1,5 +1,5 @@
 import type { Rate, Stability, WeightedRate } from "../metrics"
-import { byQuestion } from "./runs"
+import { byQuestion } from "./collections"
 import type { ScoredRun } from "./runs"
 
 type Hit = (run: ScoredRun) => boolean
@@ -59,8 +59,4 @@ export function stability(named: Rate): Stability | null {
   if (named.total === 0) return null
   if (named.count === named.total) return "always"
   return named.count === 0 ? "never" : "unstable"
-}
-
-export function sum(values: number[]): number {
-  return values.reduce((total, value) => total + value, 0)
 }

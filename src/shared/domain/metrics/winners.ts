@@ -1,5 +1,6 @@
 import type { CompetitorsFile } from "../competitors"
 import type { MetricsFile } from "../metrics"
+import { normalise } from "../rules/brand-match"
 import type { ScoredRun } from "./runs"
 
 /**
@@ -16,7 +17,7 @@ export function whoWonInstead(
     { count: number; reasons: Set<string>; domains: Set<string> }
   >()
   for (const run of runs) {
-    if (run.pickIsBrand || run.pick === "none") continue
+    if (run.pickIsBrand || normalise(run.pick) === "none") continue
     const name = chainName(run.pick, chains)
     const winner = winners.get(name) ?? {
       count: 0,
@@ -41,11 +42,9 @@ export function whoWonInstead(
 
 /** The chain a pick belongs to; a pick no chain lists stays as written. */
 function chainName(pick: string, chains: CompetitorsFile["chains"]): string {
-  const key = pick.trim().toLowerCase()
+  const key = normalise(pick)
   const chain = chains.find((candidate) =>
-    candidate.spellings.some(
-      (spelling) => spelling.trim().toLowerCase() === key,
-    ),
+    candidate.spellings.some((spelling) => normalise(spelling) === key),
   )
   return chain?.name ?? pick
 }

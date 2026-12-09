@@ -1,23 +1,38 @@
 import type { FailedTurnFile, RawTurnFile, TurnUsage } from "../answers"
+import type { CompetitorsFile } from "../competitors"
+import type { EvalResult } from "../eval"
+import type { LabelFile } from "../labels"
 import type { MetricsFile } from "../metrics"
-import { sum } from "./rates"
+import { sum } from "./collections"
 
 /**
  * Tested-model calls count every attempt, retries and failed turns included.
- * Each helper usage entry is one helper call.
+ * Helper calls: one per label file, one merge, one per eval answer (the eval
+ * saves their usage as one total), and one per other helper usage entry.
  */
 export function costTotals(input: {
   raws: RawTurnFile[]
   failures: FailedTurnFile[]
-  helperUsage: TurnUsage[]
+  labels: LabelFile[]
+  competitors: CompetitorsFile
+  evalResult: EvalResult | null
+  otherHelperUsage: TurnUsage[]
 }): MetricsFile["cost"] {
   const turns = [...input.raws, ...input.failures]
+  const helperUsage = [
+    ...input.labels.map((label) => label.usage),
+    input.competitors.usage,
+    ...(input.evalResult ? [input.evalResult.usage] : []),
+    ...input.otherHelperUsage,
+  ]
+  const evalCalls = input.evalResult?.brandNamed.total ?? 0
   return {
     testedUsd: sum(input.raws.map((raw) => raw.reply.usage.costUsd)),
-    helperUsd: sum(input.helperUsage.map((usage) => usage.costUsd)),
+    helperUsd: sum(helperUsage.map((usage) => usage.costUsd)),
     calls: {
       tested: sum(turns.map((turn) => turn.attempts)),
-      helper: input.helperUsage.length,
+      helper:
+        input.labels.length + 1 + evalCalls + input.otherHelperUsage.length,
     },
   }
 }

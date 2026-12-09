@@ -118,7 +118,7 @@ function answer(
     labellerModel: "claude-sonnet-5-5",
     promptVersion: "v1",
     labelledAt: "2026-12-09T11:00:00+00:00",
-    usage: usage(0),
+    usage: usage(0.01),
     result: options.labelFailed
       ? { ok: false, error: "invalid reply" }
       : {
@@ -157,7 +157,7 @@ function input(
     competitors: { chains: [], mergeModel: "m", usage: usage(0) },
     groups: [],
     evalResult: null,
-    helperUsage: [],
+    otherHelperUsage: [],
     ...extra,
   }
 }
@@ -235,6 +235,15 @@ describe("computeMetrics exclusions", () => {
   const disputed = question("disputed", "weighted", 100)
   const ok = question("ok", "counted", 20)
   const questions = [separate, failed, noSearch, labelFailed, disputed, ok]
+  const failures: FailedTurnFile[] = [
+    {
+      answerId: answerId("failed", "chatgpt", 1),
+      turn: 2,
+      ukDateTime: "2026-12-09T10:00:00+00:00",
+      attempts: 3,
+      error: "timeout",
+    },
+  ]
   const answers = [
     answer(separate, "chatgpt", 1, { named: true, pickIsBrand: true }),
     answer(separate, "gemini", 1),
@@ -245,13 +254,15 @@ describe("computeMetrics exclusions", () => {
     answer(ok, "chatgpt", 1, { named: true }),
     answer(ok, "gemini", 1),
   ]
-  const metrics = computeMetrics(input(questions, answers))
+  const metrics = computeMetrics(input(questions, answers, { failures }))
 
   it("counts each exclusion reason once per run", () => {
-    // Gemini never answered failed, no-search, label-failed or disputed.
+    // Gemini was never called for failed, no-search, label-failed or
+    // disputed (as when the call cap stops a run), so those are not collected.
     expect(metrics.excluded).toEqual({
       separate: 2,
-      failed: 5,
+      failed: 1,
+      notCollected: 4,
       noSearch: 1,
       labelFailed: 1,
       awaitingHandCheck: 1,
@@ -322,7 +333,7 @@ describe("computeMetrics winners", () => {
   const q = question("q", "weighted", 100)
   const competitors = {
     chains: [
-      { name: "Boots", spellings: ["Boots", "Boots Opticians Oxford St"] },
+      { name: "Boots", spellings: ["Boots", "Boots Opticians, Oxford St."] },
       { name: "Vision Express", spellings: ["Vision Express"] },
     ],
     mergeModel: "claude-sonnet-5-5",
@@ -343,7 +354,7 @@ describe("computeMetrics winners", () => {
           domains: ["boots.com", "nhs.uk"],
         }),
         answer(q, "gemini", 1, { pick: "Vision Express" }),
-        answer(q, "gemini", 2, { pick: "none" }),
+        answer(q, "gemini", 2, { pick: "None." }),
         answer(q, "chatgpt", 3, {
           named: true,
           pick: "Specsavers",
@@ -444,23 +455,24 @@ describe("computeMetrics per question stability", () => {
 describe("computeMetrics demand at risk and must-win misses", () => {
   const free = question("free", "weighted", 2400, true)
   const book = question("book", "weighted", 930)
+  const unasked = question("unasked", "weighted", 140)
   const today = question("today", "counted", 30)
+  const answers = [
+    answer(free, "chatgpt", 1, { named: true }),
+    answer(free, "gemini", 1),
+    answer(book, "chatgpt", 1),
+    answer(book, "gemini", 1),
+    answer(today, "chatgpt", 1),
+    answer(today, "gemini", 1),
+  ]
+  const questions = [free, book, unasked, today]
   const metrics = computeMetrics(
-    input(
-      [free, book, today],
-      [
-        answer(free, "chatgpt", 1, { named: true }),
-        answer(free, "gemini", 1),
-        answer(book, "chatgpt", 1),
-        answer(book, "gemini", 1),
-        answer(today, "chatgpt", 1),
-        answer(today, "gemini", 1),
-      ],
-      { groups: [group("free", 2), group("book", null)] },
-    ),
+    input(questions, answers, {
+      groups: [group("free", 2), group("book", null), group("unasked", 1)],
+    }),
   )
 
-  it("counts weighted questions only, with GBP where CPC is known", () => {
+  it("keeps every weighted question, and an unknown CPC makes GBP unknown", () => {
     expect(metrics.demandAtRisk).toEqual({
       perQuestion: [
         {
@@ -479,8 +491,30 @@ describe("computeMetrics demand at risk and must-win misses", () => {
           cpcGbp: null,
           gbpAtRisk: null,
         },
+        {
+          questionId: "unasked",
+          volume: 140,
+          leftOut: { count: 0, total: 0, share: null },
+          searchesAtRisk: null,
+          cpcGbp: 1,
+          gbpAtRisk: null,
+        },
       ],
-      total: { searchesAtRisk: 2130, gbpAtRisk: 2400 },
+      total: { searchesAtRisk: 2130, gbpAtRisk: null, questionsWithoutCpc: 1 },
+    })
+  })
+
+  it("totals GBP when every question at risk has a CPC", () => {
+    const withCpc = computeMetrics(
+      input(questions, answers, {
+        groups: [group("free", 2), group("book", 3), group("unasked", 1)],
+      }),
+    )
+    // 1200 x £2 + 930 x £3
+    expect(withCpc.demandAtRisk.total).toEqual({
+      searchesAtRisk: 2130,
+      gbpAtRisk: 5190,
+      questionsWithoutCpc: 0,
     })
   })
 
@@ -519,7 +553,8 @@ describe("computeMetrics checks and cost", () => {
       runsPerQuestion: 2,
       failures,
       evalResult,
-      helperUsage: [usage(0.1), usage(0.2), usage(0.3)],
+      competitors: { chains: [], mergeModel: "m", usage: usage(0.05) },
+      otherHelperUsage: [usage(0.1), usage(0.2), usage(0.3)],
     }),
   )
 
@@ -539,7 +574,12 @@ describe("computeMetrics checks and cost", () => {
   it("totals tested and helper cost, every attempt counted as a call", () => {
     // Each answer has two raw turns; the first has 2 attempts per turn.
     expect(metrics.cost.testedUsd).toBeCloseTo(2)
-    expect(metrics.cost.helperUsd).toBeCloseTo(0.6)
-    expect(metrics.cost.calls).toEqual({ tested: 4 + 2 + 2 + 3, helper: 3 })
+    // 3 labels x 0.01, merge 0.05, eval 0.1, drafting and plan 0.6
+    expect(metrics.cost.helperUsd).toBeCloseTo(0.78)
+    // 3 labels, 1 merge, 20 eval answers, 3 other calls
+    expect(metrics.cost.calls).toEqual({
+      tested: 4 + 2 + 2 + 3,
+      helper: 3 + 1 + 20 + 3,
+    })
   })
 })

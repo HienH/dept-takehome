@@ -23,8 +23,11 @@ export interface ComputeMetricsInput {
   competitors: CompetitorsFile
   groups: KeywordGroupResult[]
   evalResult: EvalResult | null
-  /** One entry per helper call: drafting, labelling, merge, eval and plan. */
-  helperUsage: TurnUsage[]
+  /**
+   * Helper usage not saved in another input, one entry per call: question
+   * drafting and the plan. Label, merge and eval usage come from their files.
+   */
+  otherHelperUsage: TurnUsage[]
 }
 
 const isNamed = (run: ScoredRun) => run.named
@@ -60,7 +63,7 @@ export function computeMetrics(input: ComputeMetricsInput): MetricsFile {
     },
     whoWonInstead: winners,
     bookability: bookabilityCounts(headlineRuns),
-    demandAtRisk: demandAtRisk(headlineRuns, input.groups),
+    demandAtRisk: demandAtRisk(input.questions, headlineRuns, input.groups),
     widerDemand: widerDemand(input.questions, scored),
     mustWinMisses: scored
       .filter((run) => run.question.mustWin && !run.named)
@@ -111,10 +114,12 @@ function bookabilityCounts(runs: ScoredRun[]): MetricsFile["bookability"] {
 }
 
 function collectedCounts(runs: RunResult[]): MetricsFile["collected"] {
-  const failed = runs.filter(
-    (run) => run.kind === "excluded" && run.reason === "failed",
+  const missing = runs.filter(
+    (run) =>
+      run.kind === "excluded" &&
+      (run.reason === "failed" || run.reason === "notCollected"),
   ).length
-  return { expectedRuns: runs.length, collectedRuns: runs.length - failed }
+  return { expectedRuns: runs.length, collectedRuns: runs.length - missing }
 }
 
 /** Code and Claude agree on "brand named", over every successful label. */
