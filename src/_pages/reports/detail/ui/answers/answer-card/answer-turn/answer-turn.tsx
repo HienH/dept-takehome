@@ -1,4 +1,5 @@
 import { formatUkDateTime } from "@/shared/lib/format-date"
+import { AnswerText } from "../answer-text"
 import styles from "./answer-turn.module.css"
 import type { AnswerTurnProps } from "./answer-turn.types"
 
@@ -23,7 +24,7 @@ export function AnswerTurn({ turn, saved, failures }: AnswerTurnProps) {
             {saved.modelReported}, web search{" "}
             {saved.searchRan ? "ran" : "did not run"}
           </p>
-          <div className={styles.text}>{saved.text}</div>
+          <AnswerText text={saved.text} />
           {saved.citations.length > 0 && (
             <>
               <p className={styles.sourcesTitle}>Sources cited</p>

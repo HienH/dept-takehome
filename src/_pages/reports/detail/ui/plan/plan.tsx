@@ -1,5 +1,5 @@
 import { Section } from "@/shared/ui/section"
-import { AnswerLink, findAnswers } from "../answer-link"
+import { AnswerLinks, findAnswers } from "../answer-link"
 import styles from "./plan.module.css"
 import type { PlanProps } from "./plan.types"
 
@@ -25,8 +25,8 @@ export function Plan({ plan, answers }: PlanProps) {
   return (
     <Section id="plan" title="Action plan">
       <p>
-        Drafted by {plan.model} from the counted findings only, most important
-        first. Each fix links to the answers that support it.
+        Drafted by an AI model ({plan.model}) from the counted findings only,
+        most important first. Each fix links to the answers that support it.
       </p>
       <ol className={styles.fixes}>
         {fixes.map((fix) => (
@@ -35,13 +35,7 @@ export function Plan({ plan, answers }: PlanProps) {
             <p className={styles.muted}>{horizonNames[fix.horizon]}</p>
             <p>{fix.detail}</p>
             <h4>Evidence</h4>
-            <ul className={styles.evidence}>
-              {findAnswers(answers, fix.evidence).map((answer) => (
-                <li key={answer.result.answerId}>
-                  <AnswerLink answer={answer} />
-                </li>
-              ))}
-            </ul>
+            <AnswerLinks answers={findAnswers(answers, fix.evidence)} />
           </li>
         ))}
       </ol>

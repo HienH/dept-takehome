@@ -1,0 +1,36 @@
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: var(--measure);
+}
+
+.text ul,
+.text ol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-inline-start: var(--space-5);
+}
+
+.text blockquote {
+  margin: 0;
+  padding-inline-start: var(--space-3);
+  border-inline-start: 2px solid var(--color-hairline);
+}
+
+.text pre {
+  margin: 0;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.text strong {
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.heading {
+  font-weight: 600;
+  color: var(--color-heading);
+}

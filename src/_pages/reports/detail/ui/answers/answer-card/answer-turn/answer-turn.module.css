@@ -21,11 +21,6 @@
   font-weight: 600;
 }
 
-.text {
-  max-width: var(--measure);
-  white-space: pre-line;
-}
-
 .sources {
   display: flex;
   flex-direction: column;

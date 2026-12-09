@@ -1,7 +1,7 @@
 import { Count } from "@/shared/ui/count"
 import { DataTable } from "@/shared/ui/data-table"
 import { Section } from "@/shared/ui/section"
-import { AnswerLink } from "../answer-link"
+import { AnswerLinks } from "../answer-link"
 import styles from "./label-quality.module.css"
 import type { LabelQualityProps } from "./label-quality.types"
 
@@ -33,13 +33,7 @@ export function LabelQuality({
         so far.
       </p>
       {waiting.length > 0 ? (
-        <ul className={styles.list}>
-          {waiting.map((answer) => (
-            <li key={answer.result.answerId}>
-              <AnswerLink answer={answer} />
-            </li>
-          ))}
-        </ul>
+        <AnswerLinks answers={waiting} />
       ) : (
         <p className={styles.empty}>No answers are waiting.</p>
       )}

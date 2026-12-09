@@ -1,5 +1,5 @@
 import { Section } from "@/shared/ui/section"
-import { AnswerLink } from "../answer-link"
+import { AnswerLinks } from "../answer-link"
 import styles from "./claims.module.css"
 import type { ClaimsProps } from "./claims.types"
 import { groupClaims } from "./group-claims"
@@ -24,13 +24,7 @@ export function Claims({ answers }: ClaimsProps) {
                 {kindNames[claim.kind]}, said in {claim.answers.length}{" "}
                 {claim.answers.length === 1 ? "answer" : "answers"}:
               </p>
-              <ul className={styles.answers}>
-                {claim.answers.map((answer) => (
-                  <li key={answer.result.answerId}>
-                    <AnswerLink answer={answer} />
-                  </li>
-                ))}
-              </ul>
+              <AnswerLinks answers={claim.answers} />
             </li>
           ))}
         </ul>

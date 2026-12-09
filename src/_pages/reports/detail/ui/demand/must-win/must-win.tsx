@@ -1,6 +1,6 @@
 import { rate } from "@/shared/domain"
 import { Count } from "@/shared/ui/count"
-import { AnswerLink, findAnswers } from "../../answer-link"
+import { findAnswers, RunLinks } from "../../answer-link"
 import styles from "./must-win.module.css"
 import type { MustWinProps } from "./must-win.types"
 
@@ -30,15 +30,7 @@ export function MustWin({
           <Count {...rate(questionMisses.length, counted)} /> counted answers
           {questionMisses.length > 0 ? ":" : "."}
         </p>
-        {questionMisses.length > 0 && (
-          <ul className={styles.list}>
-            {questionMisses.map((answer) => (
-              <li key={answer.result.answerId}>
-                <AnswerLink answer={answer} />
-              </li>
-            ))}
-          </ul>
-        )}
+        {questionMisses.length > 0 && <RunLinks answers={questionMisses} />}
         <p className={styles.note}>
           Some people asking this are only checking whether they qualify, so not
           every one of these searches is ready to book.

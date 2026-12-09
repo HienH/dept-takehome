@@ -1,4 +1,0 @@
-/* Reasons are saved in lower case; the table starts each with a capital. */
-.reason::first-letter {
-  text-transform: uppercase;
-}

@@ -1,4 +1,5 @@
 import type { ReportAnswer } from "@/entities/report"
+import type { Question } from "@/shared/domain"
 
 /** The anchor every answer carries in the raw answers section. */
 export function answerAnchorId(answerId: string): string {
@@ -21,4 +22,21 @@ export function findAnswers(
     if (!answer) throw new Error(`No answer with id "${id}" in this report`)
     return answer
   })
+}
+
+/** Answers grouped by question, in the order each question first appears. */
+export function groupByQuestion(
+  answers: ReportAnswer[],
+): { question: Question; answers: ReportAnswer[] }[] {
+  const groups = new Map<
+    string,
+    { question: Question; answers: ReportAnswer[] }
+  >()
+  for (const answer of answers) {
+    const { question } = answer.result
+    const group = groups.get(question.id) ?? { question, answers: [] }
+    group.answers.push(answer)
+    groups.set(question.id, group)
+  }
+  return [...groups.values()]
 }
