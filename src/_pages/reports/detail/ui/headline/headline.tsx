@@ -16,6 +16,7 @@ export function Headline({
   perEngine,
   questions,
   runs,
+  excluded,
 }: HeadlineProps) {
   const { weighted } = headline.named
   const largest = questions.find(
@@ -36,6 +37,7 @@ export function Headline({
           <DotRows
             headline={headline}
             runs={runs.filter((run) => run.question.role !== "separate")}
+            excluded={excluded}
           />
           {largest && weighted.largestWeightShare !== null && (
             <p className={styles.note}>

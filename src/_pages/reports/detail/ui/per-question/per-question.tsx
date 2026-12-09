@@ -29,6 +29,12 @@ export function PerQuestion({ questions, perQuestion }: PerQuestionProps) {
         Was the brand named in every run of a question (always), in some
         (unstable) or in none (never)?
       </p>
+      <p>
+        Weighted questions have 50 or more searches a month and count towards
+        every figure. Counted questions have fewer, or were written by us, and
+        count in the plain figures only. Separate questions mix booking with
+        other needs, so they are reported on their own.
+      </p>
       <DataTable caption="Brand named, by question and model">
         <thead>
           <tr>

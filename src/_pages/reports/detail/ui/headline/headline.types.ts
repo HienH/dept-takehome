@@ -5,6 +5,7 @@ export interface HeadlineProps {
   audit: AuditNames
   headline: MetricsFile["headline"]
   perEngine: MetricsFile["perEngine"]
+  excluded: MetricsFile["excluded"]
   /** Names the question that carries the most weight. */
   questions: Question[]
   /** Every answer's result, scored or excluded: one dot each. */

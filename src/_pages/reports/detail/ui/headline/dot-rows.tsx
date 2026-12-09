@@ -16,8 +16,10 @@ const maxColumns = { base: 10, sm: 12, md: 16, lg: 26, xl: 36 }
 
 interface DotRowsProps {
   headline: MetricsFile["headline"]
-  /** The answers behind the headline: every question except separate ones. */
+  /** The answers behind the headline, one dot each: every question except separate ones. */
   runs: RunResult[]
+  /** The saved exclusion counts the legend names. */
+  excluded: MetricsFile["excluded"]
 }
 
 /**
@@ -25,18 +27,17 @@ interface DotRowsProps {
  * same column order, so the gap between the rows shows without a number. The
  * dots are hidden from screen readers; the counts beside them carry the meaning.
  */
-export function DotRows({ headline, runs }: DotRowsProps) {
+export function DotRows({ headline, runs, excluded }: DotRowsProps) {
   const ordered = runs.toSorted((a, b) => dotRank(a) - dotRank(b))
   const columns = evenColumns(runs.length)
-  const leftOut = exclusions
-    .map((reason) => ({
-      reason,
-      count: runs.filter(
-        (run) => run.kind === "excluded" && run.reason === reason,
-      ).length,
-    }))
-    .filter(({ count }) => count > 0)
-  const leftOutCount = leftOut.reduce((total, { count }) => total + count, 0)
+  // Separate questions are not in the headline, so they have no dots.
+  const leftOut = exclusions.filter(
+    (reason) => reason !== "separate" && excluded[reason] > 0,
+  )
+  const leftOutCount = leftOut.reduce(
+    (total, reason) => total + excluded[reason],
+    0,
+  )
 
   return (
     <div className={styles.rows}>
@@ -62,7 +63,7 @@ export function DotRows({ headline, runs }: DotRowsProps) {
         </span>
         <span className={styles.key}>
           <span className={styles.dot} aria-hidden="true" />
-          Not
+          Not named or picked
         </span>
         {leftOutCount > 0 && (
           <span className={`${styles.key} ${styles.keyLong}`}>
@@ -72,7 +73,7 @@ export function DotRows({ headline, runs }: DotRowsProps) {
             />
             {leftOutCount} {leftOutCount === 1 ? "answer" : "answers"} left out:{" "}
             {leftOut
-              .map(({ reason, count }) => `${count} ${exclusionLabels[reason]}`)
+              .map((reason) => `${excluded[reason]} ${exclusionLabels[reason]}`)
               .join(", ")}
           </span>
         )}

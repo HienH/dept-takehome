@@ -20,7 +20,6 @@ export function EngineTable({ perEngine }: EngineTableProps) {
           <th scope="col">Named, weighted</th>
           <th scope="col">Picked</th>
           <th scope="col">Picked, weighted</th>
-          <th scope="col">Largest question&apos;s weight</th>
         </tr>
       </thead>
       <tbody>
@@ -35,7 +34,6 @@ export function EngineTable({ perEngine }: EngineTableProps) {
               <Count {...picked.plain} />
             </td>
             <td>{formatShare(picked.weighted.share)}</td>
-            <td>{formatShare(named.weighted.largestWeightShare)}</td>
           </tr>
         ))}
       </tbody>
