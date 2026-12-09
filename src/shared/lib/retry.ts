@@ -24,6 +24,7 @@ export async function withRetry<T>(
 ): Promise<T> {
   const tries = opts?.tries ?? retry.tries
   const waitMs = opts?.waitMs ?? retry.waitMs
+  if (tries < 1) throw new Error(`tries must be at least 1, got ${tries}`)
   let lastError: unknown
   for (let attempt = 1; attempt <= tries; attempt++) {
     if (attempt > 1) await sleep(waitMs)

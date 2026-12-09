@@ -4,7 +4,7 @@ import { z } from "zod"
 
 /** Every read and write is validated with its schema. */
 export function readJson<T>(path: string, schema: z.ZodType<T>): T {
-  return validate(path, schema, JSON.parse(readFileSync(path, "utf8")))
+  return validate(path, schema, parseJson(path, readFileSync(path, "utf8")))
 }
 
 /** Like readJson, but a missing file returns `fallback`. */
@@ -43,6 +43,14 @@ function write<T>(
   const valid = validate(path, schema, value)
   mkdirSync(dirname(path), { recursive: true })
   writeFileSync(path, `${JSON.stringify(valid, null, 2)}\n`, { flag })
+}
+
+function parseJson(path: string, text: string): unknown {
+  try {
+    return JSON.parse(text)
+  } catch (error) {
+    throw new Error(`${path} is not valid JSON`, { cause: error })
+  }
 }
 
 function validate<T>(path: string, schema: z.ZodType<T>, data: unknown): T {
