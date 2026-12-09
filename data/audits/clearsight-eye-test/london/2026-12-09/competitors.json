@@ -1,0 +1,42 @@
+{
+  "chains": [
+    {
+      "name": "Clearsight Opticians",
+      "spellings": [
+        "Clearsight Opticians",
+        "Clearsite Opticians"
+      ]
+    },
+    {
+      "name": "Northlight Eyecare",
+      "spellings": [
+        "Northlight Eyecare",
+        "Northlight Eyecare Camden",
+        "Northlight Eyecare Westfield Stratford"
+      ]
+    },
+    {
+      "name": "Harbour Vision",
+      "spellings": [
+        "Harbour Vision",
+        "Harbour Vision Canary Wharf"
+      ]
+    },
+    {
+      "name": "Meridian Optical",
+      "spellings": [
+        "Meridian Optical"
+      ]
+    }
+  ],
+  "mergeModel": "sample",
+  "promptVersion": "merger-v1",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0,
+    "searchCostEstimated": false
+  }
+}
