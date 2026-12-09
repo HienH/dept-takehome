@@ -154,7 +154,12 @@ function input(
     raws: answers.flatMap((a) => a.raws),
     failures: [],
     handChecks: [],
-    competitors: { chains: [], mergeModel: "m", usage: usage(0) },
+    competitors: {
+      chains: [],
+      mergeModel: "m",
+      promptVersion: "merger-v1",
+      usage: usage(0),
+    },
     groups: [],
     evalResult: null,
     otherHelperUsage: [],
@@ -337,6 +342,7 @@ describe("computeMetrics winners", () => {
       { name: "Vision Express", spellings: ["Vision Express"] },
     ],
     mergeModel: "claude-sonnet-5-5",
+    promptVersion: "merger-v1",
     usage: usage(0),
   }
   const metrics = computeMetrics(
@@ -553,7 +559,12 @@ describe("computeMetrics checks and cost", () => {
       runsPerQuestion: 2,
       failures,
       evalResult,
-      competitors: { chains: [], mergeModel: "m", usage: usage(0.05) },
+      competitors: {
+        chains: [],
+        mergeModel: "m",
+        promptVersion: "merger-v1",
+        usage: usage(0.05),
+      },
       otherHelperUsage: [usage(0.1), usage(0.2), usage(0.3)],
     }),
   )
