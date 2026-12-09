@@ -1,0 +1,36 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-inline-start: var(--space-4);
+  border-inline-start: 2px solid var(--color-hairline);
+}
+
+.claim {
+  color: var(--color-heading);
+}
+
+.source {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-inline-start: var(--space-5);
+  font-size: var(--text-sm);
+}
+
+.empty {
+  color: var(--color-muted);
+}
