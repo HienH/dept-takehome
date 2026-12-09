@@ -1,3 +1,4 @@
+import { z } from "zod"
 import {
   KeywordsFileSchema,
   findBusinessNames,
@@ -20,16 +21,16 @@ export async function runKeywordsStage(input: {
   audit: AuditConfig
   ref: CityRef
   source: KeywordVolumeSource
-  /** Which adapter the script picked, saved so the file says where volumes came from. */
-  sourceKind: KeywordsFile["source"]
   fx: FxRateSource
 }): Promise<KeywordsFile> {
   const { audit, ref, source, fx } = input
   const { dataForSeoLocationCode, languageCode } = audit.city
 
+  const paths = cityPaths(ref)
   const fetched = await withRetry(() =>
     source.fetch(allKeywords(audit), dataForSeoLocationCode, languageCode),
   )
+  writeJson(paths.keywordsRaw, z.unknown(), fetched.raw)
   let fxCalls = 0
   const rate = await withRetry(() => fx.usdToGbp(), {
     onAttempt: () => fxCalls++,
@@ -49,7 +50,7 @@ export async function runKeywordsStage(input: {
   })
 
   const file: KeywordsFile = {
-    source: input.sourceKind,
+    source: source.kind,
     fetchedAt: new Date().toISOString(),
     locationCode: dataForSeoLocationCode,
     fx: rate,
@@ -62,7 +63,7 @@ export async function runKeywordsStage(input: {
     ],
     usage: { dataForSeoUsd: fetched.costUsd, fxCalls },
   }
-  writeJson(cityPaths(ref).keywords, KeywordsFileSchema, file)
+  writeJson(paths.keywords, KeywordsFileSchema, file)
   return file
 }
 

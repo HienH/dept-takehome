@@ -33,6 +33,8 @@ export const QuestionsFileSchema = z.object({
     .object({ hash: z.string(), approvedAt: z.iso.datetime({ offset: true }) })
     .nullable(),
   draftUsage: TurnUsageSchema.nullable(),
+  drafterModel: z.string(),
+  promptVersion: z.string(),
 })
 export type QuestionsFile = z.infer<typeof QuestionsFileSchema>
 

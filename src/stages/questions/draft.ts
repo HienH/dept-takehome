@@ -1,6 +1,6 @@
 import {
   checkQuestionText,
-  mentionsBrand,
+  mentionsName,
   type StructuredModel,
   type TurnUsage,
 } from "../../shared/domain"
@@ -11,8 +11,9 @@ type DraftedQuestion = Draft["questions"][number]
 
 /**
  * Drafts one question per group, most ready to book first. A draft that fails
- * the checks is rejected and redrafted through the retry wrapper; when every
- * try fails, the last reason is thrown. Usage sums every paid attempt.
+ * the checks is rejected and redrafted through the retry wrapper, with the
+ * reason in the next prompt; when every try fails, the last reason is thrown.
+ * Usage sums every paid attempt.
  */
 export async function draftQuestions(input: {
   drafter: StructuredModel
@@ -22,9 +23,10 @@ export async function draftQuestions(input: {
   namesToKeepOut: string[]
 }): Promise<{ questions: DraftedQuestion[]; usage: TurnUsage }> {
   const { drafter, service, city, groups } = input
-  const { system, prompt } = draftPrompt({ service, city, groups })
   const usages: TurnUsage[] = []
+  let rejection: string | null = null
   const questions = await withRetry(async () => {
+    const { system, prompt } = draftPrompt({ service, city, groups, rejection })
     const { value, usage } = await drafter.generate({
       system,
       prompt,
@@ -32,40 +34,46 @@ export async function draftQuestions(input: {
       name: "questions",
     })
     usages.push(usage)
-    checkDraft(value.questions, groups, city, input.namesToKeepOut)
+    rejection = draftProblem(
+      value.questions,
+      groups,
+      city,
+      input.namesToKeepOut,
+    )
+    if (rejection !== null) throw new Error(rejection)
     return value.questions
   })
   return { questions, usage: sumUsage(usages) }
 }
 
-/** Throws the first reason a draft cannot be used. */
-export function checkQuestion(
+/** Why a question cannot be asked, or null when it can. */
+export function questionProblem(
   text: string,
   city: string,
   namesToKeepOut: string[],
-): void {
+): string | null {
   const { ok, matched } = checkQuestionText(text, namesToKeepOut)
-  if (!ok) throw new Error(`"${text}" names a business: ${matched.join(", ")}`)
-  // The same whole-word matcher as the brand spellings.
-  if (!mentionsBrand(text, [city])) {
-    throw new Error(`"${text}" does not name ${city}`)
-  }
+  if (!ok) return `"${text}" names a business: ${matched.join(", ")}`
+  if (!mentionsName(text, [city])) return `"${text}" does not name ${city}`
+  return null
 }
 
-function checkDraft(
+function draftProblem(
   questions: DraftedQuestion[],
   groups: DraftGroup[],
   city: string,
   namesToKeepOut: string[],
-): void {
+): string | null {
   const drafted = questions.map((q) => q.groupId).sort()
   const asked = groups.map((g) => g.id).sort()
   if (drafted.join() !== asked.join()) {
-    throw new Error(
-      `Expected one question for each of [${asked.join(", ")}], got [${drafted.join(", ")}]`,
-    )
+    return `expected one question for each of [${asked.join(", ")}], got [${drafted.join(", ")}]`
   }
-  for (const q of questions) checkQuestion(q.text, city, namesToKeepOut)
+  for (const q of questions) {
+    const problem = questionProblem(q.text, city, namesToKeepOut)
+    if (problem !== null) return problem
+  }
+  return null
 }
 
 function sumUsage(usages: TurnUsage[]): TurnUsage {

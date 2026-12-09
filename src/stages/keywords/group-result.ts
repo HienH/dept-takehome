@@ -13,6 +13,8 @@ export function toGroupResult(
   fx: FxRate,
 ): KeywordGroupResult {
   const volume = sumVolume(keywords)
+  // No data is not 0, so a sum that skipped a keyword is not fully measured.
+  const someNoData = keywords.some((k) => k.volume === null)
   const cpcUsd = weightedCpc(keywords)
   return {
     id: group.id,
@@ -21,7 +23,7 @@ export function toGroupResult(
     volume,
     cpcUsd: cpcUsd === null ? null : roundMoney(cpcUsd),
     cpcGbp: cpcUsd === null ? null : roundMoney(cpcUsd * fx.usdToGbp),
-    lowConfidence: isLowConfidence(volume),
+    lowConfidence: isLowConfidence(volume) || someNoData,
   }
 }
 
