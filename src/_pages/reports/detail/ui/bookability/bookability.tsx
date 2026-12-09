@@ -1,3 +1,4 @@
+import { sections } from "../../config/sections"
 import { formatDate } from "@/shared/lib/format-date"
 import { Count } from "@/shared/ui/count"
 import { DataTable } from "@/shared/ui/data-table"
@@ -23,7 +24,7 @@ export function Bookability({
   const total = rows.reduce((sum, row) => sum + row.count, 0)
 
   return (
-    <Section id="bookability" title="Bookability">
+    <Section {...sections.bookability}>
       <p>
         Could a customer book {brand} from the answer? The score from 0 to 2 is
         what the API answer showed: the links in the first answer of each
@@ -59,8 +60,8 @@ export function Bookability({
           <thead>
             <tr>
               <th scope="col">App</th>
-              <th scope="col">Level 3</th>
-              <th scope="col">Level 4</th>
+              <th scope="col">Level&nbsp;3</th>
+              <th scope="col">Level&nbsp;4</th>
               <th scope="col">Checked</th>
               <th scope="col">Recording</th>
             </tr>
@@ -71,7 +72,7 @@ export function Bookability({
                 <th scope="row">{check.app}</th>
                 <td>{passFail[check.level3]}</td>
                 <td>{passFail[check.level4]}</td>
-                <td className={styles.nowrap}>{formatDate(check.date)}</td>
+                <td>{formatDate(check.date)}</td>
                 <td>
                   <a href={check.recordingUrl}>
                     Watch the {check.app} recording

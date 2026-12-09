@@ -1,7 +1,7 @@
 .scroller {
   max-width: 100%;
+  /* No border radius: with overflow it would clip the last row's rule. */
   overflow-x: auto;
-  border-radius: var(--radius);
 }
 
 .table {

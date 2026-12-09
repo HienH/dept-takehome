@@ -1,6 +1,7 @@
 .labels {
   display: grid;
-  gap: var(--space-3);
+  /* The column gap matches the turns below, so the two grids line up. */
+  gap: var(--space-3) var(--space-6);
   max-width: none;
 }
 
