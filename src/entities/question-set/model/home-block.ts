@@ -19,3 +19,10 @@ export interface RunStatus {
   progress: ProgressFile | null
   running: boolean
 }
+
+/** The run screen's run for one set in one city. */
+export interface CityRun {
+  run: { ref: RunRef; status: RunStatus; hasReport: boolean } | null
+  /** The city already ran another set today; one run per city per UK day. */
+  otherSetToday: boolean
+}

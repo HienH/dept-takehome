@@ -1,0 +1,15 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+/* A tick and a word; the teal is not the only signal. */
+.saved {
+  font-weight: 600;
+  color: var(--color-teal);
+}
+
+.saved::before {
+  content: "\2713\00a0";
+}

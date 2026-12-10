@@ -1,0 +1,13 @@
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-5);
+}
+
+/* A plain link beside the buttons is as easy to tap as they are. */
+.actions > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}

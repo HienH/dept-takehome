@@ -1,7 +1,7 @@
-import { runWindow } from "@/shared/config"
 import type { RunManifest } from "@/shared/domain"
 import { formatDate, formatDayOf, formatTime } from "@/shared/lib/format-date"
 import { formatUsd } from "@/shared/lib/format-number"
+import { runWindowHours } from "@/shared/lib/run-window"
 import { Panel } from "@/shared/ui/panel"
 import { engineNames } from "../../config/engine-names"
 import { exclusionLabels, exclusions } from "../../config/exclusion-labels"
@@ -30,7 +30,7 @@ export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
         <dd>
           {formatRunWindow(manifest.runWindow)}
           {sample &&
-            `, built offline, not inside the ${formatScanWindow()} scan window`}
+            `, built offline, not inside the ${runWindowHours()} scan window`}
         </dd>
         <dt>Models</dt>
         <dd>
@@ -99,10 +99,4 @@ function formatRunWindow(window: RunManifest["runWindow"]): string {
   const range =
     at(firstUk) === at(lastUk) ? at(firstUk) : `${at(firstUk)} to ${at(lastUk)}`
   return `${range} UK time`
-}
-
-/** The weekday scan window from config, "10:00 to 16:00". */
-function formatScanWindow(): string {
-  const hour = (value: number) => `${String(value).padStart(2, "0")}:00`
-  return `${hour(runWindow.startHour)} to ${hour(runWindow.endHour)}`
 }
