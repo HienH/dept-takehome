@@ -1,8 +1,8 @@
 "use client"
 
+import { ActionResult } from "@/shared/ui/action-result"
 import { Button } from "@/shared/ui/button"
-import fields from "../field/field.module.css"
-import { FormStatus } from "../form-status"
+import { FormActions } from "@/shared/ui/form-actions"
 import { useFormAction } from "../../lib/use-form-action"
 import { GroupFields } from "./group-fields"
 import styles from "./groups-form.module.css"
@@ -20,12 +20,16 @@ export function GroupsForm({ rows, action, submitLabel }: GroupsFormProps) {
           </li>
         ))}
       </ul>
-      <FormStatus state={state} pending={pending} pendingText="Saving..." />
-      <div className={fields.actions}>
+      <ActionResult
+        pendingText={pending ? "Saving..." : null}
+        failure={state.failure}
+        message={state.message}
+      />
+      <FormActions>
         <Button type="submit" disabled={pending}>
           {submitLabel}
         </Button>
-      </div>
+      </FormActions>
     </form>
   )
 }

@@ -55,8 +55,10 @@ export async function writeQuestionsAction(setId: string): Promise<FormState> {
     if (!result.ok) {
       return {
         ...idleForm,
-        error: "Writing the questions failed. The script said:",
-        output: result.output,
+        failure: {
+          message: "Writing the questions failed.",
+          output: result.output,
+        },
       }
     }
   } catch (error) {
@@ -140,5 +142,8 @@ function saved(setId: string, message: string): FormState {
 
 function failed(error: unknown, before = ""): FormState {
   const reason = error instanceof Error ? error.message : String(error)
-  return { ...idleForm, error: `${before}${reason}` }
+  return {
+    ...idleForm,
+    failure: { message: `${before}${reason}`, output: null },
+  }
 }

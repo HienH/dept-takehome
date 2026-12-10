@@ -1,0 +1,9 @@
+/* A tick and words; the teal is not the only signal. */
+.message {
+  color: var(--color-teal);
+  font-weight: 600;
+}
+
+.message::before {
+  content: "\2713\00a0";
+}

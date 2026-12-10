@@ -1,4 +1,5 @@
 import { useId } from "react"
+import { describedByIds } from "./described-by"
 import styles from "./form-field.module.css"
 import type { TextFieldProps } from "./form-field.types"
 
@@ -7,6 +8,7 @@ export function TextField({
   label,
   name,
   hint,
+  describedBy,
   required,
   type = "text",
   defaultValue,
@@ -14,13 +16,14 @@ export function TextField({
 }: TextFieldProps) {
   const id = useId()
   const hintId = `${id}-hint`
+  const describing = describedByIds(hint ? hintId : null, describedBy)
   const control = {
     id,
     name,
     required,
     defaultValue,
     className: styles.control,
-    "aria-describedby": hint ? hintId : undefined,
+    "aria-describedby": describing,
   }
   return (
     <div className={styles.field}>

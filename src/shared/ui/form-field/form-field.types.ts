@@ -6,6 +6,8 @@ interface FieldProps {
   name: string
   /** One line under the label, read with the field. */
   hint?: string
+  /** Ids of other text that describes the field too, such as a hint shared by several fields. */
+  describedBy?: string
   required?: boolean
 }
 
@@ -19,4 +21,11 @@ export interface TextFieldProps extends FieldProps {
 export interface FormSelectProps extends FieldProps {
   options: SelectOption[]
   defaultValue?: string
+}
+
+export interface CheckboxFieldProps {
+  label: string
+  name: string
+  checked: boolean
+  onChange: (checked: boolean) => void
 }

@@ -7,6 +7,7 @@
 
 .label {
   color: var(--color-heading);
+  font-size: var(--text-sm);
   font-weight: 600;
 }
 
@@ -15,10 +16,10 @@
   font-size: var(--text-sm);
 }
 
-/* At least 44px tall for touch; never wider than the page. */
+/* At least 44px tall for touch; never wider than a readable line. */
 .control {
   width: 100%;
-  max-width: 32rem;
+  max-width: var(--measure);
   min-height: 2.75rem;
   padding: var(--space-2) var(--space-3);
   border: 1px solid var(--color-muted);
@@ -26,8 +27,28 @@
   background: var(--color-cream);
   color: var(--color-text);
   font: inherit;
+  line-height: 1.5;
 }
 
 textarea.control {
   resize: vertical;
+}
+
+/* A 44px tall row, so the box and its words are one easy target. */
+.check {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 2.75rem;
+  color: var(--color-heading);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.check input {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
+  accent-color: var(--color-brand);
 }
