@@ -2,7 +2,9 @@ import type { AuditConfig } from "../audit"
 import { mentionsName } from "./brand-match"
 
 /** Names no keyword or question may contain: the brand spellings and known businesses. */
-export function namesToKeepOut(audit: AuditConfig): string[] {
+export function namesToKeepOut(
+  audit: Pick<AuditConfig, "brandSpellings" | "knownBusinessNames">,
+): string[] {
   return [...audit.brandSpellings, ...audit.knownBusinessNames]
 }
 

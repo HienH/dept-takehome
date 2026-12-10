@@ -45,7 +45,8 @@ export const EngineTurnSchema = z.object({
 })
 export type EngineTurn = z.infer<typeof EngineTurnSchema>
 
-export const TurnNumberSchema = z.literal([1, 2])
+/** Turn 3 is the must-win follow-up: saved raw, never labelled or counted. */
+export const TurnNumberSchema = z.literal([1, 2, 3])
 export type TurnNumber = z.infer<typeof TurnNumberSchema>
 
 /** Saved in `raw/` only on success, write-once. */

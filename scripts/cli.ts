@@ -2,7 +2,9 @@ import { createInterface } from "node:readline/promises"
 import { parseArgs, type ParseArgsOptionsConfig } from "node:util"
 import { specsaversEyeTestLondon } from "../src/shared/config"
 import {
+  auditSlugOf,
   RunRefSchema,
+  slugify,
   type CityRef,
   type RunRef,
   type TurnUsage,
@@ -14,8 +16,8 @@ export const audit = specsaversEyeTestLondon
 
 /** The city folder: data/audits/specsavers-eye-test/london/ */
 export const cityRef: CityRef = {
-  auditSlug: slug(`${audit.brand} ${audit.service}`),
-  city: slug(audit.city.name),
+  auditSlug: auditSlugOf(audit),
+  city: slugify(audit.city.name),
 }
 
 /** Parses the flags a script accepts; any other flag is an error. */
@@ -66,12 +68,4 @@ export async function main(script: () => Promise<void> | void): Promise<void> {
     console.error(error instanceof Error ? error.message : String(error))
     process.exitCode = 1
   }
-}
-
-/** "Eye Test" becomes "eye-test", safe as a folder name. */
-function slug(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "")
 }
