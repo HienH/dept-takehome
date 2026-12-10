@@ -6,19 +6,18 @@ import type { LeftOutProps } from "./left-out.types"
 export function LeftOut({ searches }: LeftOutProps) {
   if (searches.length === 0) return null
   return (
-    <div className={styles.leftOut}>
-      <Disclosure
-        summary={`Left out of the questions (${searches.length} ${searches.length === 1 ? "search" : "searches"})`}
-      >
-        <ul className={styles.list}>
-          {searches.map(({ keyword, reason }) => (
-            <li key={keyword} className={styles.search}>
-              <span className={styles.keyword}>&ldquo;{keyword}&rdquo;</span>
-              <span className={styles.reason}>{reason}</span>
-            </li>
-          ))}
-        </ul>
-      </Disclosure>
-    </div>
+    <Disclosure
+      className={styles.disclosure}
+      summary={`Left out of the questions (${searches.length} ${searches.length === 1 ? "search" : "searches"})`}
+    >
+      <ul className={styles.list}>
+        {searches.map(({ keyword, reason }) => (
+          <li key={keyword} className={styles.search}>
+            <span className={styles.keyword}>&ldquo;{keyword}&rdquo;</span>
+            <span className={styles.reason}>{reason}</span>
+          </li>
+        ))}
+      </ul>
+    </Disclosure>
   )
 }

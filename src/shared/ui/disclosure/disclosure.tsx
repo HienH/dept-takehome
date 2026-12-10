@@ -1,22 +1,16 @@
-import type { ReactNode } from "react"
 import styles from "./disclosure.module.css"
+import type { DisclosureProps } from "./disclosure.types"
 
-/**
- * A section that opens and closes, closed by default: the native details
- * element, so keyboards and screen readers work without script. Inputs
- * inside are still sent with their form when it is closed.
- */
-export function Disclosure({
-  summary,
-  children,
-}: {
-  summary: ReactNode
-  children: ReactNode
-}) {
+/** Closed until opened: the whole summary row is the toggle, with a chevron on the right. */
+export function Disclosure({ summary, children, className }: DisclosureProps) {
   return (
-    <details className={styles.disclosure}>
+    <details
+      className={
+        className ? `${styles.disclosure} ${className}` : styles.disclosure
+      }
+    >
       <summary className={styles.summary}>{summary}</summary>
-      <div className={styles.body}>{children}</div>
+      {children}
     </details>
   )
 }

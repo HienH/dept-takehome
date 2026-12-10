@@ -1,4 +1,10 @@
-/* The summary is the whole clickable row: text left, chevron far right; at least 44px tall for touch. */
+.disclosure {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+/* The whole row opens it: summary left, chevron far right. */
 .summary {
   display: flex;
   align-items: center;
@@ -8,8 +14,8 @@
   padding-inline-end: var(--space-2);
   color: var(--color-heading);
   font-weight: 600;
-  cursor: pointer;
   list-style: none;
+  cursor: pointer;
 }
 
 .summary::-webkit-details-marker {
@@ -35,8 +41,4 @@
   .summary::after {
     transition: none;
   }
-}
-
-.body {
-  padding-block-start: var(--space-2);
 }

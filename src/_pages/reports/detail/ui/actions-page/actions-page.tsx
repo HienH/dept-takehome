@@ -34,15 +34,15 @@ export async function ActionsPage({ params }: ReportRouteProps) {
           answers={answers}
           answersPage={answersPage}
         />
-        <TrustedSites
-          brand={audit.brand}
-          total={picked.plain.total - picked.plain.count}
-          trustedSites={metrics.trustedSites}
-        />
         <CheckFacts
           brand={audit.brand}
           answers={answers}
           claimsHref={`${routes.report(ref)}#${sections.claims.id}`}
+        />
+        <TrustedSites
+          brand={audit.brand}
+          total={picked.plain.total - picked.plain.count}
+          trustedSites={metrics.trustedSites}
         />
       </Part>
     </div>

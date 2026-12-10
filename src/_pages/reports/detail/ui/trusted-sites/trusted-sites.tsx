@@ -10,7 +10,7 @@ export function TrustedSites({
   trustedSites,
 }: TrustedSitesProps) {
   return (
-    <Section {...sections.sites}>
+    <Section {...sections.sites} collapsible>
       <p>
         Review sites, directories and guides the AI cited in answers that did
         not pick {brand}. Businesses&apos; own sites are left out. Get {brand}{" "}

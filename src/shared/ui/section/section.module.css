@@ -9,3 +9,8 @@
 .section > :is(h3, h4):not(:first-child) {
   margin-block-start: var(--space-4);
 }
+
+/* Open, the content keeps the section's spacing. */
+.disclosure {
+  gap: var(--space-4);
+}
