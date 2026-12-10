@@ -1,0 +1,40 @@
+{
+  "answerId": "free-eye-test--chatgpt--run3",
+  "questionId": "free-eye-test",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T10:47:00+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "Clearsight Opticians, because you can mark the test as NHS when you book online, so there's no paperwork at the counter.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "sample"
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

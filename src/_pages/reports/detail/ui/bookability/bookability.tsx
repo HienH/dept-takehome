@@ -1,15 +1,15 @@
 import { sections } from "../../config/sections"
 import { formatDate } from "@/shared/lib/format-date"
-import { Count } from "@/shared/ui/count"
 import { DataTable } from "@/shared/ui/data-table"
 import { Section } from "@/shared/ui/section"
-import { rate } from "@/shared/domain"
 import { bookabilityLabels } from "../../config/bookability-labels"
 import styles from "./bookability.module.css"
 import type { BookabilityProps } from "./bookability.types"
 
-const passFail = { pass: "Pass", fail: "Fail" } as const
-
+/**
+ * Of the answers that mentioned the brand, how easy the answer made booking,
+ * best first, then what the real apps showed when checked by hand.
+ */
 export function Bookability({
   brand,
   bookability,
@@ -19,21 +19,18 @@ export function Bookability({
     { score: 2, count: bookability.bookingPage },
     { score: 1, count: bookability.brandSite },
     { score: 0, count: bookability.noLink },
-    { score: "n/a", count: bookability.notNamed },
   ] as const
-  const total = rows.reduce((sum, row) => sum + row.count, 0)
+  const mentioned = rows.reduce((sum, row) => sum + row.count, 0)
 
   return (
     <Section {...sections.bookability}>
       <p>
-        Could a customer book {brand} from the answer? The score from 0 to 2 is
-        what the API answer showed: the links in the first answer of each
-        counted run.
+        Of the {mentioned} answers that mentioned {brand}:
       </p>
-      <DataTable caption="What the API answer showed">
+      <DataTable caption="Could the customer book from the answer?" hideCaption>
         <thead>
           <tr>
-            <th scope="col">Score</th>
+            <th scope="col">Could the customer book?</th>
             <th scope="col">Answers</th>
           </tr>
         </thead>
@@ -42,52 +39,78 @@ export function Bookability({
             <tr key={row.score}>
               <th scope="row">{bookabilityLabels[row.score]}</th>
               <td>
-                <Count {...rate(row.count, total)} />
+                <span className={styles.share}>
+                  <span className={styles.count}>
+                    {row.count} of {mentioned}
+                  </span>
+                  <span className={styles.track} aria-hidden="true">
+                    <span
+                      className={styles.bar}
+                      style={{
+                        width: `${mentioned === 0 ? 0 : (row.count / mentioned) * 100}%`,
+                      }}
+                    />
+                  </span>
+                </span>
               </td>
             </tr>
           ))}
         </tbody>
       </DataTable>
 
-      <h4>In the real apps</h4>
+      <h3>In the real apps</h3>
       <p>
-        The API cannot show level 3 (availability shown) or level 4 (booking
-        inside the assistant). Those are checked by hand in the real apps and
-        recorded.
+        The API can&apos;t show whether the assistant offers available times or
+        books for the customer, so we checked these by hand in the real apps.
       </p>
       {appCheck && appCheck.length > 0 ? (
-        <DataTable caption="Levels 3 and 4, checked by hand">
+        <DataTable caption="Checked by hand in the real apps" hideCaption>
           <thead>
             <tr>
-              <th scope="col">App</th>
-              <th scope="col">Level&nbsp;3</th>
-              <th scope="col">Level&nbsp;4</th>
-              <th scope="col">Checked</th>
-              <th scope="col">Recording</th>
+              <th scope="col">In the app</th>
+              {appCheck.map((check) => (
+                <th key={check.app} scope="col">
+                  {check.app}
+                </th>
+              ))}
             </tr>
           </thead>
           <tbody>
-            {appCheck.map((check) => (
-              <tr key={`${check.app}-${check.date}`}>
-                <th scope="row">{check.app}</th>
-                <td>{passFail[check.level3]}</td>
-                <td>{passFail[check.level4]}</td>
-                <td>{formatDate(check.date)}</td>
-                <td>
+            <tr>
+              <th scope="row">Shows available times</th>
+              {appCheck.map((check) => (
+                <td key={check.app}>{yesNo(check.level3)}</td>
+              ))}
+            </tr>
+            <tr>
+              <th scope="row">Books inside the assistant</th>
+              {appCheck.map((check) => (
+                <td key={check.app}>{yesNo(check.level4)}</td>
+              ))}
+            </tr>
+            <tr>
+              <th scope="row">Checked</th>
+              {appCheck.map((check) => (
+                <td key={check.app}>
                   <a href={check.recordingUrl}>
-                    Watch the {check.app} recording
+                    {formatDate(check.date)}, watch the recording
                   </a>
                 </td>
-              </tr>
-            ))}
+              ))}
+            </tr>
           </tbody>
         </DataTable>
       ) : (
         <p className={styles.empty}>
-          No app check yet. Levels 3 and 4 show here once someone has checked
-          them in the apps.
+          Not checked yet. These show here once someone has tried booking in the
+          apps.
         </p>
       )}
     </Section>
   )
+}
+
+/** A tick or cross with the word, so the mark is not the only signal. */
+function yesNo(result: "pass" | "fail"): string {
+  return result === "pass" ? "\u2713 Yes" : "\u2717 No"
 }

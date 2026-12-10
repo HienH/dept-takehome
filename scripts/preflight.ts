@@ -28,13 +28,14 @@ const liveChecks: { name: string; request: (env: Keys) => Request }[] = [
         },
       }),
   },
-  ...[models.engines.chatgpt, models.drafter].map((id) => ({
-    name: `OpenAI model ${id}`,
-    request: (env: Keys) =>
-      new Request(`https://api.openai.com/v1/models/${id}`, {
-        headers: { Authorization: `Bearer ${env.OPENAI_API_KEY}` },
-      }),
-  })),
+  {
+    name: `OpenAI model ${models.engines.chatgpt}`,
+    request: (env) =>
+      new Request(
+        `https://api.openai.com/v1/models/${models.engines.chatgpt}`,
+        { headers: { Authorization: `Bearer ${env.OPENAI_API_KEY}` } },
+      ),
+  },
   {
     name: `Gemini model ${models.engines.gemini}`,
     request: (env) =>
@@ -43,18 +44,23 @@ const liveChecks: { name: string; request: (env: Keys) => Request }[] = [
         { headers: { "x-goog-api-key": env.GEMINI_API_KEY } },
       ),
   },
-  ...[...new Set([models.labeller, models.merger, models.planner])].map(
-    (id) => ({
-      name: `Anthropic model ${id}`,
-      request: (env: Keys) =>
-        new Request(`https://api.anthropic.com/v1/models/${id}`, {
-          headers: {
-            "x-api-key": env.ANTHROPIC_API_KEY,
-            "anthropic-version": "2023-06-01",
-          },
-        }),
-    }),
-  ),
+  ...[
+    ...new Set([
+      models.drafter,
+      models.labeller,
+      models.merger,
+      models.planner,
+    ]),
+  ].map((id) => ({
+    name: `Anthropic model ${id}`,
+    request: (env: Keys) =>
+      new Request(`https://api.anthropic.com/v1/models/${id}`, {
+        headers: {
+          "x-api-key": env.ANTHROPIC_API_KEY,
+          "anthropic-version": "2023-06-01",
+        },
+      }),
+  })),
 ]
 
 await main(async () => {

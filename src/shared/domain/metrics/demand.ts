@@ -16,28 +16,7 @@ export function demandAtRisk(
 ): MetricsFile["demandAtRisk"] {
   const perQuestion = questions
     .filter((question) => question.role === "weighted")
-    .map((question) => {
-      const volume = question.volume ?? 0
-      const leftOut = countRate(
-        runs.filter((run) => run.question.id === question.id),
-        (run) => !run.named,
-      )
-      const searchesAtRisk =
-        leftOut.share === null ? null : volume * leftOut.share
-      const cpcGbp =
-        groups.find((group) => group.id === question.groupId)?.cpcGbp ?? null
-      return {
-        questionId: question.id,
-        volume,
-        leftOut,
-        searchesAtRisk,
-        cpcGbp,
-        gbpAtRisk:
-          searchesAtRisk === null || cpcGbp === null
-            ? null
-            : searchesAtRisk * cpcGbp,
-      }
-    })
+    .map((question) => demandRow(question, runs, groups))
 
   // A missing CPC is unknown, not £0, so it makes the GBP total unknown too.
   const gbpUnknown = perQuestion.some(
@@ -57,19 +36,40 @@ export function demandAtRisk(
 }
 
 /** Separate questions on their own line, listed even when no run counted. */
+/** Separate questions, worked out the same way but kept out of every total. */
 export function widerDemand(
   questions: Question[],
   runs: ScoredRun[],
+  groups: KeywordGroupResult[],
 ): MetricsFile["widerDemand"] {
   return questions
     .filter((question) => question.role === "separate")
-    .map((question) => {
-      const questionRuns = runs.filter((run) => run.question.id === question.id)
-      return {
-        questionId: question.id,
-        volume: question.volume,
-        named: countRate(questionRuns, (run) => run.named),
-        picked: countRate(questionRuns, (run) => run.pickIsBrand),
-      }
-    })
+    .map((question) => demandRow(question, runs, groups))
+}
+
+/** Searches x the share of answers leaving the brand out, and that times the CPC. */
+function demandRow(
+  question: Question,
+  runs: ScoredRun[],
+  groups: KeywordGroupResult[],
+): MetricsFile["demandAtRisk"]["perQuestion"][number] {
+  const volume = question.volume ?? 0
+  const leftOut = countRate(
+    runs.filter((run) => run.question.id === question.id),
+    (run) => !run.named,
+  )
+  const searchesAtRisk = leftOut.share === null ? null : volume * leftOut.share
+  const cpcGbp =
+    groups.find((group) => group.id === question.groupId)?.cpcGbp ?? null
+  return {
+    questionId: question.id,
+    volume,
+    leftOut,
+    searchesAtRisk,
+    cpcGbp,
+    gbpAtRisk:
+      searchesAtRisk === null || cpcGbp === null
+        ? null
+        : searchesAtRisk * cpcGbp,
+  }
 }

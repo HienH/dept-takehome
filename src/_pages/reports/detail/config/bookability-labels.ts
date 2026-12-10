@@ -1,9 +1,9 @@
 import type { Bookability } from "@/shared/domain"
 
-/** What each API bookability score means, in the reader's words. */
+/** What each API bookability score means: could the customer book from the answer? */
 export const bookabilityLabels: Record<Bookability | "n/a", string> = {
-  2: "2: a direct link to booking",
-  1: "1: a link to the brand's site, not to booking",
-  0: "0: no link, or a phone number only",
+  2: "Yes, in one click",
+  1: "Only by finding it on the website",
+  0: "No, no link or just a phone number",
   "n/a": "Not scored: the brand was not named",
 }

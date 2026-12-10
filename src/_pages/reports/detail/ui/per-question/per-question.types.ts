@@ -1,6 +1,10 @@
-import type { MetricsFile, Question } from "@/shared/domain"
+import type { AuditNames, Question, RunResult } from "@/shared/domain"
 
 export interface PerQuestionProps {
+  audit: AuditNames
   questions: Question[]
-  perQuestion: MetricsFile["perQuestion"]
+  /** Every answer's result; only scored ones get a dot. */
+  runs: RunResult[]
+  runsPerQuestion: number
+  engineCount: number
 }

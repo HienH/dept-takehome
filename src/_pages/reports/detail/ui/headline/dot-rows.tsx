@@ -71,7 +71,8 @@ export function DotRows({ headline, runs, excluded }: DotRowsProps) {
               className={`${styles.dot} ${styles.excluded}`}
               aria-hidden="true"
             />
-            {leftOutCount} {leftOutCount === 1 ? "answer" : "answers"} left out:{" "}
+            {leftOutCount} {leftOutCount === 1 ? "answer" : "answers"} not
+            counted:{" "}
             {leftOut
               .map((reason) => `${excluded[reason]} ${exclusionLabels[reason]}`)
               .join(", ")}
@@ -94,16 +95,16 @@ function DotRow({ label, rate, runs, columns, hit }: DotRowProps) {
   return (
     <div className={styles.row}>
       <div className={styles.rowHead}>
-        <p className={styles.rowLabel}>{label}</p>
-        <p className={styles.figures}>
-          <span>
+        <p className={styles.rowTitle}>
+          <span>{label}</span>
+          <span className={styles.rowCount}>
             <Count {...rate.plain} />
           </span>
-          <span>
-            {rate.weighted.share === null
-              ? "No weighted figure"
-              : `${formatPercent(rate.weighted.share)} weighted by search volume`}
-          </span>
+        </p>
+        <p className={styles.weighted}>
+          {rate.weighted.share === null
+            ? "No search volume figure"
+            : `${formatPercent(rate.weighted.share)} weighted by searches`}
         </p>
       </div>
       <div className={styles.dots} style={columns} aria-hidden="true">

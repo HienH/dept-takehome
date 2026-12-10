@@ -13,15 +13,17 @@
   background: var(--color-panel);
 }
 
-/* Light text and marks on navy; the focus ring switches to light teal to stay visible. */
-.navy {
+/* Light text and marks on the brand green; the focus ring switches to yellow to stay visible. */
+.brand {
   --color-heading: var(--color-cream);
   --color-text: var(--color-cream);
-  /* Cream at 72% is 8.5:1 on navy. */
-  --color-muted: rgb(251 250 246 / 0.72);
+  /* Cream at 80% is 5.7:1 on the brand green and 5.0:1 on a layer. */
+  --color-muted: rgb(251 250 246 / 0.8);
+  /* A lighter card inside the panel; yellow marks stay 4.9:1 on it. */
+  --color-layer: rgb(255 255 255 / 0.06);
   --color-hairline: rgb(251 250 246 / 0.16);
-  --color-link: var(--color-teal-light);
-  --color-focus: var(--color-teal-light);
-  background: var(--color-navy);
+  --color-link: var(--color-yellow);
+  --color-focus: var(--color-yellow);
+  background: var(--color-brand);
   color: var(--color-text);
 }

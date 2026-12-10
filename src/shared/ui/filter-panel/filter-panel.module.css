@@ -1,4 +1,4 @@
-.panel {
+.panel:not([hidden]) {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -41,4 +41,40 @@
 
 .clear:hover {
   background: var(--color-cream);
+}
+
+/* Opens and closes a collapsible panel: small underlined text with a chevron that turns when open. */
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: var(--space-2);
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-link);
+  font: inherit;
+  font-size: var(--text-sm);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+  cursor: pointer;
+}
+
+.toggle:hover {
+  text-decoration-thickness: 2px;
+}
+
+.chevron {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-block-end: 1.5px solid currentcolor;
+  border-inline-end: 1.5px solid currentcolor;
+  transform: translateY(-25%) rotate(45deg);
+  transition: transform 150ms ease;
+}
+
+.toggle[aria-expanded="true"] .chevron {
+  transform: translateY(25%) rotate(-135deg);
 }

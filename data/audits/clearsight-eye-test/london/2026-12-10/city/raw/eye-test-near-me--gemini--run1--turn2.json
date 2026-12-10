@@ -1,0 +1,43 @@
+{
+  "answerId": "eye-test-near-me--gemini--run1",
+  "questionId": "eye-test-near-me",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T10:47:00+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "I'd choose Harbour Vision. Reviewers say the tests are thorough and never rushed, and the OCT scan is included.",
+    "citations": [
+      {
+        "url": "https://www.harbourvision.example",
+        "domain": "harbourvision.example",
+        "title": "Harbour Vision",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Where can I get an eye test near me in central London?"
+    ],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": null,
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "gemini",
+      "history": []
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

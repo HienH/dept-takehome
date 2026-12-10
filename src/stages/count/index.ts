@@ -53,6 +53,7 @@ export function runCountStage({ ref }: { ref: RunRef }): {
     failures,
     handChecks: readJsonOr(paths.handChecks, HandChecksFileSchema, []),
     competitors: readJson(paths.competitors, CompetitorsFileSchema),
+    brand: settings.audit.brand,
     groups: keywords.groups,
     evalResult: readJsonOr(paths.eval, EvalResultSchema, null),
     otherHelperUsage: [

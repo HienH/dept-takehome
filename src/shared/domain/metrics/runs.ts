@@ -26,6 +26,8 @@ export interface ScoredRun extends RunBase {
   /** Final "named": the hand check when there is one, else the agreed label. */
   named: boolean
   bookability: Bookability | "n/a"
+  /** Every business the turn 1 answer named, as written. */
+  businesses: string[]
   /** The business picked in turn 2, or "none". */
   pick: string
   pickIsBrand: boolean
@@ -117,6 +119,7 @@ function scoreRun(base: RunBase, files: RunFiles): RunResult {
     kind: "scored",
     named,
     bookability: named ? first.bookabilityFromUrls : "n/a",
+    businesses: first.businesses,
     pick: second.pick,
     pickIsBrand: second.pickIsBrand,
     reasons: second.reasons,

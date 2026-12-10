@@ -1,61 +1,51 @@
 import { sections } from "../../config/sections"
-import { groupByQuestion } from "../../lib/answer-anchor"
+import { possessive } from "../../lib/possessive"
+import { DataTable } from "@/shared/ui/data-table"
 import { Section } from "@/shared/ui/section"
 import { RunLinks } from "../answer-link"
 import styles from "./claims.module.css"
 import type { ClaimsProps } from "./claims.types"
-import { groupClaims } from "./group-claims"
+import { groupBrandClaims } from "../../lib/brand-claims"
 
 const kindNames = { hours: "Hours", price: "Price", service: "Service" }
 
-/** The hours, prices and services the answers stated, grouped by question, for a person to check. */
-export function Claims({ answers }: ClaimsProps) {
-  const byQuestion = groupByQuestion(answers)
-    .map(({ question, answers: runs }) => ({
-      question,
-      claims: groupClaims(runs),
-    }))
-    .filter(({ claims }) => claims.length > 0)
-  const total = byQuestion.reduce((sum, { claims }) => sum + claims.length, 0)
+/** What the answers told customers about the brand's hours, prices and services, for the brand to check. */
+export function Claims({ brand, answers, answersPage }: ClaimsProps) {
+  const claims = groupBrandClaims(answers)
 
   return (
     <Section {...sections.claims}>
       <p>
-        Hours, prices and services the answers stated. They are shown as the AI
-        said them, not as fact: each one needs a person to check it.
+        What the answers told customers about {possessive(brand)} hours, prices
+        and services. They are shown as the AI said them: check each one is
+        right, because a customer will believe it.
       </p>
-      {total > 0 ? (
-        <>
-          <p className={styles.count}>
-            {total} {total === 1 ? "detail" : "details"} to check across{" "}
-            {byQuestion.length}{" "}
-            {byQuestion.length === 1 ? "question" : "questions"}.
-          </p>
-          {byQuestion.map(({ question, claims }) => (
-            <div key={question.id} className={styles.group}>
-              <h4>{question.text}</h4>
-              <ul className={styles.list}>
-                {claims.map((claim) => (
-                  <li
-                    key={`${claim.kind}:${claim.text}`}
-                    className={styles.item}
-                  >
-                    <p>
-                      <span className={styles.kind}>
-                        {kindNames[claim.kind]}:
-                      </span>{" "}
-                      <q className={styles.claim}>{claim.text}</q>
-                    </p>
-                    <RunLinks answers={claim.answers} />
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </>
+      {claims.length > 0 ? (
+        <DataTable caption={`What the AI said about ${brand}`}>
+          <thead>
+            <tr>
+              <th scope="col">What the AI said</th>
+              <th scope="col">About</th>
+              <th scope="col">Said in</th>
+            </tr>
+          </thead>
+          <tbody>
+            {claims.map((claim) => (
+              <tr key={`${claim.kind}:${claim.text}`}>
+                <td className={styles.claim}>
+                  <q>{claim.text}</q>
+                </td>
+                <td>{kindNames[claim.kind]}</td>
+                <td>
+                  <RunLinks answers={claim.answers} answersPage={answersPage} />
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </DataTable>
       ) : (
         <p className={styles.empty}>
-          The labeller found no hours, prices or services to check.
+          The answers stated no hours, prices or services for {brand}.
         </p>
       )}
     </Section>

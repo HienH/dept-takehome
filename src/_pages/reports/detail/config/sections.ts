@@ -4,13 +4,29 @@
  * finding itself; its title here is only the contents entry.
  */
 export const sections = {
-  headline: { id: "headline", title: "The finding" },
-  whoWon: { id: "who-won", title: "Who won instead" },
-  perQuestion: { id: "per-question", title: "Question by question" },
-  bookability: { id: "bookability", title: "Could they book?" },
-  demand: { id: "demand", title: "Demand at risk" },
+  headline: { id: "headline", title: "Does AI recommend us?" },
+  whoWon: { id: "who-won", title: "Who does AI recommend?", level: 2 },
+  whyWon: { id: "why-won", title: "Why them?", level: 2 },
+  perQuestion: {
+    id: "per-question",
+    title: "Does AI mention us for each question?",
+    level: 2,
+  },
+  bookability: {
+    id: "bookability",
+    title: "When we are recommended, can people book us?",
+    level: 2,
+  },
+  claims: {
+    id: "claims",
+    title: "What does AI say about booking us?",
+    level: 2,
+  },
+  demand: { id: "demand", title: "What is it costing us?", level: 2 },
   plan: { id: "plan", title: "Action plan" },
-  claims: { id: "claims", title: "What the AI may have got wrong" },
+  sites: { id: "sites", title: "Sites the AI trusts" },
+  checkFacts: { id: "check-facts", title: "Check what the AI says about you" },
+  questionsAsked: { id: "questions-asked", title: "The questions we asked" },
   answers: { id: "answers", title: "Every answer" },
   labelQuality: { id: "label-quality", title: "How far to trust the labels" },
   howToRead: { id: "how-to-read", title: "How to read these numbers" },
@@ -27,39 +43,42 @@ interface PartConfig {
 }
 
 /**
- * The report's parts. The audit tab shows why, evidence and method, in that
- * order, after the finding; the actions tab shows act.
+ * The audit tab after the finding: the questions a commercial reader asks, in
+ * order, each its own section with an h2.
+ */
+export const auditQuestions = [
+  sections.whoWon,
+  sections.whyWon,
+  sections.perQuestion,
+  sections.bookability,
+  sections.claims,
+  sections.demand,
+]
+
+/**
+ * The parts that group h3 sections under one h2: the plan on the actions tab,
+ * every answer on the questions tab, the limits on the limits tab.
  */
 export const parts = {
-  why: {
-    id: "why",
-    title: "Why customers go elsewhere",
-    summary:
-      "Who the AI picked instead and why, which questions the brand loses, and whether its answers could be booked.",
-    sections: ["whoWon", "perQuestion", "bookability"],
-  },
-  evidence: {
-    id: "evidence",
-    title: "Check the evidence",
-    summary:
-      "Details the AI stated that a person should check, and every answer the numbers come from.",
-    sections: ["claims", "answers"],
-  },
   method: {
     id: "method",
     title: "Limits and next steps",
     summary:
-      "How far to trust the labels, the limits of the numbers, and what a full product would add. What was asked, where and when is on the scan details tab.",
+      "How far to trust the labels, the limits of the numbers, and what a full product would add.",
     sections: ["labelQuality", "howToRead", "fullProduct"],
   },
   act: {
     id: "act",
-    title: "What it costs and what to fix",
+    title: "What to fix",
     summary:
-      "The searches at risk each month, and the fixes ranked from quick wins to long term. Each fix links to the answers on the audit tab that support it.",
-    sections: ["demand", "plan"],
+      "Fixes ranked from quick wins to long term, each linked to the answers that support it, then the sites to get listed on and the facts to check.",
+    sections: ["plan", "sites", "checkFacts"],
+  },
+  questions: {
+    id: "questions",
+    title: "Questions",
+    summary:
+      "Every answer the numbers come from, then the questions we asked and how much each one counts.",
+    sections: ["answers", "questionsAsked"],
   },
 } as const satisfies Record<string, PartConfig>
-
-/** The audit tab's parts, in page order; the contents list follows this. */
-export const auditParts = [parts.why, parts.evidence, parts.method]

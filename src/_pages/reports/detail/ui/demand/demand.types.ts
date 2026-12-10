@@ -1,4 +1,3 @@
-import type { ReportAnswer } from "@/entities/report"
 import type {
   AuditNames,
   KeywordsFile,
@@ -12,15 +11,12 @@ export interface DemandProps {
   demandAtRisk: MetricsFile["demandAtRisk"]
   /** Monthly searches behind the weighted questions, from the metrics. */
   weightedVolume: MetricsFile["headline"]["named"]["weighted"]["totalVolume"]
+  /** Lower-intent questions: shown with a star, kept out of the total. */
   widerDemand: MetricsFile["widerDemand"]
-  /** Answer ids of must-win questions that left the brand out. */
-  mustWinMisses: MetricsFile["mustWinMisses"]
   questions: Question[]
   /** Groups, left-out keywords and the fx rate. */
   keywords: KeywordsFile
   flaggedKeywords: QuestionsFile["flaggedKeywords"]
-  /** To name and link the must-win misses. */
-  answers: ReportAnswer[]
-  /** The page the answers are on: the audit tab. */
-  answersPage: string
+  /** The limits tab, where "How to read these numbers" lives. */
+  limitsPage: string
 }

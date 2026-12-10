@@ -5,3 +5,18 @@
 .note {
   color: var(--color-muted);
 }
+
+.lead {
+  color: var(--color-heading);
+  font-size: var(--text-md);
+}
+
+/* The numbered notes the column headings point to. */
+.notes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-inline-start: var(--space-5);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}

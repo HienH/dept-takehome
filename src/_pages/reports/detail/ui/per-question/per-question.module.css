@@ -1,20 +1,31 @@
 .question {
-  display: block;
-  min-width: 12rem;
+  min-width: 14rem;
   font-weight: 400;
 }
 
-.mustWin {
-  display: block;
-  color: var(--color-teal);
+.footnote {
+  color: var(--color-muted);
   font-size: var(--text-sm);
-  font-weight: 600;
 }
 
-.volume {
-  min-width: 8rem;
-}
-
-.stability {
+.result {
   white-space: nowrap;
+}
+
+.dots {
+  display: inline-flex;
+  gap: var(--space-1);
+  margin-inline-end: var(--space-2);
+  vertical-align: middle;
+}
+
+.dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border: 2px solid var(--color-heading);
+  border-radius: 50%;
+}
+
+.hit {
+  background: var(--color-heading);
 }

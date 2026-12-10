@@ -1,3 +1,31 @@
+/* The count, then a bar in the same style as "Who does AI recommend?". */
+.share {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 14rem;
+}
+
+.count {
+  flex-shrink: 0;
+  min-width: 4.5rem;
+  white-space: nowrap;
+}
+
+.track {
+  flex: 1;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--color-hairline);
+}
+
+.bar {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-heading);
+}
+
 .empty {
   color: var(--color-muted);
 }

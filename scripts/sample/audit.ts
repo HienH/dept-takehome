@@ -31,10 +31,14 @@ export const businesses = {
 /**
  * A fictional brand on the real London eye test keyword set: the service, the
  * city, the keyword groups and the left-out keywords are the demo audit's, so
- * the sample shows real London search volumes.
+ * the sample shows real London search volumes. Children's eye tests are a
+ * second must win, so the report shows more than one.
  */
 export const sampleAudit = {
   ...specsaversEyeTestLondon,
+  keywordGroups: specsaversEyeTestLondon.keywordGroups.map((group) =>
+    group.id === "childrens-eye-test" ? { ...group, mustWin: true } : group,
+  ),
   brand: businesses.clearsight.name,
   brandSpellings: ["clearsight", "clear sight"],
   brandDomains: ["clearsight-opticians.example"],

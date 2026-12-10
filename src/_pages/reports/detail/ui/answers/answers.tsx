@@ -29,10 +29,8 @@ export function Answers({ brand, answers }: AnswersProps) {
   return (
     <Section {...sections.answers}>
       <p>
-        Each run asked the question, then asked which business to pick, in the
-        same conversation. Runs of a question on one model that came out the
-        same way share one entry. Open an entry to read both turns as the model
-        wrote them, with the labels the numbers come from.
+        We asked each question, then followed up with &ldquo;Which one should I
+        pick?&rdquo; in the same chat.
       </p>
       <AnswerFilter
         brand={brand}

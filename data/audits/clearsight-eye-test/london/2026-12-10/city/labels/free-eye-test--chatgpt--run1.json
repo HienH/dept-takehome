@@ -1,0 +1,50 @@
+{
+  "answerId": "free-eye-test--chatgpt--run1",
+  "labellerModel": "sample",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T10:47:04+00:00",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Northlight Eyecare",
+        "Harbour Vision"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "Northlight Eyecare offers NHS eye tests at every London branch.",
+          "kind": "service",
+          "business": "Northlight Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "Harbour Vision offers NHS tests at its Canary Wharf and Greenwich practices.",
+          "kind": "service",
+          "business": "Harbour Vision",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Northlight Eyecare",
+      "pickIsBrand": false,
+      "reasons": [
+        "NHS tests at every branch",
+        "book the closest branch"
+      ]
+    }
+  }
+}

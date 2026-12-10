@@ -17,9 +17,9 @@ export function EngineTable({ perEngine }: EngineTableProps) {
         <tr className={styles.nowrap}>
           <th scope="col">Model</th>
           <th scope="col">Named</th>
-          <th scope="col">Named, weighted</th>
+          <th scope="col">Named, weighted by searches</th>
           <th scope="col">Picked</th>
-          <th scope="col">Picked, weighted</th>
+          <th scope="col">Picked, weighted by searches</th>
         </tr>
       </thead>
       <tbody>

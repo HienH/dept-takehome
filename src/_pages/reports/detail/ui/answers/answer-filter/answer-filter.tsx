@@ -29,6 +29,7 @@ export function AnswerFilter({
         title="Filter answers"
         status={`Showing ${shownCount} of ${entries.length} results`}
         onClear={clearFilters}
+        collapsible
       >
         <SelectField
           label="Question"

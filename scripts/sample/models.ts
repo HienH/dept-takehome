@@ -56,16 +56,95 @@ const chains = [
   { name: meridian.name, spellings: [meridian.name] },
 ]
 
-/** Keeps the spellings the prompt lists; the stage rejects a merge that misses one. */
+/** Every reason the sample answers give, by theme. */
+const themes = [
+  {
+    name: "Easy to book",
+    reasons: [
+      "online booking",
+      "evening slots this week",
+      "slots this week",
+      "same day slots bookable online",
+      "short waits",
+      "no walk-in queue",
+      "no paperwork at the counter",
+    ],
+  },
+  {
+    name: "Opening hours",
+    reasons: [
+      "open every day",
+      "open on Saturdays",
+      "opens earlier on Sundays",
+      "easy to fit around work",
+    ],
+  },
+  {
+    name: "A branch nearby",
+    reasons: [
+      "many branches",
+      "most branches",
+      "branch near you",
+      "book the closest branch",
+    ],
+  },
+  {
+    name: "Thorough tests",
+    reasons: [
+      "thorough tests",
+      "never rushed",
+      "OCT scan included",
+      "quieter than a shopping centre",
+    ],
+  },
+  {
+    name: "Children's eye tests",
+    reasons: [
+      "dedicated children's optometrist",
+      "specialist children's optometrist",
+      "suits a 7 year old",
+    ],
+  },
+  {
+    name: "NHS eye tests",
+    reasons: ["NHS tests at every branch", "NHS option when booking online"],
+  },
+  {
+    name: "Frames and lenses",
+    reasons: [
+      "large frame range",
+      "trial daily lenses at the same appointment",
+    ],
+  },
+]
+
+/**
+ * Keeps the spellings and reasons the prompt lists; the stage rejects a merge
+ * that misses or adds one.
+ */
 export const sampleMerger = sampleModel((prompt) => {
-  const names = new Set(prompt.split("\n"))
-  return {
-    chains: chains
-      .map((chain) => ({
-        name: chain.name,
-        spellings: chain.spellings.filter((spelling) => names.has(spelling)),
+  const lines = new Set(prompt.split("\n"))
+  const listed = <T extends { name: string }>(
+    groups: T[],
+    items: (group: T) => string[],
+  ) =>
+    groups
+      .map((group) => ({
+        name: group.name,
+        items: items(group).filter((item) => lines.has(item)),
       }))
-      .filter((chain) => chain.spellings.length > 0),
+      .filter((group) => group.items.length > 0)
+  return {
+    chains: listed(chains, (chain) => chain.spellings).map(
+      ({ name, items }) => ({
+        name,
+        spellings: items,
+      }),
+    ),
+    themes: listed(themes, (theme) => theme.reasons).map(({ name, items }) => ({
+      name,
+      reasons: items,
+    })),
   }
 })
 

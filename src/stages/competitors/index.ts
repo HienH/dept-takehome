@@ -17,7 +17,7 @@ import {
   mergerSystem,
 } from "./prompt"
 
-/** Merges every business the labeller found at chain level. */
+/** Merges every business the labeller found at chain level and groups the pick reasons into themes. */
 export async function runCompetitorsStage(input: {
   ref: RunRef
   merger: StructuredModel
@@ -31,21 +31,32 @@ export async function runCompetitorsStage(input: {
   if (names.length === 0) {
     throw new Error(`No businesses found in ${labels.length} labels.`)
   }
+  const reasons = pickReasons(labels)
 
-  // A merge that loses, repeats or invents a name is rejected and retried.
+  // A merge that loses, repeats or invents a name or reason is rejected and retried.
   const { value, usage } = await withRetry(async () => {
     const reply = await merger.generate({
       system: mergerSystem,
-      prompt: mergerPrompt(names),
+      prompt: mergerPrompt(names, reasons),
       schema: MergeSchema,
       name: "competitor_chains",
     })
-    checkEveryNameOnce(reply.value.chains, names)
+    checkEveryOnce(
+      reply.value.chains.flatMap((chain) => chain.spellings),
+      names,
+      "business name",
+    )
+    checkEveryOnce(
+      reply.value.themes.flatMap((theme) => theme.reasons),
+      reasons,
+      "reason",
+    )
     return reply
   })
 
   const competitors: CompetitorsFile = {
     chains: value.chains,
+    themes: value.themes,
     mergeModel: merger.modelId,
     promptVersion: mergerPromptVersion,
     usage,
@@ -66,14 +77,16 @@ function businessNames(labels: LabelFile[]): string[] {
   return [...new Set(names)].sort()
 }
 
-function checkEveryNameOnce(
-  chains: CompetitorsFile["chains"],
-  names: string[],
-): void {
-  const spellings = chains.flatMap((chain) => chain.spellings).sort()
-  if (spellings.join("\n") !== names.join("\n")) {
-    throw new Error(
-      "The merge must list every business name exactly once, as given.",
-    )
+/** Every reason a turn 2 answer gave for its pick, each once. */
+function pickReasons(labels: LabelFile[]): string[] {
+  const reasons = labels.flatMap(({ result }) =>
+    result.ok ? (result.turn2?.reasons ?? []) : [],
+  )
+  return [...new Set(reasons)].sort()
+}
+
+function checkEveryOnce(returned: string[], given: string[], what: string) {
+  if (returned.toSorted().join("\n") !== given.join("\n")) {
+    throw new Error(`The merge must list every ${what} exactly once, as given.`)
   }
 }

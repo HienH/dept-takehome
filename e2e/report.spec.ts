@@ -20,6 +20,20 @@ async function expectNoHorizontalScroll(page: Page) {
   expect(overflow).toBeLessThanOrEqual(0)
 }
 
+/** Opens the sample report's questions tab from its audit tab, as a reader would. */
+/** A tab in the report's tab bar, not a link elsewhere with the same words. */
+function tab(page: Page, name: string) {
+  return page
+    .getByRole("navigation", { name: "Report views" })
+    .getByRole("link", { name })
+}
+
+async function openQuestionsTab(page: Page) {
+  await openSampleReport(page)
+  await tab(page, "Questions").click()
+  await expect(page).toHaveURL(/\/questions$/)
+}
+
 /** Opens the first saved report from the list, as a reader would. */
 async function openSampleReport(page: Page) {
   await page.goto("/")
@@ -34,19 +48,22 @@ for (const width of widths) {
   test.describe(`at ${width}px`, () => {
     test.use({ viewport: { width, height: 900 } })
 
-    test("the list page shows the saved report and passes axe", async ({
+    test("the home page explains the audit, lists the saved report and passes axe", async ({
       page,
     }) => {
       await page.goto("/")
-      await expect(page).toHaveTitle("Saved reports - AI booking audit")
+      await expect(page).toHaveTitle("AI booking audit")
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
       await expect(
-        page.getByRole("heading", { level: 1, name: "Saved reports" }),
+        page.locator("#how-it-works").getByRole("listitem"),
+      ).toHaveCount(3)
+      await expect(
+        page.getByRole("heading", { level: 2, name: "Saved reports" }),
       ).toBeVisible()
       await expect(
         page.getByRole("link", { name: /Clearsight Opticians/ }),
       ).toBeVisible()
       await expect(page.getByText("Sample data")).toBeVisible()
-      await expect(page.getByLabel("Brand")).toBeVisible()
       await expectNoAxeViolations(page)
       await expectNoHorizontalScroll(page)
     })
@@ -58,7 +75,7 @@ for (const width of widths) {
       await expect(
         page.getByRole("heading", {
           level: 2,
-          name: /^Clearsight Opticians is left out of \d+\s+of\s+\d+ ready.to.book answers in London\.$/,
+          name: /^Clearsight Opticians is left\s+out\s+of\s+\d+%\* of ready.to.book answers in London\.$/,
         }),
       ).toBeVisible()
       await expectNoAxeViolations(page)
@@ -68,12 +85,17 @@ for (const width of widths) {
 }
 
 test("the raw answer filter narrows the list and clears", async ({ page }) => {
-  await openSampleReport(page)
+  await openQuestionsTab(page)
   const answers = page.locator("#answers")
   const status = answers.getByRole("status")
   const total = await answers.locator("li > details").count()
   await expect(status).toHaveText(`Showing ${total} of ${total} results`)
 
+  const toggle = answers.getByRole("button", { name: "Filter answers" })
+  await expect(toggle).toHaveAttribute("aria-expanded", "false")
+  await expect(answers.getByLabel("Engine")).toBeHidden()
+  await toggle.click()
+  await expect(toggle).toHaveAttribute("aria-expanded", "true")
   await answers.getByLabel("Engine").selectOption({ label: "ChatGPT" })
   const shown = answers.locator("li:not([hidden]) > details")
   await expect(status).not.toHaveText(`Showing ${total} of ${total} results`)
@@ -87,43 +109,46 @@ test("the raw answer filter narrows the list and clears", async ({ page }) => {
   await expect(status).toHaveText(`Showing ${total} of ${total} results`)
 })
 
-test("a claim link opens its answer and clears a filter that hid it", async ({
+test("a claim link on the audit tab opens its answer on the questions tab", async ({
   page,
 }) => {
   await openSampleReport(page)
-  const answers = page.locator("#answers")
-  await answers.getByLabel("Engine").selectOption({ label: "Gemini" })
-
-  const link = page
-    .locator("#claims")
-    .getByRole("link", { name: /^ChatGPT run/ })
-    .first()
-  const targetId = (await link.getAttribute("href"))!.slice(1)
-  const target = page.locator(`[id="${targetId}"]`)
-  await expect(target).toBeHidden()
-  await expect(target).not.toHaveAttribute("open")
-
+  const link = page.locator("#claims").getByRole("link").first()
+  const href = (await link.getAttribute("href"))!
+  const targetId = href.slice(href.indexOf("#") + 1)
   await link.click()
-  await expect(page).toHaveURL(new RegExp(`#${targetId}$`))
+  await expect(page).toHaveURL(new RegExp(`/questions#${targetId}$`))
+  const target = page.locator(`[id="${targetId}"]`)
   await expect(target).toHaveAttribute("open")
   await expect(target.getByRole("heading", { name: "Turn 2" })).toBeVisible()
   await expect(target).toBeInViewport()
-  await expect(answers.getByLabel("Engine")).toHaveValue("all")
+})
 
-  // The hash already names the answer, so only the click handler can reveal
-  // it again once the reader closes it and a filter hides it.
-  await target.locator("> summary").click()
-  await expect(target).not.toHaveAttribute("open")
+test("a hash change to a filtered-out answer clears the filter and opens it", async ({
+  page,
+}) => {
+  await openQuestionsTab(page)
+  const answers = page.locator("#answers")
+  const targetId = await answers
+    .locator("li > details")
+    .filter({ hasText: /^.*ChatGPT, run/ })
+    .first()
+    .getAttribute("id")
+  await answers.getByRole("button", { name: "Filter answers" }).click()
   await answers.getByLabel("Engine").selectOption({ label: "Gemini" })
+  const target = page.locator(`[id="${targetId}"]`)
   await expect(target).toBeHidden()
-  await link.click()
+
+  await page.evaluate((id) => {
+    window.location.hash = id
+  }, targetId!)
   await expect(target).toHaveAttribute("open")
   await expect(target).toBeInViewport()
   await expect(answers.getByLabel("Engine")).toHaveValue("all")
 })
 
 test("an answer named in the URL opens on load", async ({ page }) => {
-  await openSampleReport(page)
+  await openQuestionsTab(page)
   const targetId = await page
     .locator("#answers li > details")
     .last()
@@ -135,11 +160,11 @@ test("an answer named in the URL opens on load", async ({ page }) => {
   await expect(target).toBeInViewport()
 })
 
-test("a plan evidence link on the actions tab opens its answer on the audit tab", async ({
+test("a plan evidence link on the actions tab opens its answer on the questions tab", async ({
   page,
 }) => {
   await openSampleReport(page)
-  await page.getByRole("link", { name: "Actions" }).click()
+  await tab(page, "Actions").click()
   await expect(page).toHaveURL(/\/actions$/)
   await expect(
     page.getByRole("heading", { level: 3, name: "Action plan" }),
@@ -150,24 +175,52 @@ test("a plan evidence link on the actions tab opens its answer on the audit tab"
   const href = (await link.getAttribute("href"))!
   const targetId = href.slice(href.indexOf("#") + 1)
   await link.click()
-  await expect(page).toHaveURL(new RegExp(`/2026-12-09#${targetId}$`))
+  await expect(page).toHaveURL(new RegExp(`/questions#${targetId}$`))
   const target = page.locator(`[id="${targetId}"]`)
   await expect(target).toHaveAttribute("open")
   await expect(target).toBeInViewport()
+})
+
+test("the questions tab shows every answer and passes axe", async ({
+  page,
+}) => {
+  await openQuestionsTab(page)
+  await expect(
+    page.getByRole("heading", { level: 2, name: "Questions" }),
+  ).toBeVisible()
+  await expect(tab(page, "Questions")).toHaveAttribute("aria-current", "page")
+  await expectNoAxeViolations(page)
+  await expectNoHorizontalScroll(page)
+})
+
+test("the limits tab shows the limits and passes axe", async ({ page }) => {
+  await openSampleReport(page)
+  await page.getByRole("link", { name: "Limits" }).click()
+  await expect(page).toHaveURL(/\/limits$/)
+  await expect(
+    page.getByRole("heading", { level: 2, name: "Limits and next steps" }),
+  ).toBeVisible()
+  await expect(page.getByRole("link", { name: "Limits" })).toHaveAttribute(
+    "aria-current",
+    "page",
+  )
+  await expectNoAxeViolations(page)
+  await expectNoHorizontalScroll(page)
 })
 
 test("the scan details tab shows what was scanned and passes axe", async ({
   page,
 }) => {
   await openSampleReport(page)
-  await page.getByRole("link", { name: "Scan details" }).click()
+  await tab(page, "Scan details").click()
   await expect(page).toHaveURL(/\/scan$/)
   await expect(
     page.getByRole("heading", { level: 2, name: "What was scanned" }),
   ).toBeVisible()
-  await expect(
-    page.getByRole("link", { name: "Scan details" }),
-  ).toHaveAttribute("aria-current", "page")
+  await expect(tab(page, "Scan details")).toHaveAttribute(
+    "aria-current",
+    "page",
+  )
   await expectNoAxeViolations(page)
 })
 

@@ -1,21 +1,80 @@
-.baseline {
-  font-size: var(--text-md);
-  font-variant-numeric: tabular-nums;
+/* Two steps side by side on a wide screen, stacked on a phone. */
+.steps {
+  display: grid;
+  gap: var(--space-5);
 }
 
-.reasons,
-.domains {
+@media (min-width: 48rem) {
+  .steps {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.step {
   display: flex;
   flex-direction: column;
-  gap: var(--space-1);
+  gap: var(--space-2);
+  padding: var(--space-5);
+  border-radius: var(--radius);
+  background: var(--color-cream);
+}
+
+.stepLabel {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.question {
+  color: var(--color-heading);
+  font-family: var(--font-heading);
+  font-size: var(--text-md);
+}
+
+.title {
+  margin-block-start: var(--space-3);
+  font-size: var(--text-base);
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
   padding: 0;
   list-style: none;
 }
 
-.reasons {
-  min-width: 16rem;
+/* Name and count on one line, the bar under them. */
+.row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-1) var(--space-3);
 }
 
-.domains {
-  white-space: nowrap;
+.count {
+  font-variant-numeric: tabular-nums;
+}
+
+.track {
+  grid-column: 1 / -1;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--color-hairline);
+}
+
+.bar {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-heading);
+}
+
+/* The brand in gold, with "(you)" so colour is not the only signal. */
+.brand {
+  color: var(--color-gold-text);
+  font-weight: 700;
+}
+
+.brand .bar {
+  background: var(--color-gold-text);
 }

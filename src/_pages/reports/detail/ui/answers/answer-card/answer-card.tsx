@@ -5,18 +5,19 @@ import { capitalise } from "../../../lib/capitalise"
 import styles from "./answer-card.module.css"
 import type { AnswerCardProps } from "./answer-card.types"
 import { AnswerLabels } from "./answer-labels"
-import { answerStatus } from "./answer-status"
+import { leftOutReason } from "./left-out-reason"
 import { AnswerTurn } from "./answer-turn"
 
 /**
  * The runs of one question on one engine that came out the same way, closed
- * by default: the summary says what happened, and opening it shows the first
- * run's two turns and labels. The other runs stay one click further away. A
- * link to any of these runs opens it (see the answer filter).
+ * by default: the summary names the question and model, and opening it shows
+ * the first run's labels and two turns. The other runs stay one click further
+ * away. A link to any of these runs opens it (see the answer filter).
  */
 export function AnswerCard({ brand, runs }: AnswerCardProps) {
   const [first, ...rest] = runs
   const { result } = first
+  const leftOut = leftOutReason(result)
 
   return (
     <details id={answerAnchorId(result)} className={styles.card}>
@@ -25,9 +26,9 @@ export function AnswerCard({ brand, runs }: AnswerCardProps) {
         <span className={styles.meta}>
           {engineNames[result.engine]}, {runNumbers(runs)}
         </span>
-        <span className={styles.status}>{answerStatus(result, brand)}</span>
       </summary>
       <div className={styles.body}>
+        {leftOut && <p className={styles.leftOut}>{leftOut}</p>}
         {rest.length > 0 && (
           <p className={styles.meta}>
             {capitalise(runNumbers(runs))} came out the same way. Run{" "}
@@ -50,11 +51,11 @@ export function AnswerCard({ brand, runs }: AnswerCardProps) {
   )
 }
 
-/** One run's labels and both turns. */
+/** One run's labels, then both turns side by side, on one panel. */
 function RunDetail({ brand, answer }: { brand: string; answer: ReportAnswer }) {
   const { turn1, turn2, failures } = answer
   return (
-    <>
+    <div className={styles.run}>
       <AnswerLabels brand={brand} answer={answer} />
       <div className={styles.turns}>
         <AnswerTurn
@@ -68,6 +69,6 @@ function RunDetail({ brand, answer }: { brand: string; answer: ReportAnswer }) {
           failures={failures.filter((failure) => failure.turn === 2)}
         />
       </div>
-    </>
+    </div>
   )
 }

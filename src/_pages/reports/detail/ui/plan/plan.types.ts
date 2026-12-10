@@ -6,6 +6,6 @@ export interface PlanProps {
   plan: PlanFile | null
   /** To name and link each fix's evidence. */
   answers: ReportAnswer[]
-  /** The page the answers are on: the audit tab. */
+  /** The page the answers are on: the questions tab. */
   answersPage: string
 }

@@ -1,0 +1,55 @@
+{
+  "answerId": "book-eye-test--chatgpt--run3",
+  "questionId": "book-eye-test",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T10:47:00+00:00",
+  "prompt": "I need to book an eye test in London this week. Where can I get an appointment?",
+  "attempts": 1,
+  "reply": {
+    "text": "You can book an eye test this week at **Clearsight Opticians** (https://www.clearsight-opticians.example/book-an-eye-test), which shows open slots online, or at **Northlight Eyecare**, which has branches near most Tube stations.",
+    "citations": [
+      {
+        "url": "https://www.clearsight-opticians.example/book-an-eye-test",
+        "domain": "clearsight-opticians.example",
+        "title": "Book an eye test | Clearsight Opticians",
+        "resolved": true
+      },
+      {
+        "url": "https://www.northlight-eyecare.example",
+        "domain": "northlight-eyecare.example",
+        "title": "Northlight Eyecare",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "I need to book an eye test in London this week. Where can I get an appointment?"
+    ],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "sample"
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

@@ -5,7 +5,8 @@ export { specsaversEyeTestLondon } from "./audits/specsavers-eye-test-london"
 /** Exact model ids, never "latest". */
 export const models = {
   engines: { chatgpt: "gpt-6-luna", gemini: "gemini-4-hydrogen" },
-  drafter: "gpt-6.2-astra",
+  // Sonnet for the simple jobs, Opus where the job needs reasoning (the plan).
+  drafter: "claude-sonnet-5-5",
   labeller: "claude-sonnet-5-5",
   merger: "claude-sonnet-5-5",
   planner: "claude-opus-5-5",
@@ -41,12 +42,6 @@ export const prices: Record<ModelId, ModelPrice> = {
     cachedInputPerMTok: 0.01,
     cacheWritePerMTok: 0.125,
     outputPerMTok: 0.5,
-  },
-  "gpt-6.2-astra": {
-    inputPerMTok: 8,
-    cachedInputPerMTok: 0.4,
-    cacheWritePerMTok: 10,
-    outputPerMTok: 40,
   },
   // https://aistudio.google.com/docs/pricing (paid tier, thinking billed as
   // output, cached input is implicit caching only)
@@ -107,8 +102,8 @@ export const questionLimits = {
 
 export const promptVersions = {
   drafter: "drafter-v1",
-  labeller: "labeller-v1",
-  merger: "merger-v1",
+  labeller: "labeller-v2",
+  merger: "merger-v2",
   planner: "planner-v1",
 }
 
