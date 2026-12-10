@@ -7,6 +7,7 @@ import type { SetLeadProps } from "./set-lead.types"
 /** One line under the set's name: where it is in its life, and what it was copied from. */
 export function SetLead({ set, original }: SetLeadProps) {
   const brand = specsaversEyeTest.brand
+  const example = set.groups.find((group) => group.mustWin)?.label
   const copied = original && (
     <>
       {" "}
@@ -27,9 +28,11 @@ export function SetLead({ set, original }: SetLeadProps) {
         <>
           <p>
             Check the questions, then tick <strong>Must win</strong> on the ones{" "}
-            {brand} should always win because it clearly offers what is asked.
-            When an answer leaves {brand} out of a must-win question, the report
-            calls it out and the AI is asked why.
+            {brand} is expected to win: it offers exactly what the customer asks
+            for, so it should be the obvious answer
+            {example && <> (for example &ldquo;{example}&rdquo;)</>}. Losing one
+            of these is a clear miss, not a close call, so the report puts them
+            first, and when an AI leaves {brand} out, it is asked why.
           </p>
           <p>Approve to lock the questions, then add a city and run.{copied}</p>
         </>
