@@ -1,54 +1,25 @@
-import { createGeminiEngine } from "../src/providers/gemini"
-import { createChatGptEngine } from "../src/providers/openai"
-import { run as runConfig } from "../src/shared/config"
 import { ukNow } from "../src/shared/lib/run-window"
-import { listRawTurns } from "../src/shared/store/audit-store"
-import { runPaths } from "../src/shared/store/paths"
-import { runAnswersStage } from "../src/stages/run"
-import {
-  audit,
-  brand,
-  cityRef,
-  confirm,
-  firstSet,
-  flags,
-  keys,
-  main,
-  runRef,
-  usd,
-} from "./cli"
+import { confirmPaid, flags, main, runRef, setFlag } from "./cli"
+import { outsideWindowAnswer, runStep } from "./pipeline"
 
 await main(async () => {
-  // A new run folder takes today's UK date; `--date` resumes an earlier one.
-  const { date = ukNow().date } = flags({ date: { type: "string" } })
-  const ref = runRef(date)
-  const env = keys(["OPENAI_API_KEY", "GEMINI_API_KEY"])
-
-  const summary = await runAnswersStage({
-    ref,
-    setRef: { ...cityRef, setId: firstSet.id },
-    brand,
-    engines: [
-      createChatGptEngine(env.OPENAI_API_KEY, audit.city),
-      createGeminiEngine(env.GEMINI_API_KEY),
-    ],
-    cityName: audit.city.name,
-    sample: false,
-    confirmOutsideWindow: () => confirm("Start the run anyway?"),
+  const options = flags({
+    set: { type: "string" },
+    city: { type: "string" },
+    date: { type: "string" },
+    "outside-window-ok": { type: "boolean", default: false },
+    yes: { type: "boolean", default: false },
   })
-
-  const saved = listRawTurns(ref)
-  const costUsd = saved.reduce((sum, raw) => sum + raw.reply.usage.costUsd, 0)
-  const estimated = saved.some((raw) => raw.reply.usage.searchCostEstimated)
-  console.log(
-    [
-      `Run folder ${runPaths(ref).runDir}`,
-      `  This call: ${summary.saved} turns saved, ${summary.failed} failed`,
-      `  Folder: ${saved.length} turns saved, ${summary.calls} of ${runConfig.callCap} calls used`,
-      `  Tested-model cost so far: ${usd(costUsd, estimated)}`,
-      ...(summary.failed > 0
-        ? [`Rerun with --date ${ref.date} to redo the failed turns.`]
-        : []),
-    ].join("\n"),
+  const set = setFlag(options.set)
+  // A new run folder takes today's UK date; `--date` resumes an earlier one.
+  const ref = runRef(options.city, options.date ?? ukNow().date)
+  await confirmPaid(
+    options.yes,
+    `Asks ChatGPT and Gemini every question of set ${set.id} in ${ref.city} (up to the call cap).`,
   )
+  await runStep({
+    ref,
+    setId: set.id,
+    confirmOutsideWindow: outsideWindowAnswer(options["outside-window-ok"]),
+  })
 })

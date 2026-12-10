@@ -1,22 +1,16 @@
-import { createClaudeStructured } from "../src/providers/claude"
-import { models } from "../src/shared/config"
-import { runCompetitorsStage } from "../src/stages/competitors"
-import { flags, keys, main, runRef, usageLine } from "./cli"
+import { confirmPaid, flags, main, runRef } from "./cli"
+import { competitorsStep } from "./pipeline"
 
 await main(async () => {
-  const ref = runRef(flags({ date: { type: "string" } }).date)
-  const { ANTHROPIC_API_KEY } = keys(["ANTHROPIC_API_KEY"])
-
-  const competitors = await runCompetitorsStage({
-    ref,
-    merger: createClaudeStructured(ANTHROPIC_API_KEY, models.merger),
+  const options = flags({
+    city: { type: "string" },
+    date: { type: "string" },
+    yes: { type: "boolean", default: false },
   })
-
-  const spellings = competitors.chains.flatMap((chain) => chain.spellings)
-  console.log(
-    [
-      `Merged ${spellings.length} business names into ${competitors.chains.length} chains`,
-      `  ${usageLine("Merge", competitors.usage)}`,
-    ].join("\n"),
+  const ref = runRef(options.city, options.date)
+  await confirmPaid(
+    options.yes,
+    `Merges the businesses named in ${ref.date} with one Claude call.`,
   )
+  await competitorsStep(ref)
 })

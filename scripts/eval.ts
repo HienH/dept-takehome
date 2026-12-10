@@ -1,13 +1,16 @@
 import { existsSync } from "node:fs"
-import { createClaudeStructured } from "../src/providers/claude"
-import { models } from "../src/shared/config"
 import { runPaths } from "../src/shared/store/paths"
-import { runEvalStage } from "../src/stages/label"
-import { audit, flags, keys, main, runRef, usageLine } from "./cli"
+import { confirmPaid, flags, main, runRef } from "./cli"
+import { evalStep } from "./pipeline"
 
 await main(async () => {
-  const ref = runRef(flags({ date: { type: "string" } }).date)
-  // Checked before the key, so a missing answer key is not a missing-key error.
+  const options = flags({
+    city: { type: "string" },
+    date: { type: "string" },
+    yes: { type: "boolean", default: false },
+  })
+  const ref = runRef(options.city, options.date)
+  // Checked before the paid gate and the key, so a missing answer key is said plainly.
   const { answerKey } = runPaths(ref)
   if (!existsSync(answerKey)) {
     console.log(
@@ -15,13 +18,9 @@ await main(async () => {
     )
     return
   }
-  const { ANTHROPIC_API_KEY } = keys(["ANTHROPIC_API_KEY"])
-
-  // The stage prints the match rates.
-  const result = await runEvalStage({
-    audit,
-    ref,
-    labeller: createClaudeStructured(ANTHROPIC_API_KEY, models.labeller),
-  })
-  if (result) console.log(`  ${usageLine("Labeller", result.usage)}`)
+  await confirmPaid(
+    options.yes,
+    `Labels the answer key's answers again with Claude to score the labeller.`,
+  )
+  await evalStep(ref)
 })
