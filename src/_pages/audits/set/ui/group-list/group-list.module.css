@@ -1,0 +1,36 @@
+.list {
+  max-width: none;
+  padding: 0;
+  list-style: none;
+  border-block-start: 1px solid var(--color-hairline);
+}
+
+/* Name above its details on a phone, beside them when there is room. */
+.group {
+  display: grid;
+  gap: var(--space-1) var(--space-5);
+  padding-block: var(--space-3);
+  border-block-end: 1px solid var(--color-hairline);
+}
+
+@media (min-width: 48rem) {
+  .group {
+    grid-template-columns: 14rem minmax(0, 1fr);
+  }
+}
+
+.name,
+.mustWin {
+  color: var(--color-heading);
+  font-weight: 600;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.searches {
+  color: var(--color-muted);
+}

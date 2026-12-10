@@ -5,6 +5,7 @@ import type { SelectFieldProps } from "./select-field.types"
 /** A labelled select. A wide field takes twice the room of its neighbours. */
 export function SelectField({
   label,
+  name,
   value,
   options,
   onChange,
@@ -16,6 +17,7 @@ export function SelectField({
       <label htmlFor={id}>{label}</label>
       <select
         id={id}
+        name={name}
         value={value}
         onChange={(event) => onChange(event.target.value)}
       >
