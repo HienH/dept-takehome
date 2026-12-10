@@ -1,11 +1,9 @@
-/* The summary is the whole clickable row: heading left, chevron far right. */
+/* The summary is the whole clickable row: heading, then the chevron right beside it. */
 .summary {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: var(--space-3);
   padding-block: var(--space-2);
-  padding-inline-end: var(--space-2);
   color: var(--color-heading);
   cursor: pointer;
   list-style: none;
