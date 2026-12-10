@@ -27,7 +27,7 @@ export function AnswerFilter({
     <>
       <FilterPanel
         title="Filter answers"
-        status={`Showing ${shownCount} of ${entries.length} answers`}
+        status={`Showing ${shownCount} of ${entries.length} results`}
         onClear={clearFilters}
       >
         <SelectField
@@ -64,7 +64,7 @@ export function AnswerFilter({
 
       <ul className={styles.list}>
         {entries.map((entry) => (
-          <li key={entry.answerId} hidden={!matchesFilters(entry, filters)}>
+          <li key={entry.id} hidden={!matchesFilters(entry, filters)}>
             {entry.card}
           </li>
         ))}

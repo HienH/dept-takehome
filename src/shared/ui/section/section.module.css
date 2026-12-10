@@ -6,6 +6,6 @@
 }
 
 /* A subheading inside a section starts a new group, so it needs more room above. */
-.section > h3 {
+.section > h4 {
   margin-block-start: var(--space-4);
 }

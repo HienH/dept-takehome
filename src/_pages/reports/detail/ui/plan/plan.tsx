@@ -33,10 +33,10 @@ export function Plan({ plan, answers }: PlanProps) {
       <ol className={styles.fixes}>
         {fixes.map((fix) => (
           <li key={fix.rank} className={styles.fix}>
-            <h3>{fix.title}</h3>
+            <h4>{fix.title}</h4>
             <p className={styles.muted}>{horizonNames[fix.horizon]}</p>
             <p>{fix.detail}</p>
-            <h4>Evidence</h4>
+            <h5>Evidence</h5>
             <AnswerLinks answers={findAnswers(answers, fix.evidence)} />
           </li>
         ))}

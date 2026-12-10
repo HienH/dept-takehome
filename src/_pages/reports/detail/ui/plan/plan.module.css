@@ -22,6 +22,10 @@
 }
 
 .fix > h4 {
+  font-size: var(--text-md);
+}
+
+.fix > h5 {
   margin-block-start: var(--space-4);
 }
 

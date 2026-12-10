@@ -1,0 +1,10 @@
+.summary {
+  padding-block: var(--space-2);
+  color: var(--color-teal);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.disclosure[open] > .summary {
+  margin-block-end: var(--space-3);
+}

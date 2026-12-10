@@ -26,7 +26,7 @@ export function LabelQuality({
         found. They agreed on <Count {...labelAgreement} /> labelled answers.
       </p>
 
-      <h3>Waiting for a hand check</h3>
+      <h4>Waiting for a hand check</h4>
       <p>
         When the two checks disagree, the answer stays out of the numbers until
         a person reads it.{" "}
@@ -39,7 +39,7 @@ export function LabelQuality({
         <p className={styles.empty}>No answers are waiting.</p>
       )}
 
-      <h3>Labeller against an answer key</h3>
+      <h4>Labeller against an answer key</h4>
       {evalScore ? (
         <DataTable caption="Labeller matches with answers labelled by hand">
           <thead>

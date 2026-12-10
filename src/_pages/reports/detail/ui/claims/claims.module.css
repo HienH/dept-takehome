@@ -1,28 +1,43 @@
+.count,
+.empty {
+  color: var(--color-muted);
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-block-start: var(--space-3);
+}
+
 .list {
   display: flex;
   flex-direction: column;
-  gap: var(--space-5);
+  max-width: none;
   padding: 0;
   list-style: none;
 }
 
+/* Claim on the left, its runs on the right on a wide screen; stacked on a phone. */
 .item {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-  padding-inline-start: var(--space-4);
-  border-inline-start: 2px solid var(--color-hairline);
+  display: grid;
+  gap: var(--space-1) var(--space-5);
+  padding-block: var(--space-2);
+  border-block-start: 1px solid var(--color-hairline);
+}
+
+@media (min-width: 48rem) {
+  .item {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: baseline;
+  }
+}
+
+.kind {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
 }
 
 .claim {
   color: var(--color-heading);
-}
-
-.source {
-  font-size: var(--text-sm);
-  color: var(--color-muted);
-}
-
-.empty {
-  color: var(--color-muted);
 }

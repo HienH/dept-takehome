@@ -185,45 +185,10 @@ These settle what the brief leaves open for step 2. Review them in the morning; 
 2. The run folder records what the report needs to name itself: `run-settings.json` gains `audit: { brand, service, city }` (display names) and `sample: boolean`, written by the run stage.
 3. Pages (hosted and local, read-only, statically generated from the committed `data/audits` files at build time; no API routes, no keys):
    - `/` lists saved reports (brand, service, city, date, sample or real), filterable by brand, service and city, newest first.
-   - `/reports/<audit>/<city>/<date>` is one report, sections in the order of "The report" above.
+   - `/reports/<audit>/<city>/<date>` is one report, laid out as in decision 8.
+   - `/reports/<audit>/<city>/<date>/scan` is its scan details tab: "What was scanned".
 4. The headline dots and every per-answer result reuse the domain's `scoreRuns`, exported for the read model; no scoring rule is copied into the frontend.
 5. Frontend layout follows Feature-Sliced Design: `app/` holds one-line route re-exports; `src/_pages/reports/{list,detail}` own each route; `src/entities/report` owns the read model (`ReportData`) and its server-only loader; `src/shared/ui` holds the few primitives both pages use. Server components by default; the only client components are the filters (report list, raw answers).
 6. Styling: CSS Modules plus CSS custom properties for the brief's tokens. No Tailwind, no UI kit. Fonts via `next/font` (Space Grotesk headings, Inter body).
 7. Quality floor: mobile first (320px up, 16px gutters, no horizontal scroll except inside wide tables, which scroll in their own container), visible keyboard focus, semantic headings, every chart has a text equivalent, colour never the only signal, contrast AA, `prefers-reduced-motion` respected. Playwright with axe runs in CI against the built sample report (list and detail pages).
-
-### Report design
-
-Reader: a commercial colleague. Lead with the finding, then the proof.
-
-Tokens (from the brief, to match the deck): background #fbfaf6, panel #f0eee6, navy #14213d, body text #33415c, teal accent #0f766e. Derived only where needed: a hairline (#14213d at 12% alpha), muted text (#33415c at 78%; 72% gives 4.45:1 on the cream background and fails AA), a light teal for marks on the navy panel (#7fd1c1, as the deck uses on navy; at least 3:1 against navy). Space Grotesk for headings and figures, Inter for body. One type scale (16px base, 1.25 ratio). Sentence-case headings; no all-caps eyebrows, no middle-dot meta strings, no arrow glyphs on links.
-
-The one memorable element: the headline is a navy panel (as on deck slide 3) stating the finding in words (for example "Clearsight is left out of 31 of 48 ready-to-book answers in London"), and under it two rows of dots, one dot per answer. Row one fills light teal where the brand was named; row two fills light teal where it was picked when asked to choose; an empty dot is an outline, so fill, not colour alone, carries the meaning. The gap between the rows is the story, visible without reading a number. Counts and percentages sit next to each row; the dots are `aria-hidden`, and the sentence carries the meaning for screen readers. Excluded answers show as hollow dots with a legend line ("2 answers left out: no web search").
-
-Everything else stays quiet: panels on the cream background, left-aligned text, tables for per-question and who-won data, plain links from each action-plan fix to the raw answers it cites (anchors on the same page). No entrance animations. The raw answers section is a filterable list (question, engine, named or not) with both turns, citations and labels.
-
-## Decisions from the spec check (2026-12-09)
-1. "10 questions from search data" is a cap. London has 9 groups (8 plus "opticians near me" as separate).
-2. Headline rates count turn 1 answers (named) and runs (picked) from weighted and counted questions. They leave out: separate questions, runs flagged for no search on turn 1, failed runs, and answers waiting for a hand check. Each exclusion is counted and shown.
-3. Weighted rate = sum(question volume x question rate) / sum(question volume), weighted questions only, each question's rate pooled over its valid runs from both models.
-4. When code and Claude disagree on "brand named", the answer is left out of the numbers until I check it by hand. Hand checks live in `<date>/hand-checks.json` (answer id, brand named yes or no), so rebuilding labels never loses them.
-5. "Named" means the brand is in the answer text. A brand link in the citations is saved and shown but does not count as named.
-6. A run with no search on turn 1 is never redone. It stays flagged.
-7. The run folder `<date>` is the UK date when the run started. A restart passes that date (`--date`) and resumes the same folder. The 300-call cap is per run folder.
-8. Whether the turn 2 pick is the brand is decided by code, with the same spelling matcher as "named", on the pick the labeller extracted.
-9. Bookability is scored by code from the URLs in the answer (citations and links in the text): 2 = matches the brand's booking URL pattern in config, 1 = the brand's domain but not a booking page, 0 = no brand link (phone only included), "n/a" when the brand is not named.
-10. FILTER: a keyword is flagged when it contains a brand spelling or a business name from the config list. Ready-to-book intent comes from the config keyword groups; left-out keywords and reasons are in config.
-11. A Gemini redirect link that will not resolve keeps its raw uri, takes its domain from the chunk title, and is marked unresolved. The answer is not failed.
-12. The action plan is drafted by Claude (`claude-opus-5-5`). The labeller and the competitor merge use `claude-sonnet-5-5`. In the eval, picks are compared after the chain merge, and "n/a" bookability matches only "n/a".
-13. The run window is checked once, at start.
-14. Approving `questions.json` saves a hash of the questions. The run refuses to start if the questions changed after approval, and copies the approved questions into the run folder.
-15. `raw/` holds successful replies only (write-once). A turn that fails after retries is saved in `<date>/failures/` with the error and attempts. The run folder also holds `hand-checks.json`, `answer-key.json` and `eval.json`. Every helper call's usage and cost is saved in the file it produced.
-16. Order after the run: label, competitors, eval, count, plan, then count again so the report includes the plan's cost.
-
-## Code standards
-Clean, intentional code. Feature-sliced, domain-driven layering with imports flowing downward only. Not overcomplicated: no abstraction without a reason. Tests only where this spec asks for them.
-
-Ports and adapters: the domain defines what the pipeline needs from the outside world as ports (interfaces). Providers implement them. Stages depend only on ports; the scripts choose the adapter. Swapping a provider means writing one new adapter, with no change to stages.
-- `KeywordVolumeSource`: search volume and CPC for keywords in a location. Adapters: DataForSEO live, and DataForSEO saved response (replays a file such as `data/keyword-check/london-2026-12-09.json`, no paid call).
-- `AnswerEngine`: one two-turn conversation with web search. Adapters: ChatGPT, Gemini.
-- `StructuredModel`: a prompt in, a zod-validated object out. Adapters: Claude (labeller, merge, plan), OpenAI (question drafting).
-- `FxRateSource`: USD to GBP with date. Adapter: Frankfurter.
+8. Report layout (the operator's call on 2026-12-10, after reading the first version as too much at once). Same content as "The report", reorganised; nothing removed. Under the title and a one-line scan summary come the headline, the contents and four parts, each with a one-line summary: "Why customers go elsewhere" (who won instead, with the baseline line; question by question; could they book), "What it costs and what to fix" (demand at risk, action plan), "Check the evidence" (what the AI may have got wrong, grouped by question; every answer) and "Limits and next steps" (label trust, how to read these numbers, what a full product would add). "What was scanned" moves to the scan details tab. In every answer, runs of one question on one model that came out the same way (same named, same pick, or left out for the same reason) share one entry, showing the first run with the others a click away; all runs still count. Searches left out of the numbers sit behind a closed disclosure.

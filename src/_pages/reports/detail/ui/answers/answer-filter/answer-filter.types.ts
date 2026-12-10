@@ -4,9 +4,10 @@ import type { EngineId } from "@/shared/domain"
 /** Whether the brand was named, or the answer is left out of the numbers. */
 export type NamedState = "named" | "notNamed" | "notCounted"
 
-/** One answer: the values it filters on and its server-rendered card. */
+/** One answer card (runs with the same result): the values it filters on and its server-rendered card. */
 export interface AnswerEntry {
-  answerId: string
+  /** The card's anchor id. */
+  id: string
   questionId: string
   engine: EngineId
   named: NamedState

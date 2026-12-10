@@ -6,7 +6,7 @@ export interface GroupedClaim extends Claim {
   answers: ReportAnswer[]
 }
 
-/** One entry per distinct claim, so a claim repeated across runs is checked once. */
+/** One entry per distinct claim in these answers, so a claim repeated across runs is checked once. */
 export function groupClaims(answers: ReportAnswer[]): GroupedClaim[] {
   const groups = new Map<string, GroupedClaim>()
   for (const answer of answers) {

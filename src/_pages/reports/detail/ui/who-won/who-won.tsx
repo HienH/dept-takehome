@@ -4,10 +4,24 @@ import { Section } from "@/shared/ui/section"
 import styles from "./who-won.module.css"
 import type { WhoWonProps } from "./who-won.types"
 
-/** Who the AI picked when it did not pick the brand, the reasons it gave and the sites it cited. */
-export function WhoWon({ brand, whoWonInstead }: WhoWonProps) {
+const list = new Intl.ListFormat("en-GB", { type: "conjunction" })
+
+/**
+ * The baseline line ("8 of 46 answers picked Clearsight; Harbour Vision won
+ * 11"), then who the AI picked instead, the reasons it gave and the sites it cited.
+ */
+export function WhoWon({ brand, baseline, whoWonInstead }: WhoWonProps) {
+  const { picked, total, winners } = baseline
+  const competitors =
+    winners.length === 0
+      ? "no other business was picked"
+      : list.format(winners.map(({ name, count }) => `${name} won ${count}`))
+
   return (
     <Section {...sections.whoWon}>
+      <p className={styles.baseline}>
+        {picked} of {total} answers picked {brand}; {competitors}.
+      </p>
       {whoWonInstead.length === 0 ? (
         <p>
           No other business was picked in a counted answer. Every pick was{" "}
