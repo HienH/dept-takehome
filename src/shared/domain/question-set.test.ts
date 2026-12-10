@@ -253,6 +253,19 @@ describe("fingerprintSet", () => {
     expect(fingerprintSet(changed)).not.toBe(fingerprintSet(base))
   })
 
+  it("ignores the order of groups, questions and searches", () => {
+    const two = set(
+      [group({ id: "a", searches: ["x", "y"] }), group({ id: "b" })],
+      { questions: [question({ id: "a" }), question({ id: "b" })] },
+    )
+    const reordered = {
+      ...two,
+      groups: [group({ id: "b" }), group({ id: "a", searches: ["y", "x"] })],
+      questions: [question({ id: "b" }), question({ id: "a" })],
+    }
+    expect(fingerprintSet(reordered)).toBe(fingerprintSet(two))
+  })
+
   it("ignores names, notes, suggestions and usage", () => {
     const changed = {
       ...base,
@@ -301,7 +314,7 @@ describe("changeNote", () => {
   const previous = set([group({ id: "a" }), group({ id: "b" })], {
     questions: [question({ id: "a" }), question({ id: "b" })],
   })
-  const name = "Questions approved 10 Dec 2026"
+  const name = "10 Dec"
 
   it("counts reworded questions", () => {
     const next = {
@@ -341,9 +354,38 @@ describe("changeNote", () => {
     )
   })
 
-  it("says when nothing changed", () => {
-    expect(changeNote(previous, previous, name)).toBe(
-      `No changes since ${name}`,
+  it("counts questions moved to another group or source", () => {
+    const next = {
+      ...previous,
+      questions: [
+        question({ id: "a", groupId: "b" }),
+        question({ id: "b", groupId: null, source: "ours" }),
+      ],
+    }
+    expect(changeNote(previous, next, name)).toBe(`2 moved since ${name}`)
+  })
+
+  it("counts groups added and removed", () => {
+    const next = {
+      ...previous,
+      groups: [group({ id: "a" }), group({ id: "c" }), group({ id: "d" })],
+    }
+    expect(changeNote(previous, next, name)).toBe(
+      `2 groups added, 1 group removed since ${name}`,
+    )
+  })
+
+  it.each<[string, Partial<SetGroup>]>([
+    ["label", { label: "other" }],
+    ["must win why", { mustWinWhy: "why" }],
+    ["searches", { searches: ["a", "b"] }],
+  ])("counts a group whose %s changed as edited", (_, change) => {
+    const next = {
+      ...previous,
+      groups: [group({ id: "a", ...change }), group({ id: "b" })],
+    }
+    expect(changeNote(previous, next, name)).toBe(
+      `1 group edited since ${name}`,
     )
   })
 })
@@ -391,22 +433,6 @@ describe("confirmGroups", () => {
     expect(() =>
       confirmGroups(draft, [group({ id: "a", role: "leave-out" })]),
     ).toThrow('Left-out group "a" has no reason')
-  })
-
-  it("lets a copied set regroup its own searches", () => {
-    const copy = { ...draft, basedOn: "2026-12-09" }
-    const groups = [
-      group({ id: "a", searches: ["eye test"] }),
-      group({ id: "b", searches: ["eye exam"] }),
-    ]
-    expect(confirmGroups(copy, groups).groups).toEqual(groups)
-  })
-
-  it("refuses new searches on a copied set", () => {
-    const copy = { ...draft, basedOn: "2026-12-09" }
-    expect(() =>
-      confirmGroups(copy, [group({ id: "a", searches: ["eye test", "new"] })]),
-    ).toThrow("A copy of set 2026-12-09 cannot add searches: new")
   })
 })
 
@@ -486,8 +512,30 @@ describe("approveSet", () => {
       ],
     }
     expect(approve(edited, previous).approval?.changeNote).toBe(
-      "1 reworded since Questions approved 10 Dec 2026",
+      "1 reworded since 10 Dec",
     )
+  })
+
+  it("refuses a copy that changed nothing", () => {
+    const previous = approveSet({
+      set: ready,
+      previous: null,
+      brand,
+      limits,
+      now: "2026-12-10T10:00:00+00:00",
+      operatorNote: null,
+    })
+    const copy = copyAsDraft(previous, "2026-12-12", now)
+    expect(() => approve(copy, previous)).toThrow(
+      "Nothing changed since 10 Dec; there is nothing to approve",
+    )
+  })
+
+  it("refuses a copy of a set that is not approved", () => {
+    const draftPrevious = { ...ready, id: "2026-12-01" }
+    expect(() =>
+      approve({ ...ready, basedOn: "2026-12-01" }, draftPrevious),
+    ).toThrow("Set 2026-12-01 is not approved")
   })
 
   it.each(["draft", "approved"] as const)("refuses a %s set", (status) => {

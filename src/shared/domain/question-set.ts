@@ -5,7 +5,7 @@ import type { AuditConfig, BrandSettings, City } from "./audit"
 import { KeywordMetricSchema, type KeywordsFile } from "./keywords"
 // Type-only: questions.ts imports QuestionSetRefSchema from here.
 import type { Question } from "./questions"
-import { isOnDomain, mentionsBrand } from "./rules/brand-match"
+import { citesBrandDomain, mentionsBrand } from "./rules/brand-match"
 import { findBusinessNames, namesToKeepOut } from "./rules/business-name-check"
 import { roleFor } from "./rules/question-role"
 
@@ -95,6 +95,13 @@ export function setName(approvedAt: string): string {
   return `Questions approved ${ukShortDate.format(new Date(approvedAt))}`
 }
 
+/** "10 Dec": the UK day a set was approved, for its change note. */
+const ukDayMonth = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "Europe/London",
+  day: "numeric",
+  month: "short",
+})
+
 /** "Draft question set, started 10 Dec 2026". */
 export function draftSetName(createdAt: string): string {
   return `Draft question set, started ${ukShortDate.format(new Date(createdAt))}`
@@ -144,19 +151,28 @@ function leaveOutReasonOf(group: SetGroup): string {
 
 /** sha256 over the groups and questions that change what a run asks. */
 export function fingerprintSet(set: QuestionSetFile): string {
-  // Arrays in a fixed field order, so the JSON never depends on key order.
+  // Sorted by id, with fields in a fixed order, so reordering is not a change.
   const fields = {
-    groups: set.groups.map((g) => [
+    groups: sortById(set.groups).map((g) => [
       g.id,
       g.label,
-      g.searches,
+      [...g.searches].sort(),
       g.role,
       g.mustWin,
       g.mustWinWhy,
     ]),
-    questions: set.questions.map((q) => [q.id, q.groupId, q.text, q.source]),
+    questions: sortById(set.questions).map((q) => [
+      q.id,
+      q.groupId,
+      q.text,
+      q.source,
+    ]),
   }
   return createHash("sha256").update(JSON.stringify(fields)).digest("hex")
+}
+
+function sortById<T extends { id: string }>(items: T[]): T[] {
+  return [...items].sort((a, b) => a.id.localeCompare(b.id))
 }
 
 /** True when the set is approved and still matches its fingerprint. */
@@ -168,50 +184,66 @@ export function isSetUnchanged(set: QuestionSetFile): boolean {
   )
 }
 
-/** "1 reworded, 1 added since 10 Dec", diffing by group and question id. */
+/**
+ * "1 reworded, 1 added since 10 Dec", diffing by group and question id. It
+ * names every field the fingerprint covers, so no fingerprint change goes unnoted.
+ */
 export function changeNote(
   previous: QuestionSetFile,
   next: QuestionSetFile,
-  previousName: string,
+  since: string,
 ): string {
-  const oldQuestions = byId(previous.questions)
-  const newQuestions = byId(next.questions)
-  const oldGroups = byId(previous.groups)
-  const kept = next.groups.flatMap((group) => {
-    const old = oldGroups.get(group.id)
-    return old ? [{ old, group }] : []
-  })
+  const questions = diffById(previous.questions, next.questions)
+  const groups = diffById(previous.groups, next.groups)
   const counts: [number, string][] = [
+    [questions.changed((o, n) => o.text !== n.text), "reworded"],
+    [questions.added, "added"],
+    [questions.removed, "removed"],
     [
-      next.questions.filter((q) => {
-        const old = oldQuestions.get(q.id)
-        return old !== undefined && old.text !== q.text
-      }).length,
-      "reworded",
+      questions.changed(
+        (o, n) => o.groupId !== n.groupId || o.source !== n.source,
+      ),
+      "moved",
     ],
-    [next.questions.filter((q) => !oldQuestions.has(q.id)).length, "added"],
+    [groups.added, groupsWord(groups.added, "added")],
+    [groups.removed, groupsWord(groups.removed, "removed")],
     [
-      previous.questions.filter((q) => !newQuestions.has(q.id)).length,
-      "removed",
+      groups.changed(
+        (o, n) =>
+          o.label !== n.label ||
+          o.mustWinWhy !== n.mustWinWhy ||
+          [...o.searches].sort().join("\n") !==
+            [...n.searches].sort().join("\n"),
+      ),
+      "group edited",
     ],
-    [
-      kept.filter(({ old, group }) => old.role !== group.role).length,
-      "role changed",
-    ],
-    [
-      kept.filter(({ old, group }) => old.mustWin !== group.mustWin).length,
-      "must win changed",
-    ],
+    [groups.changed((o, n) => o.role !== n.role), "role changed"],
+    [groups.changed((o, n) => o.mustWin !== n.mustWin), "must win changed"],
   ]
-  const parts = counts
+  return `${counts
     .filter(([count]) => count > 0)
     .map(([count, what]) => `${count} ${what}`)
-  if (parts.length === 0) return `No changes since ${previousName}`
-  return `${parts.join(", ")} since ${previousName}`
+    .join(", ")} since ${since}`
 }
 
-function byId<T extends { id: string }>(items: T[]): Map<string, T> {
-  return new Map(items.map((item) => [item.id, item]))
+function groupsWord(count: number, what: string): string {
+  return `${count === 1 ? "group" : "groups"} ${what}`
+}
+
+/** Added, removed and kept items by id; `changed` counts the kept ones that differ. */
+function diffById<T extends { id: string }>(previous: T[], next: T[]) {
+  const before = new Map(previous.map((item) => [item.id, item]))
+  const after = new Set(next.map((item) => item.id))
+  const kept = next.flatMap((item) => {
+    const old = before.get(item.id)
+    return old ? [[old, item] as const] : []
+  })
+  return {
+    added: next.filter((item) => !before.has(item.id)).length,
+    removed: previous.filter((item) => !after.has(item.id)).length,
+    changed: (differs: (old: T, next: T) => boolean) =>
+      kept.filter(([old, item]) => differs(old, item)).length,
+  }
 }
 
 /** Why a set question cannot be used, or null when it can. */
@@ -236,9 +268,6 @@ export function confirmGroups(
 ): QuestionSetFile {
   if (set.status === "approved") {
     throw new Error(`Set ${set.id} is approved; edit it as a new set`)
-  }
-  if (set.basedOn !== null) {
-    refuseNewSearches(set.groups, groups, set.basedOn)
   }
   const noReason = groups.find(
     (group) => group.role === "leave-out" && group.leaveOutReason === null,
@@ -299,7 +328,7 @@ export function approveSet(input: {
       `Set ${set.id} is based on ${set.basedOn ?? "no set"}, not ${previous?.id ?? "no set"}`,
     )
   }
-  if (previous) refuseNewSearches(previous.groups, set.groups, previous.id)
+  if (previous) refuseUnchangedCopy(previous, set)
   refuseBadQuestions(set, brand, limits)
   return {
     ...set,
@@ -308,14 +337,30 @@ export function approveSet(input: {
       fingerprint: fingerprintSet(set),
       approvedAt: now,
       name: setName(now),
-      changeNote: previous ? changeNote(previous, set, nameOf(previous)) : null,
+      changeNote: previous
+        ? changeNote(previous, set, approvedDay(previous))
+        : null,
       operatorNote,
     },
   }
 }
 
-function nameOf(set: QuestionSetFile): string {
-  return set.approval?.name ?? draftSetName(set.createdAt)
+/** A copy must come from an approved set, add no searches and change something. */
+function refuseUnchangedCopy(
+  previous: QuestionSetFile,
+  set: QuestionSetFile,
+): void {
+  const day = approvedDay(previous)
+  refuseNewSearches(previous.groups, set.groups, previous.id)
+  if (fingerprintSet(set) === fingerprintSet(previous)) {
+    throw new Error(`Nothing changed since ${day}; there is nothing to approve`)
+  }
+}
+
+/** "10 Dec", the UK day the set was approved. */
+function approvedDay(set: QuestionSetFile): string {
+  if (set.approval === null) throw new Error(`Set ${set.id} is not approved`)
+  return ukDayMonth.format(new Date(set.approval.approvedAt))
 }
 
 /** One search question per asked group, within the limits, none naming a business. */
@@ -415,8 +460,8 @@ export function cityQuestions(input: {
   city: City
 }): Question[] {
   const { set, keywords, city } = input
-  const groups = byId(set.groups)
-  const volumes = byId(keywords.groups)
+  const groups = new Map(set.groups.map((group) => [group.id, group]))
+  const volumes = new Map(keywords.groups.map((group) => [group.id, group]))
   return set.questions.flatMap((q): Question[] => {
     const text = renderQuestionText(q.text, city.name)
     if (q.source === "ours") {
@@ -462,8 +507,9 @@ export function turnThreeNeeded(
   brand: BrandSettings,
 ): boolean {
   if (!question.mustWin) return false
-  const cited = turn1.citedDomains.some((host) =>
-    brand.brandDomains.some((domain) => isOnDomain(host, domain)),
+  const cited = citesBrandDomain(
+    turn1.citedDomains.map((domain) => ({ domain })),
+    brand.brandDomains,
   )
   return !cited && !mentionsBrand(turn1.text, brand.brandSpellings)
 }
