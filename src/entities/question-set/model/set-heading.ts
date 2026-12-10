@@ -6,7 +6,7 @@ import { capitalise } from "@/shared/lib/capitalise"
 export interface SetHeading {
   /** "Eye test questions from London search data". */
   title: string
-  /** "Approved 10 Dec 2026 · searches and monthly volumes from DataForSEO (Google, London)". */
+  /** "Approved 10 Dec 2026 · searches and monthly volumes from DataForSEO (London)". */
   origin: string
 }
 
@@ -19,11 +19,10 @@ export function setHeading(
   const state = set.approval
     ? `Approved ${setDate(set.approval.approvedAt)}`
     : `Draft, started ${setDate(set.createdAt)}`
-  const source = firstCity ? `Google, ${firstCity}` : "Google"
   return {
     title: firstCity
       ? `${service} questions from ${firstCity} search data`
       : `${service} questions`,
-    origin: `${state} · searches and monthly volumes from DataForSEO (${source})`,
+    origin: `${state} · searches and monthly volumes from DataForSEO${firstCity ? ` (${firstCity})` : ""}`,
   }
 }
