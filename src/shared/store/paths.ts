@@ -35,7 +35,7 @@ export interface CitySetPaths {
  *   progress.json, run.log (the detached run script's output),
  *   run.lock (held while the run script runs)
  *   city/  raw/  labels/  metrics.json
- *   failures/, competitors.json, app-check.json, plan.json, plan-failure.json,
+ *   failures/, competitors.json, plan.json, plan-failure.json,
  *   report.json, hand-checks.json, answer-key.json, eval.json
  */
 export interface RunPaths {
@@ -54,7 +54,6 @@ export interface RunPaths {
   failuresDir: string
   metrics: string
   competitors: string
-  appCheck: string
   plan: string
   planFailure: string
   report: string
@@ -113,7 +112,6 @@ export function runPaths(ref: RunRef): RunPaths {
     metrics: join(resultsDir, "metrics.json"),
     failuresDir: join(runDir, "failures"),
     competitors: join(runDir, "competitors.json"),
-    appCheck: join(runDir, "app-check.json"),
     plan: join(runDir, "plan.json"),
     planFailure: join(runDir, "plan-failure.json"),
     report: join(runDir, "report.json"),

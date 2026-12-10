@@ -1,4 +1,3 @@
-import Link from "next/link"
 import {
   currentStage,
   stageNames,
@@ -60,7 +59,6 @@ export function RunProgress({
           <ButtonLink href={routes.report(runRef)} variant="primary">
             View the report
           </ButtonLink>
-          <Link href={routes.appCheck(runRef)}>Record the app check</Link>
         </FormActions>
       )}
     </div>

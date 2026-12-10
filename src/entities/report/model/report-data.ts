@@ -1,5 +1,4 @@
 import type {
-  AppCheckFile,
   AuditNames,
   CompetitorsFile,
   EngineTurn,
@@ -77,8 +76,6 @@ export interface ReportData {
   competitors: CompetitorsFile
   /** Null until the plan stage has run. */
   plan: PlanFile | null
-  /** Null until the app check is filled in by hand. */
-  appCheck: AppCheckFile | null
   /** The run's copy of the approved questions, with the flagged keywords. */
   questions: QuestionsFile
   /** The run's copy of the keywords: groups, left-out keywords, fx rate. */

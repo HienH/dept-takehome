@@ -1,13 +1,6 @@
 import "server-only"
 import { existsSync, readFileSync } from "node:fs"
-import {
-  AppCheckFileSchema,
-  ProgressFileSchema,
-  RunRefSchema,
-  slugify,
-  type AppCheckFile,
-  type RunRef,
-} from "@/shared/domain"
+import { ProgressFileSchema, type RunRef } from "@/shared/domain"
 import { isRunning } from "@/shared/local"
 import { readJsonOr } from "@/shared/store/json-file"
 import { runPaths } from "@/shared/store/paths"
@@ -67,32 +60,6 @@ export function loadCityRun(
   const current =
     own?.ref.date !== today && todays?.setId === null ? todays : own
   return current ? cityRun(current.ref) : null
-}
-
-/** The run's hand check of the apps (empty when none is saved); null when there is no such run. */
-export function loadAppCheck(ref: RunRef): AppCheckFile | null {
-  const run = knownRun(ref)
-  if (run === null) return null
-  return readJsonOr(runPaths(run).appCheck, AppCheckFileSchema, [])
-}
-
-/**
- * The ref when it names a run folder of the audit, else null. Refs come from
- * page params, so this keeps a path such as ".." out of `runPaths`.
- */
-function knownRun(ref: RunRef): RunRef | null {
-  const parsed = RunRefSchema.safeParse(ref)
-  if (!parsed.success || slugify(parsed.data.city) !== parsed.data.city) {
-    return null
-  }
-  const run = parsed.data
-  const known = listRunRefs(auditSlug).some(
-    (other) =>
-      other.auditSlug === run.auditSlug &&
-      other.city === run.city &&
-      other.date === run.date,
-  )
-  return known ? run : null
 }
 
 function lockHolderRunning(runLock: string): boolean {

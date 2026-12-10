@@ -1,8 +1,4 @@
-import type {
-  AnswerKeyFile,
-  AppCheckFile,
-  HandChecksFile,
-} from "../../src/shared/domain"
+import type { AnswerKeyFile, HandChecksFile } from "../../src/shared/domain"
 import { businesses } from "./brand"
 
 /*
@@ -56,23 +52,3 @@ export const sampleAnswerKey: AnswerKeyFile = [
     bookability: "n/a",
   },
 ]
-
-/** Levels 3 and 4, as if checked by hand in the apps. No recording exists. */
-export function sampleAppCheck(date: string): AppCheckFile {
-  return [
-    {
-      app: "ChatGPT",
-      level3: "fail",
-      level4: "fail",
-      date,
-      recordingUrl: "https://example.com/sample-recording-not-real/chatgpt",
-    },
-    {
-      app: "Gemini",
-      level3: "pass",
-      level4: "fail",
-      date,
-      recordingUrl: "https://example.com/sample-recording-not-real/gemini",
-    },
-  ]
-}

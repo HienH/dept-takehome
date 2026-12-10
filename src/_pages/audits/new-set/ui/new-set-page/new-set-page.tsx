@@ -8,7 +8,7 @@ import { Section } from "@/shared/ui/section"
 import { SeedForm } from "../seed-form"
 import styles from "./new-set-page.module.css"
 
-/** Route 2: a new city's search data, then fresh questions from it. */
+/** Route 2: a new question set from one city's searches. */
 export function NewSetPage() {
   requireLocal()
   const locations = loadLocations()
@@ -16,7 +16,7 @@ export function NewSetPage() {
   return (
     <div className={styles.page}>
       <PageHeader
-        title="Start new city"
+        title="New question set"
         lead="DataForSEO suggests the searches people make in the city, with their monthly volume, and Claude groups the ones that mean the same thing. You confirm the groups, then the questions, then approve to start the run."
         back={{ href: routes.home(), label: "All question sets" }}
       />
