@@ -59,12 +59,10 @@ await main(async () => {
 
   await runAnswersStage({
     ref,
+    setRef: { ...sampleCityRef, setId: "sample" },
+    brand: audit,
     engines: [createSampleEngine("chatgpt"), createSampleEngine("gemini")],
-    audit: {
-      brand: audit.brand,
-      service: audit.service,
-      city: audit.city.name,
-    },
+    cityName: audit.city.name,
     sample: true,
     confirmOutsideWindow: () => Promise.resolve(true),
   })

@@ -8,6 +8,7 @@ import {
   FailedTurnFileSchema,
   rawFileName,
   RawTurnFileSchema,
+  type BrandSettings,
   type EngineTurn,
   type RawTurnFile,
   type RunRef,
@@ -18,19 +19,21 @@ import { withRetry } from "../../shared/lib/retry"
 import { ukNow } from "../../shared/lib/run-window"
 import { writeOnce } from "../../shared/store/json-file"
 import { runPaths } from "../../shared/store/paths"
-import type { AnswerJob } from "./answer-jobs"
+import { needsTurnThree, type AnswerJob } from "./answer-jobs"
 
 export type TurnOutcome = "saved" | "failed"
 
 interface Context {
   ref: RunRef
   budget: CallBudget
+  brand: BrandSettings
 }
 
 /**
- * Collects the missing turns of one answer. Turn 1 is saved before turn 2 is
- * sent; turn 2 continues from the saved turn 1, so a restart resumes it. When
- * turn 1 fails, turn 2 is not attempted.
+ * Collects the missing turns of one answer. Each turn is saved before the next
+ * is sent and continues from the saved turn before it, so a restart resumes
+ * it. Turn 3 follows turn 2 only when `needsTurnThree`, with tools re-sent as
+ * on turn 2. A failed turn ends the answer for this call.
  */
 export async function collectAnswer(
   job: AnswerJob,
@@ -45,14 +48,30 @@ export async function collectAnswer(
     )
     outcomes.push(turn1 ? "saved" : "failed")
   }
-  if (turn1) {
+  if (!turn1) return outcomes
+
+  let turn2 = job.savedTurn2
+  if (!turn2) {
     const previous = turn1.reply
     const followUp = runConfig.followUpText
-    const turn2 = await collectTurn(job, 2, followUp, context, () =>
+    turn2 = await collectTurn(job, 2, followUp, context, () =>
       job.engine.followUp(previous, followUp),
     )
     outcomes.push(turn2 ? "saved" : "failed")
   }
+  if (!turn2 || !needsTurnThree(job.question, turn1, context.brand)) {
+    return outcomes
+  }
+
+  const previous = turn2.reply
+  const mustWinFollowUp = runConfig.mustWinFollowUpText.replaceAll(
+    "{brand}",
+    context.brand.brand,
+  )
+  const turn3 = await collectTurn(job, 3, mustWinFollowUp, context, () =>
+    job.engine.followUp(previous, mustWinFollowUp),
+  )
+  outcomes.push(turn3 ? "saved" : "failed")
   return outcomes
 }
 

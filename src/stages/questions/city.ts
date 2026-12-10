@@ -1,9 +1,9 @@
 import {
   KeywordsFileSchema,
   QuestionsFileSchema,
+  approvedSetRef,
   cityQuestions,
   hashQuestions,
-  isSetUnchanged,
   type City,
   type CitySetRef,
   type QuestionSetFile,
@@ -26,12 +26,7 @@ export function buildCityQuestions(input: {
   if (ref.setId !== set.id) {
     throw new Error(`Set ${set.id} cannot write questions for set ${ref.setId}`)
   }
-  // isSetUnchanged already needs an approval; the null check narrows the type.
-  if (!isSetUnchanged(set) || set.approval === null) {
-    throw new Error(
-      `Set ${set.id} is not approved, or has changed since it was approved`,
-    )
-  }
+  const { ref: questionSet, approvedAt } = approvedSetRef(set)
   const paths = citySetPaths(ref)
   const keywords = readJson(paths.keywords, KeywordsFileSchema)
   const questions = cityQuestions({ set, keywords, city })
@@ -43,16 +38,12 @@ export function buildCityQuestions(input: {
     flaggedKeywords: [],
     approval: {
       hash: hashQuestions(questions),
-      approvedAt: set.approval.approvedAt,
+      approvedAt,
     },
     draftUsage: null,
     drafterModel: "question-set",
     promptVersion: "question-set",
-    questionSet: {
-      id: set.id,
-      name: set.approval.name,
-      fingerprint: set.approval.fingerprint,
-    },
+    questionSet,
   }
   writeJson(paths.questions, QuestionsFileSchema, file)
   return file
