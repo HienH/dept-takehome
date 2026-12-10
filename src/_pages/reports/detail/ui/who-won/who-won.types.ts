@@ -1,10 +1,5 @@
 import type { AuditNames } from "@/shared/domain"
-
-/** A business and how many counted answers it got at one step. */
-export interface Ranked {
-  name: string
-  count: number
-}
+import type { Ranked } from "../../lib/top-businesses"
 
 export interface WhoWonProps {
   brand: AuditNames["brand"]
