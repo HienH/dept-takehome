@@ -1,22 +1,24 @@
-import { run } from "@/shared/config"
+import { run, specsaversEyeTest } from "@/shared/config"
 import styles from "./how-it-works.module.css"
+
+const { brand } = specsaversEyeTest
 
 const steps = [
   {
     title: "Find the searches",
-    text: "We start from real Google searches by people ready to book, like “book eye test”, and how often each is searched a month in that city. Similar searches are grouped together.",
+    text: "DataForSEO gives real Google searches and how often each is searched a month in that city. AI groups the ones that mean the same thing. Searches that name a business are left out; lower-intent ones are kept but scored separately.",
   },
   {
     title: "Write the questions",
-    text: "AI turns each group into one question a customer might ask, without naming the brand. A person checks and approves them. After that they’re fixed, so every city gets the same questions.",
+    text: "A person confirms the groups and picks the must-win ones. AI writes one question per group, without naming the brand. A person edits and approves them, then they’re fixed so every city gets the same questions.",
   },
   {
     title: "Ask the AI",
-    text: `ChatGPT and Gemini each answer every question ${run.runsPerQuestion} times with web search. Then we ask them to pick one.`,
+    text: `ChatGPT and Gemini each answer every question ${run.runsPerQuestion} times with web search, then pick one. When a must-win answer leaves ${brand} out, they’re asked why.`,
   },
   {
     title: "Read the answers",
-    text: "Who was mentioned and picked, whether the customer could book, and what to fix first.",
+    text: "Claude reads every answer: who was named, which links it gave and what it said about booking. The numbers are counted, and Claude Opus writes the action plan.",
   },
 ]
 
