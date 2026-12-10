@@ -38,7 +38,7 @@
       "role": "weighted",
       "volume": 390,
       "lowConfidence": false,
-      "mustWin": false
+      "mustWin": true
     },
     {
       "id": "contact-lens-check",
@@ -93,8 +93,8 @@
   ],
   "flaggedKeywords": [],
   "approval": {
-    "hash": "0b8fb255e5ce680e7e5a4b1408bcb5d8f6bcccd0de88d11ed5a162ecbe9df642",
-    "approvedAt": "2026-12-09T23:22:45.149Z"
+    "hash": "af8c9757ec21096382d64e65715bfaed0748eaaa87b6024dc3fce88819fdb86a",
+    "approvedAt": "2026-12-10T10:47:00.084Z"
   },
   "draftUsage": {
     "inputTokens": 0,

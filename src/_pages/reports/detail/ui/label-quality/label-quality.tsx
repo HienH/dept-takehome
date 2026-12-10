@@ -11,6 +11,7 @@ export function LabelQuality({
   labelAgreement,
   evalScore,
   answers,
+  answersPage,
 }: LabelQualityProps) {
   const waiting = answers.filter(
     ({ result }) =>
@@ -34,7 +35,7 @@ export function LabelQuality({
         so far.
       </p>
       {waiting.length > 0 ? (
-        <AnswerLinks answers={waiting} />
+        <AnswerLinks answers={waiting} answersPage={answersPage} />
       ) : (
         <p className={styles.empty}>No answers are waiting.</p>
       )}

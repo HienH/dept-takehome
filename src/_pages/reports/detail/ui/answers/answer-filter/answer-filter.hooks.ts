@@ -1,15 +1,14 @@
 import { useEffect, useState } from "react"
 import { flushSync } from "react-dom"
+import { questionParam } from "../../../lib/answer-anchor"
 import { noFilters } from "./filters"
 import type { Filters } from "./filters"
 
-const answerLinkSelector = 'a[href^="#answer-"]'
-
 /**
- * The filter state. When the URL names an answer (on load, or after the hash
- * changes) or a same-page link to an answer is clicked (a plan's evidence,
- * say, even when the hash already names it), that answer opens and comes into
- * view; if the filters hide it, they clear first so the link always lands.
+ * The filter state. A `?question=<id>` link from another tab opens the list
+ * filtered to that question. When the URL names an answer (on load, or after
+ * the hash changes), that answer opens and comes into view; if the filters
+ * hide it, they clear first so the link always lands.
  */
 export function useAnswerFilters() {
   const [filters, setFilters] = useState(noFilters)
@@ -18,20 +17,19 @@ export function useAnswerFilters() {
     const clearFilters = () => flushSync(() => setFilters(noFilters))
     const revealFromHash = () =>
       revealAnswer(window.location.hash.slice(1), clearFilters)
-    const revealFromLink = (event: MouseEvent) => {
-      const link =
-        event.target instanceof Element
-          ? event.target.closest<HTMLAnchorElement>(answerLinkSelector)
-          : null
-      if (link) revealAnswer(link.hash.slice(1), clearFilters)
+
+    const filterFromQuery = () => {
+      const questionId = new URLSearchParams(window.location.search).get(
+        questionParam,
+      )
+      if (questionId) setFilters({ ...noFilters, questionId })
     }
 
+    filterFromQuery()
     revealFromHash()
     window.addEventListener("hashchange", revealFromHash)
-    document.addEventListener("click", revealFromLink)
     return () => {
       window.removeEventListener("hashchange", revealFromHash)
-      document.removeEventListener("click", revealFromLink)
     }
   }, [])
 

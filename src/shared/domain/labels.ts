@@ -1,9 +1,18 @@
 import { z } from "zod"
 import { TurnUsageSchema } from "./answers"
 
-export const ClaimSchema = z.object({
+/** A claim as Claude returns it: what was said, its kind and who it is about. */
+export const AiClaimSchema = z.object({
   text: z.string(),
   kind: z.enum(["hours", "price", "service"]),
+  /** The business the claim is about, as written, or "none". */
+  business: z.string(),
+})
+export type AiClaim = z.infer<typeof AiClaimSchema>
+
+/** A saved claim: code decides whether it is about the brand, as for the pick. */
+export const ClaimSchema = AiClaimSchema.extend({
+  aboutBrand: z.boolean(),
 })
 export type Claim = z.infer<typeof ClaimSchema>
 
@@ -55,7 +64,7 @@ export type LabelFile = z.infer<typeof LabelFileSchema>
 export const AiLabelSchema = z.object({
   businesses: z.array(z.string()),
   brandNamed: z.boolean(),
-  claims: z.array(ClaimSchema),
+  claims: z.array(AiClaimSchema),
   pick: z.string(),
   reasons: z.array(z.string()),
 })

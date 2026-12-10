@@ -36,6 +36,26 @@ export async function generateActionsMetadata({
   }
 }
 
+export async function generateQuestionsMetadata({
+  params,
+}: ReportRouteProps): Promise<Metadata> {
+  const { ref, audit } = findReport(await params)
+  return {
+    title: `Questions, ${reportTitle(audit)}, ${formatDate(ref.date)}`,
+    description: `Every answer behind the ${audit.brand} ${audit.service} audit in ${audit.city}, and the details the AI stated that a person should check.`,
+  }
+}
+
+export async function generateLimitsMetadata({
+  params,
+}: ReportRouteProps): Promise<Metadata> {
+  const { ref, audit } = findReport(await params)
+  return {
+    title: `Limits, ${reportTitle(audit)}, ${formatDate(ref.date)}`,
+    description: `How far to trust the labels and numbers in the ${audit.brand} ${audit.service} audit in ${audit.city}, and what a full product would add.`,
+  }
+}
+
 export async function generateScanMetadata({
   params,
 }: ReportRouteProps): Promise<Metadata> {

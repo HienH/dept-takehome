@@ -48,6 +48,7 @@ interface AnswerOptions {
   named?: boolean
   aiNamed?: boolean
   bookability?: Bookability
+  businesses?: string[]
   pick?: string
   pickIsBrand?: boolean
   reasons?: string[]
@@ -128,7 +129,7 @@ function answer(
             brandNamedAi: aiNamed,
             brandCitedCode: false,
             needsHandCheck: named !== aiNamed,
-            businesses: [],
+            businesses: options.businesses ?? [],
             bookabilityFromUrls: options.bookability ?? 0,
             claims: [],
           },
@@ -156,10 +157,12 @@ function input(
     handChecks: [],
     competitors: {
       chains: [],
+      themes: [],
       mergeModel: "m",
       promptVersion: "merger-v1",
       usage: usage(0),
     },
+    brand: "Specsavers",
     groups: [],
     evalResult: null,
     otherHelperUsage: [],
@@ -284,13 +287,15 @@ describe("computeMetrics exclusions", () => {
     expect(metrics.headline.named.weighted.share).toBeNull()
   })
 
-  it("reports separate questions on their own line", () => {
+  it("works out separate questions like demand at risk, kept out of the total", () => {
     expect(metrics.widerDemand).toEqual([
       {
         questionId: "near-me",
         volume: 8100,
-        named: { count: 1, total: 2, share: 0.5 },
-        picked: { count: 1, total: 2, share: 0.5 },
+        leftOut: { count: 1, total: 2, share: 0.5 },
+        searchesAtRisk: 4050,
+        cpcGbp: null,
+        gbpAtRisk: null,
       },
     ])
   })
@@ -341,6 +346,7 @@ describe("computeMetrics winners", () => {
       { name: "Boots", spellings: ["Boots", "Boots Opticians, Oxford St."] },
       { name: "Vision Express", spellings: ["Vision Express"] },
     ],
+    themes: [{ name: "Opening hours", reasons: ["open late"] }],
     mergeModel: "claude-sonnet-5-5",
     promptVersion: "merger-v1",
     usage: usage(0),
@@ -350,11 +356,13 @@ describe("computeMetrics winners", () => {
       [q],
       [
         answer(q, "chatgpt", 1, {
+          businesses: ["Boots Opticians, Oxford St.", "Boots", "Specsavers"],
           pick: "Boots Opticians Oxford St",
           reasons: ["open late"],
           domains: ["boots.com"],
         }),
         answer(q, "chatgpt", 2, {
+          businesses: ["Boots", "Vision Express", "Leightons"],
           pick: "boots",
           reasons: ["cheap", "open late"],
           domains: ["boots.com", "nhs.uk"],
@@ -365,6 +373,7 @@ describe("computeMetrics winners", () => {
           named: true,
           pick: "Specsavers",
           pickIsBrand: true,
+          domains: ["specsavers.co.uk", "nhs.uk"],
         }),
       ],
       { competitors, runsPerQuestion: 3 },
@@ -380,6 +389,36 @@ describe("computeMetrics winners", () => {
         domains: ["boots.com", "nhs.uk"],
       },
       { name: "Vision Express", count: 1, reasons: [], domains: [] },
+    ])
+  })
+
+  it("counts other businesses named in turn 1 once per answer, at chain level, without the brand", () => {
+    expect(metrics.namedInstead).toEqual([
+      { name: "Boots", count: 2 },
+      { name: "Leightons", count: 1 },
+      { name: "Vision Express", count: 1 },
+    ])
+  })
+
+  it("counts third-party sites cited in answers the brand lost, without own sites", () => {
+    // boots.com is Boots' own site; the brand's pick (run 3) is not a loss.
+    expect(metrics.trustedSites).toEqual([{ domain: "nhs.uk", count: 1 }])
+  })
+
+  it("groups the reasons for lost answers into themes, each counted once per answer", () => {
+    expect(metrics.reasonThemes).toEqual([
+      {
+        name: "Opening hours",
+        count: 2,
+        reasons: ["open late"],
+        winners: [{ name: "Boots", count: 2 }],
+      },
+      {
+        name: "cheap",
+        count: 1,
+        reasons: ["cheap"],
+        winners: [{ name: "Boots", count: 1 }],
+      },
     ])
   })
 
@@ -561,6 +600,7 @@ describe("computeMetrics checks and cost", () => {
       evalResult,
       competitors: {
         chains: [],
+        themes: [],
         mergeModel: "m",
         promptVersion: "merger-v1",
         usage: usage(0.05),

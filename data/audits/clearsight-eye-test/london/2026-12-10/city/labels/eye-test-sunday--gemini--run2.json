@@ -1,0 +1,50 @@
+{
+  "answerId": "eye-test-sunday--gemini--run2",
+  "labellerModel": "sample",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T10:47:04+00:00",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Harbour Vision Canary Wharf",
+        "Northlight Eyecare Westfield Stratford"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "open Sundays 11am to 5pm",
+          "kind": "hours",
+          "business": "Harbour Vision Canary Wharf",
+          "aboutBrand": false
+        },
+        {
+          "text": "open Sundays 12pm to 6pm",
+          "kind": "hours",
+          "business": "Northlight Eyecare Westfield Stratford",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Harbour Vision Canary Wharf",
+      "pickIsBrand": false,
+      "reasons": [
+        "opens earlier on Sundays",
+        "quieter than a shopping centre"
+      ]
+    }
+  }
+}

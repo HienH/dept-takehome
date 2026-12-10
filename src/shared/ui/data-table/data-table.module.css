@@ -1,4 +1,9 @@
+/*
+ * Relative, so a screen-reader-only caption (absolutely positioned) is
+ * clipped by the scroller instead of widening the page.
+ */
 .scroller {
+  position: relative;
   max-width: 100%;
   /* No border radius: with overflow it would clip the last row's rule. */
   overflow-x: auto;

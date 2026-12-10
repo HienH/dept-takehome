@@ -1,61 +1,77 @@
 import { sections } from "../../config/sections"
-import { formatDate } from "@/shared/lib/format-date"
-import { formatGbp, formatWhole } from "@/shared/lib/format-number"
+import {
+  formatAbout,
+  formatAboutGbp,
+  formatGbp,
+  formatWhole,
+} from "@/shared/lib/format-number"
 import { Count } from "@/shared/ui/count"
 import { DataTable } from "@/shared/ui/data-table"
 import { Section } from "@/shared/ui/section"
+import { searchName } from "../../lib/search-name"
 import styles from "./demand.module.css"
 import type { DemandProps } from "./demand.types"
 import { LeftOutKeywords } from "./left-out-keywords"
-import { MustWin } from "./must-win"
+import { LostRevenue } from "./lost-revenue"
 
 export function Demand({
   audit,
   demandAtRisk,
   weightedVolume,
   widerDemand,
-  mustWinMisses,
   questions,
   keywords,
   flaggedKeywords,
-  answers,
-  answersPage,
+  limitsPage,
 }: DemandProps) {
-  /** The keyword group a question came from, as people searched it. */
-  const searchName = (questionId: string) => {
+  /** The search a question came from, by question id. */
+  const searchNameOf = (questionId: string) => {
     const question = questions.find(({ id }) => id === questionId)
     if (!question) {
       throw new Error(`No question with id "${questionId}" in this report`)
     }
-    const group = keywords.groups.find(({ id }) => id === question.groupId)
-    return group?.label ?? question.text
+    return searchName(question, keywords.groups)
   }
   const { total } = demandAtRisk
 
   return (
     <Section {...sections.demand}>
-      <p>
-        Searches at risk are the monthly Google searches for each question times
-        the share of answers that left {audit.brand} out. The pounds are those
-        searches times the cost per click: roughly what the same visits would
-        cost as Google ads. Both are estimates.
+      <p className={styles.lead}>
+        About {formatAbout(total.searchesAtRisk)} searches a month go to AI
+        answers that leave {audit.brand} out.
+        {total.gbpAtRisk !== null &&
+          ` Buying those visits as Google ads would cost about ${formatAboutGbp(total.gbpAtRisk)} a month.`}
       </p>
-      <DataTable caption="Estimated demand at risk a month">
+      <p className={styles.note}>
+        Both are estimates: Google searches stand in for what people ask AI, and
+        each question was asked only a few times.{" "}
+        <a href={`${limitsPage}#how-to-read`}>How to read these numbers</a>
+      </p>
+      <LostRevenue searchesAtRisk={total.searchesAtRisk} />
+      <h3>Estimated cost of search demand per month</h3>
+      <DataTable caption="Missed searches and ad cost, by search" hideCaption>
         <thead>
           <tr>
             <th scope="col">Search</th>
             <th scope="col">Searches a month</th>
-            <th scope="col">{audit.brand} left out</th>
-            <th scope="col">Searches at risk (estimate)</th>
-            <th scope="col">Cost per click</th>
-            <th scope="col">Pounds at risk (estimate)</th>
+            <th scope="col">Answers that didn&apos;t mention {audit.brand}</th>
+            <th scope="col">
+              Missed searches<sup>1</sup>
+            </th>
+            <th scope="col">
+              Cost per click<sup>2</sup>
+            </th>
+            <th scope="col">
+              Ad cost<sup>3</sup>
+            </th>
           </tr>
         </thead>
         <tbody>
-          {demandAtRisk.perQuestion.map((row) => (
+          {[...demandAtRisk.perQuestion, ...widerDemand].map((row) => (
             <tr key={row.questionId}>
               <th scope="row" className={styles.search}>
-                {searchName(row.questionId)}
+                {searchNameOf(row.questionId)}
+                {widerDemand.includes(row) && "*"}
               </th>
               <td>{formatWhole(row.volume)}</td>
               <td>
@@ -88,34 +104,31 @@ export function Demand({
           </tr>
         </tfoot>
       </DataTable>
-      <p className={styles.note}>
-        Cost per click comes from Google Ads in US dollars, converted at $1 = £
-        {keywords.fx.usdToGbp} on {formatDate(keywords.fx.date)}.
-        {total.gbpAtRisk === null &&
-          " The pound total is unknown because a search with searches at risk has no cost per click."}
-      </p>
-
-      {widerDemand.map((row) => (
-        <p key={row.questionId}>
-          Wider local demand: &ldquo;{searchName(row.questionId)}&rdquo;{" "}
-          {row.volume === null
-            ? "has no search data."
-            : `gets ${formatWhole(row.volume)} searches a month.`}{" "}
-          It is shown on its own because people searching it may want more than
-          {` ${audit.service}`}, so it is not in the numbers above.{" "}
-          {audit.brand} was named in <Count {...row.named} /> answers and picked
-          in <Count {...row.picked} />.
+      {widerDemand.length > 0 && (
+        <p className={styles.note}>
+          *Lower booking intent, not included in the total or the headline
+          score.
         </p>
-      ))}
-
-      <MustWin
-        brand={audit.brand}
-        questions={questions.filter((question) => question.mustWin)}
-        mustWinMisses={mustWinMisses}
-        demandRows={demandAtRisk.perQuestion}
-        answers={answers}
-        answersPage={answersPage}
-      />
+      )}
+      <ol className={styles.notes}>
+        <li>
+          <strong>Missed searches:</strong> roughly how many people a month
+          search this and get an AI answer that doesn&apos;t mention{" "}
+          {audit.brand}. Worked out as searches a month × the share of answers
+          that didn&apos;t mention it.
+        </li>
+        <li>
+          <strong>Cost per click:</strong> what an advertiser pays Google each
+          time someone clicks their ad for this search.
+        </li>
+        <li>
+          <strong>Ad cost:</strong> roughly what it would cost to reach those
+          same people with Google ads instead. Worked out as missed searches ×
+          cost per click.
+          {total.gbpAtRisk === null &&
+            " The total is unknown because a search with missed searches has no cost per click."}
+        </li>
+      </ol>
 
       <LeftOutKeywords
         leftOut={keywords.leftOut}

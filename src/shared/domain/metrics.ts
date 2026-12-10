@@ -27,6 +27,17 @@ const PlainAndWeightedSchema = z.object({
 export const StabilitySchema = z.enum(["always", "unstable", "never"])
 export type Stability = z.infer<typeof StabilitySchema>
 
+/** One question's searches, the share of answers leaving the brand out, and the estimates from them. */
+const DemandRowSchema = z.object({
+  questionId: z.string(),
+  volume: z.number().int(),
+  leftOut: RateSchema,
+  /** Null when no run of this question counted. */
+  searchesAtRisk: z.number().nullable(),
+  cpcGbp: z.number().nullable(),
+  gbpAtRisk: z.number().nullable(),
+})
+
 export const MetricsFileSchema = z.object({
   headline: z.object({
     named: PlainAndWeightedSchema,
@@ -58,6 +69,23 @@ export const MetricsFileSchema = z.object({
     total: z.number().int(),
     winners: z.array(z.object({ name: z.string(), count: z.number().int() })),
   }),
+  /** Other businesses named in turn 1, in how many counted answers each. */
+  namedInstead: z.array(
+    z.object({ name: z.string(), count: z.number().int() }),
+  ),
+  /** Third-party sites cited in answers the brand lost, in how many answers each. */
+  trustedSites: z.array(
+    z.object({ domain: z.string(), count: z.number().int() }),
+  ),
+  /** Why others were picked, by theme, in how many lost answers each. */
+  reasonThemes: z.array(
+    z.object({
+      name: z.string(),
+      count: z.number().int(),
+      reasons: z.array(z.string()),
+      winners: z.array(z.object({ name: z.string(), count: z.number().int() })),
+    }),
+  ),
   whoWonInstead: z.array(
     z.object({
       name: z.string(),
@@ -75,17 +103,7 @@ export const MetricsFileSchema = z.object({
   }),
   /** Estimates: volume x left-out rate, weighted questions only. */
   demandAtRisk: z.object({
-    perQuestion: z.array(
-      z.object({
-        questionId: z.string(),
-        volume: z.number().int(),
-        leftOut: RateSchema,
-        /** Null when no run of this question counted. */
-        searchesAtRisk: z.number().nullable(),
-        cpcGbp: z.number().nullable(),
-        gbpAtRisk: z.number().nullable(),
-      }),
-    ),
+    perQuestion: z.array(DemandRowSchema),
     total: z.object({
       /** Sum over the questions with a measured left-out rate. */
       searchesAtRisk: z.number(),
@@ -94,15 +112,11 @@ export const MetricsFileSchema = z.object({
       questionsWithoutCpc: z.number().int(),
     }),
   }),
-  /** Separate questions ("opticians near me"), never in the headline. */
-  widerDemand: z.array(
-    z.object({
-      questionId: z.string(),
-      volume: z.number().int().nullable(),
-      named: RateSchema,
-      picked: RateSchema,
-    }),
-  ),
+  /**
+   * Separate questions ("opticians near me"), worked out like demand at risk
+   * but never added to its total or the headline.
+   */
+  widerDemand: z.array(DemandRowSchema),
   mustWinMisses: z.array(z.string()),
   collected: z.object({
     expectedRuns: z.number().int(),

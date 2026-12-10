@@ -24,3 +24,21 @@ export function formatGbp(value: number): string {
 export function formatUsd(value: number): string {
   return usd.format(value)
 }
+
+const about = new Intl.NumberFormat("en-GB", { maximumSignificantDigits: 2 })
+
+const aboutGbp = new Intl.NumberFormat("en-GB", {
+  style: "currency",
+  currency: "GBP",
+  maximumSignificantDigits: 2,
+})
+
+/** An estimate to two significant figures: 4115 becomes "4,100". */
+export function formatAbout(value: number): string {
+  return about.format(value)
+}
+
+/** A pound estimate to two significant figures: 24051 becomes "£24,000". */
+export function formatAboutGbp(value: number): string {
+  return aboutGbp.format(value)
+}

@@ -11,7 +11,12 @@ import { demandAtRisk, widerDemand } from "./demand"
 import { countRate, plainAndWeighted, rate, stability } from "./rates"
 import { countExclusions, scoreRuns } from "./runs"
 import type { RunResult, ScoredRun } from "./runs"
-import { whoWonInstead } from "./winners"
+import {
+  namedInstead,
+  reasonThemes,
+  trustedSites,
+  whoWonInstead,
+} from "./winners"
 
 export interface ComputeMetricsInput {
   questions: Question[]
@@ -21,6 +26,8 @@ export interface ComputeMetricsInput {
   failures: FailedTurnFile[]
   handChecks: HandChecksFile
   competitors: CompetitorsFile
+  /** The brand's display name, to keep it out of the other businesses named. */
+  brand: string
   groups: KeywordGroupResult[]
   evalResult: EvalResult | null
   /**
@@ -61,10 +68,21 @@ export function computeMetrics(input: ComputeMetricsInput): MetricsFile {
       total: headline.picked.plain.total,
       winners: winners.map(({ name, count }) => ({ name, count })),
     },
+    namedInstead: namedInstead(
+      headlineRuns,
+      input.competitors.chains,
+      input.brand,
+    ),
+    trustedSites: trustedSites(
+      headlineRuns,
+      input.competitors.chains,
+      input.brand,
+    ),
+    reasonThemes: reasonThemes(headlineRuns, input.competitors),
     whoWonInstead: winners,
     bookability: bookabilityCounts(headlineRuns),
     demandAtRisk: demandAtRisk(input.questions, headlineRuns, input.groups),
-    widerDemand: widerDemand(input.questions, scored),
+    widerDemand: widerDemand(input.questions, scored, input.groups),
     mustWinMisses: scored
       .filter((run) => run.question.mustWin && !run.named)
       .map((run) => run.answerId),

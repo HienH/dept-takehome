@@ -5,7 +5,7 @@ import { ReportHeader } from "../report-header"
 import { Scanned } from "../scanned"
 import styles from "./scan-page.module.css"
 
-/** The scan details tab: what was asked, where, when and at what cost. */
+/** The scan details tab: where, when and at what cost. The questions asked are on the questions tab. */
 export async function ScanPage({ params }: ReportRouteProps) {
   const { ref } = findReport(await params)
   const report = loadReport(ref)

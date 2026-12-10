@@ -1,94 +1,106 @@
 import { sections } from "../../config/sections"
-import type { MetricsFile, Question, Stability } from "@/shared/domain"
+import type { RunResult } from "@/shared/domain"
 import { formatWhole } from "@/shared/lib/format-number"
 import { DataTable } from "@/shared/ui/data-table"
 import { Section } from "@/shared/ui/section"
-import { engineNames } from "../../config/engine-names"
 import styles from "./per-question.module.css"
 import type { PerQuestionProps } from "./per-question.types"
 
-type EngineResult = MetricsFile["perQuestion"][number]["engines"][number]
+type ScoredRun = Extract<RunResult, { kind: "scored" }>
 
-const stabilityNames: Record<Stability, string> = {
-  always: "Always",
-  unstable: "Unstable",
-  never: "Never",
-}
-
-const roleNames: Record<Question["role"], string> = {
-  weighted: "Weighted",
-  counted: "Counted",
-  separate: "Separate",
-}
-
-/** For each question and model: was the brand named in every run, some or none. */
-export function PerQuestion({ questions, perQuestion }: PerQuestionProps) {
-  const engines = perQuestion[0]?.engines.map(({ engine }) => engine) ?? []
+/**
+ * For each customer question, how many answers mentioned the brand and how
+ * many picked it: one dot per answer, most searched question first. Shows where the headline's "left
+ * out" comes from. How each question counts is on the scan details tab.
+ */
+export function PerQuestion({
+  audit,
+  questions,
+  runs,
+  runsPerQuestion,
+  engineCount,
+}: PerQuestionProps) {
+  const { brand } = audit
+  const rows = questions
+    .map((question) => {
+      const scored = runs.filter(
+        (run): run is ScoredRun =>
+          run.kind === "scored" && run.question.id === question.id,
+      )
+      return { question, scored }
+    })
+    .toSorted((a, b) => (b.question.volume ?? 0) - (a.question.volume ?? 0))
 
   return (
     <Section {...sections.perQuestion}>
       <p>
-        Was the brand named in every run of a question (always), in some
-        (unstable) or in none (never)?
+        Same questions asked {runsPerQuestion * engineCount} times (
+        {runsPerQuestion} times per model). Sorted by searches a month.
       </p>
-      <p>
-        Weighted questions have 50 or more searches a month and count towards
-        every figure. Counted questions have fewer, or were written by us, and
-        count in the plain figures only. Separate questions mix booking with
-        other needs, so they are reported on their own.
-      </p>
-      <DataTable caption="Brand named, by question and model">
+      <DataTable
+        caption={`${brand} mentioned and picked, by customer question`}
+        hideCaption
+      >
         <thead>
           <tr>
-            <th scope="col">Question</th>
-            <th scope="col">Monthly searches</th>
-            <th scope="col">Role</th>
-            {engines.map((engine) => (
-              <th key={engine} scope="col">
-                {engineNames[engine]}
-              </th>
-            ))}
+            <th scope="col">Customer question</th>
+            <th scope="col">Searches a month</th>
+            <th scope="col">Mentioned</th>
+            <th scope="col">Picked</th>
           </tr>
         </thead>
         <tbody>
-          {perQuestion.map((row) => {
-            const question = questions.find(({ id }) => id === row.questionId)
-            return (
-              <tr key={row.questionId}>
-                <th scope="row">
-                  <span className={styles.question}>
-                    {question?.text ?? row.questionId}
-                  </span>
-                  {question?.mustWin && (
-                    <span className={styles.mustWin}> Must win</span>
-                  )}
-                </th>
-                <td className={styles.volume}>
-                  {question ? formatVolume(question) : "No data"}
-                </td>
-                <td>{roleNames[row.role]}</td>
-                {row.engines.map((result) => (
-                  <td key={result.engine} className={styles.stability}>
-                    {formatStability(result)}
-                  </td>
-                ))}
-              </tr>
-            )
-          })}
+          {rows.map(({ question, scored }) => (
+            <tr key={question.id}>
+              <th scope="row" className={styles.question}>
+                {question.text}
+                {question.role === "separate" && "*"}
+              </th>
+              <td>
+                {question.volume === null
+                  ? "No data"
+                  : formatWhole(question.volume)}
+              </td>
+              <td className={styles.result}>
+                <Dots runs={scored} hit={(run) => run.named} />
+              </td>
+              <td className={styles.result}>
+                <Dots runs={scored} hit={(run) => run.pickIsBrand} />
+              </td>
+            </tr>
+          ))}
         </tbody>
       </DataTable>
+      {rows.some(({ question }) => question.role === "separate") && (
+        <p className={styles.footnote}>
+          *Lower booking intent, not included in the headline score.
+        </p>
+      )}
     </Section>
   )
 }
 
-function formatVolume(question: Question): string {
-  if (question.source === "ours") return "Written by us, no search volume"
-  if (question.volume === null) return "No data"
-  const volume = formatWhole(question.volume)
-  return question.lowConfidence ? `${volume}, too small to measure` : volume
-}
-
-function formatStability({ stability, named }: EngineResult): string {
-  if (stability === null) return "No runs counted"
-  return `${stabilityNames[stability]}, ${named.count} of ${named.total}`
+/** One dot per answer, hits first so the dots read like a bar, then the count. */
+function Dots({
+  runs,
+  hit,
+}: {
+  runs: ScoredRun[]
+  hit: (run: ScoredRun) => boolean
+}) {
+  if (runs.length === 0) return "No answers counted"
+  const ordered = runs.toSorted((a, b) => Number(hit(b)) - Number(hit(a)))
+  return (
+    <>
+      <span className={styles.dots} aria-hidden="true">
+        {ordered.map((run) => (
+          <span
+            key={run.answerId}
+            className={hit(run) ? `${styles.dot} ${styles.hit}` : styles.dot}
+          />
+        ))}
+      </span>
+      {runs.filter(hit).length} of {runs.length}
+    </>
+  )
 }

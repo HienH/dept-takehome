@@ -76,3 +76,14 @@ export function groupByQuestion(
   }
   return [...groups.values()]
 }
+
+/** The URL query that opens the answer list filtered to one question. */
+export const questionParam = "question"
+
+/** A link to the answer list, filtered to one question. */
+export function questionAnswersHref(
+  answersPage: string,
+  questionId: string,
+): string {
+  return `${answersPage}?${questionParam}=${encodeURIComponent(questionId)}`
+}

@@ -57,7 +57,8 @@
   color: var(--color-muted);
 }
 
-.status {
+.leftOut {
+  font-weight: 600;
   color: var(--color-heading);
 }
 
@@ -68,9 +69,28 @@
   padding-block: var(--space-2) var(--space-6);
 }
 
+/* The labels and both turns of one run, on one panel. */
+.run {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-4);
+  border-radius: var(--radius);
+  background: var(--color-panel);
+}
+
+@media (min-width: 40rem) {
+  .run {
+    padding: var(--space-5);
+  }
+}
+
+/* The turns sit side by side on wide screens, under a rule from the labels. */
 .turns {
   display: grid;
   gap: var(--space-6);
+  padding-block-start: var(--space-5);
+  border-block-start: 1px solid var(--color-hairline);
 }
 
 @media (min-width: 60rem) {

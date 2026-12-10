@@ -2,19 +2,25 @@
 :root {
   --color-cream: #fbfaf6;
   --color-panel: #f0eee6;
-  --color-navy: #14213d;
+  --color-brand: #005a3c;
   --color-body: #33415c;
   --color-teal: #0f766e;
-  /* Marks on the navy panel, at least 3:1 against navy. */
-  --color-teal-light: #7fd1c1;
-  --color-hairline: rgb(20 33 61 / 0.12);
+  /* Links: 6.4:1 on cream, 5.8:1 on panel. */
+  --color-blue: #1d4ed8;
+  /* Marks on the brand panel, at least 3:1 against brand. */
+  --color-yellow: #ffd23f;
+  /* Yellow as text on cream or panel: the brand yellow is 1.2:1 there, this gold is 5.7:1. */
+  --color-gold-text: #7a5600;
+  /* Light yellow highlight behind text: every text colour above passes AA on it. */
+  --color-yellow-light: #fff4cc;
+  --color-hairline: rgb(0 90 60 / 0.12);
   /* 78%, not 72%: comfortably above 4.5:1 on both cream and panel (72% fails AA). */
   --color-muted: rgb(51 65 92 / 0.78);
 
-  /* Roles; a navy panel swaps these for light ones. */
-  --color-heading: var(--color-navy);
+  /* Roles; a brand panel swaps these for light ones. */
+  --color-heading: var(--color-brand);
   --color-text: var(--color-body);
-  --color-link: var(--color-teal);
+  --color-link: var(--color-blue);
   --color-focus: var(--color-teal);
 
   --font-heading: var(--font-space-grotesk), system-ui, sans-serif;
@@ -38,7 +44,8 @@
   --space-8: 4rem;
 
   --radius: 0.5rem;
-  --measure: 42rem;
+  /* Paragraphs stop short of the full page width, so long lines stay readable. */
+  --measure: 52rem;
   --page-width: 64rem;
   --gutter: 1rem;
 }

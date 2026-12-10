@@ -1,7 +1,7 @@
 import type { Question, QuestionRole } from "../questions"
 
 /** SPEC "Question roles": 50 searches a month or more is weighted. */
-const WEIGHTED_MIN_VOLUME = 50
+export const WEIGHTED_MIN_VOLUME = 50
 
 /** The lowest volume Google reports. */
 const LOWEST_REPORTED_VOLUME = 10
@@ -14,9 +14,7 @@ export function roleFor(
 ): QuestionRole {
   if (separate) return "separate"
   if (source === "ours") return "counted"
-  return volume !== null && volume >= WEIGHTED_MIN_VOLUME
-    ? "weighted"
-    : "counted"
+  return hasWeightedVolume(volume) ? "weighted" : "counted"
 }
 
 /**
@@ -25,4 +23,9 @@ export function roleFor(
  */
 export function isLowConfidence(volume: number | null): boolean {
   return volume !== null && volume <= LOWEST_REPORTED_VOLUME
+}
+
+/** Enough searches a month to weight a question by (SPEC "Question roles"). */
+export function hasWeightedVolume(volume: number | null): boolean {
+  return volume !== null && volume >= WEIGHTED_MIN_VOLUME
 }

@@ -10,3 +10,29 @@
   flex-direction: column;
   gap: var(--space-3);
 }
+
+/* The page intro runs the full page width: fill each line rather than balance them. */
+.title {
+  font-size: var(--text-xl);
+  text-wrap: pretty;
+}
+
+.lead {
+  max-width: none;
+}
+
+.list {
+  max-width: none;
+  padding: 0;
+  list-style: none;
+  border-block-start: 1px solid var(--color-hairline);
+}
+
+.list > li {
+  border-block-end: 1px solid var(--color-hairline);
+}
+
+/* Section headings a step below the smaller page title. */
+.page h2 {
+  font-size: var(--text-lg);
+}

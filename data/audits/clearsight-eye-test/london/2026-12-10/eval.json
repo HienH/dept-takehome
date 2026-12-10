@@ -1,0 +1,28 @@
+{
+  "brandNamed": {
+    "count": 6,
+    "total": 6,
+    "share": 1
+  },
+  "pick": {
+    "count": 5,
+    "total": 6,
+    "share": 0.8333333333333334
+  },
+  "bookability": {
+    "count": 6,
+    "total": 6,
+    "share": 1
+  },
+  "labellerModel": "sample",
+  "promptVersion": "labeller-v2",
+  "ranAt": "2026-12-10T10:47:04+00:00",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0,
+    "searchCostEstimated": false
+  }
+}

@@ -10,9 +10,9 @@ export function ReportCard({ report }: ReportCardProps) {
   const { ref, audit, sample } = report
   return (
     <article className={styles.card}>
-      <h2 className={styles.title}>
+      <h3 className={styles.title}>
         <Link href={routes.report(ref)}>{reportTitle(audit)}</Link>
-      </h2>
+      </h3>
       <p className={styles.meta}>
         <span>{formatDate(ref.date)}</span>
         {sample ? (

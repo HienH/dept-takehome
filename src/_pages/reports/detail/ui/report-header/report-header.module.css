@@ -14,10 +14,14 @@
   color: var(--color-muted);
 }
 
-/* Two tabs on a hairline; the current one is underlined in teal. */
+/*
+ * The tabs on a hairline; the current one is underlined in teal. On the
+ * narrowest phones a whole tab wraps to a second line, never half a label.
+ */
 .tabs {
   display: flex;
-  gap: var(--space-5);
+  flex-wrap: wrap;
+  column-gap: var(--space-5);
   max-width: none;
   padding: 0;
   list-style: none;
@@ -32,6 +36,7 @@
   color: var(--color-text);
   font-weight: 600;
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .tab:hover {

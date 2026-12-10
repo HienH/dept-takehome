@@ -81,7 +81,10 @@ function labelTurn1(
       brandDomains: audit.brandDomains,
       bookingUrlPatterns: audit.bookingUrlPatterns,
     }),
-    claims: ai.claims,
+    claims: ai.claims.map((claim) => ({
+      ...claim,
+      aboutBrand: mentionsBrand(claim.business, audit.brandSpellings),
+    })),
   }
 }
 

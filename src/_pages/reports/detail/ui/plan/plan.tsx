@@ -28,7 +28,7 @@ export function Plan({ plan, answers, answersPage }: PlanProps) {
     <Section {...sections.plan}>
       <p>
         Drafted by an AI model ({plan.model}) from the counted findings only,
-        most important first. Each fix links to the answers on the audit tab
+        most important first. Each fix links to the answers on the questions tab
         that support it.
       </p>
       <ol className={styles.fixes}>

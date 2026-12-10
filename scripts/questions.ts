@@ -1,4 +1,4 @@
-import { createOpenAiStructured } from "../src/providers/openai"
+import { createClaudeStructured } from "../src/providers/claude"
 import { models } from "../src/shared/config"
 import type { QuestionsFile } from "../src/shared/domain"
 import { cityPaths } from "../src/shared/store/paths"
@@ -15,11 +15,11 @@ await main(async () => {
     return
   }
 
-  const { OPENAI_API_KEY } = keys(["OPENAI_API_KEY"])
+  const { ANTHROPIC_API_KEY } = keys(["ANTHROPIC_API_KEY"])
   const file = await runQuestionsStage({
     audit,
     ref: cityRef,
-    drafter: createOpenAiStructured(OPENAI_API_KEY, models.drafter),
+    drafter: createClaudeStructured(ANTHROPIC_API_KEY, models.drafter),
   })
   console.log(
     [

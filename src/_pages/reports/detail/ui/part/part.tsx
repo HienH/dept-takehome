@@ -1,7 +1,7 @@
 import type { PartProps } from "./part.types"
 import styles from "./part.module.css"
 
-/** One of the report's four parts: an h2 with a one-line summary, then its sections. */
+/** One part of a report tab: an h2 with a one-line summary, then its sections. */
 export function Part({ id, title, summary, children }: PartProps) {
   const headingId = `${id}-heading`
   return (

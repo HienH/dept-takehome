@@ -1,7 +1,6 @@
 import { reportTitle } from "@/entities/report"
 import type { ReportData } from "@/entities/report"
 import { routes } from "@/shared/config/routes"
-import { formatDate } from "@/shared/lib/format-date"
 import { engineNames } from "../../config/engine-names"
 import { SampleBanner } from "../sample-banner"
 import styles from "./report-header.module.css"
@@ -18,6 +17,12 @@ export function ReportHeader({ report, current }: ReportHeaderProps) {
       label: "Actions",
       href: routes.reportActions(report.ref),
     },
+    {
+      key: "questions",
+      label: "Questions",
+      href: routes.reportQuestions(report.ref),
+    },
+    { key: "limits", label: "Limits", href: routes.reportLimits(report.ref) },
     { key: "scan", label: "Scan details", href: routes.reportScan(report.ref) },
   ] as const
 
@@ -47,9 +52,9 @@ export function ReportHeader({ report, current }: ReportHeaderProps) {
   )
 }
 
-/** "Run on 9 December 2026. ChatGPT and Gemini asked 9 questions, 3 times each." */
-function scanSummary({ ref, manifest }: ReportData): string {
+/** "ChatGPT and Gemini asked 9 questions, 3 times each." The date is on the scan details tab. */
+function scanSummary({ manifest }: ReportData): string {
   const { engines, questionCount, runsPerQuestion } = manifest
   const models = list.format(engines.map(({ engine }) => engineNames[engine]))
-  return `Run on ${formatDate(ref.date)}. ${models} asked ${questionCount} questions, ${runsPerQuestion} times each.`
+  return `${models} asked ${questionCount} questions, ${runsPerQuestion} times each.`
 }

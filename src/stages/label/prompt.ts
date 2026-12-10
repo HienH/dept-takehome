@@ -10,7 +10,7 @@ You get one conversation: turn 1 is the customer's question and the assistant's 
 Return:
 - businesses: every business the turn 1 answer names, in the order first named, each once, written as in the answer.
 - brandNamed: true if the turn 1 answer names the brand given below, in any spelling.
-- claims: every factual claim in the turn 1 answer about a business's opening hours, prices or services, quoted as written, with its kind ("hours", "price" or "service"). These go to a human to verify; do not judge them.
+- claims: every factual claim in the turn 1 answer about a business's opening hours, prices or services, quoted as written, with its kind ("hours", "price" or "service") and the business it is about, written as in the answer, or "none" if it is about no one business. These go to a human to verify; do not judge them.
 - pick: the one business the turn 2 answer recommends, written as in the answer, or "none" if it does not pick one or there is no turn 2.
 - reasons: the reasons the turn 2 answer gives for its pick, one short phrase each, or an empty list.
 

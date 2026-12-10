@@ -1,27 +1,58 @@
+/* What the checks found, above the conversation: the three outcomes first,
+   then the detail behind them. */
 .labels {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.outcomes,
+.details {
   display: grid;
-  /* The column gap matches the turns below, so the two grids line up. */
-  gap: var(--space-3) var(--space-6);
+  gap: var(--space-4) var(--space-6);
   max-width: none;
 }
 
 @media (min-width: 40rem) {
-  .labels {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .outcomes,
+  .details {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+}
+
+.details {
+  padding-block-start: var(--space-4);
+  border-block-start: 1px solid var(--color-hairline);
 }
 
 .labels dt {
   font-size: var(--text-sm);
   font-weight: 600;
-  color: var(--color-heading);
+  color: var(--color-muted);
 }
 
 .labels dd {
   margin: 0;
+  margin-block-start: var(--space-1);
+}
+
+.value {
+  display: block;
+  font-size: var(--text-md);
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.detail {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--color-muted);
 }
 
 .items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
   padding-inline-start: var(--space-5);
 }
 

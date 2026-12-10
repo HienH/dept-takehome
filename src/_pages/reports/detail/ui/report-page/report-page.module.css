@@ -16,3 +16,21 @@
   flex-direction: column;
   gap: var(--space-6);
 }
+
+/* The questions sit on one beige panel; what it costs stands apart below it, on the page itself. */
+.questions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  margin-inline: calc(var(--gutter) * -1);
+  padding: var(--space-7) var(--gutter);
+  background: var(--color-panel);
+}
+
+@media (min-width: 48rem) {
+  .questions {
+    margin-inline: 0;
+    padding: var(--space-7);
+    border-radius: var(--radius);
+  }
+}

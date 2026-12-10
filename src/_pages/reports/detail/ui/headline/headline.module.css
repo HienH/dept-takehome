@@ -8,12 +8,21 @@
 .finding {
   display: flex;
   flex-direction: column;
-  gap: var(--space-6);
+  gap: var(--space-5);
 }
 
+/* The panel is the measure here: the finding and its notes run its full width. */
 .sentence {
-  max-width: 32ch;
+  max-width: none;
   font-size: var(--text-xl);
+  /* Fill each line before wrapping, rather than balancing two short ones. */
+  text-wrap: pretty;
+}
+
+/* The finding in the dots' colour, so it reads as what the dots count. */
+.figure {
+  color: var(--color-yellow);
+  font-weight: 700;
 }
 
 @media (min-width: 48rem) {
@@ -28,71 +37,92 @@
   gap: var(--space-5);
 }
 
+/* Each row on its own lighter card, so its label, figures and dots read as one unit. */
 .row {
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius);
+  background: var(--color-layer);
+}
+
+@media (min-width: 48rem) {
+  .row {
+    padding: var(--space-5);
+  }
 }
 
 .rowHead {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--space-1) var(--space-5);
+  flex-direction: column;
+  gap: var(--space-1);
 }
 
-.rowLabel {
+/* The label and its count on one line, wrapping as a pair on narrow screens. */
+.rowTitle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
   color: var(--color-heading);
   font-family: var(--font-heading);
   font-size: var(--text-md);
   font-weight: 600;
 }
 
-.figures {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-1) var(--space-4);
-  color: var(--color-muted);
+.rowCount {
+  white-space: nowrap;
 }
 
-.figures > :first-child {
-  color: var(--color-heading);
-  font-weight: 600;
+.weighted {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
 }
 
 /*
  * The column counts come from dot-rows.tsx, one per breakpoint, so the dots
- * fill even rows. Each breakpoint's maximum fits the narrowest panel it serves.
+ * fill even rows. Each column grows up to --dot-max and shrinks when there are
+ * many answers, so the dots span the card without overflowing it.
  */
 .dots {
-  --dot: 0.875rem;
+  --dot-max: 0.875rem;
   display: grid;
-  grid-template-columns: repeat(var(--columns-base), var(--dot));
+  grid-template-columns: repeat(var(--columns-base), minmax(0, var(--dot-max)));
   gap: var(--space-2);
+}
+
+.dots > .dot {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
 }
 
 @media (min-width: 22rem) {
   .dots {
-    grid-template-columns: repeat(var(--columns-sm), var(--dot));
+    grid-template-columns: repeat(var(--columns-sm), minmax(0, var(--dot-max)));
   }
 }
 
 @media (min-width: 30rem) {
   .dots {
-    grid-template-columns: repeat(var(--columns-md), var(--dot));
+    --dot-max: 0.875rem;
+    grid-template-columns: repeat(var(--columns-md), minmax(0, var(--dot-max)));
   }
 }
 
 @media (min-width: 48rem) {
   .dots {
-    grid-template-columns: repeat(var(--columns-lg), var(--dot));
+    --dot-max: 0.875rem;
+    grid-template-columns: repeat(var(--columns-lg), minmax(0, var(--dot-max)));
+    gap: var(--space-3);
   }
 }
 
 @media (min-width: 64rem) {
   .dots {
-    grid-template-columns: repeat(var(--columns-xl), var(--dot));
+    --dot-max: 0.875rem;
+    grid-template-columns: repeat(var(--columns-xl), minmax(0, var(--dot-max)));
   }
 }
 
@@ -101,12 +131,12 @@
   width: var(--dot, 0.75rem);
   height: var(--dot, 0.75rem);
   flex-shrink: 0;
-  border: 2px solid var(--color-teal-light);
+  border: 2px solid var(--color-yellow);
   border-radius: 50%;
 }
 
 .hit {
-  background: var(--color-teal-light);
+  background: var(--color-yellow);
 }
 
 /* Left out of the numbers: a muted ring crossed by one line, so shape, not colour, tells it apart. */
@@ -123,6 +153,7 @@
 .legend {
   display: flex;
   flex-wrap: wrap;
+  max-width: none;
   gap: var(--space-2) var(--space-4);
   color: var(--color-muted);
   font-size: var(--text-sm);
@@ -146,10 +177,25 @@
 }
 
 .note {
+  display: flex;
+  flex-direction: column;
+  max-width: none;
+  gap: var(--space-2);
+  padding-inline-start: var(--space-5);
   color: var(--color-muted);
   font-size: var(--text-sm);
 }
 
+.note strong {
+  color: var(--color-heading);
+}
+
 .nowrap > * {
   white-space: nowrap;
+}
+
+/* The asterisk on the finding points here: which questions the score covers. */
+.footnote {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
 }
