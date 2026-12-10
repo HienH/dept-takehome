@@ -1,20 +1,20 @@
 .section {
   display: flex;
   flex-direction: column;
-  gap: var(--space-5);
+  gap: var(--space-4);
   scroll-margin-top: var(--space-5);
 }
 
 .finding {
   display: flex;
   flex-direction: column;
-  gap: var(--space-5);
+  gap: var(--space-4);
 }
 
 /* The panel is the measure here: the finding and its notes run its full width. */
 .sentence {
   max-width: none;
-  font-size: var(--text-xl);
+  font-size: var(--text-lg);
   /* Fill each line before wrapping, rather than balancing two short ones. */
   text-wrap: pretty;
 }
@@ -27,30 +27,24 @@
 
 @media (min-width: 48rem) {
   .sentence {
-    font-size: var(--text-2xl);
+    font-size: var(--text-xl);
   }
 }
 
 .rows {
   display: flex;
   flex-direction: column;
-  gap: var(--space-5);
+  gap: var(--space-3);
 }
 
 /* Each row on its own lighter card, so its label, figures and dots read as one unit. */
 .row {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--space-2);
   padding: var(--space-4);
   border-radius: var(--radius);
   background: var(--color-layer);
-}
-
-@media (min-width: 48rem) {
-  .row {
-    padding: var(--space-5);
-  }
 }
 
 .rowHead {
@@ -67,7 +61,7 @@
   gap: var(--space-1) var(--space-3);
   color: var(--color-heading);
   font-family: var(--font-heading);
-  font-size: var(--text-md);
+  font-size: var(--text-base);
   font-weight: 600;
 }
 
@@ -86,7 +80,7 @@
  * many answers, so the dots span the card without overflowing it.
  */
 .dots {
-  --dot-max: 0.875rem;
+  --dot-max: 0.75rem;
   display: grid;
   grid-template-columns: repeat(var(--columns-base), minmax(0, var(--dot-max)));
   gap: var(--space-2);
@@ -106,14 +100,12 @@
 
 @media (min-width: 30rem) {
   .dots {
-    --dot-max: 0.875rem;
     grid-template-columns: repeat(var(--columns-md), minmax(0, var(--dot-max)));
   }
 }
 
 @media (min-width: 48rem) {
   .dots {
-    --dot-max: 0.875rem;
     grid-template-columns: repeat(var(--columns-lg), minmax(0, var(--dot-max)));
     gap: var(--space-3);
   }
@@ -121,7 +113,6 @@
 
 @media (min-width: 64rem) {
   .dots {
-    --dot-max: 0.875rem;
     grid-template-columns: repeat(var(--columns-xl), minmax(0, var(--dot-max)));
   }
 }
