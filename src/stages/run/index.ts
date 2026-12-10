@@ -1,5 +1,11 @@
 import { run as runConfig, runWindow } from "../../shared/config"
-import type { AnswerEngine, AuditNames, RunRef } from "../../shared/domain"
+import type {
+  AnswerEngine,
+  AuditNames,
+  BrandSettings,
+  CitySetRef,
+  RunRef,
+} from "../../shared/domain"
 import { createCallBudget } from "../../shared/lib/call-budget"
 import { runPool } from "../../shared/lib/pool"
 import { ukNow } from "../../shared/lib/run-window"
@@ -19,11 +25,16 @@ export interface RunSummary {
 }
 
 /**
- * RUN and SAVE: every question x engine x run, two turns, resumable. Builds
- * its call budget from the attempts already saved in raw/ and failures/.
+ * RUN and SAVE: every question of one approved set x engine x run, two
+ * measured turns plus the must-win turn 3 where needed, resumable. Builds its
+ * call budget from the attempts already saved in raw/ and failures/.
  */
 export async function runAnswersStage(input: {
   ref: RunRef
+  /** The city's files for the approved set this run asks. */
+  setRef: CitySetRef
+  /** Names the brand in turn 3 and finds whether turn 1 left it out. */
+  brand: BrandSettings
   engines: AnswerEngine[]
   /** Saved in the run folder so the report can name what was scanned. */
   audit: AuditNames
@@ -31,30 +42,31 @@ export async function runAnswersStage(input: {
   sample: boolean
   confirmOutsideWindow: () => Promise<boolean>
 }): Promise<RunSummary> {
-  const { ref } = input
-  const questions = loadApprovedQuestions(ref)
-  const settings = loadRunSettings(input)
+  const { ref, setRef, brand } = input
+  const { file, questionSet } = loadApprovedQuestions(ref, setRef)
+  const settings = loadRunSettings({ ...input, questionSet })
   const saved = listRawTurns(ref)
   const used = attemptsUsed([...saved, ...listFailures(ref)])
   const jobs = pendingJobs(
-    questions.questions,
+    file.questions,
     input.engines,
     saved,
     settings.runsPerQuestion,
+    brand,
   )
   if (jobs.length === 0) {
     console.log(`Nothing to run: every turn in ${ref.date} is already saved.`)
     return { saved: 0, failed: 0, calls: used }
   }
-  checkCap(used, expectedCalls(jobs))
+  checkCap(used, expectedCalls(jobs, brand))
   await checkWindow(input.confirmOutsideWindow)
-  saveRunCopy(ref, questions)
-  freezeRunInputs(ref, settings)
+  saveRunCopy(ref, file)
+  freezeRunInputs(ref, setRef, settings)
 
   const budget = createCallBudget(runConfig.callCap, used)
   const outcomes: TurnOutcome[] = []
   await runPool(jobs, runConfig.concurrency, async (job) => {
-    outcomes.push(...(await collectAnswer(job, { ref, budget })))
+    outcomes.push(...(await collectAnswer(job, { ref, budget, brand })))
   })
   return {
     saved: outcomes.filter((outcome) => outcome === "saved").length,

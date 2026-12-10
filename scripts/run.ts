@@ -5,7 +5,18 @@ import { ukNow } from "../src/shared/lib/run-window"
 import { listRawTurns } from "../src/shared/store/audit-store"
 import { runPaths } from "../src/shared/store/paths"
 import { runAnswersStage } from "../src/stages/run"
-import { audit, confirm, flags, keys, main, runRef, usd } from "./cli"
+import {
+  audit,
+  brand,
+  cityRef,
+  confirm,
+  firstSet,
+  flags,
+  keys,
+  main,
+  runRef,
+  usd,
+} from "./cli"
 
 await main(async () => {
   // A new run folder takes today's UK date; `--date` resumes an earlier one.
@@ -15,6 +26,8 @@ await main(async () => {
 
   const summary = await runAnswersStage({
     ref,
+    setRef: { ...cityRef, setId: firstSet.id },
+    brand,
     engines: [
       createChatGptEngine(env.OPENAI_API_KEY, audit.city),
       createGeminiEngine(env.GEMINI_API_KEY),
