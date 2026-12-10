@@ -45,3 +45,18 @@ export type CityRef = z.infer<typeof CityRefSchema>
 /** Points at one run folder; `date` is the UK date the run started (YYYY-MM-DD). */
 export const RunRefSchema = CityRefSchema.extend({ date: z.iso.date() })
 export type RunRef = z.infer<typeof RunRefSchema>
+
+/** Points at one city's files for one question set: `<city>/sets/<setId>/`. */
+export const CitySetRefSchema = CityRefSchema.extend({ setId: z.string() })
+export type CitySetRef = z.infer<typeof CitySetRefSchema>
+
+/** The brand and its service, set once; cities and keyword groups come from a question set. */
+export const BrandSettingsSchema = AuditConfigSchema.pick({
+  brand: true,
+  brandSpellings: true,
+  brandDomains: true,
+  bookingUrlPatterns: true,
+  knownBusinessNames: true,
+  service: true,
+})
+export type BrandSettings = z.infer<typeof BrandSettingsSchema>

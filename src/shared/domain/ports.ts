@@ -1,6 +1,7 @@
 import type { z } from "zod"
 import type { EngineId, EngineTurn, TurnUsage } from "./answers"
 import type { FxRate, KeywordMetric } from "./keywords"
+import type { DataForSeoLocation } from "./locations"
 
 /** Search volume and CPC for keywords in one location. */
 export interface KeywordVolumeSource {
@@ -17,6 +18,25 @@ export interface KeywordVolumeSource {
     fetchedAt: string
     raw: unknown
   }>
+}
+
+/** Related searches with volume and CPC for seed searches in one location. */
+export interface KeywordIdeasSource {
+  ideas(
+    seeds: string[],
+    locationCode: number,
+    languageCode: string,
+  ): Promise<{
+    metrics: KeywordMetric[]
+    costUsd: number
+    fetchedAt: string
+    raw: unknown
+  }>
+}
+
+/** The locations a country's cities can be picked from. */
+export interface LocationSource {
+  list(countryIso: string): Promise<DataForSeoLocation[]>
 }
 
 /** One two-turn conversation with web search. */
