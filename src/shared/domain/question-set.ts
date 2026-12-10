@@ -79,6 +79,7 @@ export type QuestionSetRef = z.infer<typeof QuestionSetRefSchema>
 
 /** Sets are named by UK date: a set approved late on 11 Dec UK time is still 11 Dec. */
 const ukShortDate = new Intl.DateTimeFormat("en-GB", {
+  // Always a UK date by spec (SPEC "Step 4 decisions"); the domain cannot read config.
   timeZone: "Europe/London",
   day: "numeric",
   month: "short",

@@ -1,11 +1,14 @@
+import { z } from "zod"
+
 /** Paid calls one run makes. */
-export interface RunCallEstimate {
+export const RunCallEstimateSchema = z.object({
   /** Calls to the tested models, every turn. */
-  testedCalls: number
-  labellerCalls: number
+  testedCalls: z.number().int(),
+  labellerCalls: z.number().int(),
   /** Turn 1 calls, where web search always runs. */
-  searchCalls: number
-}
+  searchCalls: z.number().int(),
+})
+export type RunCallEstimate = z.infer<typeof RunCallEstimateSchema>
 
 /** Worst-case paid calls for one run, the must-win third turn included. */
 export function estimateRunCalls(_input: {
