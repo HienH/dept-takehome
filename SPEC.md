@@ -13,10 +13,10 @@ Do not add anything that is not in this spec. If something seems missing, ask fi
 2. The read-only report page, reading the saved files.
 3. Stop. I check the London report against the raw answers.
 4. Local screens for setting up an audit, editing questions and starting a run, plus the app check display. No config file is written by hand: the screens save the audit's settings. Flow (agreed 2026-12-10):
-   1. The operator enters the brand (name, spellings, website), the service and the city.
-   2. DataForSEO suggests the related searches for that service and city, with monthly volume and CPC (one paid call, only with the operator's OK). Verify the exact DataForSEO keyword ideas endpoint and its price before building.
+   1. One brand only (the brief: "choose a brand or industry you know well"). The brand (name, spellings, website, booking link pattern) and the service are set once and saved. Each run, the operator picks the city from a list of DataForSEO locations, so every city has a valid location code.
+   2. DataForSEO suggests the related searches for that service and city, with monthly volume and CPC (one paid call per new city, only with the operator's OK). The result is saved per city; a later run of the same city reuses it unless the operator refreshes it. Verify the exact DataForSEO keyword ideas endpoint and its price before building.
    3. AI groups searches that mean the same thing (one group = one customer need, volume summed), suggests a role for each group (ready to book, wider local demand: asked and reported on its own line, not in the headline, or leave out), flags any search that names a business, and suggests must-win candidates.
-   4. Checkpoint 1: the operator confirms the groups (tick, untick, merge, split), changes roles, and ticks must win with a short "why" the report shows (for example "We do free NHS eye tests"). The operator decides; AI only suggests.
+   4. Checkpoint 1 (for a second city, the first city's groups, roles and must-win picks are the starting point): the operator confirms the groups (tick, untick, merge, split), changes roles, and ticks must win with a short "why" the report shows (for example "We do free NHS eye tests"). The operator decides; AI only suggests.
    5. AI drafts one question per group.
    6. Checkpoint 2: the operator edits the questions, deletes any, then approves.
    7. Run: answers, labels, competitors, count, plan; the report appears.
