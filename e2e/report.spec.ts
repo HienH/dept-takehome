@@ -71,20 +71,20 @@ test("the raw answer filter narrows the list and clears", async ({ page }) => {
   await openSampleReport(page)
   const answers = page.locator("#answers")
   const status = answers.getByRole("status")
-  const total = await answers.locator("details").count()
-  await expect(status).toHaveText(`Showing ${total} of ${total} answers`)
+  const total = await answers.locator("li > details").count()
+  await expect(status).toHaveText(`Showing ${total} of ${total} results`)
 
   await answers.getByLabel("Engine").selectOption({ label: "ChatGPT" })
   const shown = answers.locator("li:not([hidden]) > details")
-  await expect(status).not.toHaveText(`Showing ${total} of ${total} answers`)
+  await expect(status).not.toHaveText(`Showing ${total} of ${total} results`)
   const shownCount = await shown.count()
   expect(shownCount).toBeGreaterThan(0)
   expect(shownCount).toBeLessThan(total)
-  await expect(status).toHaveText(`Showing ${shownCount} of ${total} answers`)
+  await expect(status).toHaveText(`Showing ${shownCount} of ${total} results`)
   await expect(shown.getByText(/^Gemini, run/)).toHaveCount(0)
 
   await answers.getByRole("button", { name: "Clear filters" }).click()
-  await expect(status).toHaveText(`Showing ${total} of ${total} answers`)
+  await expect(status).toHaveText(`Showing ${total} of ${total} results`)
 })
 
 test("a plan evidence link opens its answer and clears a filter that hid it", async ({
@@ -112,7 +112,7 @@ test("a plan evidence link opens its answer and clears a filter that hid it", as
 
   // The hash already names the answer, so only the click handler can reveal
   // it again once the reader closes it and a filter hides it.
-  await target.locator("summary").click()
+  await target.locator("> summary").click()
   await expect(target).not.toHaveAttribute("open")
   await answers.getByLabel("Engine").selectOption({ label: "Gemini" })
   await expect(target).toBeHidden()
@@ -125,7 +125,7 @@ test("a plan evidence link opens its answer and clears a filter that hid it", as
 test("an answer named in the URL opens on load", async ({ page }) => {
   await openSampleReport(page)
   const targetId = await page
-    .locator("#answers details")
+    .locator("#answers li > details")
     .last()
     .getAttribute("id")
   await page.goto(`${page.url()}#${targetId}`)
@@ -133,6 +133,21 @@ test("an answer named in the URL opens on load", async ({ page }) => {
   const target = page.locator(`[id="${targetId}"]`)
   await expect(target).toHaveAttribute("open")
   await expect(target).toBeInViewport()
+})
+
+test("the scan details tab shows what was scanned and passes axe", async ({
+  page,
+}) => {
+  await openSampleReport(page)
+  await page.getByRole("link", { name: "Scan details" }).click()
+  await expect(page).toHaveURL(/\/scan$/)
+  await expect(
+    page.getByRole("heading", { level: 2, name: "What was scanned" }),
+  ).toBeVisible()
+  await expect(
+    page.getByRole("link", { name: "Scan details" }),
+  ).toHaveAttribute("aria-current", "page")
+  await expectNoAxeViolations(page)
 })
 
 test("an unknown report path is a 404", async ({ page }) => {

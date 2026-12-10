@@ -26,6 +26,16 @@ export async function generateMetadata({
   }
 }
 
+export async function generateScanMetadata({
+  params,
+}: ReportRouteProps): Promise<Metadata> {
+  const { ref, audit } = findReport(await params)
+  return {
+    title: `Scan details, ${reportTitle(audit)}, ${formatDate(ref.date)}`,
+    description: `What was asked, where, when and on which models for the ${audit.brand} ${audit.service} audit in ${audit.city}.`,
+  }
+}
+
 /** The saved report these route segments name, or the not-found page. */
 export function findReport({ audit, city, date }: ReportParams): ReportSummary {
   const report = listReports().find(

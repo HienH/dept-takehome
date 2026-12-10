@@ -1,0 +1,19 @@
+.part {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+  padding-block-start: var(--space-6);
+  border-block-start: 2px solid var(--color-heading);
+  scroll-margin-top: var(--space-5);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.summary {
+  color: var(--color-muted);
+  font-size: var(--text-md);
+}

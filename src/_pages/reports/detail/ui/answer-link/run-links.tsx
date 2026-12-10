@@ -1,19 +1,29 @@
 import { engineNames } from "../../config/engine-names"
-import { answerAnchorId } from "../../lib/answer-anchor"
+import {
+  answerAnchorId,
+  groupSameResult,
+  runNumbers,
+} from "../../lib/answer-anchor"
 import styles from "./answer-links.module.css"
 import type { RunLinksProps } from "./answer-links.types"
 
-/** Short same-page links to runs of one question: "ChatGPT run 1". */
+/**
+ * Short same-page links to runs of one question, one per answer card:
+ * "ChatGPT run 1", or "Gemini runs 1, 2 and 3" when they came out the same way.
+ */
 export function RunLinks({ answers }: RunLinksProps) {
   return (
     <ul className={styles.runs}>
-      {answers.map(({ result, run }) => (
-        <li key={result.answerId}>
-          <a href={`#${answerAnchorId(result.answerId)}`}>
-            {engineNames[result.engine]} run {run}
-          </a>
-        </li>
-      ))}
+      {groupSameResult(answers).map((runs) => {
+        const { result } = runs[0]
+        return (
+          <li key={result.answerId}>
+            <a href={`#${answerAnchorId(result)}`}>
+              {engineNames[result.engine]} {runNumbers(runs)}
+            </a>
+          </li>
+        )
+      })}
     </ul>
   )
 }

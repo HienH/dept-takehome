@@ -47,7 +47,7 @@
   transform: rotate(-135deg);
 }
 
-.summary:hover h3 {
+.summary:hover h4 {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
@@ -77,4 +77,16 @@
   .turns {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+
+/* Another run with the same result, one click further away. */
+.other {
+  border-block-start: 1px solid var(--color-hairline);
+}
+
+.otherSummary {
+  padding-block: var(--space-3);
+  color: var(--color-teal);
+  font-weight: 600;
+  cursor: pointer;
 }

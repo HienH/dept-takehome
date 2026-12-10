@@ -24,7 +24,7 @@ export function MustWin({
 
     return (
       <div key={question.id} className={styles.mustWin}>
-        <h3>Must win: {question.text}</h3>
+        <h4>Must win: {question.text}</h4>
         <p>
           {brand} should be in every answer to this question.{" "}
           {leftOut && (

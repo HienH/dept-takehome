@@ -7,7 +7,7 @@ import type { AnswerTurnProps } from "./answer-turn.types"
 export function AnswerTurn({ turn, saved, failures }: AnswerTurnProps) {
   return (
     <div className={styles.turn}>
-      <h4>Turn {turn}</h4>
+      <h5>Turn {turn}</h5>
       {failures.map((failure) => (
         <p key={failure.ukDateTime} className={styles.failure}>
           Failed on {formatDateTime(failure.ukDateTime)} UK time after{" "}

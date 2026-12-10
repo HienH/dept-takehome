@@ -1,0 +1,45 @@
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.summary {
+  color: var(--color-muted);
+}
+
+/* Two tabs on a hairline; the current one is underlined in teal. */
+.tabs {
+  display: flex;
+  gap: var(--space-5);
+  max-width: none;
+  padding: 0;
+  list-style: none;
+  border-block-end: 1px solid var(--color-hairline);
+}
+
+.tab {
+  display: inline-block;
+  margin-block-end: -1px;
+  padding-block: var(--space-3);
+  border-block-end: 3px solid transparent;
+  color: var(--color-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.tab:hover {
+  color: var(--color-heading);
+  border-block-end-color: var(--color-hairline);
+}
+
+.tab[aria-current="page"] {
+  color: var(--color-heading);
+  border-block-end-color: var(--color-teal);
+}

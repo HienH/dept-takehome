@@ -49,7 +49,7 @@ export function Bookability({
         </tbody>
       </DataTable>
 
-      <h3>In the real apps</h3>
+      <h4>In the real apps</h4>
       <p>
         The API cannot show level 3 (availability shown) or level 4 (booking
         inside the assistant). Those are checked by hand in the real apps and

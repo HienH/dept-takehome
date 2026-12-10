@@ -1,18 +1,23 @@
 import { formatWhole } from "@/shared/lib/format-number"
 import { DataTable } from "@/shared/ui/data-table"
 import { capitalise } from "../../../lib/capitalise"
+import styles from "./left-out-keywords.module.css"
 import type { LeftOutKeywordsProps } from "./left-out-keywords.types"
 
-/** The searches kept out of every number, each with its reason. */
+/** The searches kept out of every number, each with its reason, closed by default. */
 export function LeftOutKeywords({
   leftOut,
   flaggedKeywords,
 }: LeftOutKeywordsProps) {
   if (leftOut.length === 0 && flaggedKeywords.length === 0) return null
 
+  const count = leftOut.length + flaggedKeywords.length
+
   return (
-    <>
-      <h3>Searches left out</h3>
+    <details className={styles.disclosure}>
+      <summary className={styles.summary}>
+        {count} {count === 1 ? "search" : "searches"} left out of the numbers
+      </summary>
       <DataTable caption="Searches left out of the numbers, and why">
         <thead>
           <tr>
@@ -42,6 +47,6 @@ export function LeftOutKeywords({
           ))}
         </tbody>
       </DataTable>
-    </>
+    </details>
   )
 }

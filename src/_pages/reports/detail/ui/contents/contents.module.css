@@ -1,7 +1,7 @@
 .contents {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--space-3);
   padding-block: var(--space-4);
   border-block: 1px solid var(--color-hairline);
 }
@@ -10,18 +10,39 @@
   font-size: var(--text-base);
 }
 
-/* One column on a phone, flowing into more as the page widens. */
-.list {
+/* One part per column on a wide screen, stacked on a phone. */
+.parts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--space-4) var(--space-6);
   max-width: none;
   margin: 0;
   padding: 0;
   list-style: none;
-  columns: 15rem;
-  column-gap: var(--space-6);
   font-size: var(--text-sm);
 }
 
-.list a {
+.part {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.partLink {
+  padding-block: var(--space-1);
+  color: var(--color-heading);
+  font-family: var(--font-heading);
+  font-size: var(--text-base);
+  font-weight: 600;
+}
+
+.sections {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sections a {
   display: inline-block;
   padding-block: var(--space-1);
 }

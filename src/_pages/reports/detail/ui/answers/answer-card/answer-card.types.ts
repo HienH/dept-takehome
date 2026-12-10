@@ -1,7 +1,8 @@
-import type { ReportAnswer } from "@/entities/report"
+import type { RunGroup } from "../../../lib/answer-anchor"
 import type { AuditNames } from "@/shared/domain"
 
 export interface AnswerCardProps {
   brand: AuditNames["brand"]
-  answer: ReportAnswer
+  /** Runs of one question on one engine with the same result, in run order. */
+  runs: RunGroup
 }
