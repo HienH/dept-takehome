@@ -16,6 +16,7 @@ import { draftQuestions } from "./draft"
 import { searchQuestion } from "./search-question"
 
 export { approveQuestions } from "./approve"
+export { buildCityQuestions } from "./city"
 
 /**
  * DRAFT: writes `questions.json` for the operator to review. Redrafting keeps

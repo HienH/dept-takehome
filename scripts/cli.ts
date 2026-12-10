@@ -31,12 +31,11 @@ export function setFlag(id: string | undefined): QuestionSetFile {
 /** The city folder: data/audits/specsavers-eye-test/london/ */
 export const cityRef = cityFlag("london")
 
+/** The imported first question set, until the scripts take --set. */
+export const firstSet = setFlag("2026-12-10")
+
 /** London with the imported first question set, until the scripts take --city and --set. */
-export const audit = auditForCity(
-  brand,
-  readCity(cityRef),
-  setFlag("2026-12-10"),
-)
+export const audit = auditForCity(brand, readCity(cityRef), firstSet)
 
 /** Parses the flags a script accepts; any other flag is an error. */
 export function flags<T extends ParseArgsOptionsConfig>(options: T) {
