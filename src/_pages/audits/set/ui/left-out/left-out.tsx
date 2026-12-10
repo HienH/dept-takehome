@@ -1,3 +1,4 @@
+import { Disclosure } from "@/shared/ui/disclosure"
 import styles from "./left-out.module.css"
 import type { LeftOutProps } from "./left-out.types"
 
@@ -5,11 +6,10 @@ import type { LeftOutProps } from "./left-out.types"
 export function LeftOut({ searches }: LeftOutProps) {
   if (searches.length === 0) return null
   return (
-    <details className={styles.disclosure}>
-      <summary className={styles.summary}>
-        Left out of the questions ({searches.length}{" "}
-        {searches.length === 1 ? "search" : "searches"})
-      </summary>
+    <Disclosure
+      className={styles.disclosure}
+      summary={`Left out of the questions (${searches.length} ${searches.length === 1 ? "search" : "searches"})`}
+    >
       <ul className={styles.list}>
         {searches.map(({ keyword, reason }) => (
           <li key={keyword} className={styles.search}>
@@ -18,6 +18,6 @@ export function LeftOut({ searches }: LeftOutProps) {
           </li>
         ))}
       </ul>
-    </details>
+    </Disclosure>
   )
 }

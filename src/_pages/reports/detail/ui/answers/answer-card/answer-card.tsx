@@ -1,6 +1,7 @@
 import type { ReportAnswer } from "@/entities/report"
 import { engineNames } from "../../../config/engine-names"
 import { answerAnchorId, runNumbers } from "../../../lib/answer-anchor"
+import { turnThree } from "../../../lib/turn-three"
 import { capitalise } from "@/shared/lib/capitalise"
 import styles from "./answer-card.module.css"
 import type { AnswerCardProps } from "./answer-card.types"
@@ -11,7 +12,7 @@ import { AnswerTurn } from "./answer-turn"
 /**
  * The runs of one question on one engine that came out the same way, closed
  * by default: the summary names the question and model, and opening it shows
- * the first run's labels and two turns. The other runs stay one click further
+ * the first run's labels and its questions (a third on must-win answers). The other runs stay one click further
  * away. A link to any of these runs opens it (see the answer filter).
  */
 export function AnswerCard({ brand, runs }: AnswerCardProps) {
@@ -51,9 +52,9 @@ export function AnswerCard({ brand, runs }: AnswerCardProps) {
   )
 }
 
-/** One run's labels, then both turns side by side, on one panel. */
+/** One run's labels, then its questions in order, on one panel. */
 function RunDetail({ brand, answer }: { brand: string; answer: ReportAnswer }) {
-  const { turn1, turn2, failures } = answer
+  const { turn1, turn2, failures, whyNotNamed } = answer
   return (
     <div className={styles.run}>
       <AnswerLabels brand={brand} answer={answer} />
@@ -68,6 +69,7 @@ function RunDetail({ brand, answer }: { brand: string; answer: ReportAnswer }) {
           saved={turn2}
           failures={failures.filter((failure) => failure.turn === 2)}
         />
+        {whyNotNamed && <AnswerTurn turn={3} {...turnThree(whyNotNamed)} />}
       </div>
     </div>
   )

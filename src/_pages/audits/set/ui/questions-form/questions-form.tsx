@@ -39,6 +39,7 @@ export function QuestionsForm({
             key={card.groupId}
             title={card.title}
             searches={card.searches}
+            facts={card.facts}
             mustWin={
               <label className={styles.mustWin}>
                 <input

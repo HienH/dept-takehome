@@ -14,7 +14,7 @@
 /* The panel is the measure here: the finding and its notes run its full width. */
 .sentence {
   max-width: none;
-  font-size: var(--text-lg);
+  font-size: var(--text-md);
   /* Fill each line before wrapping, rather than balancing two short ones. */
   text-wrap: pretty;
 }
@@ -27,7 +27,7 @@
 
 @media (min-width: 48rem) {
   .sentence {
-    font-size: var(--text-xl);
+    font-size: var(--text-lg);
   }
 }
 
@@ -42,7 +42,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-2);
-  padding: var(--space-4);
+  padding: var(--space-3) var(--space-4);
   border-radius: var(--radius);
   background: var(--color-layer);
 }
@@ -61,7 +61,7 @@
   gap: var(--space-1) var(--space-3);
   color: var(--color-heading);
   font-family: var(--font-heading);
-  font-size: var(--text-base);
+  font-size: var(--text-sm);
   font-weight: 600;
 }
 

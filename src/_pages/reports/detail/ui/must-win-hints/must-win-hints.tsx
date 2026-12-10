@@ -3,8 +3,8 @@ import { Section } from "@/shared/ui/section"
 import { engineNames } from "../../config/engine-names"
 import { sections } from "../../config/sections"
 import { answerAnchorId, groupByQuestion } from "../../lib/answer-anchor"
-import { AnswerText } from "../answers/answer-card/answer-text"
-import { TurnFailure, TurnPrompt } from "../turn-parts"
+import { turnThree } from "../../lib/turn-three"
+import { AnswerTurn } from "../answers/answer-card/answer-turn"
 import styles from "./must-win-hints.module.css"
 import type { MustWinHintsProps } from "./must-win-hints.types"
 
@@ -30,9 +30,9 @@ export function MustWinHints({
     <Section {...sections.mustWinHints}>
       <p>
         On must-win questions, when the first answer left {brand} out, we asked
-        the AI why in the same chat, after the two measured turns. Each reply is
-        a hint, not proof: the AI may invent a reason. The replies are not
-        labelled or counted.
+        the AI why in the same chat, after the two measured turns. One
+        conversation is shown per question. Each reply is a hint, not proof: the
+        AI may invent a reason. The replies are not labelled or counted.
       </p>
       <ul className={styles.questions}>
         {groupByQuestion(asked).map(({ question, answers: runs }) => (
@@ -40,13 +40,7 @@ export function MustWinHints({
             <h4 className={styles.questionText}>
               &ldquo;{question.text}&rdquo;
             </h4>
-            <ul className={styles.replies}>
-              {runs.map((answer) => (
-                <li key={answer.result.answerId} className={styles.reply}>
-                  <Reply answer={answer} answersPage={answersPage} />
-                </li>
-              ))}
-            </ul>
+            <Reply answer={shownRun(runs)} answersPage={answersPage} />
           </li>
         ))}
       </ul>
@@ -54,7 +48,18 @@ export function MustWinHints({
   )
 }
 
-/** One run's follow-up: its reply behind a click, or why it failed. */
+/** The first run whose follow-up came back, else the first run (its failure shows). */
+function shownRun(runs: AskedAnswer[]): AskedAnswer {
+  const run =
+    runs.find(({ whyNotNamed }) => whyNotNamed.kind === "reply") ?? runs[0]
+  if (!run) throw new Error("A must-win question group has no answers")
+  return run
+}
+
+/**
+ * One conversation behind a click: question 2 and its reply, then question 3,
+ * so the follow-up reads in the order it was asked.
+ */
 function Reply({
   answer,
   answersPage,
@@ -62,26 +67,21 @@ function Reply({
   answer: AskedAnswer
   answersPage: string
 }) {
-  const { result, run, whyNotNamed } = answer
-  const name = `${engineNames[result.engine]}, run ${run}`
-
-  if (whyNotNamed.kind === "failed") {
-    return (
-      <div className={styles.failed}>
-        <p className={styles.runName}>{name}</p>
-        <TurnFailure failure={whyNotNamed.failure} />
-      </div>
-    )
-  }
-
+  const { result, turn2, failures, whyNotNamed } = answer
   return (
     <details>
-      <summary className={styles.summary}>{name}</summary>
+      <summary className={styles.summary}>
+        Read the conversation ({engineNames[result.engine]})
+      </summary>
       <div className={styles.body}>
-        <TurnPrompt prompt={whyNotNamed.turn.prompt} />
-        <AnswerText text={whyNotNamed.turn.text} />
+        <AnswerTurn
+          turn={2}
+          saved={turn2}
+          failures={failures.filter((failure) => failure.turn === 2)}
+        />
+        <AnswerTurn turn={3} {...turnThree(whyNotNamed)} />
         <a href={`${answersPage}#${answerAnchorId(result)}`}>
-          See the measured answer
+          See the whole answer
         </a>
       </div>
     </details>
