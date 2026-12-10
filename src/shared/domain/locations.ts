@@ -14,6 +14,27 @@ export const DataForSeoLocationSchema = z.object({
 })
 export type DataForSeoLocation = z.infer<typeof DataForSeoLocationSchema>
 
+/** DataForSEO's location type for a city; only cities are added to an audit. */
+export const cityType = "City"
+
+/**
+ * The city a location code names in the list, with its parent as its region;
+ * null when the code is not a city in the list.
+ */
+export function cityOfLocation(
+  locations: DataForSeoLocation[],
+  locationCode: number,
+  defaults: { country: string; languageCode: string; timezone: string },
+): City | null {
+  const location = locations.find(
+    (each) => each.locationCode === locationCode && each.type === cityType,
+  )
+  if (!location) return null
+  const parent =
+    locations.find((each) => each.locationCode === location.parentCode) ?? null
+  return cityFromLocation(location, parent, defaults)
+}
+
 /** A city's settings from its location; the region is the parent location, or the city itself when it has none. */
 export function cityFromLocation(
   location: DataForSeoLocation,

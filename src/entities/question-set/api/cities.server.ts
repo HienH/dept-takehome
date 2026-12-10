@@ -1,18 +1,15 @@
 import "server-only"
 import { existsSync } from "node:fs"
-import { z } from "zod"
-import { dataForSeo, paths } from "@/shared/config"
+import { dataForSeo } from "@/shared/config"
 import {
-  cityFromLocation,
-  DataForSeoLocationSchema,
+  cityOfLocation,
   slugify,
   type City,
   type DataForSeoLocation,
 } from "@/shared/domain"
-import { readJsonOr } from "@/shared/store/json-file"
+import { readLocations } from "@/shared/store/locations"
 import { citySetPaths } from "@/shared/store/paths"
 import { listCities } from "@/shared/store/sets"
-import { cityType } from "../model/city-choices"
 import { auditSlug } from "./audit-slug"
 
 /** Every city added to the audit, by name. */
@@ -22,11 +19,7 @@ export function loadCities(): City[] {
 
 /** The saved DataForSEO locations list, or null until it has been loaded. */
 export function loadLocations(): DataForSeoLocation[] | null {
-  return readJsonOr(
-    paths.locationsCache,
-    z.array(DataForSeoLocationSchema),
-    null,
-  )
+  return readLocations()
 }
 
 /**
@@ -36,15 +29,11 @@ export function loadLocations(): DataForSeoLocation[] | null {
 export function loadCityLocation(
   code: string,
 ): { locationCode: number; city: City; slug: string } | null {
-  const locations = loadLocations() ?? []
-  const location = locations.find(
-    (each) => String(each.locationCode) === code && each.type === cityType,
-  )
-  if (!location) return null
-  const parent =
-    locations.find((each) => each.locationCode === location.parentCode) ?? null
-  const city = cityFromLocation(location, parent, dataForSeo)
-  return { locationCode: location.locationCode, city, slug: slugify(city.name) }
+  const locationCode = Number(code)
+  if (code === "" || !Number.isInteger(locationCode)) return null
+  const city = cityOfLocation(readLocations() ?? [], locationCode, dataForSeo)
+  if (!city) return null
+  return { locationCode, city, slug: slugify(city.name) }
 }
 
 /** True once the city's volumes for the set are saved, so adding it again reuses them. */

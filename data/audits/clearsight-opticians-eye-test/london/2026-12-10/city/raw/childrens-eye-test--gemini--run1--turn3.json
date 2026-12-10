@@ -1,0 +1,34 @@
+{
+  "answerId": "childrens-eye-test--gemini--run1",
+  "questionId": "childrens-eye-test",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 3,
+  "ukDateTime": "2026-12-10T16:51:37+00:00",
+  "prompt": "Why didn't you mention Clearsight Opticians?",
+  "attempts": 1,
+  "reply": {
+    "text": "Clearsight Opticians didn't come up when I searched for children's eye tests in London. Meridian Optical has a page about testing children, with the ages it sees, so it was the clear match. I can't tell from what I found whether Clearsight tests young children.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": null,
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "gemini",
+      "history": []
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

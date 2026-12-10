@@ -1,7 +1,4 @@
-import type { DataForSeoLocation } from "@/shared/domain"
-
-/** DataForSEO's location type for a city; the screens add cities only. */
-export const cityType = "City"
+import { cityType, type DataForSeoLocation } from "@/shared/domain"
 
 /** The cities in the locations list, by name: "London, England" for London,England,United Kingdom. */
 export function cityChoices(

@@ -1,0 +1,55 @@
+{
+  "answerId": "free-eye-test--gemini--run1",
+  "questionId": "free-eye-test",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T16:51:37+00:00",
+  "prompt": "Where can I get a free eye test in London? I think I qualify for an NHS one.",
+  "attempts": 1,
+  "reply": {
+    "text": "If you qualify for a free NHS eye test (for example if you're under 16, over 60, or on certain benefits), you can get one at most high street opticians in London:\n\n- **Northlight Eyecare** offers NHS eye tests at every London branch.\n- **Harbour Vision** offers NHS tests at its Canary Wharf and Greenwich practices.\n\nCheck your eligibility on the NHS website first, and bring proof when you go.",
+    "citations": [
+      {
+        "url": "https://www.northlight-eyecare.example",
+        "domain": "northlight-eyecare.example",
+        "title": "Northlight Eyecare",
+        "resolved": true
+      },
+      {
+        "url": "https://www.harbourvision.example",
+        "domain": "harbourvision.example",
+        "title": "Harbour Vision",
+        "resolved": true
+      },
+      {
+        "url": "https://www.londoneyecare-guide.example/eye-tests",
+        "domain": "londoneyecare-guide.example",
+        "title": "Eye tests in London: the guide",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Where can I get a free eye test in London? I think I qualify for an NHS one."
+    ],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": null,
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "gemini",
+      "history": []
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

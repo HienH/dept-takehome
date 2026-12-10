@@ -1,0 +1,43 @@
+{
+  "answerId": "childrens-eye-test--gemini--run1",
+  "questionId": "childrens-eye-test",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T16:51:37+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "Meridian Optical. A dedicated children's optometrist will keep a 7 year old relaxed, and the picture charts suit that age.",
+    "citations": [
+      {
+        "url": "https://www.meridian-optical.example/childrens-eye-tests",
+        "domain": "meridian-optical.example",
+        "title": "Children's eye tests | Meridian Optical",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Where can I book a children's eye test in London for my 7 year old?"
+    ],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": null,
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "gemini",
+      "history": []
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

@@ -1,11 +1,9 @@
 import { createInterface } from "node:readline/promises"
 import { parseArgs, type ParseArgsOptionsConfig } from "node:util"
-import { z } from "zod"
 import { dataForSeo, paths, specsaversEyeTest } from "../src/shared/config"
 import {
   auditSlugOf,
-  cityFromLocation,
-  DataForSeoLocationSchema,
+  cityOfLocation,
   RunRefSchema,
   type City,
   type CityRef,
@@ -14,7 +12,7 @@ import {
   type TurnUsage,
 } from "../src/shared/domain"
 import { requireEnv } from "../src/shared/lib/env"
-import { readJsonOr } from "../src/shared/store/json-file"
+import { readLocations } from "../src/shared/store/locations"
 import { readSet } from "../src/shared/store/sets"
 
 /** The one brand and service every script works on. */
@@ -61,25 +59,19 @@ export function locationFlag(code: string | undefined): City {
   if (code === undefined || !Number.isInteger(locationCode)) {
     throw new Error("Pass the DataForSEO location code: --location <code>")
   }
-  const locations = readJsonOr(
-    paths.locationsCache,
-    z.array(DataForSeoLocationSchema),
-    null,
-  )
+  const locations = readLocations()
   if (locations === null) {
     throw new Error(
       `${paths.locationsCache} is missing. Run npm run locations first.`,
     )
   }
-  const location = locations.find((l) => l.locationCode === locationCode)
-  if (!location) {
+  const city = cityOfLocation(locations, locationCode, dataForSeo)
+  if (!city) {
     throw new Error(
-      `Location ${locationCode} is not in ${paths.locationsCache}`,
+      `Location ${locationCode} is not a city in ${paths.locationsCache}`,
     )
   }
-  const parent =
-    locations.find((l) => l.locationCode === location.parentCode) ?? null
-  return cityFromLocation(location, parent, dataForSeo)
+  return city
 }
 
 /** The keys a script needs, by name. Throws naming any that are missing. */

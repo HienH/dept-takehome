@@ -3,7 +3,7 @@ import type {
   AppCheckFile,
   HandChecksFile,
 } from "../../src/shared/domain"
-import { businesses } from "./audit"
+import { businesses } from "./brand"
 
 /*
  * The files an operator fills in by hand, filled in for the sample.

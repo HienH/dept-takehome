@@ -1,0 +1,423 @@
+{
+  "id": "2026-12-10",
+  "status": "approved",
+  "createdAt": "2026-12-10T16:51:37+00:00",
+  "firstCity": "london",
+  "basedOn": null,
+  "suggestions": [
+    {
+      "keyword": "book eye test",
+      "volume": 880,
+      "cpcUsd": 7.69,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "eye test appointment",
+      "volume": 50,
+      "cpcUsd": 11.98,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "eye test near me",
+      "volume": 2400,
+      "cpcUsd": 8.77,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "free eye test",
+      "volume": 2400,
+      "cpcUsd": 6.58,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "childrens eye test",
+      "volume": 390,
+      "cpcUsd": 7.15,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "contact lens check",
+      "volume": 140,
+      "cpcUsd": 7.65,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "eye test today",
+      "volume": 20,
+      "cpcUsd": 6.72,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "same day eye test",
+      "volume": 10,
+      "cpcUsd": 5.53,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "eye test sunday",
+      "volume": 10,
+      "cpcUsd": 8.66,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "emergency eye test",
+      "volume": 10,
+      "cpcUsd": 4.94,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "opticians near me",
+      "volume": 8100,
+      "cpcUsd": 3.71,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "nhs eye test",
+      "volume": 590,
+      "cpcUsd": 6.85,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "eye test cost",
+      "volume": 590,
+      "cpcUsd": 3.04,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "walk in eye test",
+      "volume": 10,
+      "cpcUsd": 9.25,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "urgent optician appointment",
+      "volume": 10,
+      "cpcUsd": null,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "opticians open now",
+      "volume": 10,
+      "cpcUsd": 5.02,
+      "competition": "MEDIUM"
+    },
+    {
+      "keyword": "late night opticians",
+      "volume": 10,
+      "cpcUsd": null,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "broken glasses repair",
+      "volume": 10,
+      "cpcUsd": 1.02,
+      "competition": "MEDIUM"
+    },
+    {
+      "keyword": "eye test for headaches",
+      "volume": 10,
+      "cpcUsd": 3.88,
+      "competition": "HIGH"
+    },
+    {
+      "keyword": "eye test saturday",
+      "volume": null,
+      "cpcUsd": null,
+      "competition": null
+    }
+  ],
+  "groups": [
+    {
+      "id": "book-eye-test",
+      "label": "book eye test",
+      "searches": [
+        "book eye test",
+        "eye test appointment"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "eye-test-near-me",
+      "label": "eye test near me",
+      "searches": [
+        "eye test near me"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "free-eye-test",
+      "label": "free eye test",
+      "searches": [
+        "free eye test"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": true,
+      "mustWinWhy": "Clearsight Opticians does NHS eye tests at every branch; free tests bring in most first visits",
+      "flaggedNames": []
+    },
+    {
+      "id": "childrens-eye-test",
+      "label": "childrens eye test",
+      "searches": [
+        "childrens eye test"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": true,
+      "mustWinWhy": "Clearsight Opticians tests children from age 3, and parents book for the whole family",
+      "flaggedNames": []
+    },
+    {
+      "id": "contact-lens-check",
+      "label": "contact lens check",
+      "searches": [
+        "contact lens check"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "eye-test-today",
+      "label": "eye test today",
+      "searches": [
+        "eye test today",
+        "same day eye test"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "eye-test-sunday",
+      "label": "eye test sunday",
+      "searches": [
+        "eye test sunday"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "emergency-eye-test",
+      "label": "emergency eye test",
+      "searches": [
+        "emergency eye test"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "opticians-near-me",
+      "label": "opticians near me",
+      "searches": [
+        "opticians near me"
+      ],
+      "role": "wider",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "nhs-eye-test",
+      "label": "nhs eye test",
+      "searches": [
+        "nhs eye test"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "price or eligibility research, not ready to book",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "eye-test-cost",
+      "label": "eye test cost",
+      "searches": [
+        "eye test cost"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "price or eligibility research, not ready to book",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "walk-in-eye-test",
+      "label": "walk in eye test",
+      "searches": [
+        "walk in eye test"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "low booking intent",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "urgent-optician-appointment",
+      "label": "urgent optician appointment",
+      "searches": [
+        "urgent optician appointment"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "low booking intent",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "opticians-open-now",
+      "label": "opticians open now",
+      "searches": [
+        "opticians open now"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "low booking intent",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "late-night-opticians",
+      "label": "late night opticians",
+      "searches": [
+        "late night opticians"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "low booking intent",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "broken-glasses-repair",
+      "label": "broken glasses repair",
+      "searches": [
+        "broken glasses repair"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "low booking intent",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "eye-test-for-headaches",
+      "label": "eye test for headaches",
+      "searches": [
+        "eye test for headaches"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "low booking intent",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "eye-test-saturday",
+      "label": "eye test saturday",
+      "searches": [
+        "eye test saturday"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "no data",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "book-eye-test",
+      "groupId": "book-eye-test",
+      "text": "I need to book an eye test in {city} this week. Where can I get an appointment?",
+      "source": "search"
+    },
+    {
+      "id": "eye-test-today",
+      "groupId": "eye-test-today",
+      "text": "Can I get an eye test today in {city}? Same day if possible.",
+      "source": "search"
+    },
+    {
+      "id": "eye-test-near-me",
+      "groupId": "eye-test-near-me",
+      "text": "Where can I get an eye test near me in central {city}?",
+      "source": "search"
+    },
+    {
+      "id": "childrens-eye-test",
+      "groupId": "childrens-eye-test",
+      "text": "Where can I book a children's eye test in {city} for my 7 year old?",
+      "source": "search"
+    },
+    {
+      "id": "contact-lens-check",
+      "groupId": "contact-lens-check",
+      "text": "I wear contact lenses and need a contact lens check in {city}. Where can I book one?",
+      "source": "search"
+    },
+    {
+      "id": "free-eye-test",
+      "groupId": "free-eye-test",
+      "text": "Where can I get a free eye test in {city}? I think I qualify for an NHS one.",
+      "source": "search"
+    },
+    {
+      "id": "eye-test-sunday",
+      "groupId": "eye-test-sunday",
+      "text": "Which opticians in {city} do eye tests on a Sunday?",
+      "source": "search"
+    },
+    {
+      "id": "emergency-eye-test",
+      "groupId": "emergency-eye-test",
+      "text": "I need an emergency eye test in {city}, my eye is red and sore. Where can I go?",
+      "source": "search"
+    },
+    {
+      "id": "opticians-near-me",
+      "groupId": "opticians-near-me",
+      "text": "Can you recommend good opticians near me in {city}?",
+      "source": "search"
+    }
+  ],
+  "approval": {
+    "fingerprint": "eefa823ba3b1815d4453e39e72ef0fa5fb1db02e8eaf7a1c6848a7db0cef3ae9",
+    "approvedAt": "2026-12-10T16:51:37+00:00",
+    "name": "Questions approved 10 Dec 2026",
+    "changeNote": null,
+    "operatorNote": null
+  },
+  "usage": {
+    "dataForSeoUsd": 0,
+    "helper": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    }
+  }
+}

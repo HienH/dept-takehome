@@ -100,7 +100,6 @@ export const questionLimits = {
 }
 
 export const promptVersions = {
-  drafter: "drafter-v1",
   labeller: "labeller-v2",
   merger: "merger-v2",
   planner: "planner-v1",

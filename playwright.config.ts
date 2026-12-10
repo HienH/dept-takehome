@@ -1,6 +1,7 @@
 import { defineConfig, devices } from "@playwright/test"
 
-const port = 3000
+// Not 3000, so a local run never reuses a dev server by mistake.
+const port = 3693
 
 /** Runs against the production build: `npm run build` first. */
 export default defineConfig({

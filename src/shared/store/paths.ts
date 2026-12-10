@@ -12,18 +12,11 @@ export interface SetPaths {
   suggestFailure: (id: string) => string
 }
 
-/**
- * data/audits/<brand>-<service>/<city>/: city.json, and from before step 4
- * keywords.json, keywords.raw.json, questions.json
- */
+/** data/audits/<brand>-<service>/<city>/: city.json, sets/, and a folder per run date */
 export interface CityPaths {
   cityDir: string
   /** The city's settings, written when the city is added. */
   citySettings: string
-  keywords: string
-  /** The keyword source's reply as received, saved before it is mapped. */
-  keywordsRaw: string
-  questions: string
 }
 
 /** <city folder>/sets/<set id>/: the city's volumes and questions for one set. */
@@ -88,9 +81,6 @@ export function cityPaths(ref: CityRef): CityPaths {
   return {
     cityDir,
     citySettings: join(cityDir, "city.json"),
-    keywords: join(cityDir, "keywords.json"),
-    keywordsRaw: join(cityDir, "keywords.raw.json"),
-    questions: join(cityDir, "questions.json"),
   }
 }
 

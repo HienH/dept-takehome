@@ -1,0 +1,50 @@
+{
+  "answerId": "childrens-eye-test--gemini--run1",
+  "labellerModel": "sample",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T16:51:41+00:00",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Meridian Optical",
+        "Harbour Vision"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "has a children's optometrist",
+          "kind": "service",
+          "business": "Meridian Optical",
+          "aboutBrand": false
+        },
+        {
+          "text": "has weekend slots",
+          "kind": "hours",
+          "business": "Harbour Vision",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Meridian Optical",
+      "pickIsBrand": false,
+      "reasons": [
+        "dedicated children's optometrist",
+        "suits a 7 year old"
+      ]
+    }
+  }
+}
