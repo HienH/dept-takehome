@@ -70,11 +70,11 @@ test("the raw answer filter narrows the list and clears", async ({ page }) => {
   await openSampleReport(page)
   const answers = page.locator("#answers")
   const status = answers.getByRole("status")
-  const total = await answers.locator("article").count()
+  const total = await answers.locator("details").count()
   await expect(status).toHaveText(`Showing ${total} of ${total} answers`)
 
   await answers.getByLabel("Engine").selectOption({ label: "ChatGPT" })
-  const shown = answers.locator("li:not([hidden]) > article")
+  const shown = answers.locator("li:not([hidden]) > details")
   await expect(status).not.toHaveText(`Showing ${total} of ${total} answers`)
   const shownCount = await shown.count()
   expect(shownCount).toBeGreaterThan(0)
@@ -86,7 +86,7 @@ test("the raw answer filter narrows the list and clears", async ({ page }) => {
   await expect(status).toHaveText(`Showing ${total} of ${total} answers`)
 })
 
-test("a plan evidence link jumps to its answer and clears a filter that hid it", async ({
+test("a plan evidence link opens its answer and clears a filter that hid it", async ({
   page,
 }) => {
   await openSampleReport(page)
@@ -100,12 +100,27 @@ test("a plan evidence link jumps to its answer and clears a filter that hid it",
   const targetId = (await link.getAttribute("href"))!.slice(1)
   const target = page.locator(`[id="${targetId}"]`)
   await expect(target).toBeHidden()
+  await expect(target).not.toHaveAttribute("open")
 
   await link.click()
   await expect(page).toHaveURL(new RegExp(`#${targetId}$`))
-  await expect(target).toBeVisible()
+  await expect(target).toHaveAttribute("open")
+  await expect(target.getByRole("heading", { name: "Turn 2" })).toBeVisible()
   await expect(target).toBeInViewport()
   await expect(answers.getByLabel("Engine")).toHaveValue("all")
+})
+
+test("an answer named in the URL opens on load", async ({ page }) => {
+  await openSampleReport(page)
+  const targetId = await page
+    .locator("#answers details")
+    .last()
+    .getAttribute("id")
+  await page.goto(`${page.url()}#${targetId}`)
+  await page.reload()
+  const target = page.locator(`[id="${targetId}"]`)
+  await expect(target).toHaveAttribute("open")
+  await expect(target).toBeInViewport()
 })
 
 test("an unknown report path is a 404", async ({ page }) => {

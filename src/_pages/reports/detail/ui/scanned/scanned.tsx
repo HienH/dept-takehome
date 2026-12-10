@@ -7,6 +7,7 @@ import { Panel } from "@/shared/ui/panel"
 import { Section } from "@/shared/ui/section"
 import { engineNames } from "../../config/engine-names"
 import { exclusionLabels, exclusions } from "../../config/exclusion-labels"
+import { capitalise } from "../../lib/capitalise"
 import { LocationSent } from "./location-sent"
 import styles from "./scanned.module.css"
 import type { ScannedProps } from "./scanned.types"
@@ -22,7 +23,7 @@ export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
           <dt>Brand</dt>
           <dd>{audit.brand}</dd>
           <dt>Service</dt>
-          <dd>{audit.service}</dd>
+          <dd>{capitalise(audit.service)}</dd>
           <dt>City</dt>
           <dd>{audit.city}</dd>
           <dt>Run date</dt>

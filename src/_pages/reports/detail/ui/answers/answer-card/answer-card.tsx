@@ -6,37 +6,38 @@ import { AnswerLabels } from "./answer-labels"
 import { answerStatus } from "./answer-status"
 import { AnswerTurn } from "./answer-turn"
 
-/** One run of one question on one engine: both turns and their labels. */
+/**
+ * One run of one question on one engine, closed by default: the summary says
+ * what happened, and opening it shows both turns and their labels. A link to
+ * the answer opens it (see the answer filter).
+ */
 export function AnswerCard({ brand, answer }: AnswerCardProps) {
   const { result, run, turn1, turn2, failures } = answer
-  const anchorId = answerAnchorId(result.answerId)
 
   return (
-    <article
-      id={anchorId}
-      aria-labelledby={`${anchorId}-title`}
-      className={styles.card}
-    >
-      <header className={styles.header}>
-        <h3 id={`${anchorId}-title`}>{result.question.text}</h3>
-        <p className={styles.meta}>
+    <details id={answerAnchorId(result.answerId)} className={styles.card}>
+      <summary className={styles.summary}>
+        <h3>{result.question.text}</h3>
+        <span className={styles.meta}>
           {engineNames[result.engine]}, run {run}
-        </p>
-        <p className={styles.status}>{answerStatus(result)}</p>
-      </header>
-      <AnswerLabels brand={brand} answer={answer} />
-      <div className={styles.turns}>
-        <AnswerTurn
-          turn={1}
-          saved={turn1}
-          failures={failures.filter((failure) => failure.turn === 1)}
-        />
-        <AnswerTurn
-          turn={2}
-          saved={turn2}
-          failures={failures.filter((failure) => failure.turn === 2)}
-        />
+        </span>
+        <span className={styles.status}>{answerStatus(result, brand)}</span>
+      </summary>
+      <div className={styles.body}>
+        <AnswerLabels brand={brand} answer={answer} />
+        <div className={styles.turns}>
+          <AnswerTurn
+            turn={1}
+            saved={turn1}
+            failures={failures.filter((failure) => failure.turn === 1)}
+          />
+          <AnswerTurn
+            turn={2}
+            saved={turn2}
+            failures={failures.filter((failure) => failure.turn === 2)}
+          />
+        </div>
       </div>
-    </article>
+    </details>
   )
 }
