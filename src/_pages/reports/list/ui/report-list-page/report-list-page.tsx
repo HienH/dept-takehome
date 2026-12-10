@@ -4,11 +4,13 @@ import { Panel } from "@/shared/ui/panel"
 import { Section } from "@/shared/ui/section"
 import { HowItWorks } from "../how-it-works"
 import { ReportCard } from "../report-card"
+import { ReportFilter } from "../report-filter"
 import styles from "./report-list-page.module.css"
 
 /**
  * The home page: what the audit does in three steps, then every saved
- * report, newest first, read from data/audits at build time.
+ * report, newest first, read from data/audits at build time, filterable by
+ * question set.
  */
 export function ReportListPage() {
   const reports = listReports()
@@ -28,13 +30,16 @@ export function ReportListPage() {
       <HowItWorks />
       <Section id="saved-reports" title="Saved reports" level={2}>
         {reports.length > 0 ? (
-          <ul className={styles.list}>
-            {reports.map((report) => (
-              <li key={routes.report(report.ref)}>
-                <ReportCard report={report} />
-              </li>
-            ))}
-          </ul>
+          <ReportFilter
+            entries={reports.map((report) => ({
+              key: routes.report(report.ref),
+              questionSet: report.questionSet && {
+                id: report.questionSet.id,
+                name: report.questionSet.name,
+              },
+              card: <ReportCard report={report} />,
+            }))}
+          />
         ) : (
           <Panel>
             <div className={styles.empty}>
