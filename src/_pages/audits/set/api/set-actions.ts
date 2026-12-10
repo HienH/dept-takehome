@@ -1,5 +1,4 @@
 "use server"
-/* eslint-disable @typescript-eslint/require-await -- Next.js needs every server action to be async; the set file reads and writes are synchronous. */
 
 import { revalidatePath } from "next/cache"
 import { redirect } from "next/navigation"
@@ -14,13 +13,11 @@ import { routes } from "@/shared/config/routes"
 import {
   approveSet,
   confirmGroups,
-  copyAsDraft,
-  newSetId,
   setDraftQuestions,
   type QuestionSetFile,
 } from "@/shared/domain"
 import { requireLocal, runScript } from "@/shared/local"
-import { listSets, writeSet } from "@/shared/store/sets"
+import { writeSet } from "@/shared/store/sets"
 import { idleForm, type FormState } from "../model/form-state"
 import { fieldName } from "../model/field-names"
 import {
@@ -146,23 +143,6 @@ export async function saveQuestionsAction(
   // The pid lets the screen tell "starting" from "stopped" before the
   // script's first progress write.
   redirect(routes.runScreen(setId, started.slug, { pid: started.pid }))
-}
-
-/** "Edit as a new set": a draft copy at the question step, then its page. */
-export async function copyAsNewSetAction(setId: string): Promise<FormState> {
-  requireLocal()
-  const set = findSet(setId)
-  const now = new Date().toISOString()
-  let copy: QuestionSetFile
-  try {
-    const taken = listSets(auditSlug).map((other) => other.id)
-    copy = copyAsDraft(set, newSetId(now, taken), now)
-    writeSet(auditSlug, copy)
-  } catch (error) {
-    return failed(error)
-  }
-  revalidatePath(routes.home())
-  redirect(routes.set(copy.id))
 }
 
 /** The set a copy was made from; a copy whose original is gone cannot be approved. */

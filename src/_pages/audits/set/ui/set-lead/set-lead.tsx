@@ -58,6 +58,6 @@ export function SetLead({ set, original }: SetLeadProps) {
         </>
       )
     case "approved":
-      return <p>Locked: every city runs exactly these questions.{copied}</p>
+      return copied ? <p>{copied}</p> : null
   }
 }
