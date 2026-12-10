@@ -4,6 +4,7 @@ import { loadHome } from "@/entities/question-set/index.server"
 import { listReports } from "@/entities/report/index.server"
 import { routes } from "@/shared/config/routes"
 import { isLocalAudits } from "@/shared/local"
+import { ButtonLink } from "@/shared/ui/button"
 import { Panel } from "@/shared/ui/panel"
 import { HowItWorks } from "../how-it-works"
 import { SetBlock } from "../set-block"
@@ -34,6 +35,14 @@ export function HomePage() {
         </p>
       </header>
       <HowItWorks />
+      {local && (
+        <p>
+          <ButtonLink href={routes.newSet()} variant="primary">
+            <span aria-hidden="true">+&nbsp;</span>Start new city: data +
+            questions
+          </ButtonLink>
+        </p>
+      )}
       {blocks.length > 0 ? (
         <ol className={styles.blocks}>
           {blocks.map((block) => (

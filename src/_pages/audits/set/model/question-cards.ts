@@ -1,5 +1,6 @@
 import {
   searchVolume,
+  type KeywordMetric,
   type KeywordsFile,
   type QuestionSetFile,
   type SetGroup,
@@ -7,6 +8,7 @@ import {
 import { capitalise } from "@/shared/lib/capitalise"
 import { formatWhole } from "@/shared/lib/format-number"
 import type { OwnQuestion, QuestionCard } from "./question-card"
+import { searchVolumes } from "./search-volumes"
 import { searchQuestionOf } from "./set-form"
 
 /**
@@ -23,21 +25,24 @@ export function questionCards(
     .map((group) => ({
       groupId: group.id,
       title: capitalise(group.label),
-      searches: searchLine(group, volumes, city),
+      facts: factsLine(group, volumes, city),
+      searches: searchVolumes(group, [
+        ...set.suggestions,
+        ...(volumes === null ? [] : savedMetrics(volumes)),
+      ]),
       mustWin: group.mustWin,
       question: searchQuestionOf(set, group.id)?.text ?? "",
     }))
 }
 
-/** "From searches: “book eye test” · 930 a month in London · wider demand". */
-function searchLine(
+/** "930 a month in London · wider demand". */
+function factsLine(
   group: SetGroup,
   volumes: KeywordsFile | null,
   city: string | null,
 ): string {
-  const searches = group.searches.map((search) => `\u201c${search}\u201d`)
   const volume = volumes === null ? null : searchVolume(group.searches, volumes)
-  const facts = [
+  return [
     volume !== null && city !== null
       ? `${formatWhole(volume)} a month in ${city}`
       : null,
@@ -45,7 +50,20 @@ function searchLine(
   ]
     .filter((fact) => fact !== null)
     .map(keepTogether)
-  return [`From searches: ${searches.join(", ")}`, ...facts].join(" · ")
+    .join(" · ")
+}
+
+/** Every search in a saved volumes file, with its volume. */
+function savedMetrics(volumes: KeywordsFile): KeywordMetric[] {
+  return [
+    ...volumes.groups.flatMap((group) => group.keywords),
+    ...volumes.leftOut,
+  ].map(({ keyword, volume }) => ({
+    keyword,
+    volume,
+    cpcUsd: null,
+    competition: null,
+  }))
 }
 
 /** Non-breaking spaces, so "930 a month in London" never splits across lines. */

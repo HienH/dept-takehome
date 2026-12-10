@@ -3,7 +3,12 @@
 
 import { revalidatePath } from "next/cache"
 import { redirect } from "next/navigation"
-import { auditSlug, loadSet } from "@/entities/question-set/index.server"
+import {
+  auditSlug,
+  loadFirstCity,
+  loadSet,
+  startCityRun,
+} from "@/entities/question-set/index.server"
 import { questionLimits, specsaversEyeTest } from "@/shared/config"
 import { routes } from "@/shared/config/routes"
 import {
@@ -26,7 +31,10 @@ import {
 } from "../model/set-form"
 import { findSet } from "./set-route"
 
-/** Checkpoint 1: each group's role and must win. */
+/**
+ * Checkpoint 1: each group's intent. Confirming writes the questions straight
+ * away when the set has none yet (one paid Claude call).
+ */
 export async function saveGroupsAction(
   setId: string,
   _state: FormState,
@@ -34,25 +42,34 @@ export async function saveGroupsAction(
 ): Promise<FormState> {
   requireLocal()
   const set = findSet(setId)
+  let questions: number
   try {
-    const confirmed = confirmGroups(set, groupsFromForm(set.groups, form))
-    writeSet(auditSlug, {
-      ...confirmed,
-      // A group now left out is not asked, so its question goes.
-      questions: askedQuestions(confirmed.questions, confirmed.groups),
-    })
+    const confirmed = confirmGroups(
+      set,
+      groupsFromForm(set.groups, form),
+      questionLimits.maxFromSearch,
+    )
+    const asked = askedQuestions(confirmed.questions, confirmed.groups)
+    // A group now left out is not asked, so its question goes.
+    writeSet(auditSlug, { ...confirmed, questions: asked })
+    questions = asked.length
   } catch (error) {
     return failed(error)
   }
-  return saved(setId, "Groups saved.")
+  if (questions > 0) return saved(setId, "Groups saved.")
+  return draftQuestions(setId)
 }
 
-/** "Write questions": the paid drafting script, after the operator confirmed its cost. */
+/** "Write questions": only shown when writing them after the groups failed. */
 export async function writeQuestionsAction(setId: string): Promise<FormState> {
   requireLocal()
-  const set = findSet(setId)
+  return draftQuestions(findSet(setId).id)
+}
+
+/** The paid drafting script: one question per asked group. */
+async function draftQuestions(setId: string): Promise<FormState> {
   try {
-    const result = await runScript("set-draft", ["--set", set.id, "--yes"])
+    const result = await runScript("set-draft", ["--set", setId, "--yes"])
     if (!result.ok) {
       return {
         ...idleForm,
@@ -68,7 +85,10 @@ export async function writeQuestionsAction(setId: string): Promise<FormState> {
   return saved(setId, "Questions written. Check them below.")
 }
 
-/** Checkpoint 2: saves the questions and must win, then approves the set when asked to. */
+/**
+ * Checkpoint 2: saves the questions and must win. "Approve" also approves the
+ * set and starts its first city's run, then opens its progress page.
+ */
 export async function saveQuestionsAction(
   setId: string,
   _state: FormState,
@@ -79,7 +99,11 @@ export async function saveQuestionsAction(
   let edited: QuestionSetFile
   try {
     edited = setDraftQuestions(
-      confirmGroups(set, mustWinFromForm(set.groups, form)),
+      confirmGroups(
+        set,
+        mustWinFromForm(set.groups, form),
+        questionLimits.maxFromSearch,
+      ),
       questionsFromForm(set, form),
     )
     writeSet(auditSlug, edited)
@@ -89,24 +113,39 @@ export async function saveQuestionsAction(
   if (form.get(fieldName.intent) !== "approve") {
     return saved(setId, "Questions saved.")
   }
+  let approved: QuestionSetFile
   try {
-    writeSet(
-      auditSlug,
-      approveSet({
-        set: edited,
-        previous: basedOn(edited),
-        brand: specsaversEyeTest,
-        limits: questionLimits,
-        now: new Date().toISOString(),
-        operatorNote: null,
-      }),
-    )
+    approved = approveSet({
+      set: edited,
+      previous: basedOn(edited),
+      brand: specsaversEyeTest,
+      limits: questionLimits,
+      now: new Date().toISOString(),
+      operatorNote: null,
+    })
+    writeSet(auditSlug, approved)
   } catch (error) {
     // The edits are saved; only the approval was refused.
     revalidatePath(routes.set(setId))
     return failed(error, "Questions saved but not approved. ")
   }
-  return saved(setId, "Questions approved.")
+  const city = loadFirstCity(approved)
+  if (!city) return saved(setId, "Questions approved.")
+  const started = await startCityRun(approved, city)
+  if (!started.ok) {
+    revalidatePath(routes.set(setId))
+    return {
+      ...idleForm,
+      failure: {
+        ...started.failure,
+        message: `Questions approved, but the ${city.name} run did not start. ${started.failure.message}`,
+      },
+    }
+  }
+  revalidatePath(routes.home())
+  // The pid lets the screen tell "starting" from "stopped" before the
+  // script's first progress write.
+  redirect(routes.runScreen(setId, started.slug, { pid: started.pid }))
 }
 
 /** "Edit as a new set": a draft copy at the question step, then its page. */

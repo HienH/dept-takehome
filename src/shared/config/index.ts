@@ -117,6 +117,12 @@ export const dataForSeo = {
   // Keywords For Keywords: up to 20 seed searches, $0.09 a call (SPEC step 4 decision 8).
   ideasMaxSeeds: 20,
   ideasPerCallUsd: 0.09,
+  /**
+   * The grouper gets only the biggest suggestions by monthly volume: it copies
+   * every search back, and one reply holds a few hundred. The set uses at most
+   * questionLimits.maxFromSearch groups, so the long tail never makes the cut.
+   */
+  groupMaxSearches: 200,
   volumePerCallUsd: 0.09,
   country: "GB",
   languageCode: "en",
@@ -138,6 +144,7 @@ export const localAudits = {
 export const pipelineScripts = [
   "preflight",
   "locations",
+  "set-suggest",
   "set-draft",
   "city-add",
   "audit-run",

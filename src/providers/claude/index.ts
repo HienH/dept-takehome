@@ -1,7 +1,11 @@
 import Anthropic from "@anthropic-ai/sdk"
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod"
 import { priceOf, tokenCostUsd } from "../../shared/config/pricing"
-import type { StructuredModel, TurnUsage } from "../../shared/domain"
+import {
+  UnusableReply,
+  type StructuredModel,
+  type TurnUsage,
+} from "../../shared/domain"
 
 /** Room for the longest reply (the plan) without streaming. */
 const maxTokens = 16_000
@@ -27,13 +31,22 @@ export function createClaudeStructured(
         messages: [{ role: "user", content: prompt }],
         output_config: { format: zodOutputFormat(schema) },
       })
+      const usage = toTurnUsage(modelId, message.usage)
+      if (message.stop_reason === "max_tokens") {
+        throw new UnusableReply(
+          `Claude's reply was cut off at ${maxTokens} tokens`,
+          usage,
+          false,
+        )
+      }
       if (message.parsed_output === null) {
-        throw new Error("Claude reply has no text to parse")
+        throw new UnusableReply(
+          `Claude reply has no text to parse (stop reason: ${message.stop_reason})`,
+          usage,
+          true,
+        )
       }
-      return {
-        value: message.parsed_output,
-        usage: toTurnUsage(modelId, message.usage),
-      }
+      return { value: message.parsed_output, usage }
     },
   }
 }

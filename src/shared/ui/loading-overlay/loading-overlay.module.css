@@ -1,0 +1,36 @@
+/* Over the whole page, above everything, dimming it. */
+.overlay {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+  background: rgb(0 0 0 / 35%);
+  cursor: progress;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  max-width: 24rem;
+  padding: var(--space-6) var(--space-5);
+  border-radius: var(--radius);
+  background: var(--color-cream);
+  box-shadow: 0 0.5rem 2rem rgb(0 0 0 / 25%);
+  text-align: center;
+}
+
+/* The shared spinner takes its size from the text around it. */
+.spinner {
+  color: var(--color-brand);
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.message {
+  color: var(--color-heading);
+  font-weight: 600;
+}

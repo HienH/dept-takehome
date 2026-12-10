@@ -1,13 +1,18 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { auditName, runEstimate } from "@/entities/question-set"
+import {
+  auditName,
+  cityChoices,
+  LoadCityList,
+  runEstimate,
+} from "@/entities/question-set"
 import {
   loadCities,
   loadCityVolumes,
   loadLocations,
   loadSet,
 } from "@/entities/question-set/index.server"
-import { dataForSeo, run } from "@/shared/config"
+import { run } from "@/shared/config"
 import { routes } from "@/shared/config/routes"
 import { slugify } from "@/shared/domain"
 import { formatUsd, formatWhole } from "@/shared/lib/format-number"
@@ -17,11 +22,8 @@ import { Facts } from "@/shared/ui/facts"
 import { PageHeader } from "@/shared/ui/page-header"
 import { Panel } from "@/shared/ui/panel"
 import { Section } from "@/shared/ui/section"
-import { freeVolumeCodes } from "../../api/free-volumes.server"
-import { cityChoices } from "../../model/city-choices"
 import { AddCityForm } from "../add-city-form"
 import { CityVolumes } from "../city-volumes"
-import { LoadCityList } from "../load-city-list"
 import { StartRunForm } from "../start-run-form"
 import styles from "./add-city-page.module.css"
 import type { AddCityPageProps } from "./add-city-page.types"
@@ -77,11 +79,7 @@ export async function AddCityPage({ params, searchParams }: AddCityPageProps) {
                 ]}
               />
             </Panel>
-            <StartRunForm
-              setId={set.id}
-              city={slug}
-              estimateUsd={estimate.usd}
-            />
+            <StartRunForm setId={set.id} city={slug} />
           </Section>
         </>
       ) : (
@@ -89,12 +87,7 @@ export async function AddCityPage({ params, searchParams }: AddCityPageProps) {
           {locations === null ? (
             <LoadCityList />
           ) : (
-            <AddCityForm
-              setId={set.id}
-              cities={cityChoices(locations)}
-              freeVolumeCodes={freeVolumeCodes(set)}
-              volumeUsd={dataForSeo.volumePerCallUsd}
-            />
+            <AddCityForm setId={set.id} cities={cityChoices(locations)} />
           )}
         </Section>
       )}

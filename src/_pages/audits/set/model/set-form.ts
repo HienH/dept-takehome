@@ -11,8 +11,8 @@ export function groupsFromForm(groups: SetGroup[], form: FormData): SetGroup[] {
   return groups.map((group) => {
     if (group.flaggedNames.length > 0) return group
     const role = SetRoleSchema.parse(form.get(fieldName.role(group.id)))
-    const mustWin =
-      role !== "leave-out" && form.get(fieldName.mustWin(group.id)) === "on"
+    // Must win is ticked at checkpoint 2; a group left out here loses it.
+    const mustWin = role !== "leave-out" && group.mustWin
     return {
       ...group,
       role,
@@ -21,10 +21,7 @@ export function groupsFromForm(groups: SetGroup[], form: FormData): SetGroup[] {
           ? textField(form, fieldName.leaveOutReason(group.id))
           : null,
       mustWin,
-      // The why is optional.
-      mustWinWhy: mustWin
-        ? textField(form, fieldName.mustWinWhy(group.id))
-        : null,
+      mustWinWhy: mustWin ? group.mustWinWhy : null,
     }
   })
 }

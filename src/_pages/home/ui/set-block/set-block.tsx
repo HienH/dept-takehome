@@ -17,7 +17,7 @@ import type { SetBlockProps } from "./set-block.types"
 /**
  * One question set: its title and origin, and every city run with it. Hosted, only the
  * runs with a report; locally also the runs in progress or stopped, the
- * set's questions and "Add city".
+ * set's questions and, once its first city has run, "Add city".
  */
 export function SetBlock({ block, local }: SetBlockProps) {
   const { set, name, heading } = block
@@ -27,6 +27,11 @@ export function SetBlock({ block, local }: SetBlockProps) {
     : block.rows.filter(({ run }) => isRunDone(run))
   // Two sets approved on one day share a name; the change note tells them apart.
   const step = set.approval?.changeNote ?? nextStep[set.status]
+  // Route 1, the same questions in another city, once the first city has run.
+  const canAddCity =
+    local &&
+    approved &&
+    block.rows.some(({ run }) => run.ref.city === set.firstCity)
   const headingId = `set-${set.id}-heading`
 
   return (
@@ -78,7 +83,7 @@ export function SetBlock({ block, local }: SetBlockProps) {
         ) : (
           approved && <p className={styles.none}>Not run in any city yet.</p>
         )}
-        {local && approved && (
+        {canAddCity && (
           <p>
             <ButtonLink href={routes.addCity(set.id)} variant="primary">
               <span aria-hidden="true">+&nbsp;</span>Add city
@@ -91,9 +96,10 @@ export function SetBlock({ block, local }: SetBlockProps) {
   )
 }
 
-/** "Running: Label the answers 2/5" while the script is alive, else "Failed". */
+/** "Running: Label the answers 2/5" while the script is alive, "Starting" before its first progress, else "Failed". */
 function runState({ status }: CityRun): string {
-  if (!status.running || status.progress === null) return "Failed"
+  if (!status.running) return "Failed"
+  if (status.progress === null) return "Starting"
   const current = currentStage(status.progress)
   return current
     ? `Running: ${stageNames[current.stage]} ${current.number}/${current.total}`
