@@ -1,3 +1,4 @@
+import { sections } from "../../config/sections"
 import { DataTable } from "@/shared/ui/data-table"
 import { Section } from "@/shared/ui/section"
 import styles from "./who-won.module.css"
@@ -6,7 +7,7 @@ import type { WhoWonProps } from "./who-won.types"
 /** Who the AI picked when it did not pick the brand, the reasons it gave and the sites it cited. */
 export function WhoWon({ brand, whoWonInstead }: WhoWonProps) {
   return (
-    <Section id="who-won" title="Who won instead">
+    <Section {...sections.whoWon}>
       {whoWonInstead.length === 0 ? (
         <p>
           No other business was picked in a counted answer. Every pick was{" "}

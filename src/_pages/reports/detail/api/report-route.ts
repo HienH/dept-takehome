@@ -1,5 +1,9 @@
 import type { Metadata } from "next"
+import { notFound } from "next/navigation"
+import { reportTitle } from "@/entities/report"
+import type { ReportSummary } from "@/entities/report"
 import { listReports } from "@/entities/report/index.server"
+import { formatDate } from "@/shared/lib/format-date"
 import type { ReportParams, ReportRouteProps } from "./report-route.types"
 
 /** Every saved report, generated at build time. */
@@ -14,6 +18,20 @@ export function generateStaticParams(): ReportParams[] {
 export async function generateMetadata({
   params,
 }: ReportRouteProps): Promise<Metadata> {
-  const { city, date } = await params
-  return { title: `Report for ${city} on ${date}` }
+  const { ref, audit, sample } = findReport(await params)
+  const about = `How often AI assistants name ${audit.brand} in ready-to-book answers about ${audit.service} in ${audit.city}, who they pick instead, and why.`
+  return {
+    title: `${reportTitle(audit)}, ${formatDate(ref.date)}`,
+    description: sample ? `Sample data, not a real scan. ${about}` : about,
+  }
+}
+
+/** The saved report these route segments name, or the not-found page. */
+export function findReport({ audit, city, date }: ReportParams): ReportSummary {
+  const report = listReports().find(
+    ({ ref }) =>
+      ref.auditSlug === audit && ref.city === city && ref.date === date,
+  )
+  if (!report) notFound()
+  return report
 }

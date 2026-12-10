@@ -1,6 +1,6 @@
 import { formatWhole } from "@/shared/lib/format-number"
 import { DataTable } from "@/shared/ui/data-table"
-import { capitalise } from "./capitalise"
+import { capitalise } from "../../../lib/capitalise"
 import type { LeftOutKeywordsProps } from "./left-out-keywords.types"
 
 /** The searches kept out of every number, each with its reason. */

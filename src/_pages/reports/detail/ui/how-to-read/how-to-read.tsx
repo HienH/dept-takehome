@@ -1,9 +1,10 @@
+import { sections } from "../../config/sections"
 import { Section } from "@/shared/ui/section"
 import styles from "./how-to-read.module.css"
 
 export function HowToRead() {
   return (
-    <Section id="how-to-read" title="How to read these numbers">
+    <Section {...sections.howToRead}>
       <ul className={styles.list}>
         <li>
           Google search volume stands in for what people ask AI assistants.

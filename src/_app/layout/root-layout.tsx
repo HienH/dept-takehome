@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { routes } from "@/shared/config/routes"
+import { siteName } from "@/shared/config/site"
 import "../styles/globals.css"
 import { inter, spaceGrotesk } from "./fonts"
 import styles from "./root-layout.module.css"
@@ -14,7 +15,7 @@ export function RootLayout({ children }: RootLayoutProps) {
         </a>
         <header className={styles.header}>
           <Link href={routes.reports()} className={styles.home}>
-            AI booking audit
+            {siteName}
           </Link>
         </header>
         <main id="main" tabIndex={-1} className={styles.main}>

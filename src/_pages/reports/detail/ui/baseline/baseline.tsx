@@ -1,3 +1,4 @@
+import { sections } from "../../config/sections"
 import { Section } from "@/shared/ui/section"
 import styles from "./baseline.module.css"
 import type { BaselineProps } from "./baseline.types"
@@ -13,7 +14,7 @@ export function Baseline({ audit, baseline }: BaselineProps) {
       : list.format(winners.map(({ name, count }) => `${name} won ${count}`))
 
   return (
-    <Section id="baseline" title="Baseline">
+    <Section {...sections.baseline}>
       <p className={styles.line}>
         {picked} of {total} answers picked {audit.brand}; {competitors}.
       </p>

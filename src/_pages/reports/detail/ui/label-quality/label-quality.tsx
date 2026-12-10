@@ -1,3 +1,4 @@
+import { sections } from "../../config/sections"
 import { Count } from "@/shared/ui/count"
 import { DataTable } from "@/shared/ui/data-table"
 import { Section } from "@/shared/ui/section"
@@ -18,7 +19,7 @@ export function LabelQuality({
   const handChecked = answers.filter(({ handCheck }) => handCheck !== null)
 
   return (
-    <Section id="label-quality" title="How far to trust the labels">
+    <Section {...sections.labelQuality}>
       <p>
         Two checks decide whether {brand} was named: code that matches its
         spellings, and Claude reading the answer without seeing what the code

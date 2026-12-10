@@ -1,1 +1,1 @@
-export { ReportListPage as default } from "@/_pages/reports/list"
+export { ReportListPage as default, metadata } from "@/_pages/reports/list"

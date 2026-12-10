@@ -4,3 +4,4 @@ export type {
   ReportSummary,
   ReportTurn,
 } from "./model/report-data"
+export { reportTitle } from "./model/report-title"

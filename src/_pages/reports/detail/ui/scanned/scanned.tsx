@@ -1,3 +1,4 @@
+import { sections } from "../../config/sections"
 import { runWindow } from "@/shared/config"
 import type { RunManifest } from "@/shared/domain"
 import { formatDate, formatDayOf, formatTime } from "@/shared/lib/format-date"
@@ -6,6 +7,7 @@ import { Panel } from "@/shared/ui/panel"
 import { Section } from "@/shared/ui/section"
 import { engineNames } from "../../config/engine-names"
 import { exclusionLabels, exclusions } from "../../config/exclusion-labels"
+import { capitalise } from "../../lib/capitalise"
 import { LocationSent } from "./location-sent"
 import styles from "./scanned.module.css"
 import type { ScannedProps } from "./scanned.types"
@@ -15,13 +17,13 @@ export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
   const leftOut = exclusions.filter((reason) => excluded[reason] > 0)
 
   return (
-    <Section id="scanned" title="What was scanned">
+    <Section {...sections.scanned}>
       <Panel>
         <dl className={styles.facts}>
           <dt>Brand</dt>
           <dd>{audit.brand}</dd>
           <dt>Service</dt>
-          <dd>{audit.service}</dd>
+          <dd>{capitalise(audit.service)}</dd>
           <dt>City</dt>
           <dd>{audit.city}</dd>
           <dt>Run date</dt>

@@ -1,23 +1,56 @@
 .card {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-5);
-  padding-block: var(--space-6);
   border-block-start: 1px solid var(--color-hairline);
   overflow-wrap: anywhere;
   scroll-margin-top: var(--space-5);
 }
 
+/* The answer a link points at stands out on a panel. */
 .card:target {
   padding-inline: var(--space-4);
   border-radius: var(--radius);
   background: var(--color-panel);
 }
 
-.header {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
+/* Question, engine and status on the left; a chevron on the right. */
+.summary {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: var(--space-4);
+  row-gap: var(--space-1);
+  padding-block: var(--space-4);
+  list-style: none;
+  cursor: pointer;
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.summary > * {
+  grid-column: 1;
+}
+
+.summary::after {
+  content: "";
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-inline-end: var(--space-1);
+  border-block-end: 2px solid var(--color-teal);
+  border-inline-end: 2px solid var(--color-teal);
+  transform: rotate(45deg);
+}
+
+.card[open] > .summary::after {
+  transform: rotate(-135deg);
+}
+
+.summary:hover h3 {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
 }
 
 .meta {
@@ -25,8 +58,14 @@
 }
 
 .status {
-  font-weight: 600;
   color: var(--color-heading);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding-block: var(--space-2) var(--space-6);
 }
 
 .turns {

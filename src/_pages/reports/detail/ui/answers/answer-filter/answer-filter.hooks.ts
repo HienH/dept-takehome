@@ -1,26 +1,38 @@
-import { useEffect, useState, useSyncExternalStore } from "react"
+import { useEffect, useState } from "react"
 import { flushSync } from "react-dom"
 import { noFilters } from "./filters"
 import type { Filters } from "./filters"
 
+const answerLinkSelector = 'a[href^="#answer-"]'
+
 /**
- * The filter state. When a same-page link (a plan's evidence, say) points at
- * an answer the filters hide, the filters clear so the link lands. On first
- * load nothing is filtered, so a link from another page always lands.
+ * The filter state. When the URL names an answer (on load, or after the hash
+ * changes) or a same-page link to an answer is clicked (a plan's evidence,
+ * say, even when the hash already names it), that answer opens and comes into
+ * view; if the filters hide it, they clear first so the link always lands.
  */
 export function useAnswerFilters() {
   const [filters, setFilters] = useState(noFilters)
 
   useEffect(() => {
-    const revealTarget = () => {
-      const id = decodeURIComponent(window.location.hash.slice(1))
-      const target = id ? document.getElementById(id) : null
-      if (!target?.closest("[hidden]")) return
-      flushSync(() => setFilters(noFilters))
-      target.scrollIntoView()
+    const clearFilters = () => flushSync(() => setFilters(noFilters))
+    const revealFromHash = () =>
+      revealAnswer(window.location.hash.slice(1), clearFilters)
+    const revealFromLink = (event: MouseEvent) => {
+      const link =
+        event.target instanceof Element
+          ? event.target.closest<HTMLAnchorElement>(answerLinkSelector)
+          : null
+      if (link) revealAnswer(link.hash.slice(1), clearFilters)
     }
-    window.addEventListener("hashchange", revealTarget)
-    return () => window.removeEventListener("hashchange", revealTarget)
+
+    revealFromHash()
+    window.addEventListener("hashchange", revealFromHash)
+    document.addEventListener("click", revealFromLink)
+    return () => {
+      window.removeEventListener("hashchange", revealFromHash)
+      document.removeEventListener("click", revealFromLink)
+    }
   }, [])
 
   const setFilter = (key: keyof Filters, value: string) =>
@@ -30,13 +42,11 @@ export function useAnswerFilters() {
   return { filters, setFilter, clearFilters }
 }
 
-const subscribeNever = () => () => {}
-
-/** False in the server render and before hydration, true once React runs here. */
-export function useIsHydrated(): boolean {
-  return useSyncExternalStore(
-    subscribeNever,
-    () => true,
-    () => false,
-  )
+/** Opens the answer with this anchor id and scrolls to it. */
+function revealAnswer(id: string, clearFilters: () => void) {
+  const target = id ? document.getElementById(decodeURIComponent(id)) : null
+  if (!(target instanceof HTMLDetailsElement)) return
+  if (target.closest("[hidden]")) clearFilters()
+  target.open = true
+  target.scrollIntoView()
 }
