@@ -1,7 +1,5 @@
-import Link from "next/link"
 import { auditName } from "@/entities/question-set"
 import { loadHome } from "@/entities/question-set/index.server"
-import { listReports } from "@/entities/report/index.server"
 import { routes } from "@/shared/config/routes"
 import { isLocalAudits } from "@/shared/local"
 import { ButtonLink } from "@/shared/ui/button"
@@ -22,7 +20,6 @@ export function HomePage() {
   const blocks = loadHome().filter(
     ({ set }) => local || set.status === "approved",
   )
-  const sample = listReports().find((report) => report.sample)
 
   return (
     <div className={styles.page}>
@@ -59,13 +56,6 @@ export function HomePage() {
               : "No question sets approved yet."}
           </p>
         </Panel>
-      )}
-      {sample && (
-        <p className={styles.sample}>
-          <Link href={routes.report(sample.ref)}>
-            Sample report (fictional data)
-          </Link>
-        </p>
       )}
     </div>
   )
