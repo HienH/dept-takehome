@@ -2,14 +2,16 @@
 
 For one brand, one service and one city, this shows how often AI assistants recommend the brand to people ready to book, who they recommend instead and why, whether the customer could book, what the AI got wrong, how much search demand is at risk, and a ranked action plan. The demo is Specsavers, eye test, London. The tool works for any brand, service and UK city.
 
-Live report: https://dept-takehome.vercel.app (read-only). SPEC.md holds every decision.
+London result: Specsavers is left out of 38% of ready-to-book answers (named in 29 of 47, picked in 13 of 47); Vision Express is picked most.
+
+Live report: https://dept-takehome.vercel.app (read-only). SPEC.md holds every decision and the reason for it.
 
 ## Method
 
-1. **Questions from real searches.** DataForSEO gives the searches people make in the city with their monthly volume. Claude groups the searches that mean the same thing, and each group becomes one question a customer would ask an AI, with the city in it. An operator checks every group and question before anything runs.
+1. **Questions from real searches.** DataForSEO gives the searches people make in the city with their monthly volume. Claude groups the searches that mean the same thing, and each group becomes one question a customer would ask an AI, with the city in it. I check every group and question before anything runs.
 2. **Intent decides how a question counts.** Ready to book: in the weighted score, weighted by its monthly searches (50 or more a month; below that it is counted but not weighted). Wider local demand: asked, reported on its own line. Leave out: not asked, listed with the reason. At most 10 questions come from search data.
 3. **Ask the AIs.** ChatGPT and Gemini, each with web search on, answer every question 3 times. Turn 1 is the question; turn 2 is "Which one should I pick, and why?". On must-win questions, if the brand was left out, turn 3 asks "Why didn't you mention Specsavers?" (asked only after measuring, so it does not skew the numbers).
-4. **Label and count.** Claude labels each answer: which businesses were named and picked, whether the brand's link lets the customer book, and what the AI said about the brand. Named = listed in the first answer. Picked = chosen in turn 2. Both are reported plain and weighted by search volume.
+4. **Label and count.** Claude labels each answer: which businesses were named and picked, whether the brand's link lets the customer book, and what the AI said about the brand. Whether the brand was named is checked twice, by code matching its spellings and by Claude without seeing the code's answer; in London they agreed on 54 of 54 answers. Named = listed in the first answer. Picked = chosen in turn 2. Both are reported plain and weighted by search volume.
 5. **Act.** The report ranks the competitors that win instead, shows the demand at risk, and gives an action plan from quick wins to long term, each fix linked to the answers behind it.
 
 ## Run an audit
@@ -25,8 +27,8 @@ npm run local                   # the local screens at http://localhost:3000
 
 On the local screens there are two ways to run a city:
 
-- **+ Start new city: data + questions** (a new question set): pick the city and seed searches, then "Get search data" fetches the city's searches and Claude groups them. Set each group's intent, then "Confirm groups and write questions". Check the questions, tick Must win, then "Approve and start run". The run's progress page opens.
-- **+ Add city** (the same questions in another city, once the set's first city has run): pick the city, see its volumes, then "Start run".
+- **+ New question set from a city's searches**: pick the city and seed searches, then "Get search data" fetches the city's searches and Claude groups them. Set each group's intent, then "Confirm groups and write questions". Check the questions, tick Must win, then "Approve and start run". The run's progress page opens.
+- **+ Add another city to compare** (the same questions in another city, once the set's first city has run): pick the city, see its volumes, then "Start run".
 
 A finished run appears as "View report" on the home page. The hosted site never has these screens or any keys; to publish a report, commit its run folder and merge.
 
@@ -57,11 +59,13 @@ A run takes about 15 minutes, most of it waiting on web searches.
 ## Limits
 
 - Google search volume stands in for what people ask AI assistants. Volumes are for the whole city; "near me" cannot be split by area. Google's lowest figure, 10 a month, means too small to measure.
-- Each question is asked only 3 times per AI and answers change from one ask to the next, so every number wobbles a little. A change of about 15 or more between reruns is real; less may be a wobble.
+- Each question is asked only 3 times per AI and answers change from one ask to the next, so every number wobbles a little. A change of about 15 percentage points or more between reruns is real; less may be a wobble.
 - It is a snapshot. The same question can get a different answer next week.
 - "Picked" comes from a second question many customers never ask; "named" is what most of them see.
 - Answers come from the engines' APIs, which approximate the consumer apps. Gemini has no location setting: the city in the question is its only clue.
 - The turn 3 "why" is a hint, not proof: the AI may invent a reason.
+- The real apps were not checked: the API cannot show whether the assistant offers available times or books inside the chat.
+- The labeller was not scored against hand-labelled answers; the two-check agreement above is the trust measure.
 
 ## Build and test
 
