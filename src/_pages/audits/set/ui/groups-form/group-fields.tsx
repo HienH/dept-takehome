@@ -14,7 +14,7 @@ const roleOptions = Object.entries(roleLabels).map(([value, label]) => ({
   label,
 }))
 
-/** One group: its searches, then its role (with a reason when left out) and must win (with its why). */
+/** One group: its searches, then its role (with a reason when left out) and must win (with an optional why). */
 export function GroupFields({ row }: GroupFieldsProps) {
   const { group, searches } = row
   const [role, setRole] = useState<SetRole>(group.role)
@@ -55,11 +55,10 @@ export function GroupFields({ row }: GroupFieldsProps) {
               />
               {mustWin && (
                 <TextField
-                  label="Why it is must win"
+                  label="Why it is must win (optional)"
                   name={fieldName.mustWinWhy(group.id)}
                   defaultValue={group.mustWinWhy ?? ""}
                   rows={2}
-                  required
                 />
               )}
             </div>

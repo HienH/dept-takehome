@@ -13,12 +13,6 @@ export function groupsFromForm(groups: SetGroup[], form: FormData): SetGroup[] {
     const role = SetRoleSchema.parse(form.get(fieldName.role(group.id)))
     const mustWin =
       role !== "leave-out" && form.get(fieldName.mustWin(group.id)) === "on"
-    const mustWinWhy = mustWin
-      ? textField(form, fieldName.mustWinWhy(group.id))
-      : null
-    if (mustWin && mustWinWhy === null) {
-      throw new Error(`Say why "${group.label}" is must win`)
-    }
     return {
       ...group,
       role,
@@ -27,8 +21,26 @@ export function groupsFromForm(groups: SetGroup[], form: FormData): SetGroup[] {
           ? textField(form, fieldName.leaveOutReason(group.id))
           : null,
       mustWin,
-      mustWinWhy,
+      // The why is optional.
+      mustWinWhy: mustWin
+        ? textField(form, fieldName.mustWinWhy(group.id))
+        : null,
     }
+  })
+}
+
+/**
+ * Checkpoint 2: each asked group's must win from its tick box. A saved why
+ * stays while the group is still must win; a newly ticked group has none.
+ */
+export function mustWinFromForm(
+  groups: SetGroup[],
+  form: FormData,
+): SetGroup[] {
+  return groups.map((group) => {
+    if (group.role === "leave-out") return group
+    const mustWin = form.get(fieldName.mustWin(group.id)) === "on"
+    return { ...group, mustWin, mustWinWhy: mustWin ? group.mustWinWhy : null }
   })
 }
 
@@ -85,24 +97,6 @@ export function searchQuestionOf(
   return set.questions.find(
     (q) => q.source === "search" && q.groupId === groupId,
   )
-}
-
-/**
- * Our own questions as form slots: the saved ones first, then empty ones with
- * fresh ids ("ours-1", "ours-2", ...) up to `max`.
- */
-export function ownSlots(
-  set: QuestionSetFile,
-  max: number,
-): { id: string; text: string }[] {
-  const saved = set.questions.filter((q) => q.source === "ours")
-  const taken = new Set(set.questions.map((q) => q.id))
-  const slots = saved.map(({ id, text }) => ({ id, text }))
-  for (let n = 1; slots.length < max; n++) {
-    const id = `ours-${n}`
-    if (!taken.has(id)) slots.push({ id, text: "" })
-  }
-  return slots
 }
 
 function textField(form: FormData, name: string): string | null {

@@ -1,12 +1,19 @@
 import Link from "next/link"
 import { routes } from "@/shared/config/routes"
 import { auditName } from "@/entities/question-set"
-import { loadSet } from "@/entities/question-set/index.server"
+import {
+  loadFirstCity,
+  loadFirstCityVolumes,
+  loadSet,
+  loadSetHeading,
+} from "@/entities/question-set/index.server"
+import { leftOutSearches } from "@/shared/domain"
 import { requireLocal } from "@/shared/local"
 import { Section } from "@/shared/ui/section"
 import { saveGroupsAction } from "../../api/set-actions"
-import { findSet, setTitle } from "../../api/set-route"
+import { findSet } from "../../api/set-route"
 import type { SetRouteProps } from "../../api/set-route.types"
+import { ownQuestions, questionCards } from "../../model/question-cards"
 import { searchSummary } from "../../model/search-summary"
 import { ApprovedSet } from "../approved-set"
 import { GroupsForm } from "../groups-form"
@@ -23,10 +30,17 @@ export async function SetPage({ params }: SetRouteProps) {
   const set = findSet((await params).setId)
   // A missing original is reported when the copy is approved.
   const original = set.basedOn === null ? null : loadSet(set.basedOn)
-  const rows = set.groups.map((group) => ({
-    group,
-    searches: searchSummary(group, set.suggestions),
-  }))
+  const heading = loadSetHeading(set)
+  const step = {
+    set,
+    cards: questionCards(
+      set,
+      loadFirstCityVolumes(set),
+      loadFirstCity(set)?.name ?? null,
+    ),
+    own: ownQuestions(set),
+    leftOut: leftOutSearches(set),
+  }
 
   return (
     <div className={styles.page}>
@@ -34,22 +48,26 @@ export async function SetPage({ params }: SetRouteProps) {
         <p>
           <Link href={routes.home()}>{auditName}</Link>
         </p>
-        <h1 className={styles.title}>{setTitle(set)}</h1>
+        <div className={styles.name}>
+          <h1 className={styles.title}>{heading.title}</h1>
+          <p className={styles.origin}>{heading.origin}</p>
+        </div>
         <SetLead set={set} original={original} />
       </header>
       {set.status === "draft" && (
         <Section id="groups" title="Search groups" level={2}>
           <GroupsForm
-            rows={rows}
+            rows={set.groups.map((group) => ({
+              group,
+              searches: searchSummary(group, set.suggestions),
+            }))}
             action={saveGroupsAction.bind(null, set.id)}
             submitLabel="Confirm groups"
           />
         </Section>
       )}
-      {set.status === "groups-confirmed" && (
-        <QuestionStep set={set} rows={rows} />
-      )}
-      {set.status === "approved" && <ApprovedSet set={set} rows={rows} />}
+      {set.status === "groups-confirmed" && <QuestionStep {...step} />}
+      {set.status === "approved" && <ApprovedSet {...step} />}
     </div>
   )
 }

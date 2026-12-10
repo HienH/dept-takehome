@@ -21,11 +21,12 @@ import { fieldName } from "../model/field-names"
 import {
   askedQuestions,
   groupsFromForm,
+  mustWinFromForm,
   questionsFromForm,
 } from "../model/set-form"
 import { findSet } from "./set-route"
 
-/** Checkpoint 1, and the roles and must win of a copied set. */
+/** Checkpoint 1: each group's role and must win. */
 export async function saveGroupsAction(
   setId: string,
   _state: FormState,
@@ -67,7 +68,7 @@ export async function writeQuestionsAction(setId: string): Promise<FormState> {
   return saved(setId, "Questions written. Check them below.")
 }
 
-/** Checkpoint 2: saves the questions, then approves the set when asked to. */
+/** Checkpoint 2: saves the questions and must win, then approves the set when asked to. */
 export async function saveQuestionsAction(
   setId: string,
   _state: FormState,
@@ -77,7 +78,10 @@ export async function saveQuestionsAction(
   const set = findSet(setId)
   let edited: QuestionSetFile
   try {
-    edited = setDraftQuestions(set, questionsFromForm(set, form))
+    edited = setDraftQuestions(
+      confirmGroups(set, mustWinFromForm(set.groups, form)),
+      questionsFromForm(set, form),
+    )
     writeSet(auditSlug, edited)
   } catch (error) {
     return failed(error)

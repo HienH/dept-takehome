@@ -75,3 +75,28 @@ export function savedCheckCovers(
     keywords.every((keyword) => data.keywords.includes(keyword))
   )
 }
+
+/** The sum of the known volumes; null ("no data") only when none is known. */
+export function sumVolume(volumes: (number | null)[]): number | null {
+  const known = volumes.filter((volume) => volume !== null)
+  return known.length === 0 ? null : known.reduce((a, b) => a + b, 0)
+}
+
+/**
+ * The monthly volume of a group's searches in a saved volumes file, summed
+ * like the group's own volume; null when the file has no volume for them or
+ * misses one of them, so a partial sum never passes as the group's.
+ */
+export function searchVolume(
+  searches: string[],
+  file: KeywordsFile,
+): number | null {
+  const volumes = new Map<string, number | null>([
+    ...file.groups.flatMap((group) =>
+      group.keywords.map((k) => [k.keyword, k.volume] as const),
+    ),
+    ...file.leftOut.map((k) => [k.keyword, k.volume] as const),
+  ])
+  if (!searches.every((search) => volumes.has(search))) return null
+  return sumVolume(searches.map((search) => volumes.get(search) ?? null))
+}

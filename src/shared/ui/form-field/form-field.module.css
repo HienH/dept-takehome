@@ -30,8 +30,10 @@
   line-height: 1.5;
 }
 
+/* As tall as its text, so a short question is not a tall empty box. */
 textarea.control {
   resize: vertical;
+  field-sizing: content;
 }
 
 /* A 44px tall row, so the box and its words are one easy target. */

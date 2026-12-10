@@ -13,3 +13,13 @@
 .title {
   font-size: var(--text-xl);
 }
+
+.name {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.origin {
+  color: var(--color-muted);
+}

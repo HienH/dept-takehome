@@ -1,6 +1,7 @@
 export { stageNames } from "./config/stage-names"
 export { auditName } from "./model/audit-name"
 export type { CityRun, HomeBlock } from "./model/city-run"
+export type { SetHeading } from "./model/set-heading"
 export { runEstimate } from "./model/run-estimate"
 export { currentStage, isRunDone, runPhase } from "./model/run-phase"
 export type { RunPhase } from "./model/run-phase.types"
