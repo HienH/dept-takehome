@@ -12,7 +12,15 @@ Do not add anything that is not in this spec. If something seems missing, ask fi
 1. Scripts only, no UI: keywords, questions (I edit the JSON file), run, label, count, plan, eval. London city audit only.
 2. The read-only report page, reading the saved files.
 3. Stop. I check the London report against the raw answers.
-4. Local screens for entering brand, service and city, editing questions and starting a run, plus the app check display. Flow (agreed 2026-12-10): set up the audit (brand, its spellings and site, service, city); fetch search demand (DataForSEO, paid only with the operator's OK, or reuse saved data); sort each keyword group as ready to book, wider local demand (asked, reported on its own line, not in the headline) or leave out, with an AI suggestion the operator confirms; tick any group as must win (a search the brand should always appear in), with a short "why" the report shows (for example "We do free NHS eye tests"); AI may suggest ticks, the operator decides and writes the why; draft one question per group and edit; approve, then run. Local only: it makes paid calls with the operator's keys. The hosted site stays read-only. Plan it with /slice-plan before building.
+4. Local screens for setting up an audit, editing questions and starting a run, plus the app check display. No config file is written by hand: the screens save the audit's settings. Flow (agreed 2026-12-10):
+   1. The operator enters the brand (name, spellings, website), the service and the city.
+   2. DataForSEO suggests the related searches for that service and city, with monthly volume and CPC (one paid call, only with the operator's OK). Verify the exact DataForSEO keyword ideas endpoint and its price before building.
+   3. AI groups searches that mean the same thing (one group = one customer need, volume summed), suggests a role for each group (ready to book, wider local demand: asked and reported on its own line, not in the headline, or leave out), flags any search that names a business, and suggests must-win candidates.
+   4. Checkpoint 1: the operator confirms the groups (tick, untick, merge, split), changes roles, and ticks must win with a short "why" the report shows (for example "We do free NHS eye tests"). The operator decides; AI only suggests.
+   5. AI drafts one question per group.
+   6. Checkpoint 2: the operator edits the questions, deletes any, then approves.
+   7. Run: answers, labels, competitors, count, plan; the report appears.
+   Local only: it makes paid calls with the operator's keys. The hosted site stays read-only. Plan it with /slice-plan before building.
 5. README: what it does, how to run it, the method, the limits, the cost.
 
 Stop after each step and show the result. This spec currently drives step 1. Sections marked (step 2) describe the report and are here so step 1 saves everything it needs.
