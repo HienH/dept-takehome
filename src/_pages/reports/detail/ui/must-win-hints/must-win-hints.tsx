@@ -3,8 +3,8 @@ import { Section } from "@/shared/ui/section"
 import { engineNames } from "../../config/engine-names"
 import { sections } from "../../config/sections"
 import { answerAnchorId, groupByQuestion } from "../../lib/answer-anchor"
-import { AnswerText } from "../answers/answer-card/answer-text"
-import { TurnFailure, TurnPrompt } from "../turn-parts"
+import { turnThree } from "../../lib/turn-three"
+import { AnswerTurn } from "../answers/answer-card/answer-turn"
 import styles from "./must-win-hints.module.css"
 import type { MustWinHintsProps } from "./must-win-hints.types"
 
@@ -54,7 +54,10 @@ export function MustWinHints({
   )
 }
 
-/** One run's follow-up: its reply behind a click, or why it failed. */
+/**
+ * One run behind a click: question 2 and its reply, then question 3, so the
+ * follow-up reads in the order it was asked.
+ */
 function Reply({
   answer,
   answersPage,
@@ -62,26 +65,21 @@ function Reply({
   answer: AskedAnswer
   answersPage: string
 }) {
-  const { result, run, whyNotNamed } = answer
-  const name = `${engineNames[result.engine]}, run ${run}`
-
-  if (whyNotNamed.kind === "failed") {
-    return (
-      <div className={styles.failed}>
-        <p className={styles.runName}>{name}</p>
-        <TurnFailure failure={whyNotNamed.failure} />
-      </div>
-    )
-  }
-
+  const { result, run, turn2, failures, whyNotNamed } = answer
   return (
     <details>
-      <summary className={styles.summary}>{name}</summary>
+      <summary className={styles.summary}>
+        {engineNames[result.engine]}, run {run}
+      </summary>
       <div className={styles.body}>
-        <TurnPrompt prompt={whyNotNamed.turn.prompt} />
-        <AnswerText text={whyNotNamed.turn.text} />
+        <AnswerTurn
+          turn={2}
+          saved={turn2}
+          failures={failures.filter((failure) => failure.turn === 2)}
+        />
+        <AnswerTurn turn={3} {...turnThree(whyNotNamed)} />
         <a href={`${answersPage}#${answerAnchorId(result)}`}>
-          See the measured answer
+          See the whole answer
         </a>
       </div>
     </details>
