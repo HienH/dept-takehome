@@ -11,7 +11,14 @@ import styles from "./scanned.module.css"
 import type { ScannedProps } from "./scanned.types"
 
 /** The scan's facts: what was asked, where, when, on which models, and at what cost. */
-export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
+export function Scanned({
+  audit,
+  sample,
+  manifest,
+  questionSet,
+  askedWhyNotNamed,
+  excluded,
+}: ScannedProps) {
   const { collected, engines, runsPerQuestion, questionCount } = manifest
   const leftOut = exclusions.filter((reason) => excluded[reason] > 0)
 
@@ -24,6 +31,12 @@ export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
         <dd>{capitalise(audit.service)}</dd>
         <dt>City</dt>
         <dd>{audit.city}</dd>
+        {questionSet && (
+          <>
+            <dt>Question set</dt>
+            <dd>{questionSet.name}</dd>
+          </>
+        )}
         <dt>Run date</dt>
         <dd>{formatDate(manifest.runRef.date)}</dd>
         <dt>Run window</dt>
@@ -56,6 +69,8 @@ export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
         <dt>Runs</dt>
         <dd>
           {runsPerQuestion} of each question on each model, two turns each
+          {askedWhyNotNamed &&
+            `, and a third on must-win answers that left ${audit.brand} out`}
         </dd>
         <dt>Sample size</dt>
         <dd>
