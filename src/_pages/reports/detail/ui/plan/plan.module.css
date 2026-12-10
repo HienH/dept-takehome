@@ -1,3 +1,16 @@
+/* The whole plan on one beige panel, so it stands out from the sections below. */
+.panel {
+  padding: var(--space-4);
+  border-radius: var(--radius);
+  background: var(--color-panel);
+}
+
+@media (min-width: 48rem) {
+  .panel {
+    padding: var(--space-5);
+  }
+}
+
 .fixes {
   display: flex;
   flex-direction: column;
