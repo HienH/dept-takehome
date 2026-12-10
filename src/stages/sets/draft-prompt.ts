@@ -22,8 +22,8 @@ Rules for every question:
 
 /**
  * The drafter sees the service and the groups. Never the brand or a city. On
- * a redraft it also sees why its last draft was rejected; that reason only
- * quotes the drafter's own words, so it cannot leak the brand.
+ * a redraft it also sees why its last draft was rejected; that reason names
+ * the group and the rule broken, never the drafted text or a matched name.
  */
 export function setDraftPrompt(input: {
   service: string

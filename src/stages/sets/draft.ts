@@ -10,7 +10,10 @@ import {
   type StructuredModel,
   type TurnUsage,
 } from "../../shared/domain"
-import { withRetry } from "../../shared/lib/retry"
+import {
+  retryWithReason,
+  StructuredCallFailed,
+} from "../../shared/lib/retry-with-reason"
 import { readSet, writeSet } from "../../shared/store/sets"
 import {
   SetDraftSchema,
@@ -22,7 +25,8 @@ import {
 /**
  * Drafts one "{city}" question per ready or wider group of a set whose groups
  * are confirmed. Redrafting replaces the search questions and keeps the ones
- * written by us. Usage adds to the set's earlier helper calls.
+ * written by us. Usage adds to the set's earlier helper calls; a draft that
+ * fails after retries still saves the usage of every paid attempt.
  */
 export async function runDraftSetStage(input: {
   brand: BrandSettings
@@ -47,59 +51,53 @@ export async function runDraftSetStage(input: {
     )
   }
 
-  const drafted = await draftSetQuestions({
-    drafter,
-    service: brand.service,
-    groups,
-    names: namesToKeepOut(brand),
-  })
-  const fromSearch: SetQuestion[] = drafted.questions.map((q) => ({
+  const names = namesToKeepOut(brand)
+  let drafted: { value: SetDraft; usage: TurnUsage }
+  try {
+    drafted = await retryWithReason({
+      model: drafter,
+      schema: SetDraftSchema,
+      name: "questions",
+      prompt: (rejection) =>
+        setDraftPrompt({ service: brand.service, groups, rejection }),
+      problem: (draft) => draftProblem(draft.questions, groups, names),
+    })
+  } catch (error) {
+    if (error instanceof StructuredCallFailed) {
+      writeSet(auditSlug, withHelperUsage(set, error.usage))
+    }
+    throw error
+  }
+
+  const fromSearch: SetQuestion[] = drafted.value.questions.map((q) => ({
     id: q.groupId,
     groupId: q.groupId,
     text: q.text,
     source: "search",
   }))
   const ours = set.questions.filter((q) => q.source === "ours")
-  const next = setDraftQuestions(set, [...fromSearch, ...ours])
-  const helper =
-    set.usage.helper === null
-      ? drafted.usage
-      : addUsage(set.usage.helper, drafted.usage)
-  const saved = { ...next, usage: { ...next.usage, helper } }
+  const saved = withHelperUsage(
+    setDraftQuestions(set, [...fromSearch, ...ours]),
+    drafted.usage,
+  )
   writeSet(auditSlug, saved)
   return saved
 }
 
-/**
- * A draft that fails the checks is rejected and redrafted through the retry
- * wrapper, with the reason in the next prompt; when every try fails, the last
- * reason is thrown and nothing is saved. Usage sums every paid attempt.
- */
-async function draftSetQuestions(input: {
-  drafter: StructuredModel
-  service: string
-  groups: SetDraftGroup[]
-  names: string[]
-}): Promise<{ questions: SetDraft["questions"]; usage: TurnUsage }> {
-  const { drafter, service, groups, names } = input
-  const usages: TurnUsage[] = []
-  let rejection: string | null = null
-  const questions = await withRetry(async () => {
-    const { system, prompt } = setDraftPrompt({ service, groups, rejection })
-    const { value, usage } = await drafter.generate({
-      system,
-      prompt,
-      schema: SetDraftSchema,
-      name: "questions",
-    })
-    usages.push(usage)
-    rejection = draftProblem(value.questions, groups, names)
-    if (rejection !== null) throw new Error(rejection)
-    return value.questions
-  })
-  return { questions, usage: usages.reduce(addUsage) }
+function withHelperUsage(
+  set: QuestionSetFile,
+  usage: TurnUsage,
+): QuestionSetFile {
+  const helper =
+    set.usage.helper === null ? usage : addUsage(set.usage.helper, usage)
+  return { ...set, usage: { ...set.usage, helper } }
 }
 
+/**
+ * Why the draft cannot be used, or null when it can. The reason goes back to
+ * the drafter, so it names the group and the rule, never the drafted text or
+ * a matched name.
+ */
 function draftProblem(
   questions: SetDraft["questions"],
   groups: SetDraftGroup[],
@@ -108,11 +106,17 @@ function draftProblem(
   const drafted = questions.map((q) => q.groupId).sort()
   const asked = groups.map((g) => g.id).sort()
   if (drafted.join() !== asked.join()) {
-    return `expected one question for each of [${asked.join(", ")}], got [${drafted.join(", ")}]`
+    return `expected one question for each of [${asked.join(", ")}], with no other group ids`
   }
   for (const q of questions) {
-    const problem = setQuestionProblem(q.text, names)
-    if (problem !== null) return `"${q.text}": ${problem}`
+    // With no names, the only problem left is a missing "{city}", which quotes nothing.
+    const cityProblem = setQuestionProblem(q.text, [])
+    if (cityProblem !== null) {
+      return `the question for ${q.groupId}: ${cityProblem}`
+    }
+    if (setQuestionProblem(q.text, names) !== null) {
+      return `the question for ${q.groupId} names a business; name none`
+    }
   }
   return null
 }

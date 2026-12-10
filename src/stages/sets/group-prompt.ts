@@ -34,8 +34,9 @@ Rules:
 /**
  * The grouper sees the service, the city and the searches with volume and CPC.
  * Never the brand: searches that name it are kept back by the caller. On a
- * retry it also sees why its last reply was rejected; that reason only quotes
- * its own reply and the searches it was sent.
+ * retry it also sees why its last reply was rejected; that reason names groups
+ * by position and quotes only searches it was sent, never its own labels,
+ * invented searches or flagged names.
  */
 export function groupPrompt(input: {
   service: string
