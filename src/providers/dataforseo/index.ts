@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises"
 import { basename } from "node:path"
-import type { KeywordVolumeSource } from "../../shared/domain"
+import { savedCheckCovers, type KeywordVolumeSource } from "../../shared/domain"
 import { parseResponse, statusMessageOf, toKeywordMetrics } from "./response"
 
 const ENDPOINT =
@@ -61,19 +61,13 @@ export function createDataForSeoSaved(filePath: string): KeywordVolumeSource {
     async fetch(keywords, locationCode, languageCode) {
       const raw: unknown = JSON.parse(await readFile(filePath, "utf8"))
       const response = parseResponse(raw)
-      const saved = response.tasks[0].data
-      if (
-        saved.location_code !== locationCode ||
-        saved.language_code !== languageCode
-      ) {
+      if (!savedCheckCovers(response, locationCode, languageCode, keywords)) {
+        const saved = response.tasks[0].data
         throw new Error(
-          `${filePath} is for location ${saved.location_code} (${saved.language_code}), ` +
-            `not ${locationCode} (${languageCode})`,
+          `${filePath} asked for location ${saved.location_code} (${saved.language_code}) ` +
+            `and ${saved.keywords.join(", ")}; this needs ${locationCode} (${languageCode}) ` +
+            `and ${keywords.join(", ")}`,
         )
-      }
-      const notAsked = keywords.filter((k) => !saved.keywords.includes(k))
-      if (notAsked.length > 0) {
-        throw new Error(`${filePath} did not ask for: ${notAsked.join(", ")}`)
       }
       return {
         metrics: toKeywordMetrics(response, keywords),

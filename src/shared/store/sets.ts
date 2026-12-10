@@ -1,9 +1,10 @@
 import { existsSync } from "node:fs"
-import { z } from "zod"
 import { savedKeywordChecks } from "../config"
 import {
   CitySchema,
   QuestionSetFileSchema,
+  SavedKeywordCheckSchema,
+  savedCheckCovers,
   slugify,
   type City,
   type CityRef,
@@ -82,31 +83,21 @@ export function ensureCity(auditSlug: string, city: City): CityRef {
   return ref
 }
 
-/** The part of a saved DataForSEO volume reply that says what it asked for. */
-const SavedCheckRequestSchema = z.object({
-  tasks: z.tuple([
-    z.object({
-      data: z.object({
-        location_code: z.number().int(),
-        keywords: z.array(z.string()),
-      }),
-    }),
-  ]),
-})
-
-/** The saved volume reply for the location that asked for every search, or null. */
+/** The saved volume reply that asked for this location, language and every search, or null. */
 export function savedCheckFor(
   locationCode: number,
+  languageCode: string,
   searches: string[],
 ): string | null {
   const covering = savedKeywordChecks
     .filter((check) => check.locationCode === locationCode)
-    .find((check) => {
-      const { data } = readJson(check.file, SavedCheckRequestSchema).tasks[0]
-      return (
-        data.location_code === locationCode &&
-        searches.every((search) => data.keywords.includes(search))
-      )
-    })
+    .find((check) =>
+      savedCheckCovers(
+        readJson(check.file, SavedKeywordCheckSchema),
+        locationCode,
+        languageCode,
+        searches,
+      ),
+    )
   return covering?.file ?? null
 }
