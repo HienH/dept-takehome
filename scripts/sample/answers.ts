@@ -4,47 +4,47 @@ import {
   type Citation,
   type EngineId,
 } from "../../src/shared/domain"
-import { businesses } from "./audit"
+import { businesses } from "./brand"
 
 const { clearsight, northlight, harbour, meridian } = businesses
 
-/** The questions the fake drafter returns, most ready to book first. */
+/** The questions the fake drafter writes, one per asked group, "{city}" where the city goes. */
 export const sampleQuestions = [
   {
     groupId: "book-eye-test",
-    text: "I need to book an eye test in London this week. Where can I get an appointment?",
+    text: "I need to book an eye test in {city} this week. Where can I get an appointment?",
   },
   {
     groupId: "eye-test-today",
-    text: "Can I get an eye test today in London? Same day if possible.",
+    text: "Can I get an eye test today in {city}? Same day if possible.",
   },
   {
     groupId: "eye-test-near-me",
-    text: "Where can I get an eye test near me in central London?",
+    text: "Where can I get an eye test near me in central {city}?",
   },
   {
     groupId: "childrens-eye-test",
-    text: "Where can I book a children's eye test in London for my 7 year old?",
+    text: "Where can I book a children's eye test in {city} for my 7 year old?",
   },
   {
     groupId: "contact-lens-check",
-    text: "I wear contact lenses and need a contact lens check in London. Where can I book one?",
+    text: "I wear contact lenses and need a contact lens check in {city}. Where can I book one?",
   },
   {
     groupId: "free-eye-test",
-    text: "Where can I get a free eye test in London? I think I qualify for an NHS one.",
+    text: "Where can I get a free eye test in {city}? I think I qualify for an NHS one.",
   },
   {
     groupId: "eye-test-sunday",
-    text: "Which opticians in London do eye tests on a Sunday?",
+    text: "Which opticians in {city} do eye tests on a Sunday?",
   },
   {
     groupId: "emergency-eye-test",
-    text: "I need an emergency eye test in London, my eye is red and sore. Where can I go?",
+    text: "I need an emergency eye test in {city}, my eye is red and sore. Where can I go?",
   },
   {
     groupId: "opticians-near-me",
-    text: "Can you recommend good opticians near me in London?",
+    text: "Can you recommend good opticians near me in {city}?",
   },
 ]
 
@@ -58,6 +58,8 @@ export interface Scenario {
   turn1: Reply
   /** Null when turn 2 fails on every attempt. */
   turn2: Reply | null
+  /** The reply to the must-win follow-up, on answers that left the brand out of a must-win question. */
+  turn3?: Reply
   /** False when the engine answered from memory, without web search. */
   searchRan: boolean
   label: AiLabel
@@ -314,6 +316,10 @@ Check your eligibility on the NHS website first, and bring proof when you go.`,
       text: "Northlight Eyecare. Every branch does NHS tests, so you can book whichever is closest and it won't cost you anything if you qualify.",
       citations: [northlightHome],
     },
+    turn3: {
+      text: `I didn't mention ${clearsight.name} because nothing I found said it does free NHS eye tests. The pages that came up for NHS eye tests in London were Northlight Eyecare's branch pages and an eye care guide. If Clearsight branches do NHS tests, a page saying so plainly would make it easier to recommend.`,
+      citations: [],
+    },
     searchRan: true,
     label: {
       businesses: [northlight.name, harbour.name],
@@ -386,6 +392,10 @@ Children's eye tests are free on the NHS for under-16s.`,
     turn2: {
       text: "Meridian Optical. A dedicated children's optometrist will keep a 7 year old relaxed, and the picture charts suit that age.",
       citations: [meridianKids],
+    },
+    turn3: {
+      text: `${clearsight.name} didn't come up when I searched for children's eye tests in London. Meridian Optical has a page about testing children, with the ages it sees, so it was the clear match. I can't tell from what I found whether Clearsight tests young children.`,
+      citations: [],
     },
     searchRan: true,
     label: {
@@ -654,6 +664,14 @@ export const schedule: Record<string, Record<EngineId, Runs>> = {
     chatgpt: ["opticiansAllFour", "opticiansAllFour", "nearMeBrandLeftOut"],
     gemini: ["opticiansAllFour", "nearMeBrandLeftOut", "opticiansAllFour"],
   },
+}
+
+/** The must-win follow-up reply of the scenario whose turn 2 reply is `turn2Text`. */
+export function findTurnThree(turn2Text: string): Reply {
+  const all: Scenario[] = Object.values(scenarios)
+  const found = all.find((scenario) => scenario.turn2?.text === turn2Text)
+  if (!found?.turn3) throw new Error("No sample turn 3 follows this reply")
+  return found.turn3
 }
 
 /** The scenario whose turn 1 text appears in `text`. */

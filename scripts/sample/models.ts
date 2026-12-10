@@ -3,8 +3,8 @@ import {
   type Fix,
   type StructuredModel,
 } from "../../src/shared/domain"
-import { findScenario, sampleQuestions } from "./answers"
-import { businesses } from "./audit"
+import { findScenario } from "./answers"
+import { businesses } from "./brand"
 
 const { clearsight, northlight, harbour, meridian } = businesses
 
@@ -13,7 +13,9 @@ const { clearsight, northlight, harbour, meridian } = businesses
  * model would return, and the stage's own schema validates it. Model id
  * "sample", zero cost.
  */
-function sampleModel(reply: (prompt: string) => unknown): StructuredModel {
+export function sampleModel(
+  reply: (prompt: string) => unknown,
+): StructuredModel {
   return {
     modelId: "sample",
     generate({ prompt, schema }) {
@@ -24,11 +26,6 @@ function sampleModel(reply: (prompt: string) => unknown): StructuredModel {
     },
   }
 }
-
-/** Returns the scripted questions; the stage checks one covers every group. */
-export const sampleDrafter = sampleModel(() => ({
-  questions: sampleQuestions,
-}))
 
 /** Returns the label scripted with the answer the prompt quotes. */
 export const sampleLabeller = sampleModel(

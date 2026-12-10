@@ -1,0 +1,25 @@
+{
+  "audit": {
+    "brand": "Clearsight Opticians",
+    "service": "eye test",
+    "city": "London"
+  },
+  "sample": true,
+  "runsPerQuestion": 3,
+  "engines": [
+    {
+      "engine": "chatgpt",
+      "modelId": "sample"
+    },
+    {
+      "engine": "gemini",
+      "modelId": "sample"
+    }
+  ],
+  "startedAt": "2026-12-10T16:51:37+00:00",
+  "questionSet": {
+    "id": "2026-12-10",
+    "name": "Questions approved 10 Dec 2026",
+    "fingerprint": "eefa823ba3b1815d4453e39e72ef0fa5fb1db02e8eaf7a1c6848a7db0cef3ae9"
+  }
+}

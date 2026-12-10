@@ -1,0 +1,55 @@
+{
+  "answerId": "free-eye-test--chatgpt--run3",
+  "questionId": "free-eye-test",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T16:51:37+00:00",
+  "prompt": "Where can I get a free eye test in London? I think I qualify for an NHS one.",
+  "attempts": 1,
+  "reply": {
+    "text": "You can get a free NHS eye test in London at:\n\n- **Clearsight Opticians**: NHS tests at all branches, bookable online at https://www.clearsight-opticians.example/book-an-eye-test. You can tick \"NHS\" when you book.\n- **Northlight Eyecare**: NHS tests at every branch.\n\nIf you're not eligible, Clearsight charges £20 for a private sight test.",
+    "citations": [
+      {
+        "url": "https://www.clearsight-opticians.example/book-an-eye-test",
+        "domain": "clearsight-opticians.example",
+        "title": "Book an eye test | Clearsight Opticians",
+        "resolved": true
+      },
+      {
+        "url": "https://www.northlight-eyecare.example",
+        "domain": "northlight-eyecare.example",
+        "title": "Northlight Eyecare",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Where can I get a free eye test in London? I think I qualify for an NHS one."
+    ],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "sample"
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}

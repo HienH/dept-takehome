@@ -1,0 +1,55 @@
+{
+  "answerId": "opticians-near-me--gemini--run1",
+  "questionId": "opticians-near-me",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T16:51:37+00:00",
+  "prompt": "Can you recommend good opticians near me in London?",
+  "attempts": 1,
+  "reply": {
+    "text": "Well rated opticians across London:\n\n- **Northlight Eyecare**: branches almost everywhere, good frame range.\n- **Clearsight Opticians**: strong reviews for its optometrists, see https://www.clearsight-opticians.example.\n- **Harbour Vision**: premium frames and detailed tests.\n- **Meridian Optical**: a family-run independent in Clapham.",
+    "citations": [
+      {
+        "url": "https://www.opticianreviews.example/london",
+        "domain": "opticianreviews.example",
+        "title": "Top rated opticians in London",
+        "resolved": true
+      },
+      {
+        "url": "https://www.clearsight-opticians.example",
+        "domain": "clearsight-opticians.example",
+        "title": "Clearsight Opticians",
+        "resolved": true
+      },
+      {
+        "url": "https://www.northlight-eyecare.example",
+        "domain": "northlight-eyecare.example",
+        "title": "Northlight Eyecare",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Can you recommend good opticians near me in London?"
+    ],
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0,
+      "searchCostEstimated": false
+    },
+    "locationSent": null,
+    "modelId": "sample",
+    "modelReported": "sample",
+    "continuation": {
+      "engine": "gemini",
+      "history": []
+    },
+    "raw": {
+      "sample": true
+    }
+  }
+}
