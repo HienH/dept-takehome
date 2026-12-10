@@ -4,9 +4,9 @@ import { capitalise } from "@/shared/lib/capitalise"
 
 /** How a set is introduced on the home page and its own page. */
 export interface SetHeading {
-  /** "Eye test questions from London search data". */
+  /** "Eye test questions from London search data, 10 Dec 2026": approval date, or start date for a draft. */
   title: string
-  /** "Approved 10 Dec 2026 · searches and monthly volumes from DataForSEO (London)". */
+  /** "Approved · searches and monthly volumes from DataForSEO (London)". */
   origin: string
 }
 
@@ -16,13 +16,12 @@ export function setHeading(
   firstCity: string | null,
 ): SetHeading {
   const service = capitalise(specsaversEyeTest.service)
-  const state = set.approval
-    ? `Approved ${setDate(set.approval.approvedAt)}`
-    : `Draft, started ${setDate(set.createdAt)}`
+  const date = setDate(set.approval?.approvedAt ?? set.createdAt)
+  const state = set.approval ? "Approved" : "Draft"
   return {
     title: firstCity
-      ? `${service} questions from ${firstCity} search data`
-      : `${service} questions`,
+      ? `${service} questions from ${firstCity} search data, ${date}`
+      : `${service} questions, ${date}`,
     origin: `${state} · searches and monthly volumes from DataForSEO${firstCity ? ` (${firstCity})` : ""}`,
   }
 }
