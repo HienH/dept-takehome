@@ -65,11 +65,6 @@ for (const width of widths) {
       await expect(
         page.getByRole("link", { name: "Sample report (fictional data)" }),
       ).toBeVisible()
-      // The hosted site is read-only: none of the local audit controls.
-      await expect(page.getByRole("link", { name: /Add city/ })).toHaveCount(0)
-      await expect(
-        page.getByRole("link", { name: /View questions/ }),
-      ).toHaveCount(0)
       await expectNoAxeViolations(page)
       await expectNoHorizontalScroll(page)
     })

@@ -21,6 +21,8 @@ export interface TextFieldProps extends FieldProps {
 export interface FormSelectProps extends FieldProps {
   options: SelectOption[]
   defaultValue?: string
+  /** A controlled select: pass with `onChange`, instead of `defaultValue`. */
+  value?: string
   onChange?: (value: string) => void
 }
 

@@ -7,27 +7,21 @@ import { Facts } from "@/shared/ui/facts"
 import { FormSelect } from "@/shared/ui/form-field"
 import { Panel } from "@/shared/ui/panel"
 import { SubmitButton } from "@/shared/ui/submit-button"
-import { addCityAndRun } from "../../api/add-city.action"
+import { addCity } from "../../api/add-city.action"
 import styles from "./add-city-form.module.css"
 import type { AddCityFormProps } from "./add-city-form.types"
 
-/**
- * One step: pick the city, see the total cost, then one button that names
- * it adds the city and starts the run.
- */
+/** Pick the city, then one button that names the cost of its volumes. */
 export function AddCityForm({
   setId,
   cities,
   freeVolumeCodes,
   volumeUsd,
-  runUsd,
 }: AddCityFormProps) {
-  const [failure, formAction] = useActionState(addCityAndRun, null)
+  const [failure, formAction] = useActionState(addCity, null)
   const [location, setLocation] = useState("")
   const picked = cities.find((city) => city.value === location) ?? null
   const free = picked !== null && freeVolumeCodes.includes(picked.value)
-  const cityUsd = free ? 0 : volumeUsd
-  const totalUsd = cityUsd + runUsd
 
   return (
     <form action={formAction} className={styles.form}>
@@ -37,7 +31,7 @@ export function AddCityForm({
         name="location"
         hint="UK cities only. Volumes are measured for the whole city."
         options={[{ value: "", label: "Choose a city" }, ...cities]}
-        defaultValue=""
+        value={location}
         onChange={setLocation}
         required
       />
@@ -48,30 +42,20 @@ export function AddCityForm({
               term: "Search volumes",
               detail: picked
                 ? free
-                  ? `${formatUsd(0)}: already saved, so they are reused.`
-                  : `${formatUsd(volumeUsd)}: one DataForSEO call.`
-                : `${formatUsd(0)} when already saved, else ${formatUsd(volumeUsd)} for one DataForSEO call.`,
-            },
-            {
-              term: "Run",
-              detail: `At most ${formatUsd(runUsd)}, web search fees included.`,
-            },
-            {
-              term: "Total",
-              detail: picked ? `About ${formatUsd(totalUsd)}.` : "Pick a city.",
+                  ? `${formatUsd(0)}: saved, so they are reused.`
+                  : `At most ${formatUsd(volumeUsd)}: one DataForSEO call.`
+                : `${formatUsd(0)} when saved, else at most ${formatUsd(volumeUsd)} for one DataForSEO call.`,
             },
           ]}
         />
       </Panel>
-      <p className={styles.note}>
-        The button runs the key check first, then adds the city and starts the
-        run. Nothing is paid for if the key check fails.
-      </p>
       <div>
-        <SubmitButton pendingLabel="Checking keys and adding the city...">
+        <SubmitButton pendingLabel="Adding the city...">
           {picked
-            ? `Add ${picked.name} and run (~${formatUsd(totalUsd)})`
-            : "Add city and run"}
+            ? free
+              ? `Add ${picked.name} (${formatUsd(0)})`
+              : `Add ${picked.name} (at most ${formatUsd(volumeUsd)})`
+            : "Add the city"}
         </SubmitButton>
       </div>
       {failure && <ActionError failure={failure} />}

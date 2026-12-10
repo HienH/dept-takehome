@@ -7,6 +7,4 @@ export interface AddCityFormProps {
   freeVolumeCodes: string[]
   /** One DataForSEO volume call, for any other city. */
   volumeUsd: number
-  /** The worst case for the run. */
-  runUsd: number
 }

@@ -6,7 +6,7 @@ AI Booking Audit prototype. See SPEC.md.
 
 Needs Node 26. Run `npm ci`, copy `.env.example` to `.env.local` and fill in the keys. Each script asks only for the keys it uses and never prints them. Run `npm run preflight` before any paid run (`--live` also makes free calls that check each key and model id).
 
-The local screens (`npm run local`, then the home page) run most of these for you: approve the questions on the set page, then "+ Add city" runs the key check, adds the city and starts the run in one step. A new question set is built from the terminal only. From a terminal:
+The local screens (`npm run local`, then the home page) run most of these for you: approve the questions on the set page, then "+ Add city" fetches the city's volumes, shows the role each search gets there, and starts the run after the key check. A new question set is built from the terminal only. From a terminal:
 
 ```sh
 npm run locations                                         # free: the UK city list

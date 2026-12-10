@@ -30,7 +30,9 @@ export const routes = {
     `/reports/${ref.auditSlug}/${ref.city}/${ref.date}/scan`,
   // The local screens (LOCAL_AUDITS=1 only).
   set: (id: string) => `/audits/sets/${id}`,
-  addCity: (setId: string) => `/audits/sets/${setId}/cities/new`,
+  /** `city`: the city just added, at its volumes and run step. */
+  addCity: (setId: string, params?: { city?: string }) =>
+    withQuery(`/audits/sets/${setId}/cities/new`, params),
   /** `pid`: the run script just started, alive before it writes progress. */
   runScreen: (setId: string, city: string, params?: { pid?: number }) =>
     withQuery(`/audits/sets/${setId}/cities/${city}/run`, {
