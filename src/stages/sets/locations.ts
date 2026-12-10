@@ -1,12 +1,7 @@
-import { z } from "zod"
-import { dataForSeo, paths } from "../../shared/config"
-import {
-  DataForSeoLocationSchema,
-  type DataForSeoLocation,
-  type LocationSource,
-} from "../../shared/domain"
+import { dataForSeo } from "../../shared/config"
+import type { DataForSeoLocation, LocationSource } from "../../shared/domain"
 import { withRetry } from "../../shared/lib/retry"
-import { writeJson } from "../../shared/store/json-file"
+import { writeLocations } from "../../shared/store/locations"
 
 /** Refreshes the cached list cities are picked from. Free. */
 export async function refreshLocations(input: {
@@ -21,6 +16,6 @@ export async function refreshLocations(input: {
     )
   }
   const locations = await withRetry(() => source.list(country))
-  writeJson(paths.locationsCache, z.array(DataForSeoLocationSchema), locations)
+  writeLocations(locations)
   return locations
 }
