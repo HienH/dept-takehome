@@ -11,6 +11,7 @@ export interface HeadlineProps {
   headline: MetricsFile["headline"]
   perEngine: MetricsFile["perEngine"]
   excluded: MetricsFile["excluded"]
+  collected: MetricsFile["collected"]
   /** Names the question that carries the most weight. */
   questions: Question[]
   /** Names that question by the search people typed. */

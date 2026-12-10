@@ -13,4 +13,6 @@ export interface ScannedProps {
   /** Whether any must-win answer got the third, unmeasured turn. */
   askedWhyNotNamed: boolean
   excluded: MetricsFile["excluded"]
+  /** Calls and cost: totals and each tested model. */
+  cost: MetricsFile["cost"]
 }

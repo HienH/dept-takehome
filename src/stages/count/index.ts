@@ -42,13 +42,14 @@ export function runCountStage({ ref }: { ref: RunRef }): {
   const questionsFile = readJson(paths.runQuestions, QuestionsFileSchema)
   const raws = listRawTurns(ref)
   const failures = listFailures(ref)
+  const labels = listLabels(ref)
   const plan = readJsonOr(paths.plan, PlanFileSchema, null)
   const planFailure = readJsonOr(paths.planFailure, PlanFailureFileSchema, null)
 
   const metrics = computeMetrics({
     questions: questionsFile.questions,
     runsPerQuestion: settings.runsPerQuestion,
-    labels: listLabels(ref),
+    labels,
     raws,
     failures,
     handChecks: readJsonOr(paths.handChecks, HandChecksFileSchema, []),
@@ -65,6 +66,7 @@ export function runCountStage({ ref }: { ref: RunRef }): {
   const manifest = buildManifest({
     ref,
     raws,
+    labels,
     runsPerQuestion: settings.runsPerQuestion,
     questionCount: questionsFile.questions.length,
     keywords,

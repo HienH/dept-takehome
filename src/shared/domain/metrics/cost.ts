@@ -1,3 +1,4 @@
+import { EngineIdSchema, engineOfAnswer } from "../answers"
 import type { FailedTurnFile, RawTurnFile, TurnUsage } from "../answers"
 import type { CompetitorsFile } from "../competitors"
 import type { EvalResult } from "../eval"
@@ -34,5 +35,18 @@ export function costTotals(input: {
       helper:
         input.labels.length + 1 + evalCalls + input.otherHelperUsage.length,
     },
+    byEngine: EngineIdSchema.options.map((engine) => ({
+      engine,
+      calls: sum(
+        turns
+          .filter((turn) => engineOfAnswer(turn.answerId) === engine)
+          .map((turn) => turn.attempts),
+      ),
+      usd: sum(
+        input.raws
+          .filter((raw) => raw.engine === engine)
+          .map((raw) => raw.reply.usage.costUsd),
+      ),
+    })),
   }
 }

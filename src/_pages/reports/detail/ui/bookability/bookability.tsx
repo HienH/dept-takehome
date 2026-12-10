@@ -104,11 +104,17 @@ export function Bookability({
           </DataTable>
         </>
       ) : (
-        <p className={styles.empty}>
-          The API can&apos;t show whether the assistant offers available times
-          or books for the customer, and this audit didn&apos;t check the real
-          apps.
-        </p>
+        <>
+          <p className={styles.empty}>
+            The API can&apos;t show whether the assistant offers available times
+            or books for the customer, and this audit didn&apos;t check the real
+            apps.
+          </p>
+          <p>
+            Next step: check a few answers in the real apps, by hand or with a
+            browser agent.
+          </p>
+        </>
       )}
     </Section>
   )

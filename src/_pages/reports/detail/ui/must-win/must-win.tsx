@@ -1,3 +1,4 @@
+import { engineNames } from "../../config/engine-names"
 import { questionAnswersHref } from "../../lib/answer-anchor"
 import styles from "./must-win.module.css"
 import type { MustWinProps } from "./must-win.types"
@@ -10,6 +11,7 @@ export function MustWin({
   brand,
   questions,
   demandRows,
+  byEngine,
   answersPage,
 }: MustWinProps) {
   if (questions.length === 0) return null
@@ -35,6 +37,16 @@ export function MustWin({
                   Missing from {leftOut.count} of {leftOut.total} answers.
                 </p>
               )}
+              <p>
+                {byEngine
+                  .filter((row) => row.questionId === question.id)
+                  .map(({ engine, leftOut: missed }) =>
+                    missed.count === 0
+                      ? `${engineNames[engine]} named ${brand} in all ${missed.total} of its answers.`
+                      : `${engineNames[engine]} left ${brand} out of ${missed.count} of its ${missed.total} answers.`,
+                  )
+                  .join(" ")}
+              </p>
               <a href={questionAnswersHref(answersPage, question.id)}>
                 See the answers to this question
               </a>

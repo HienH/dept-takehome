@@ -20,6 +20,17 @@ export function formatGbp(value: number): string {
   return gbp.format(value)
 }
 
+const gbpRate = new Intl.NumberFormat("en-GB", {
+  style: "currency",
+  currency: "GBP",
+  maximumFractionDigits: 4,
+})
+
+/** An exchange rate: 0.76848 becomes "£0.7685". */
+export function formatGbpRate(value: number): string {
+  return gbpRate.format(value)
+}
+
 /** 1.5 becomes "US$1.50". */
 export function formatUsd(value: number): string {
   return usd.format(value)

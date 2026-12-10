@@ -19,6 +19,12 @@ export const RunManifestSchema = z.object({
   runsPerQuestion: z.number().int(),
   questionCount: z.number().int(),
   fx: FxRateSchema,
+  /** The most calls the run may make to the tested models, retries included. */
+  callCap: z.number().int(),
+  /** Every labelling model and prompt version used, as saved on the labels. */
+  labellers: z.array(
+    z.object({ modelId: z.string(), promptVersion: z.string() }),
+  ),
   collected: z.object({
     expectedRuns: z.number().int(),
     collectedRuns: z.number().int(),

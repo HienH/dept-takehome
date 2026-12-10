@@ -118,6 +118,14 @@ export const MetricsFileSchema = z.object({
    */
   widerDemand: z.array(DemandRowSchema),
   mustWinMisses: z.array(z.string()),
+  /** Each must-win question's answers that left the brand out, by model. */
+  mustWinByEngine: z.array(
+    z.object({
+      questionId: z.string(),
+      engine: EngineIdSchema,
+      leftOut: RateSchema,
+    }),
+  ),
   collected: z.object({
     expectedRuns: z.number().int(),
     collectedRuns: z.number().int(),
@@ -145,6 +153,14 @@ export const MetricsFileSchema = z.object({
     testedUsd: z.number(),
     helperUsd: z.number(),
     calls: z.object({ tested: z.number().int(), helper: z.number().int() }),
+    /** Each tested model's calls (every attempt) and cost. */
+    byEngine: z.array(
+      z.object({
+        engine: EngineIdSchema,
+        calls: z.number().int(),
+        usd: z.number(),
+      }),
+    ),
   }),
 })
 export type MetricsFile = z.infer<typeof MetricsFileSchema>

@@ -40,7 +40,7 @@ export function Demand({
         About {formatAbout(total.searchesAtRisk)} searches a month go to AI
         answers that leave {audit.brand} out.
         {total.gbpAtRisk !== null &&
-          ` Buying those visits as Google ads would cost about ${formatAboutGbp(total.gbpAtRisk)} a month.`}
+          ` If every one of those searches were bought as a Google ad click, it would cost about ${formatAboutGbp(total.gbpAtRisk)} a month.`}
       </p>
       <p className={styles.note}>
         Both are estimates: Google searches stand in for what people ask AI, and

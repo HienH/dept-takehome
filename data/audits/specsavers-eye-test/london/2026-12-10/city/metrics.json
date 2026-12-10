@@ -1660,6 +1660,26 @@
     "free-eye-test--chatgpt--run2",
     "free-eye-test--chatgpt--run3"
   ],
+  "mustWinByEngine": [
+    {
+      "questionId": "free-eye-test",
+      "engine": "chatgpt",
+      "leftOut": {
+        "count": 3,
+        "total": 3,
+        "share": 1
+      }
+    },
+    {
+      "questionId": "free-eye-test",
+      "engine": "gemini",
+      "leftOut": {
+        "count": 0,
+        "total": 3,
+        "share": 0
+      }
+    }
+  ],
   "collected": {
     "expectedRuns": 54,
     "collectedRuns": 54
@@ -1684,6 +1704,18 @@
     "calls": {
       "tested": 111,
       "helper": 56
-    }
+    },
+    "byEngine": [
+      {
+        "engine": "chatgpt",
+        "calls": 57,
+        "usd": 0.585513425
+      },
+      {
+        "engine": "gemini",
+        "calls": 54,
+        "usd": 5.2291765
+      }
+    ]
   }
 }
