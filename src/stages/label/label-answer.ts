@@ -14,7 +14,7 @@ import {
   type Turn2Label,
 } from "../../shared/domain"
 import { withRetry } from "../../shared/lib/retry"
-import { ukNow } from "../../shared/lib/run-window"
+import { ukNow } from "../../shared/lib/uk-time"
 import { labellerPrompt, labellerPromptVersion, labellerSystem } from "./prompt"
 
 /** Labels one answer with code and Claude, each blind to the other. */

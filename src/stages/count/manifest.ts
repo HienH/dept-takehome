@@ -20,7 +20,7 @@ export function buildManifest(input: {
   const keywordsUsd = input.keywords.usage.dataForSeoUsd
   return {
     runRef: input.ref,
-    runWindow: runWindow(input.raws),
+    answeredBetween: answeredBetween(input.raws),
     engines: engines(input.raws),
     runsPerQuestion: input.runsPerQuestion,
     questionCount: input.questionCount,
@@ -36,7 +36,7 @@ export function buildManifest(input: {
 }
 
 /** First and last saved answer, UK time; null before anything was saved. */
-function runWindow(raws: RawTurnFile[]): RunManifest["runWindow"] {
+function answeredBetween(raws: RawTurnFile[]): RunManifest["answeredBetween"] {
   const times = raws
     .map((raw) => raw.ukDateTime)
     .sort((a, b) => Date.parse(a) - Date.parse(b))

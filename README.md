@@ -20,7 +20,7 @@ npm run plan -- --date YYYY-MM-DD
 npm run count -- --date YYYY-MM-DD   # again, so report.json includes the plan's cost
 ```
 
-Start `run` between 10:00 and 16:00 UK time, Monday to Friday; outside that window it asks before starting. `npm run run -- --date YYYY-MM-DD` resumes a run folder and redoes only failed or missing turns.
+`npm run run -- --date YYYY-MM-DD` resumes a run folder and redoes only failed or missing turns.
 
 ## See the report
 

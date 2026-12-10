@@ -20,7 +20,7 @@ import {
 } from "../../shared/domain"
 import { withRetry } from "../../shared/lib/retry"
 import { StructuredCallFailed } from "../../shared/lib/retry-with-reason"
-import { ukNow } from "../../shared/lib/run-window"
+import { ukNow } from "../../shared/lib/uk-time"
 import { readJson, writeJson, writeOnce } from "../../shared/store/json-file"
 import { setPaths } from "../../shared/store/paths"
 import { listSets, writeSet } from "../../shared/store/sets"
