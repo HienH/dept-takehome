@@ -1,10 +1,31 @@
 import { join } from "node:path"
 import { paths } from "../config"
-import type { CityRef, RunRef } from "../domain"
+import type { CityRef, CitySetRef, RunRef } from "../domain"
 
-/** data/audits/<brand>-<service>/<city>/: keywords.json, keywords.raw.json, questions.json */
+/** data/audits/<brand>-<service>/sets/: <id>.json, and raw/<id>.ideas.json */
+export interface SetPaths {
+  setsDir: string
+  setFile: (id: string) => string
+  /** The keyword ideas reply as received, saved before it is mapped. */
+  ideasRaw: (id: string) => string
+}
+
+/**
+ * data/audits/<brand>-<service>/<city>/: city.json, and from before step 4
+ * keywords.json, keywords.raw.json, questions.json
+ */
 export interface CityPaths {
   cityDir: string
+  /** The city's settings, written when the city is added. */
+  citySettings: string
+  keywords: string
+  /** The keyword source's reply as received, saved before it is mapped. */
+  keywordsRaw: string
+  questions: string
+}
+
+/** <city folder>/sets/<set id>/: the city's volumes and questions for one set. */
+export interface CitySetPaths {
   keywords: string
   /** The keyword source's reply as received, saved before it is mapped. */
   keywordsRaw: string
@@ -13,7 +34,8 @@ export interface CityPaths {
 
 /**
  * <city folder>/<date>/
- *   questions.json, keywords.json, run-settings.json (frozen at run start)
+ *   questions.json, keywords.json, run-settings.json (frozen at run start),
+ *   progress.json
  *   city/  raw/  labels/  metrics.json
  *   failures/, competitors.json, app-check.json, plan.json, plan-failure.json,
  *   report.json, hand-checks.json, answer-key.json, eval.json
@@ -23,6 +45,8 @@ export interface RunPaths {
   runQuestions: string
   runKeywords: string
   runSettings: string
+  /** Written by the run script after each stage. */
+  progress: string
   rawDir: string
   labelsDir: string
   failuresDir: string
@@ -37,13 +61,37 @@ export interface RunPaths {
   eval: string
 }
 
+/** data/audits/<brand>-<service>/ */
+export function auditDir(auditSlug: string): string {
+  return join(paths.auditsDir, auditSlug)
+}
+
+export function setPaths(auditSlug: string): SetPaths {
+  const setsDir = join(auditDir(auditSlug), "sets")
+  return {
+    setsDir,
+    setFile: (id) => join(setsDir, `${id}.json`),
+    ideasRaw: (id) => join(setsDir, "raw", `${id}.ideas.json`),
+  }
+}
+
 export function cityPaths(ref: CityRef): CityPaths {
-  const cityDir = join(paths.auditsDir, ref.auditSlug, ref.city)
+  const cityDir = join(auditDir(ref.auditSlug), ref.city)
   return {
     cityDir,
+    citySettings: join(cityDir, "city.json"),
     keywords: join(cityDir, "keywords.json"),
     keywordsRaw: join(cityDir, "keywords.raw.json"),
     questions: join(cityDir, "questions.json"),
+  }
+}
+
+export function citySetPaths(ref: CitySetRef): CitySetPaths {
+  const dir = join(cityPaths(ref).cityDir, "sets", ref.setId)
+  return {
+    keywords: join(dir, "keywords.json"),
+    keywordsRaw: join(dir, "keywords.raw.json"),
+    questions: join(dir, "questions.json"),
   }
 }
 
@@ -56,6 +104,7 @@ export function runPaths(ref: RunRef): RunPaths {
     runQuestions: join(runDir, "questions.json"),
     runKeywords: join(runDir, "keywords.json"),
     runSettings: join(runDir, "run-settings.json"),
+    progress: join(runDir, "progress.json"),
     rawDir: join(resultsDir, "raw"),
     labelsDir: join(resultsDir, "labels"),
     metrics: join(resultsDir, "metrics.json"),

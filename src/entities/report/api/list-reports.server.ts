@@ -1,11 +1,9 @@
 import "server-only"
-import { existsSync, readdirSync } from "node:fs"
-import { join } from "node:path"
-import { paths } from "@/shared/config"
-import { RunRefSchema, RunSettingsFileSchema } from "@/shared/domain"
-import type { RunRef } from "@/shared/domain"
+import { existsSync } from "node:fs"
+import { RunSettingsFileSchema } from "@/shared/domain"
 import { readJson } from "@/shared/store/json-file"
 import { runPaths } from "@/shared/store/paths"
+import { listRunRefs } from "@/shared/store/runs"
 import type { ReportSummary } from "../model/report-data"
 
 /**
@@ -13,7 +11,7 @@ import type { ReportSummary } from "../model/report-data"
  * report.json, newest first. Runs the count stage has not reached are skipped.
  */
 export function listReports(): ReportSummary[] {
-  return findRunRefs()
+  return listRunRefs()
     .filter((ref) => existsSync(runPaths(ref).report))
     .map((ref) => {
       const settings = readJson(
@@ -23,33 +21,6 @@ export function listReports(): ReportSummary[] {
       return { ref, audit: settings.audit, sample: settings.sample }
     })
     .sort(newestFirst)
-}
-
-function findRunRefs(): RunRef[] {
-  return subfolders(paths.auditsDir).flatMap((auditSlug) =>
-    subfolders(join(paths.auditsDir, auditSlug)).flatMap((city) =>
-      subfolders(join(paths.auditsDir, auditSlug, city))
-        .filter((date) => !date.startsWith("."))
-        .map((date) => parseRunRef({ auditSlug, city, date })),
-    ),
-  )
-}
-
-/** Only run folders sit beside a city's keywords and questions. */
-function parseRunRef(ref: RunRef): RunRef {
-  const result = RunRefSchema.safeParse(ref)
-  if (!result.success) {
-    const folder = join(paths.auditsDir, ref.auditSlug, ref.city, ref.date)
-    throw new Error(`${folder} is not a run folder: its name is not a date`)
-  }
-  return result.data
-}
-
-function subfolders(dir: string): string[] {
-  if (!existsSync(dir)) return []
-  return readdirSync(dir, { withFileTypes: true })
-    .filter((entry) => entry.isDirectory())
-    .map((entry) => entry.name)
 }
 
 /** Newest date first; same-day runs by audit, then city, so the order is stable. */

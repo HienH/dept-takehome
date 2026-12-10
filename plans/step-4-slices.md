@@ -52,9 +52,9 @@ Adds:
 - Data: London `city.json` from today's config values; the imported set: the nine hand-made groups ("opticians near me" wider, the rest ready; "free eye test" must win, why: "Specsavers does NHS-funded eye tests; some searchers are only checking eligibility"), the left-out searches as leave-out groups with their reasons, no questions, status "groups-confirmed", firstCity "london", id from `createdAt` today.
 - `scripts/cli.ts`: `brand` export; `cityFlag()` and `setFlag()` helpers; `audit`, `cityRef` and `runRef` stay, built for London and the imported set with `auditForCity`, until S8 replaces them. `scripts/sample/audit.ts` builds from `cli.audit` plus its overrides.
 Done when:
-- [ ] `grep -r specsaversEyeTestLondon src scripts` is empty
-- [ ] a `sets/` folder under a city does not break `listReports`
-- [ ] project checks, `npm run build` and e2e pass unchanged
+- [x] `grep -r specsaversEyeTestLondon src scripts` is empty
+- [x] a `sets/` folder under a city does not break `listReports`
+- [x] project checks, `npm run build` and e2e pass unchanged
 
 ## S1 - Question set rules
 Area: shared/domain

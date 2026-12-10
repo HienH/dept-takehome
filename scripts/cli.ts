@@ -1,24 +1,42 @@
 import { createInterface } from "node:readline/promises"
 import { parseArgs, type ParseArgsOptionsConfig } from "node:util"
-import { specsaversEyeTestLondon } from "../src/shared/config"
+import { specsaversEyeTest } from "../src/shared/config"
 import {
+  auditForCity,
   auditSlugOf,
   RunRefSchema,
-  slugify,
   type CityRef,
+  type QuestionSetFile,
   type RunRef,
   type TurnUsage,
 } from "../src/shared/domain"
 import { requireEnv } from "../src/shared/lib/env"
+import { readCity, readSet } from "../src/shared/store/sets"
 
-/** The audit every script works on. Another audit means another config here. */
-export const audit = specsaversEyeTestLondon
+/** The one brand and service every script works on. */
+export const brand = specsaversEyeTest
+
+/** The city folder named by `--city <slug>`. */
+export function cityFlag(city: string | undefined): CityRef {
+  if (city === undefined) throw new Error("Pass the city: --city <slug>")
+  return { auditSlug: auditSlugOf(brand), city }
+}
+
+/** The question set named by `--set <id>`. */
+export function setFlag(id: string | undefined): QuestionSetFile {
+  if (id === undefined) throw new Error("Pass the question set: --set <id>")
+  return readSet(auditSlugOf(brand), id)
+}
 
 /** The city folder: data/audits/specsavers-eye-test/london/ */
-export const cityRef: CityRef = {
-  auditSlug: auditSlugOf(audit),
-  city: slugify(audit.city.name),
-}
+export const cityRef = cityFlag("london")
+
+/** London with the imported first question set, until the scripts take --city and --set. */
+export const audit = auditForCity(
+  brand,
+  readCity(cityRef),
+  setFlag("2026-12-10"),
+)
 
 /** Parses the flags a script accepts; any other flag is an error. */
 export function flags<T extends ParseArgsOptionsConfig>(options: T) {

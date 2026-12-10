@@ -1,0 +1,234 @@
+{
+  "id": "2026-12-10",
+  "status": "groups-confirmed",
+  "createdAt": "2026-12-10T15:07:30Z",
+  "firstCity": "london",
+  "basedOn": null,
+  "suggestions": [],
+  "groups": [
+    {
+      "id": "book-eye-test",
+      "label": "book eye test",
+      "searches": [
+        "book eye test",
+        "eye test appointment"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "eye-test-near-me",
+      "label": "eye test near me",
+      "searches": [
+        "eye test near me"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "free-eye-test",
+      "label": "free eye test",
+      "searches": [
+        "free eye test"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": true,
+      "mustWinWhy": "Specsavers does NHS-funded eye tests; some searchers are only checking eligibility",
+      "flaggedNames": []
+    },
+    {
+      "id": "childrens-eye-test",
+      "label": "childrens eye test",
+      "searches": [
+        "childrens eye test"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "contact-lens-check",
+      "label": "contact lens check",
+      "searches": [
+        "contact lens check"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "eye-test-today",
+      "label": "eye test today",
+      "searches": [
+        "eye test today",
+        "same day eye test"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "eye-test-sunday",
+      "label": "eye test sunday",
+      "searches": [
+        "eye test sunday"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "emergency-eye-test",
+      "label": "emergency eye test",
+      "searches": [
+        "emergency eye test"
+      ],
+      "role": "ready",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "opticians-near-me",
+      "label": "opticians near me",
+      "searches": [
+        "opticians near me"
+      ],
+      "role": "wider",
+      "leaveOutReason": null,
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "nhs-eye-test",
+      "label": "nhs eye test",
+      "searches": [
+        "nhs eye test"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "price or eligibility research, not ready to book",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "eye-test-cost",
+      "label": "eye test cost",
+      "searches": [
+        "eye test cost"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "price or eligibility research, not ready to book",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "walk-in-eye-test",
+      "label": "walk in eye test",
+      "searches": [
+        "walk in eye test"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "low booking intent",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "urgent-optician-appointment",
+      "label": "urgent optician appointment",
+      "searches": [
+        "urgent optician appointment"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "low booking intent",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "opticians-open-now",
+      "label": "opticians open now",
+      "searches": [
+        "opticians open now"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "low booking intent",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "late-night-opticians",
+      "label": "late night opticians",
+      "searches": [
+        "late night opticians"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "low booking intent",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "broken-glasses-repair",
+      "label": "broken glasses repair",
+      "searches": [
+        "broken glasses repair"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "low booking intent",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "eye-test-for-headaches",
+      "label": "eye test for headaches",
+      "searches": [
+        "eye test for headaches"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "low booking intent",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    },
+    {
+      "id": "eye-test-saturday",
+      "label": "eye test saturday",
+      "searches": [
+        "eye test saturday"
+      ],
+      "role": "leave-out",
+      "leaveOutReason": "no data",
+      "mustWin": false,
+      "mustWinWhy": null,
+      "flaggedNames": []
+    }
+  ],
+  "questions": [],
+  "approval": null,
+  "usage": {
+    "dataForSeoUsd": 0,
+    "helper": null
+  }
+}

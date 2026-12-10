@@ -1,5 +1,11 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"
-import { dirname } from "node:path"
+import {
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  writeFileSync,
+} from "node:fs"
+import { dirname, join } from "node:path"
 import { z } from "zod"
 
 /** Every read and write is validated with its schema. */
@@ -14,6 +20,15 @@ export function readJsonOr<T>(
   fallback: T,
 ): T {
   return existsSync(path) ? readJson(path, schema) : fallback
+}
+
+/** Every JSON file in `dir`, in name order; a missing folder is empty. */
+export function readJsonDir<T>(dir: string, schema: z.ZodType<T>): T[] {
+  if (!existsSync(dir)) return []
+  return readdirSync(dir)
+    .filter((name) => name.endsWith(".json"))
+    .sort()
+    .map((name) => readJson(join(dir, name), schema))
 }
 
 export function writeJson<T>(
