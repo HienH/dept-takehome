@@ -16,7 +16,7 @@ export const ProgressFileSchema = z.object({
   setId: z.string(),
   startedAt: z.iso.datetime({ offset: true }),
   /** The detached script's process id, to tell a running chain from a dead one. */
-  pid: z.number().int(),
+  pid: z.number().int().positive(),
   stages: z.array(
     z.object({
       stage: PipelineStageSchema,
