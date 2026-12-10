@@ -1,10 +1,10 @@
 /**
  * Every section's anchor and heading. The contents list reads this too, so a
- * link can never point at an anchor that moved. The headline's heading is the
- * finding itself; its title here is only the contents entry.
+ * link can never point at an anchor that moved. The headline has no title:
+ * its heading is the finding itself.
  */
 export const sections = {
-  headline: { id: "headline", title: "Does AI recommend us?" },
+  headline: { id: "headline" },
   whoWon: { id: "who-won", title: "Who does AI recommend?", level: 2 },
   whyWon: { id: "why-won", title: "Why them?", level: 2 },
   perQuestion: {
@@ -37,13 +37,10 @@ export const sections = {
   fullProduct: { id: "full-product", title: "What a full product would add" },
 } as const
 
-type SectionKey = keyof typeof sections
-
 interface PartConfig {
   id: string
   title: string
   summary: string
-  sections: readonly SectionKey[]
 }
 
 /**
@@ -69,20 +66,17 @@ export const parts = {
     title: "Limits and next steps",
     summary:
       "How far to trust the labels, the limits of the numbers, and what a full product would add.",
-    sections: ["labelQuality", "howToRead", "fullProduct"],
   },
   act: {
     id: "act",
     title: "What to fix",
     summary:
       "Fixes ranked from quick wins to long term, each linked to the answers that support it, then what the AI said when asked why it left you out of must-win answers, the facts to check and the sites to get listed on.",
-    sections: ["plan", "mustWinHints", "checkFacts", "sites"],
   },
   questions: {
     id: "questions",
     title: "Questions",
     summary:
       "Every answer the numbers come from, then the questions we asked and how much each one counts.",
-    sections: ["answers", "questionsAsked"],
   },
 } as const satisfies Record<string, PartConfig>

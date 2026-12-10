@@ -28,7 +28,6 @@ export const ContinuationSchema = z.discriminatedUnion("engine", [
   // The Gemini history holds both the user question and the model reply.
   z.object({ engine: z.literal("gemini"), history: z.array(z.unknown()) }),
 ])
-export type Continuation = z.infer<typeof ContinuationSchema>
 
 export const EngineTurnSchema = z.object({
   text: z.string(),

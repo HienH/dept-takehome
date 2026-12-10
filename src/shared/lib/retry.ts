@@ -23,18 +23,16 @@ export async function withRetry<T>(
   fn: () => Promise<T>,
   opts?: {
     tries?: number
-    waitMs?: number
     onAttempt?: () => void
     /** False for an error that asking again cannot fix; it is not retried. */
     retryable?: (error: unknown) => boolean
   },
 ): Promise<T> {
   const tries = opts?.tries ?? retry.tries
-  const waitMs = opts?.waitMs ?? retry.waitMs
   if (tries < 1) throw new Error(`tries must be at least 1, got ${tries}`)
   let lastError: unknown
   for (let attempt = 1; attempt <= tries; attempt++) {
-    if (attempt > 1) await sleep(waitMs)
+    if (attempt > 1) await sleep(retry.waitMs)
     opts?.onAttempt?.()
     try {
       return await fn()

@@ -1,9 +1,7 @@
 import { join } from "node:path"
-import { z } from "zod"
 import { run as runConfig } from "../../shared/config"
 import {
   answerId,
-  EngineTurnSchema,
   failureFileName,
   FailedTurnFileSchema,
   rawFileName,
@@ -96,20 +94,12 @@ async function collectTurn(
         attempts++
       },
     })
-    return saveReply(context.ref, job, turn, prompt, attempts, validate(reply))
+    return saveReply(context.ref, job, turn, prompt, attempts, reply)
   } catch (error) {
     if (attempts > 0) saveFailure(context.ref, job, turn, attempts, error)
     if (error instanceof CallCapReached) throw error
     return null
   }
-}
-
-function validate(reply: EngineTurn): EngineTurn {
-  const result = EngineTurnSchema.safeParse(reply)
-  if (!result.success) {
-    throw new Error(`Invalid reply:\n${z.prettifyError(result.error)}`)
-  }
-  return result.data
 }
 
 function saveReply(

@@ -98,7 +98,7 @@ export function citySetPaths(ref: CitySetRef): CitySetPaths {
 
 export function runPaths(ref: RunRef): RunPaths {
   const runDir = join(cityPaths(ref).cityDir, ref.date)
-  // City-wide results; a neighbourhoods folder can sit beside it later.
+  // City-wide results.
   const resultsDir = join(runDir, "city")
   return {
     runDir,

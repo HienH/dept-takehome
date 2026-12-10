@@ -4,18 +4,11 @@ import { withRetry } from "../../shared/lib/retry"
 import { writeLocations } from "../../shared/store/locations"
 
 /** Refreshes the cached list cities are picked from. Free. */
-export async function refreshLocations(input: {
-  source: LocationSource
-  country: string
-}): Promise<DataForSeoLocation[]> {
-  const { source, country } = input
+export async function refreshLocations(
+  source: LocationSource,
+): Promise<DataForSeoLocation[]> {
   // The cache holds one country's list, the one every city is added in.
-  if (country !== dataForSeo.country) {
-    throw new Error(
-      `Cities are added in ${dataForSeo.country} only, not ${country}`,
-    )
-  }
-  const locations = await withRetry(() => source.list(country))
+  const locations = await withRetry(() => source.list(dataForSeo.country))
   writeLocations(locations)
   return locations
 }

@@ -2,6 +2,7 @@ import { sections } from "../../config/sections"
 import { formatDate } from "@/shared/lib/format-date"
 import { DataTable } from "@/shared/ui/data-table"
 import { Section } from "@/shared/ui/section"
+import { ShareBar } from "@/shared/ui/share-bar"
 import { bookabilityLabels } from "../../config/bookability-labels"
 import styles from "./bookability.module.css"
 import type { BookabilityProps } from "./bookability.types"
@@ -43,14 +44,11 @@ export function Bookability({
                   <span className={styles.count}>
                     {row.count} of {mentioned}
                   </span>
-                  <span className={styles.track} aria-hidden="true">
-                    <span
-                      className={styles.bar}
-                      style={{
-                        width: `${mentioned === 0 ? 0 : (row.count / mentioned) * 100}%`,
-                      }}
-                    />
-                  </span>
+                  <ShareBar
+                    count={row.count}
+                    total={mentioned}
+                    className={styles.bar}
+                  />
                 </span>
               </td>
             </tr>

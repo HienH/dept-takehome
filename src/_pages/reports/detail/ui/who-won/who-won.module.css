@@ -55,28 +55,15 @@
   font-variant-numeric: tabular-nums;
 }
 
-.track {
-  grid-column: 1 / -1;
-  height: 0.5rem;
-  border-radius: 999px;
-  background: var(--color-hairline);
-}
-
 .bar {
-  display: block;
-  height: 100%;
-  border-radius: inherit;
-  background: var(--color-heading);
+  grid-column: 1 / -1;
 }
 
 /* The brand in gold, with "(you)" so colour is not the only signal. */
 .brand {
+  --share-bar-colour: var(--color-gold-text);
   color: var(--color-gold-text);
   font-weight: 700;
-}
-
-.brand .bar {
-  background: var(--color-gold-text);
 }
 
 .note {

@@ -1,6 +1,7 @@
 import { sections } from "../../config/sections"
 import { shownBusinesses } from "../../config/who-won"
 import { Section } from "@/shared/ui/section"
+import { ShareBar } from "@/shared/ui/share-bar"
 import {
   topBusinesses,
   type Others,
@@ -73,21 +74,14 @@ function Step({ step, question, title, note, brand, total, rows }: StepProps) {
               key={name}
               className={isBrand ? `${styles.row} ${styles.brand}` : styles.row}
             >
-              <span className={styles.name}>
+              <span>
                 {name}
                 {isBrand && " (you)"}
               </span>
               <span className={styles.count}>
                 {count} of {total}
               </span>
-              <span className={styles.track} aria-hidden="true">
-                <span
-                  className={styles.bar}
-                  style={{
-                    width: `${total === 0 ? 0 : (count / total) * 100}%`,
-                  }}
-                />
-              </span>
+              <ShareBar count={count} total={total} className={styles.bar} />
             </li>
           )
         })}

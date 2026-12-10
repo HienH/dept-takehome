@@ -10,7 +10,7 @@ import {
 /** Room for the longest reply (the plan) without streaming. */
 const maxTokens = 16_000
 
-/** The labeller, the competitor merge and the planner. */
+/** Every structured helper: grouper, drafter, labeller, merger and planner. */
 export function createClaudeStructured(
   apiKey: string,
   modelId: string,
