@@ -10,7 +10,7 @@ import {
   type RunRef,
   type RunSettingsFile,
 } from "../../shared/domain"
-import { ukNow } from "../../shared/lib/run-window"
+import { ukNow } from "../../shared/lib/uk-time"
 import { readJson, writeOnce } from "../../shared/store/json-file"
 import { citySetPaths, runPaths } from "../../shared/store/paths"
 

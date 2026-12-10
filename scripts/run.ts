@@ -1,7 +1,7 @@
 import { createGeminiEngine } from "../src/providers/gemini"
 import { createChatGptEngine } from "../src/providers/openai"
 import { run as runConfig } from "../src/shared/config"
-import { ukNow } from "../src/shared/lib/run-window"
+import { ukNow } from "../src/shared/lib/uk-time"
 import { listRawTurns } from "../src/shared/store/audit-store"
 import { runPaths } from "../src/shared/store/paths"
 import { runAnswersStage } from "../src/stages/run"
@@ -9,7 +9,6 @@ import {
   audit,
   brand,
   cityRef,
-  confirm,
   firstSet,
   flags,
   keys,
@@ -34,7 +33,6 @@ await main(async () => {
     ],
     cityName: audit.city.name,
     sample: false,
-    confirmOutsideWindow: () => confirm("Start the run anyway?"),
   })
 
   const saved = listRawTurns(ref)

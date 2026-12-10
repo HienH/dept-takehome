@@ -21,7 +21,6 @@ export async function ScanPage({ params }: ReportRouteProps) {
         <h2 id="scanned-heading">What was scanned</h2>
         <Scanned
           audit={report.audit}
-          sample={report.sample}
           manifest={report.manifest}
           questionSet={report.questionSet}
           askedWhyNotNamed={report.answers.some(

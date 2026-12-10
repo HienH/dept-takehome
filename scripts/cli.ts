@@ -1,4 +1,3 @@
-import { createInterface } from "node:readline/promises"
 import { parseArgs, type ParseArgsOptionsConfig } from "node:util"
 import { specsaversEyeTest } from "../src/shared/config"
 import {
@@ -55,17 +54,6 @@ export function runRef(date: string | undefined): RunRef {
 export function keys<N extends string>(names: N[]): Record<N, string> {
   // Typed by name: requireEnv returns every name asked for, or throws.
   return requireEnv(names)
-}
-
-/** Asks on stdin; anything but "y" is a no. */
-export async function confirm(question: string): Promise<boolean> {
-  const rl = createInterface({ input: process.stdin, output: process.stdout })
-  try {
-    const answer = await rl.question(`${question} (y/N) `)
-    return answer.trim().toLowerCase() === "y"
-  } finally {
-    rl.close()
-  }
 }
 
 /** "$0.0123", with "estimated" when a search count had to be guessed. */

@@ -1,4 +1,4 @@
-import { run as runConfig, runWindow } from "../../shared/config"
+import { run as runConfig } from "../../shared/config"
 import type {
   AnswerEngine,
   BrandSettings,
@@ -7,7 +7,6 @@ import type {
 } from "../../shared/domain"
 import { createCallBudget } from "../../shared/lib/call-budget"
 import { runPool } from "../../shared/lib/pool"
-import { ukNow } from "../../shared/lib/run-window"
 import { listFailures, listRawTurns } from "../../shared/store/audit-store"
 import { attemptsUsed, expectedCalls, pendingJobs } from "./answer-jobs"
 import { loadApprovedQuestions, saveRunCopy } from "./approved-questions"
@@ -39,7 +38,6 @@ export async function runAnswersStage(input: {
   cityName: string
   /** True only for the offline sample made by fake models. */
   sample: boolean
-  confirmOutsideWindow: () => Promise<boolean>
 }): Promise<RunSummary> {
   const { ref, setRef, brand } = input
   const { file, questionSet } = loadApprovedQuestions(ref, setRef)
@@ -64,7 +62,6 @@ export async function runAnswersStage(input: {
     return { saved: 0, failed: 0, calls: used }
   }
   checkCap(used, expectedCalls(jobs, brand))
-  await checkWindow(input.confirmOutsideWindow)
   saveRunCopy(ref, file)
   freezeRunInputs(ref, setRef, settings)
 
@@ -86,19 +83,5 @@ function checkCap(used: number, remaining: number): void {
     throw new Error(
       `The missing turns need ${remaining} calls, but ${used} of the ${runConfig.callCap}-call cap are already used in this run folder.`,
     )
-  }
-}
-
-/** Checked once, at start (SPEC decision 13). */
-async function checkWindow(
-  confirmOutsideWindow: () => Promise<boolean>,
-): Promise<void> {
-  const now = ukNow()
-  if (now.inWindow) return
-  console.warn(
-    `It is ${now.iso} UK time, outside the run window (${runWindow.startHour}:00 to ${runWindow.endHour}:00 UK time, Monday to Friday).`,
-  )
-  if (!(await confirmOutsideWindow())) {
-    throw new Error("Run cancelled: started outside the run window.")
   }
 }
