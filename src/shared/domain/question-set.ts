@@ -216,6 +216,24 @@ export function isSetUnchanged(set: QuestionSetFile): boolean {
 }
 
 /**
+ * What city questions and a run save about the set: refuses a set that is not
+ * approved or has changed since. `approvedAt` dates the city's questions.
+ */
+export function approvedSetRef(set: QuestionSetFile): {
+  ref: QuestionSetRef
+  approvedAt: string
+} {
+  // isSetUnchanged already needs an approval; the null check narrows the type.
+  if (!isSetUnchanged(set) || set.approval === null) {
+    throw new Error(
+      `Set ${set.id} is not approved, or has changed since it was approved`,
+    )
+  }
+  const { name, fingerprint, approvedAt } = set.approval
+  return { ref: { id: set.id, name, fingerprint }, approvedAt }
+}
+
+/**
  * "1 reworded, 1 added since 10 Dec", diffing by group and question id. It
  * names every field the fingerprint covers, so no fingerprint change goes unnoted.
  */

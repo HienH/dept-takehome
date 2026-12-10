@@ -1,7 +1,6 @@
 import { run as runConfig, runWindow } from "../../shared/config"
 import type {
   AnswerEngine,
-  AuditNames,
   BrandSettings,
   CitySetRef,
   RunRef,
@@ -33,18 +32,24 @@ export async function runAnswersStage(input: {
   ref: RunRef
   /** The city's files for the approved set this run asks. */
   setRef: CitySetRef
-  /** Names the brand in turn 3 and finds whether turn 1 left it out. */
+  /** Names the brand in turn 3, finds whether turn 1 left it out, and names what was scanned. */
   brand: BrandSettings
   engines: AnswerEngine[]
-  /** Saved in the run folder so the report can name what was scanned. */
-  audit: AuditNames
+  /** Saved with the brand and service so the report can name what was scanned. */
+  cityName: string
   /** True only for the offline sample made by fake models. */
   sample: boolean
   confirmOutsideWindow: () => Promise<boolean>
 }): Promise<RunSummary> {
   const { ref, setRef, brand } = input
   const { file, questionSet } = loadApprovedQuestions(ref, setRef)
-  const settings = loadRunSettings({ ...input, questionSet })
+  const settings = loadRunSettings({
+    ref,
+    engines: input.engines,
+    audit: { brand: brand.brand, service: brand.service, city: input.cityName },
+    sample: input.sample,
+    questionSet,
+  })
   const saved = listRawTurns(ref)
   const used = attemptsUsed([...saved, ...listFailures(ref)])
   const jobs = pendingJobs(

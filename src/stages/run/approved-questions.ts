@@ -1,7 +1,7 @@
 import { existsSync } from "node:fs"
 import {
+  approvedSetRef,
   hashQuestions,
-  isSetUnchanged,
   QuestionsFileSchema,
   RunSettingsFileSchema,
   type CitySetRef,
@@ -36,7 +36,9 @@ export function loadApprovedQuestions(
       `Set ${setRef.setId} for ${setRef.auditSlug}/${setRef.city} cannot run in ${ref.auditSlug}/${ref.city}.`,
     )
   }
-  const questionSet = approvedSet(setRef)
+  const { ref: questionSet } = approvedSetRef(
+    readSet(setRef.auditSlug, setRef.setId),
+  )
   const source = citySetPaths(setRef).questions
   const file = readJson(source, QuestionsFileSchema)
   if (!file.approval) {
@@ -68,22 +70,6 @@ export function loadApprovedQuestions(
     )
   }
   return { file: started, questionSet }
-}
-
-/** The set as a run saves it; refuses one not approved or changed since. */
-function approvedSet(setRef: CitySetRef): QuestionSetRef {
-  const set = readSet(setRef.auditSlug, setRef.setId)
-  // isSetUnchanged already needs an approval; the null check narrows the type.
-  if (!isSetUnchanged(set) || set.approval === null) {
-    throw new Error(
-      `Set ${set.id} is not approved, or has changed since it was approved.`,
-    )
-  }
-  return {
-    id: set.id,
-    name: set.approval.name,
-    fingerprint: set.approval.fingerprint,
-  }
 }
 
 /** Copies the approved questions into the run folder, once. */
