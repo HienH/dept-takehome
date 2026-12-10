@@ -1,7 +1,6 @@
 import { questionLimits } from "@/shared/config"
 import { estimateHelperUsd } from "@/shared/config/pricing"
 import { formatUsd } from "@/shared/lib/format-number"
-import { Panel } from "@/shared/ui/panel"
 import { Section } from "@/shared/ui/section"
 import {
   saveGroupsAction,
@@ -21,19 +20,15 @@ import { WriteQuestions } from "../write-questions"
  */
 export function QuestionStep({ set, rows }: StepProps) {
   const asked = rows.filter(({ group }) => group.role !== "leave-out")
-  const drafted = set.questions.some((q) => q.source === "search")
 
   return (
     <>
       <Section id="questions" title="Questions" level={2}>
-        {!drafted && (
-          <Panel>
-            <WriteQuestions
-              action={writeQuestionsAction.bind(null, set.id)}
-              estimate={formatUsd(estimateHelperUsd("draft"))}
-            />
-          </Panel>
-        )}
+        <WriteQuestions
+          action={writeQuestionsAction.bind(null, set.id)}
+          estimate={formatUsd(estimateHelperUsd("draft"))}
+          drafted={set.questions.some((q) => q.source === "search")}
+        />
         <QuestionsForm
           rows={asked.map((row) => ({
             ...row,

@@ -1,13 +1,15 @@
 import Link from "next/link"
 import { routes } from "@/shared/config/routes"
-import type { QuestionSetFile } from "@/shared/domain"
+import { setTitle } from "../../api/set-route"
+import type { SetLeadProps } from "./set-lead.types"
 
 /** One line under the set's name: where it is in its life, and what it was copied from. */
-export function SetLead({ set }: { set: QuestionSetFile }) {
-  const copied = set.basedOn && (
+export function SetLead({ set, original }: SetLeadProps) {
+  const copied = original && (
     <>
       {" "}
-      A copy of <Link href={routes.set(set.basedOn)}>set {set.basedOn}</Link>.
+      A copy of <Link href={routes.set(original.id)}>{setTitle(original)}</Link>
+      .
     </>
   )
   switch (set.status) {

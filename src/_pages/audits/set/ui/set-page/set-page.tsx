@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { routes } from "@/shared/config/routes"
+import { loadSet } from "@/entities/question-set/index.server"
 import { requireLocal } from "@/shared/local"
 import { Section } from "@/shared/ui/section"
 import { saveGroupsAction } from "../../api/set-actions"
@@ -19,6 +20,8 @@ import styles from "./set-page.module.css"
 export async function SetPage({ params }: SetRouteProps) {
   requireLocal()
   const set = findSet((await params).setId)
+  // A missing original is reported when the copy is approved.
+  const original = set.basedOn === null ? null : loadSet(set.basedOn)
   const rows = set.groups.map((group) => ({
     group,
     searches: searchSummary(group, set.suggestions),
@@ -31,7 +34,7 @@ export async function SetPage({ params }: SetRouteProps) {
           <Link href={routes.audits()}>All question sets</Link>
         </p>
         <h1 className={styles.title}>{setTitle(set)}</h1>
-        <SetLead set={set} />
+        <SetLead set={set} original={original} />
       </header>
       {set.status === "draft" && (
         <Section id="groups" title="Search groups" level={2}>
