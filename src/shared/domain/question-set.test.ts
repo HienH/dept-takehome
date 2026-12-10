@@ -3,6 +3,7 @@ import type { BrandSettings, City } from "./audit"
 import { cityFromLocation, type DataForSeoLocation } from "./locations"
 import type { KeywordGroupResult, KeywordsFile } from "./keywords"
 import {
+  approvedSetRef,
   approveSet,
   auditForCity,
   changeNote,
@@ -325,6 +326,42 @@ describe("isSetUnchanged", () => {
     expect(isSetUnchanged({ ...approved, status: "groups-confirmed" })).toBe(
       false,
     )
+  })
+})
+
+describe("approvedSetRef", () => {
+  const approved = approveSet({
+    set: set([group({ id: "a" })], { questions: [question({ id: "a" })] }),
+    previous: null,
+    brand,
+    limits: { maxFromSearch: 10, maxOwn: 5 },
+    now: "2026-12-10T10:00:00+00:00",
+    operatorNote: null,
+  })
+
+  it("names an approved set by its id, name and fingerprint", () => {
+    expect(approvedSetRef(approved)).toEqual({
+      ref: {
+        id: approved.id,
+        name: "Questions approved 10 Dec 2026",
+        fingerprint: fingerprintSet(approved),
+      },
+      approvedAt: "2026-12-10T10:00:00+00:00",
+    })
+  })
+
+  it("refuses a set edited after approval", () => {
+    const edited = {
+      ...approved,
+      questions: [question({ id: "a", text: "Eye test in {city}?" })],
+    }
+    expect(() => approvedSetRef(edited)).toThrow("changed since")
+  })
+
+  it("refuses a set that is not approved", () => {
+    expect(() =>
+      approvedSetRef({ ...approved, status: "groups-confirmed" }),
+    ).toThrow("not approved")
   })
 })
 
