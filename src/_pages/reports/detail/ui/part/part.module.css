@@ -1,9 +1,8 @@
+/* One part per tab, right under the tabs: no rule of its own. */
 .part {
   display: flex;
   flex-direction: column;
-  gap: var(--space-7);
-  padding-block-start: var(--space-6);
-  border-block-start: 2px solid var(--color-heading);
+  gap: var(--space-6);
   scroll-margin-top: var(--space-5);
 }
 

@@ -153,7 +153,7 @@ The API cannot show level 3 (availability shown) or level 4 (booking inside the 
 Convert all DataForSEO CPC values from USD to GBP. Fetch the rate once per audit from a free source (Frankfurter, ECB rates, no key). Save the rate and its date with the audit; the report shows "converted at X on date". Store the original USD values too.
 
 ## Eval and tests
-- Eval: 20 answers I label by hand become a saved answer key. A script reruns the labeller against it and prints the match rate for brand named, pick and bookability, each scored on its own. That number goes in the report.
+- Eval: 20 answers I label by hand become a saved answer key. A script reruns the labeller against it and prints the match rate for brand named, pick and bookability, each scored on its own. That number goes in the report. Not run for the London report (operator decision, 2026-12-10): the script is ready, and the report says the labeller has not been scored.
 - Tests: the counting functions, the brand matching and the business-name check on questions. No tests for pages or API calls.
 
 ## Errors (one rule, no per-case fallbacks)

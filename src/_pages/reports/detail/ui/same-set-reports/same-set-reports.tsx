@@ -9,11 +9,11 @@ export function SameSetReports({ reports }: SameSetReportsProps) {
   return (
     <Section
       id="same-set-reports"
-      title="Other reports with this question set"
+      title="Same questions in other cities"
       level={2}
     >
       {reports.length === 0 ? (
-        <p>No other report has asked this question set yet.</p>
+        <p>No other city has been run with these questions yet.</p>
       ) : (
         <>
           <p>These runs asked the same questions, so their numbers compare.</p>
