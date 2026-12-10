@@ -68,11 +68,6 @@ export function QuestionsForm({
         max={maxOwn}
         describedBy={cityHint}
       />
-      <TextField
-        label="Note for this version (optional)"
-        name={fieldName.note}
-        hint="Saved with the approval."
-      />
       <ActionResult
         pendingText={pending ? "Saving..." : null}
         failure={state.failure}

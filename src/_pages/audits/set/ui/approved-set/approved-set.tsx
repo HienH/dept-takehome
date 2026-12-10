@@ -20,12 +20,6 @@ export function ApprovedSet({ set, cards, own, leftOut }: StepProps) {
             <dd>{formatDayOf(approval.approvedAt)}</dd>
             <dt>Changes</dt>
             <dd>{approval.changeNote ?? "The first set"}</dd>
-            {approval.operatorNote && (
-              <>
-                <dt>Note</dt>
-                <dd>{approval.operatorNote}</dd>
-              </>
-            )}
           </dl>
         </Panel>
       )}
