@@ -1,6 +1,9 @@
 /* Words carry the failure; the gold rule only helps it stand out. */
+/* Full width up to the measure in any layout, so long output scrolls inside it. */
 .error {
   display: flex;
+  align-self: stretch;
+  min-width: 0;
   flex-direction: column;
   gap: var(--space-2);
   max-width: var(--measure);
@@ -14,8 +17,10 @@
   font-weight: 600;
 }
 
+/* A 44px touch target that takes only its line's height in the box. */
 .summary {
-  min-height: 2.75rem;
+  margin-block: -0.625rem;
+  padding-block: 0.625rem;
   color: var(--color-link);
   cursor: pointer;
 }
