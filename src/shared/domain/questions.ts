@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto"
 import { z } from "zod"
 import { TurnUsageSchema } from "./answers"
+import { QuestionSetRefSchema } from "./question-set"
 
 /**
  * weighted: volume 50 or more, feeds weighted numbers and demand at risk.
@@ -35,6 +36,8 @@ export const QuestionsFileSchema = z.object({
   draftUsage: TurnUsageSchema.nullable(),
   drafterModel: z.string(),
   promptVersion: z.string(),
+  /** The set these questions came from; absent before step 4. */
+  questionSet: QuestionSetRefSchema.optional(),
 })
 export type QuestionsFile = z.infer<typeof QuestionsFileSchema>
 

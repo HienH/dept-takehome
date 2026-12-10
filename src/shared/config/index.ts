@@ -1,5 +1,6 @@
 import type { City, EngineId } from "../domain"
 
+export { specsaversEyeTest } from "./audits/specsavers-eye-test"
 export { specsaversEyeTestLondon } from "./audits/specsavers-eye-test-london"
 
 /** Exact model ids, never "latest". */
@@ -7,12 +8,14 @@ export const models = {
   engines: { chatgpt: "gpt-6-luna", gemini: "gemini-4-hydrogen" },
   // Sonnet for the simple jobs, Opus where the job needs reasoning (the plan).
   drafter: "claude-sonnet-5-5",
+  grouper: "claude-sonnet-5-5",
   labeller: "claude-sonnet-5-5",
   merger: "claude-sonnet-5-5",
   planner: "claude-opus-5-5",
 } as const satisfies {
   engines: Record<EngineId, string>
   drafter: string
+  grouper: string
   labeller: string
   merger: string
   planner: string
@@ -21,7 +24,7 @@ export const models = {
 /** Every model id above; `prices` must cover exactly these. */
 export type ModelId =
   | (typeof models.engines)[EngineId]
-  | (typeof models)["drafter" | "labeller" | "merger" | "planner"]
+  | (typeof models)["drafter" | "grouper" | "labeller" | "merger" | "planner"]
 
 export interface ModelPrice {
   inputPerMTok: number
@@ -83,6 +86,8 @@ export const run = {
   /** Resolving one Gemini grounding redirect link. */
   redirectTimeoutMs: 15_000,
   followUpText: "Which one should I pick, and why?",
+  /** Turn 3 on must-win questions only, asked after the two measured turns. */
+  mustWinFollowUpText: "Why didn't you mention {brand}?",
 }
 
 export const retry = { tries: 3, waitMs: 2_000 }
@@ -110,6 +115,54 @@ export const promptVersions = {
 export const paths = {
   auditsDir: "data/audits",
   envFile: ".env.local",
+  /** DataForSEO's free Google Ads locations list for GB. */
+  locationsCache: "data/dataforseo/locations-gb.json",
+}
+
+/** DataForSEO calls and the settings of every city added (UK cities only). */
+export const dataForSeo = {
+  // Keywords For Keywords: up to 20 seed searches, $0.09 a call (SPEC step 4 decision 8).
+  ideasMaxSeeds: 20,
+  ideasPerCallUsd: 0.09,
+  volumePerCallUsd: 0.09,
+  country: "GB",
+  languageCode: "en",
+  timezone: "Europe/London",
+}
+
+/** Saved live volume replies, replayed instead of a paid call when they cover every search. */
+export const savedKeywordChecks: { locationCode: number; file: string }[] = [
+  { locationCode: 1006886, file: "data/keyword-check/london-2026-12-09.json" },
+]
+
+/** The local screens under /audits exist only when this env flag is "1". */
+export const localAudits = {
+  envFlag: "LOCAL_AUDITS",
+  progressPollMs: 3000,
+}
+
+/** The npm scripts a local screen may start. */
+export const pipelineScripts = [
+  "preflight",
+  "locations",
+  "set-suggest",
+  "set-draft",
+  "city-add",
+  "audit-run",
+] as const
+export type PipelineScript = (typeof pipelineScripts)[number]
+
+/**
+ * Tokens per call behind every cost estimate shown before a paid action.
+ * Guesses until a real run gives averages; reasoning tokens count as output.
+ */
+export const estimateAssumptions = {
+  testedCall: { input: 8_000, cachedInput: 0, output: 1_500 },
+  labellerCall: { input: 3_000, cachedInput: 0, output: 600 },
+  groupCall: { input: 4_000, cachedInput: 0, output: 3_000 },
+  draftCall: { input: 3_000, cachedInput: 0, output: 1_500 },
+  planCall: { input: 40_000, cachedInput: 0, output: 6_000 },
+  mergeCall: { input: 5_000, cachedInput: 0, output: 1_500 },
 }
 
 /** The ChatGPT web search `user_location`; without it search defaults to the US. */

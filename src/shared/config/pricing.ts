@@ -1,4 +1,11 @@
-import { prices, type ModelPrice } from "./index"
+import { EngineIdSchema, type EngineId, type RunCallEstimate } from "../domain"
+import {
+  estimateAssumptions,
+  models,
+  prices,
+  searchPrices,
+  type ModelPrice,
+} from "./index"
 
 /** Token counts billed at different rates. Each token is in exactly one. */
 export interface BilledTokens {
@@ -39,4 +46,42 @@ function billed(tokens: number, perMTok: number | undefined, what: string) {
   if (tokens === 0) return 0
   if (perMTok === undefined) throw new Error(`No price in config for ${what}`)
   return tokens * perMTok
+}
+
+/** Worst-case search fee per call: Gemini's free monthly queries are ignored. */
+const searchUsdPerCall = {
+  chatgpt: searchPrices.chatgptPerCallUsd,
+  gemini: searchPrices.geminiPerQueryUsd,
+} satisfies Record<EngineId, number>
+
+/**
+ * Estimated USD for one run: the tested calls and their searches, split
+ * evenly across the engines, the labeller calls, one merge and one plan.
+ */
+export function estimateRunUsd(calls: RunCallEstimate): number {
+  const engines = EngineIdSchema.options
+  const testedUsd = engines.reduce(
+    (sum, engine) =>
+      sum +
+      (calls.testedCalls / engines.length) *
+        tokenCostUsd(models.engines[engine], estimateAssumptions.testedCall) +
+      (calls.searchCalls / engines.length) * searchUsdPerCall[engine],
+    0,
+  )
+  const labellerUsd =
+    calls.labellerCalls *
+    tokenCostUsd(models.labeller, estimateAssumptions.labellerCall)
+  return (
+    testedUsd +
+    labellerUsd +
+    tokenCostUsd(models.merger, estimateAssumptions.mergeCall) +
+    tokenCostUsd(models.planner, estimateAssumptions.planCall)
+  )
+}
+
+/** Estimated USD for one helper call on a question set: grouping suggestions or drafting questions. */
+export function estimateHelperUsd(kind: "group" | "draft"): number {
+  return kind === "group"
+    ? tokenCostUsd(models.grouper, estimateAssumptions.groupCall)
+    : tokenCostUsd(models.drafter, estimateAssumptions.draftCall)
 }
