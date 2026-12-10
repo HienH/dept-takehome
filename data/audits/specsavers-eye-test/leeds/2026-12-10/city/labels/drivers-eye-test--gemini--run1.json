@@ -1,0 +1,125 @@
+{
+  "answerId": "drivers-eye-test--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:16:53+00:00",
+  "usage": {
+    "inputTokens": 3441,
+    "outputTokens": 1745,
+    "reasoningTokens": 978,
+    "searchCalls": 0,
+    "costUsd": 0.024332,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "Asda Opticians",
+        "Scrivens",
+        "David H Myers Opticians",
+        "Yorkshire Eye Clinic",
+        "Eye Room",
+        "Bayfields Opticians",
+        "Daniel Hayton Opticians",
+        "Goldwyn Opticians",
+        "Just Health",
+        "D4Drivers",
+        "Dr4D4 Medical"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Standard test around £25, or free if eligible for an NHS sight test.",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Around £29.95 private, or free on the NHS.",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Around £30 private, or free on the NHS.",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Around £24 private, or free on the NHS.",
+          "kind": "price",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Specsavers is the sole contracted provider for the DVLA.",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "not every branch runs the DVLA service",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "You do not pay for a DVLA-referred test.",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "any registered optician in Leeds can check this during a routine eye test",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "some other opticians offer private Esterman visual field tests",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Clinics such as Just Health (Gelderd Lane, Holbeck LS12), D4Drivers, or Dr4D4 Medical have GMC-registered doctors who complete the full D4 medical, including the Snellen vision check",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "typically around £50",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "most high-street and independent opticians can complete it for a fee",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "You qualify for a free NHS sight test at all registered opticians in Leeds if you are aged 60 or over, receive certain benefits (such as Universal Credit), have diabetes or glaucoma, or are aged 40+ with a close family history of glaucoma.",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

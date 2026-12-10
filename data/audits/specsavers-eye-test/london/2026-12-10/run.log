@@ -1,0 +1,39 @@
+
+> ai-booking-audit@0.1.0 audit-run
+> tsx scripts/audit-run.ts --set 2026-12-10 --city london --date 2026-12-10 --yes
+
+Runs set 2026-12-10 in london (2026-12-10): paid ChatGPT, Gemini and Claude calls.
+
+> run
+Run folder data/audits/specsavers-eye-test/london/2026-12-10
+  This call: 111 turns saved, 0 failed
+  Folder: 111 turns saved, 111 of 300 calls used
+  Tested-model cost so far: $5.8147 (estimated)
+
+> label
+Labelled 54 answers: 0 failed, 0 need a hand check
+  Labeller, every label in the folder cost: $0.9102, 133407 input and 64340 output tokens
+
+> competitors
+Merged 123 business names into 70 chains
+  Merge cost: $0.1215, 4473 input and 11253 output tokens
+
+> count
+Saved data/audits/specsavers-eye-test/london/2026-12-10/city/metrics.json and data/audits/specsavers-eye-test/london/2026-12-10/report.json
+  54 of 54 runs collected
+  Brand named: 29 of 47 (62%), weighted 58%
+  Brand picked: 13 of 47 (28%), weighted 20%
+  Cost: $6.8464 total (keywords $0.0000, tested models $5.8147, helpers $1.0317)
+
+> plan
+Saved data/audits/specsavers-eye-test/london/2026-12-10/plan.json: 6 fixes
+  Planner cost: $0.1343, 16575 input and 3398 output tokens
+
+> count
+Saved data/audits/specsavers-eye-test/london/2026-12-10/city/metrics.json and data/audits/specsavers-eye-test/london/2026-12-10/report.json
+  54 of 54 runs collected
+  Brand named: 29 of 47 (62%), weighted 58%
+  Brand picked: 13 of 47 (28%), weighted 20%
+  Cost: $6.9806 total (keywords $0.0000, tested models $5.8147, helpers $1.1660)
+
+Done: data/audits/specsavers-eye-test/london/2026-12-10/report.json

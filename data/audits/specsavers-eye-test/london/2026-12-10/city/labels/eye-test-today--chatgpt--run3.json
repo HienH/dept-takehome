@@ -1,0 +1,82 @@
+{
+  "answerId": "eye-test-today--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:09+00:00",
+  "usage": {
+    "inputTokens": 1625,
+    "outputTokens": 386,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.00711,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Camden Opticians",
+        "Creed Optics",
+        "Specialeyes Eyecare"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "advertises same-day appointments",
+          "kind": "service",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Thursday hours listed as 9:30am–6:30pm",
+          "kind": "hours",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "says it accepts walk-ins for same-day eye tests",
+          "kind": "service",
+          "business": "Creed Optics",
+          "aboutBrand": false
+        },
+        {
+          "text": "private tests listed at £25",
+          "kind": "price",
+          "business": "Creed Optics",
+          "aboutBrand": false
+        },
+        {
+          "text": "its published weekday hours are 10am–6pm",
+          "kind": "hours",
+          "business": "Creed Optics",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers NHS and private tests, subject to availability",
+          "kind": "service",
+          "business": "Specialeyes Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "listed hours are 10am–6pm",
+          "kind": "hours",
+          "business": "Specialeyes Eyecare",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Creed Optics",
+      "pickIsBrand": false,
+      "reasons": [
+        "explicitly advertises walk-in, same-day eye tests",
+        "lists a private test at £25",
+        "convenient if East London is easy to reach"
+      ]
+    }
+  }
+}

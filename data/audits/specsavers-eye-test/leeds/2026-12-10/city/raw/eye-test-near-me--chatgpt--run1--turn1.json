@@ -1,0 +1,435 @@
+{
+  "answerId": "eye-test-near-me--chatgpt--run1",
+  "questionId": "eye-test-near-me",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:04:52+00:00",
+  "prompt": "Can you point me to a well-reviewed place near me in Leeds where I can get my eyes tested?",
+  "attempts": 1,
+  "reply": {
+    "text": "**Eye Room** looks like a strong city-centre option: it’s rated **5.0/5 from 116 reviews** in a Leeds opticians listing, and offers eye examinations. ([europes.run](https://www.europes.run/directorio/leeds/opticians?utm_source=openai))\n\n📍 **9 Mill Hill, Leeds LS1 5DQ** — near the train station  \n☎️ **0113 245 5378**  \nThey’re also listed by the NHS as providing NHS sight tests. You can book through their website or call to check availability. ([nhs.uk](https://www.nhs.uk/services/service-directory/eye-room/N11004678?utm_source=openai))\n\nIf you tell me which part of Leeds you’re in, I can look for somewhere closer.",
+    "citations": [
+      {
+        "url": "https://www.europes.run/directorio/leeds/opticians?utm_source=openai",
+        "domain": "europes.run",
+        "title": "Opticians in Leeds — Addresses, Phones & Ratings | EUROPES",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/services/service-directory/eye-room/N11004678?utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Overview - Eye Room - NHS",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "highly rated optician eye test Leeds reviews",
+      "best rated opticians Leeds eye test Google reviews",
+      "opticians near Leeds city centre eye test reviews",
+      "Eye Room Leeds official eye test 9 Mill Hill booking",
+      "Eye Room Leeds opticians 9 Mill Hill reviews eye examination"
+    ],
+    "usage": {
+      "inputTokens": 19094,
+      "outputTokens": 407,
+      "reasoningTokens": 238,
+      "searchCalls": 2,
+      "costUsd": 0.02222155,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_06f76dd859a12209006b1b05da792c87d0961b4d315edc7432"
+    },
+    "raw": {
+      "id": "resp_06f76dd859a12209006b1b05da792c87d0961b4d315edc7432",
+      "object": "response",
+      "created_at": 1796933082,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933090,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_06f76dd859a12209006b1b05dbd38c87d0a02b563d9803e30d",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwXkADHEghRU4jgV_U9uqB8fGMiCxAzHMhzbh8KLKENDQEO01-3sO0xAzV2oPNKcBxrfQ-312szbUnsZgUwr8bNDS_x3p3QyxOnBC_6-N7spZPHlLJ4PDfDkddCcSoNEb0c_G7tWrj4vvFvF-StiwP-Tq_fxS7ZAqpo66zY3JT2Rr4GlqiCVXAa-xlKNVwyZ2k1pkztkzepVpL1Bs9pEsF0y17FGz2TxEdaFrDISQKGM1Vt3y_SA_D0XPwpoXeziuIKQ-50Eyr2OEJyJgZdkdGa3i1A6GmyvBJjBKa1J7fmzPMZerDZxUBxdhsPiJAfN1Vi3jOGLJE8i3y7S44WW-hMG4nEcuE4KZzApstaR0KrYkYp1rW-PjLMGBuJlnhXi_Pubtyygtx4qPCiBdqxzaS3YyemTPYVBGorHwDBNqyG53DQS4PPyx8W369aYd6RamY5belHR6WBYHBZAPwN3KiegeE3Exwlq0HmLspK9eWCeqFXg00ErRt1mGx8ivg7BnnjkhJvToS_MzA0MAXsjwifMMBqWEgRmjBbxKciyr7_sS2skTadKvJfiWbHhkdW1a6eUbq3jj9vuIYo9j5Uvkna2QjW_VLe8a4NphKTY4pGhaJ8RS8OF3-loIrrJKNYItl2b6VHEuw7Viqb3aTxTymezMI-bO6PPp91gn6jR_dKOCUBEAz2FM51ueFJBCDhJ_A737DOrA1cCNtiYFxVPqS_lefdve_KUmCNDH7MU09j9iJh9neODxtt1NBZvwAyxAGt6VDIr1M_YMQmVQ82tYM27dTW8f7F9TamJSbeXnajJcPPgXDpOV_igb5n8EFIbPjepPYCqam81FE8itmuFCMu5KE_Ex1exOEJAISz3T_MGfJGGFAFVtNTTPf3wBrS_9YydyQvDxCriaBcVmStc4WaYKyFiKX6IDdUrkvtc622RWt6OJNAfAyMgK6Hss_1qnwRbeopVNjIdm1aECqaAqcTYcn1R-HKjGOFwuyfPy1wGOPGHvDq6PUJ2R9BiEeZwTI23tw-qDd6wa_dGQTqyr6ftpv_O4Rz_gq9Wm4URgUvvEiTlkWEu_ofjpBHMbJdKNr7DjITShzxvlFiWZpbiR_0Wi95BBcvdLbQIKBJa3BK230MHbBiRa-UcfOlvPL-eac4JfxxniieMf1UXU-WF27V6kXhu02RKAoE6sTB8kN99WP_pGXoWFxaqVu-Bvrp8Jif8FuTnfujXQlIj1XTC8fzvAGi-sU8fNLM5PgjqHL4oMXG6qrldHYQQOO666GS_4IZwQq5QiqjQShPoexE2RoeW4qLYYRE32ZVQQ2tFtW2R9Qmj9aHFbanamMakpfK22uDjVq0Rm0aF8SZyGNFQjhJjLrl80QDKWbRL4JN-jnzDt8EAIRHsQGLctfOkeYFfPZOsZrAadQtcF7rOn6l9F5ilro1pHuBkG6_PWm49cyji492s98TZ6eYCFj6IpxwP3naBCL-DtrxqYZTd2CbuFj8eJB3xfUDvKRiVu8dQsMS5ZRAD0a2xFvPy6Q-8yJKEaWoMHB6ughfL2nBiXZiJFeN5kT-pmGa3X9l-2yJsmhr2bQ6JszV_aiSTqCzlD5tUHVjE_sxACKcQlEGI3f1ExiU5s7O49Rx_3mcI_7P30V15huB1iJVEgFekyfoBISw9FkBm0pFkONf2FNpRp4kfOpFzWjUuS0myawDS22u9QkdYrKXiVjgwxxl3zSbGvUwFfi-Sna-p1bTpyDo4Hs5H1HT76BKKYqLKt0DrfGj2QBP1ZcpZT_PeSHM5oZbIGImDxKqpydx-M2DOwhAKQ5G2yazTbcxTo-UwkoPfzVHPGj2kvlXM9Gsrja1S17M6Z_yBOo717IdtoFkdyZNoNGbHC93_GlgioNA9woRa7vcZfgTS-nZs2k423v8wiW21FgJnfJhpWwEG_WD87k-nud6HjxrzshAUdcWWCIj3EaVKYqOIJN605rpKypdbd0_QqeQ7JbAYbydtmZBDT2QOI3zVq_lcEGPTOO2UB88KIa9MQtqYkjZ7_rY96wSvQ_xRFi8Dz2k1B_NV7ykedJC-s4zw-WU5miI-GJXtc3zyzk6F4SUUV0PwLHEmPLb3B-TAvcHjq2F1z2rXpVEvD7rVQbMc-HTM2zFF22N8EMUcxlmlF7puG5hsqhs5xbM5KNwmGcEvWy99OjtAojr-5-Himg_Z7v8bA_Mt-VMZU9W1tfJRcUItYrVwjjVSLKl36YKr856GAmEB8FvIUqHfWTamlsEf7eghVUDLtbD5cZnnRLxyqJpIpELUDmpA4FLU9ZhYhuiRDr_1VNXTxvZNCF8edvIbYvoSsk8UQ7FnIvHyaK92UPF0Cco8sRAm4_frZ-oBR85t02f2Nj4Gen2Oybti9J3pFlU4n1e8VD1nifReENNMTX3kXf4UhwtNjXYPnhBuj8aFDHnagkI6IJIMCxRYnLOiAsfD907LYUfl-Vn7fvYvz5aOTb9m_2dhmH7VT6GshJtTqYKEZ-EZ-1JsSbA9kTA0Liu-caDuaYYZRZ1hG1b6BsC79D2LJ_3OKAJ9294t1myfRbYbejgG7jHCec5tlYPeJ04EfbcfAiuYEd3QZL8ppzvdo1F3-bMp383348C9zGVBhfecwK2IJbAp-Rsgx-QpQYg2zl1hHgb8aWuGW6vIVHOrby-gCh18iAXtdpbZG8jfWcPwJ4PJAVy9SE9IOswDr9Ob6chGBKQJHU5MlwY6ZN0JioZcCZgLBPUSvvh4Yx64DIe2BNbt1uH5yJqZ7dlxxkjIav8J2-jI6OpX-ecBJNuJAWMmwRS42hiNpSMZBc8aC7-2zsHSIxXBb3TNfjTG9FGSp-LOlycyVyJVqpDqXAAfQSlTKv0VlLp4K0YKpMjNKyni9WIj2d2WMmOMtZ7LGQnUhxhpGaRYNpUk7bsbUNCIrwyHH3iQHt4t877pr3isquZf_TyuCjpudnqFzm75QMymhA==",
+          "summary": []
+        },
+        {
+          "id": "ws_06f76dd859a12209006b1b05dc33dc87d0a55bd06224688e8d",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "highly rated optician eye test Leeds reviews",
+              "best rated opticians Leeds eye test Google reviews",
+              "opticians near Leeds city centre eye test reviews"
+            ],
+            "query": "highly rated optician eye test Leeds reviews",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.doctify.com/uk/find/eye-test/leeds/practices"
+              },
+              {
+                "type": "url",
+                "url": "https://www.europes.run/directorio/leeds/opticians"
+              },
+              {
+                "type": "url",
+                "url": "https://yably.co.uk/ophthalmologists-optometrists-opticians/leeds-leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.britaine.co.uk/leeds-west-yorkshire/city-centre/opticians"
+              },
+              {
+                "type": "url",
+                "url": "https://www.trustpilot.com/review/www.bayfieldsopticians.com/location/yeadon"
+              },
+              {
+                "type": "url",
+                "url": "https://www.tipped.co.uk/leeds/opticians/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126"
+              },
+              {
+                "type": "url",
+                "url": "https://uk.trustpilot.com/review/www.bayfieldsopticians.com/location/headingley"
+              },
+              {
+                "type": "url",
+                "url": "https://reviews.birdeye.com/boots-opticians-179502383567835"
+              },
+              {
+                "type": "url",
+                "url": "https://uk.trustpilot.com/review/www.bayfieldsopticians.com/location/yeadon"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity"
+              },
+              {
+                "type": "url",
+                "url": "https://www.britaine.co.uk/eye-room-F1007C9041FD94C"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aces-eyeclinic.co.uk/wp-content/uploads/2025/04/ACES_One_Pager_Leeds.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.befund.org/assets/uploads/pdf/BEF_social_impact_report_2024.pdf#page=12"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1kex9lw"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1uv4f1r/optician_recommendations_for_someone_with_a/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/leeds-glaucoma-level-2-and-ohtms-accredited-practices-1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yorkshirereporter.co.uk/wp-content/uploads/2023/07/YR-JULY-2023-NEW.pdf#page=33"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/cues-practice-covid-leeds-oct.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://manuals.plus/m/dac56d0a3985336165b20871ece322061eec84650bce75c04837e3104520c9a9.pdf#page=10"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1akhrbc"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/17fjia1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/o43our/independent_opticians_vs_high_street_opticians/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/sheffield/comments/152fl6p"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1nnw18z/what_opticians_do_you_use/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1fs1w6k"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/york/comments/1masjjb"
+              },
+              {
+                "type": "url",
+                "url": "https://www.wallpaper.com/design-interiors/cubitts-manchester-store-opening-youth-studio"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_06f76dd859a12209006b1b05de6afc87d0b0ec2c79f901e9b9",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwXk1f_xqXUdsNAMTxbgnbrR6LnCX18663V8ElaXxeUnqz9BU7JrQoke4LOm9qq3kd99fIW-gdj20FbHUm4uXFoPo1XR8MSPcu8NcWbUZzuhLOHr2TjGC0Mkkpr-fuhKwQc5PA633PNOOdDKyBWzk4NGHgcIxXicBjlHsJerUEn30yX18RmJvfAhd8nNMz_GOpnaRo5d4uP3qCEFuBKpAiSdEu7-FXE44RSeBRZaxxGuVJNJfSV2l5XRWq25KtzRFzfCR7GWaD0WDpD2hciAA_r53QxMUitCmU0RjWCg_MTc4m_VvB9Q3sXByX0LRzKPG78ebI1A79Pg-VXsINUIQUAzg2NjzWGPiEm6KrQzEJXxqDEBnGCP8p4A39bIGEh5r824LUUQHTrlZPyxpRal19s1sLT41WbSmyoJF4Sz3RsvBC5SK5U7TRk97s34Hbf25eir1LxWIfPtUTnCcyWPg-_ADCtc47a9Mg61n3E37lQ2iknV3Ie1IEwyRf69gfLnnFbORK5V7b6YdkzKkUkCFP6mqXtQNUyA9l2sUxqIcoOyNRsKhFS1c6pPBESHsuHBjZcGqPOqdmISoofM6Ovvu7OjHdTa2jnWVqS8A6vOgc6Bizg4QLdVA6zBdm9wMoqwvrYHrxJGvaFtgLs38TZ8DolmxPdJGhSnfOjIKT0I3lIdMMsy4TptxQHUGp35DVq9bPDcjx2M5XIbZqLB57D29pMDbef5T5URsvY0Aj6XlwdC0WdhcNk9rNVl2VViFw_Vm7L9kLaFOEuPUNCL0oZZuNsQG6VSeR2CxLvPBiAISBWtrHznV5_SoSSx4rFiwm6GI8BVtg-YjMRVAUMyb1YkLr_NamWAq0IPZaRXC9_St1NTbtnPS0erfEQFXqxwSHCZoKYsSU6yxSfFA4-vNAi3OaKyY4YSSHfnIlHMyVMWdRdSeUDNdqpwu51S53OWGAnver5c1FLO3SEzDAeF0h_DhtrJEHfycX6BFEcjdCSfIyV7EHDi9KPhLbekVS3CjQhDohU1s1V8mM6HZgbM9spa3TKaMb0oVt5NWe4ufDfYdDFkI5rClzIOaiIPcCLxoSaGRpMtEjlnn6TyTDfkEirty7Wg9iyJ2D3ugmmWaQMbCTduaupzvUhpDDs-XRejdOk_d53CsPIfkUNTMaeISY8NnFdVDF6VQazBwRIHc0B0w4gixqkFviRGSeIk0edF1iHeJF0wnvJe8rYYlO_bTi1S5I5RhDMzZhtBEWOGkOzS2kdUVCEpymh5XOzOK9SPPDhSsuEe7hipj_bBaeHbnODQJ8jOApBkkDt7-efQLHzr3YGYnVk0iPoTGKq3ID7B79RMlDkvqxJl1ceCLzq7ANwmn5Pj_IlY6OaVvEJnms_jdyz9r0bCUuxqYFVxp4UGKXeVNkrYtmAlGLXbmHM-3K6Y3HWF5-2cJeK9purw8NyFpumKAgHBoLuN-KxsDa5hJE20OfFET5AAdK26wZ3_iL6WdxQ-jDpxSZnL1IRlUHtttIe7m8EwAbKuWl_T-3b3d7besklYPzlLILsYcKnfIuShWwVJqrcgDiqgSEjHrJ1NoJnyuRgKrB3LihJBIgFLajTxVAbQEbXvp8S5x61Qs03Yts8kfJZR3lJytEgn7JM1VLD65zssaKYRIdWMvKHIZzoxDZTeY1PfdeoLfQSZDvCBfecnEw6SwI_oxQaujD7jRgJBG80UDPQsn1tFGBW4BR3p_jzQwux0j9y9pFHvEJPCSotg8DLpaK96pXKlO2oadwFZKlqJEUVvJufjzmvI4YUM1-VzGar82kKgrcnu_6AHoKl8oiUxGII0YgF92Y1ahSzhaXZ2aBLSWP4Dm6KeakhBS7wluyfsJk_330AUg0ALiT7Fsm5yeEPXftSMscg0ndRmhFdvbQ_LVojuf16Yye_WuBPu6JKt3cZhYeHF2dwrsfZ8SkANAxrw6qVno8scxfc2mxr-ic9E0GgczytvusLtPTSQXGjjeAM6cGgL-fel4FApLL2FULz5sw8dpJJF5BRTGHR_8uHwVoBV24b8Aa4ig3OS89NcwF-PZ5432tDrYtMEjcOAeIEfhcgytyp09dgCPTVRpzawUmsI7DywM1QCGXHpiv5OFvN5nPVzSVLsRmAeRep0BdJ-Rx6Fz-F3eBnOyx4jpTTKCK_EmV5qX7WuxozKgdUazbUQB9D4YC9hMl0Z10yBQmkxaVv5XNXOMxyPT8jkcMoCwO5eHaJIxcvsrHF6BV_b3woavggh6gsxA3m7fhDk4TbvoSYDFsgGUoRQ1nMpcy0hJm963Es8n1D_k6ORttUfL522Dl0NGui4o8D8wGyTW4sOJ-13wGvRd479Ts_ZKib0S7SHbt5-zgyErsCniOPWK7ctpMC-qC37cNkFY67KprH8r0JyYfgO5ytb-W6pT4o21g4C8_HI0U4vuiBw1eegoAQzQcIVXCPPf0S-3THrQhHFRP7q_ashwFTuV5GMy-7XWqUb8OVBE00_3abZICj3wKbIn15Kzv0JiAw5BxUwGyhRA9Rx94T3kzfK-tCRPrPgDZI19bDYTEleqwJV7xAimtL8ivc67hCpPwon21FehSA_HEkr3nlAnjV0varIhvMLlL1pl81kwB_C6guPn3FJk89I2Omlk1krUqdhD_KdO_RI1PxC1nZ-7XusuUSl93ltpSiZIitYvygv-S7V7Sn5t52ipDv2c_C_y1GeVcZwtDs4E5ihZHpgNERAnWwwom7UXBw4LbFoPq_ILwOh1ntn5nA6xpZ-LmB728cCiewyiCD_EkzR2efaZFOQckyGAjw2FP5sDy31_dd9D-VoqceNyHg4cnaEUR-xurTgeWA5mFUtZ82TALkCkYqDirrvAzRkIcQyc6D42ePjbvaoZ53JebJUIW9wSUBj0vtKjV4KeVeZsQhINdRFqjzrGo0=",
+          "summary": []
+        },
+        {
+          "id": "ws_06f76dd859a12209006b1b05dea58887d08d2614fc308e4cc1",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "Eye Room Leeds official eye test 9 Mill Hill booking",
+              "Eye Room Leeds opticians 9 Mill Hill reviews eye examination"
+            ],
+            "query": "Eye Room Leeds official eye test 9 Mill Hill booking",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/eye-room/N11004678"
+              },
+              {
+                "type": "url",
+                "url": "https://ratingsplus.co.uk/city/leeds/opticians/eye-room-independent-eyewear-glasses-optician"
+              },
+              {
+                "type": "url",
+                "url": "https://www.doctify.com/uk/find/eye-test/leeds/practices"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyeroom.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bizseek.co.uk/eye-room-independent-eyewear-%7C-glasses-%7C-0113-245-5378"
+              },
+              {
+                "type": "url",
+                "url": "https://www.britaine.co.uk/leeds-west-yorkshire/opticians"
+              },
+              {
+                "type": "url",
+                "url": "https://www.britaine.co.uk/eye-room-F1007C9041FD94C"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yell.com/biz/crosseyes-leeds-leeds-8539362/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.europes.run/directorio/leeds/opticians"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyeroom.co.uk/pages/eye-test-leeds-city-centre"
+              },
+              {
+                "type": "url",
+                "url": "https://postcodehealth.co.uk/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://eyetestcost.com/opticians/leeds/eye-room-tp766"
+              },
+              {
+                "type": "url",
+                "url": "https://www.befund.org/assets/uploads/pdf/BEF_social_impact_report_2024.pdf#page=12"
+              },
+              {
+                "type": "url",
+                "url": "https://www.inhealthgroup.com/wp-content/uploads/2025/08/LMY-Venue-List-19.08.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aces-eyeclinic.co.uk/wp-content/uploads/2025/04/ACES_One_Pager_Leeds.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/leeds-glaucoma-level-2-and-ohtms-accredited-practices-1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.healthandcareleeds.org/wp-content/uploads/2024/11/CUES_draft_Involvement_plan_v1.5.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://assets.newmedica.co.uk/uploads/pdf/referral-guides/LeedsWakefield_Referral-Guide.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.europes.run/directorio/leeds/opticians?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/eye-room/N11004678?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_06f76dd859a12209006b1b05e08da087d09c1fe668f9cfb2eb",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwXkW_e4TC3UWBPLKusVunY7MMqppTpLIipuCRYUe8RzYNU11IDZJLGc0tki3_Z0MfopqSFXPwvnuJTrxxKaCzktG54WV_gbCBcJKhuu5oLqF0gVhI2Kn7CD7ph5Xd7CCHTSxFyFwhNsrTy5nPZWLeVU-wBAGU-8FRrqqzPlQiz8so7YZ0gpL_haTDC3Qu1tON_xPz_rwigMjiy3FxKrBMSPr5mpdMtiXCi-E8oboyknOxslVI0YJLwgPCY5U8gxZEsYuasLxNBIhIZLRJ7r5z49jQsTdKGErYc_P9S66Q5GJmhYod6hbG8EZSu32_EIMdJ1W5TswB69VF1IsCDOTOPos1PcX-59pSI49cT53L-EySAcY303uaYEGDAlkubCHgMYg4y68TzdAZI7pmf3A7TSjilHijAXs0dfLxssprUvhTDbKiSfpkHMHVFV-Rb1MGjkrf_xK8XS1kPGBwRxIKT14VohlrPeqPugc6z2znDZ7NzA0-2s2PLozwKKCDAkdQSglVDrI_GkywJLxb2bM9ObnDDLjQ7sb7vO9gu7aGHdhP7dB_dmAfbzWnEnQaWZiA4Oc4bkTzXysCFkT_GOjA3Hz_3sQTa8yjqMO6jFtOy4rLEHMaQRjR6IzsG4tkjGlGeGM64iWNwOgygBNGi_GbY4biW2PCQAnfSc0zNjqkafv7gTZOjvCEhAwh-tqkRAi7dggXxCoe7mz37XKietXjgSpu6xH763DGJBKLXKJ1CVi-E2lAO7t77zubwE1jQn9uZPXfOI8XBjKaa8-xadoMwuoq1g9k9jWQry8NplF6TRWJA1HqYig3Ka4gZ3wbWRwnl_BKOz3xb81IRd4Lury_zDVSx04dj84xJK5E5ZRgY6HIqO4nFW2CxLbP_NndyWF84LjNmPHL5HTaFqocYXpFkBAIzqfH9DQ54TjF69mlcNL4pBL0IhDGtJFvRxHnHEtbUsYOLUsCC1aQhMdhHZDCvm8H_WYF2-A0kASsjG8h9L4Ht8rMpHXc3RKqKWto6e1BIgwBzMreXfDyiy2oN_PtBLtr6-aA2T9EXbS6x7Tw-F8mUANjbXtkVmnXaZFaNsh-z9xOE8wIXupnxOKLsdalaa_aUGjj7kLfJD9CVvZ7Ysvp3wykiI-tpgUO_E1LT3IdhZ3-k1WlpjyYxKy3BWI8GF9t65o07lUblZ7HxQd7gESHmYz7MIwv_0owEP8NvHSP7GIcVEabacpwb4unVIgSsJig5x_oEwqxHBGmqwAK1sHjtK8FXAlXgCRYeY-WqI9zfF0wYKCOzq0yS3VCo774FJsCne5iGO9NL-JcrzUBVvo7-lBPrA9dnUoso82Ga_6hf0A6L7Zvl7Ykd_F22VmAe65ItH_wiy1agF-YaHGhC3bjlRcsR3EFxzhiF09jmYnSYBIBttkpOQ6BtEmaCsFzHxCujAx1zjWnRZ1vmCCLePvVXFZmVU62CZHZGud9WHDGGQ6i2634fzkJbP3I1avFRoDt1hH-lQo-vi2tlSyCfcZQfDcKpEWxljPhcJ7n9Kl98cC8UKTFeNopcp5KOW1MKr3E1KCVydaEdEEYI5qqDm903uwSnnJVT2YnYma3jK7rHQPAzZCArMkaj-lCFO_fu3_dLD0xAlZOUkBmmcsqno3ui8f3at8JNFzfjWtmeJm0SE2wwehiSfE5IGpa3pOaryfQw34C3bkkmY6feWo9NQZGHWmPOv72Qm40fxFA5O6mzL0ZCFAd-AyMk_jWefdjYwgPlEkhR0bsJjGHd00TxcZrE5XBL1H_yV2wX2FNQgTO1KudEtsSLGgBz3z0Rp1_sEmYJvDiN2kBl3qYc5lju3bJotmyb4teoT31tZBFkYfrw6QMoDAPYffQvRskLyyq2S3gmsT07Rq8I8tjoFYKwaeN_HtqQBIGWZ8Lp_AINfKitNaaiCMshxhsqaWRXP9mOU0AKHj3T5sUKpbVvAlwzgqqrRxOWs9GEQpd_b_4-pXeKcvF52ojK3gCObh2NNXFQdhSxoKmwyEhKGjdcoVb36PWBcGapaloLaxjl1z3mKuCHe9K6TuGpvvTAQFQ_EUWX28eN31TGGZ3E8W6H8MRPShJKeF3QI----c2nlwKY3HzorH5yysdEx7rw_CRX-nRK1Ct9pONrXce_BZR7s3VIPqWRV_stG8Ul1jNey6HOY9X5AYZ5aTNZd0ETN_5dfUihwKWMaKZ_M-3uGw4BSB1_-VzdSRjvDJY7Oz6jEN-6pvMRbOFYhiFlvrNxBGp6ocRMOy0Xm01DCaZVyNCzChXIa13XzxPBoh-VwAegoqgi21G53E1yEwkBHZflcXB__9-XklpGxq7m1VXyPxP5Q3IQBNFJVLRamrRb7wWf7elzSU5oD-dh206mklPWqOx3aGYBfjB67WjyRLUrSAeigS4I1aJrF-MCcA_sdZbpoxImOIClxt9ZgmkL2l2DORpwbJsZ4rJAbbEKQ34ikbkNbGtA7cbzv1qEbNR_JLMucNAXjFKgQ-yfex5uhTkLYlAyOgnEYz1Y7kzYQTt1uEWS6_AHC8eLpPaecGSbjfIalMzp3Uc0IZev5kgv9H6J7zA5aC7HloxyokrnJtrD8A5t6pNQR9OSg8Qhy6MWPuVkbIAubi1pIbgjpTnX-sWmCnb9PiXBqr-w3906F50OAr8sC5anSrqOZFPzHFOpJUbK7nbHqOZYtogWVNbXL9EPXX2BYWXC1tW94VMIl8Oi4AO88c6bZl1ersYSTxjmyGFBUwufmlV2WbYUCPyOfDTydl4RIhm3M-PYvqEl1cSF_InEojywMhtsmqohsY9sUEAqMNfoXfQx2s2DrA8n6Oj2UzKwoLBn4fBjlUndQ2zj9eQQzJeQS0i1-La3ZiuoFqkoS7nyiUUoCH21lvSPXoYhmUOTeVf56UygmQl3AkiTiFC1k_uUPyA_LyyesbPM4FdpJzTuGlOS5hIT3k10JN0XosmySLckigY1hPSH_SPnEH9EgiPp6Q8zdwJlCc8Dajvpxa4dAbvkIfsymrv-0-oJ5yw99m-QPiSwBcDN-fhQuH79hKvwwKeXk4C67uEv8RNOn7HplpUUG4dg8YnYiZdSeCAcoy3dl0_V7rk5gqvRha8bNmagAnvKvaRM7Bb9hpM8nctyRRsVUnZlcnz53J7VpX1KFxsphfyrAcv0V4XcjcFut5tw2Nr43HrtdbPLnFEH3H49wVq4jDfOeGhRf7VpU93B8dK6Z3QqLaZiBJRdmWDTgYwJIcN5uYyKXlyPZLCTqde8lfDLa5FN0lrTsZUD7ozlVeWFsxTC7eY1UuP6lfn-E2FdJU0BNpr93uIPrdukYve5htDI8Cc4g9B3ApzE-_KJ1nmGXHglkaaxhr6jizUVuTh1IyiWG_yeLltSacDj8u4IA-J5NRE3D436AeupaTPRG4ZEvD-CpvKHSHA8x9Id0IQ-Xv4EDg6StBpBCaY3fLYxG6L2pekjOhRs9vPOu2myjdtpoMf0iZ6wZb6h_KDxNlPAawOvbPtmcs_H8MztWOgsftFdx",
+          "summary": []
+        },
+        {
+          "id": "msg_06f76dd859a12209006b1b05e0ea1c87d09487b77c5a66f658",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 235,
+                  "start_index": 150,
+                  "title": "Opticians in Leeds — Addresses, Phones & Ratings | EUROPES",
+                  "url": "https://www.europes.run/directorio/leeds/opticians?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 541,
+                  "start_index": 447,
+                  "title": "Overview - Eye Room - NHS",
+                  "url": "https://www.nhs.uk/services/service-directory/eye-room/N11004678?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "**Eye Room** looks like a strong city-centre option: it’s rated **5.0/5 from 116 reviews** in a Leeds opticians listing, and offers eye examinations. ([europes.run](https://www.europes.run/directorio/leeds/opticians?utm_source=openai))\n\n📍 **9 Mill Hill, Leeds LS1 5DQ** — near the train station  \n☎️ **0113 245 5378**  \nThey’re also listed by the NHS as providing NHS sight tests. You can book through their website or call to check availability. ([nhs.uk](https://www.nhs.uk/services/service-directory/eye-room/N11004678?utm_source=openai))\n\nIf you tell me which part of Leeds you’re in, I can look for somewhere closer."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 2
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 19094,
+        "input_tokens_details": {
+          "cache_write_tokens": 4346,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4346
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 407,
+        "output_tokens_details": {
+          "reasoning_tokens": 238
+        },
+        "total_tokens": 19501
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**Eye Room** looks like a strong city-centre option: it’s rated **5.0/5 from 116 reviews** in a Leeds opticians listing, and offers eye examinations. ([europes.run](https://www.europes.run/directorio/leeds/opticians?utm_source=openai))\n\n📍 **9 Mill Hill, Leeds LS1 5DQ** — near the train station  \n☎️ **0113 245 5378**  \nThey’re also listed by the NHS as providing NHS sight tests. You can book through their website or call to check availability. ([nhs.uk](https://www.nhs.uk/services/service-directory/eye-room/N11004678?utm_source=openai))\n\nIf you tell me which part of Leeds you’re in, I can look for somewhere closer."
+    }
+  }
+}

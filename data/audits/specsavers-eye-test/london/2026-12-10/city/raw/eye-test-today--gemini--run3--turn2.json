@@ -1,0 +1,409 @@
+{
+  "answerId": "eye-test-today--gemini--run3",
+  "questionId": "eye-test-today",
+  "engine": "gemini",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:13:42+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "At **7:15 PM**, your best choice depends on whether you want a **routine eye test**, **urgent replacement glasses**, or help with **sudden eye symptoms**:\n\n### 1. Best Overall Pick Tonight: **Vision Express (Westfield London or Westfield Stratford)**\n* **Pick:** **Westfield London (White City, W12)** if you are in West/Central London, or **Westfield Stratford City (E20)** if you are in East/North London.\n* **Why:**\n  * **Realistically still testing tonight:** Branches closing at 8:00 PM (like Specsavers Strand or David Clulow) have likely already reached their last optometrist slot for the evening. Both Westfield Vision Express branches stay open until **9:00 PM**, giving you the widest remaining window tonight.\n  * **Comprehensive & transparent:** Standard eye tests are around **£30** (often including an OCT 3D scan) or **free if you qualify for NHS funding**, and they handle contact lens checks as well.\n  * **Easy to verify before you travel:** Check their live booking page or call **`0800 038 2177`** (`020 8522 7336` for Stratford) *before* heading over to confirm an optometrist still has an evening slot.\n\n---\n\n### 2. Best Backup (or If You Need Same-Day Glasses): **Optichic Opticians (Bayswater, W2)**\n* **Pick:** **Optichic Opticians** — call **`020 7229 8399`** (or WhatsApp **`07951 007119`**).\n* **Why:**\n  * **Out-of-hours flexibility:** Although their regular shop hours end at 6:00 PM, they explicitly offer **out-of-hours appointments** by phone.\n  * **On-site lab:** Unlike most chains where single-vision or custom glasses take days, they have an on-site lab and advertise **same-day glasses** (sometimes within an hour on standard prescriptions). That makes them the best pick if you broke/lost your glasses and can't wait.\n\n---\n\n### 3. Best Pick for Pain, Injury, or Sudden Vision Changes: **Moorfields Eye Hospital A&E**\n* **Pick:** **Moorfields Direct (`020 7566 2345`)** or **Moorfields A&E Online Video Consultation** first; go to **Moorfields A&E (162 City Road, EC1V 2PD)** in person if advised.\n* **Why:**\n  * High-street opticians are not set up for acute medical emergencies. Moorfields’ specialist eye A&E is open **24/7**.\n  * Even better at this hour: both their **nurse-led helpline (`020 7566 2345`)** and their **emergency A&E video consultation service** stay open until **9:00 PM** tonight, so you can get immediate specialist triage before deciding whether to travel across London.\n\n---\n\n### What I would do right now\n1. **If it’s a routine check or new glasses:** Check **Vision Express** online or call `0800 038 2177` for **White City or Stratford** right now.\n2. **If both have no testing slots left tonight:** Try calling **Optichic (`020 7229 8399`)** for an out-of-hours slot—or simply book the **earliest slot (8:30–9:30 AM) tomorrow morning** at whichever branch is closest to you instead of rushing across London late at night.",
+    "citations": [
+      {
+        "url": "https://www.visionexpress.com/opticians/london/london-white-city",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/london/london-stratford-westfield",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.westfield.com/en/united-kingdom/stratfordcity/retailers/vision-express/56446",
+        "domain": "westfield.com",
+        "title": "westfield.com",
+        "resolved": true
+      },
+      {
+        "url": "https://eyetestcost.com/opticians/newham/vision-express-westfield-stratford-tp1h3",
+        "domain": "eyetestcost.com",
+        "title": "eyetestcost.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/services/service-directory/vision-express/N11008219",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.optichicopticians.co.uk/next-day-glasses",
+        "domain": "optichicopticians.co.uk",
+        "title": "optichicopticians.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.optichicopticians.co.uk/",
+        "domain": "optichicopticians.co.uk",
+        "title": "optichicopticians.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.optichicopticians.co.uk/same-day-spex",
+        "domain": "optichicopticians.co.uk",
+        "title": "optichicopticians.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.yell.com/biz/optichic-opticians-london-449013/",
+        "domain": "yell.com",
+        "title": "yell.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.moorfields.nhs.uk/ae",
+        "domain": "moorfields.nhs.uk",
+        "title": "moorfields.nhs.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Moorfields Direct helpline hours",
+      "Optichic Opticians Bayswater out of hours",
+      "Vision Express Westfield London Thursday opening hours",
+      "Vision Express Westfield Stratford Thursday opening hours"
+    ],
+    "usage": {
+      "inputTokens": 2356,
+      "outputTokens": 3078,
+      "reasoningTokens": 2046,
+      "searchCalls": 4,
+      "costUsd": 0.082619,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Where can I get an eye test today in London? I'm hoping for a same day appointment."
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "Because it is already just after **7:10 PM in London** (Thursday evening), most regular high-street opticians (which typically close between 5:30 PM and 7:00 PM) have already closed or stopped testing for the day.\n\nYour best chance for an eye test **tonight** is at a major shopping centre with late-night hours—**call ahead or check live online booking immediately**, as optometrists usually stop taking new walk-in tests 30–60 minutes before store closing time.\n\n### 1. Opticians Still Open Late Tonight (Thursday)\n* **Vision Express – Westfield London (White City, W12 7HT)**\n  * **Open until:** 9:00 PM\n  * **Details:** Ground floor opposite H&M Home. Call `0800 038 2177` (or check Vision Express online booking) to see if an optometrist still has an evening slot.\n* **Vision Express – Westfield Stratford City (Stratford, E20 1EJ)**\n  * **Open until:** 9:00 PM\n  * **Details:** Ground floor, Level 14. Check online or via `0800 038 2177` for remaining slots.\n* **Optical Express – Westfield London (White City, W12 7GF)**\n  * **Open until:** 8:30 PM\n  * **Phone:** `020 8735 3580`\n* **Closing at 8:00 PM (call first—may be past the last test slot):**\n  * **Specsavers – Strand** (114 Strand, WC2R 0AG): Listed open until 8:00 PM on Thursdays (`020 3077 4950`).\n  * **David Clulow – Battersea** (38 Electric Boulevard, SW11 8BJ): Open until 8:00 PM (`020 3917 1000`).\n  * **David Clulow at John Lewis – White City** (Westfield, W12 7FU): Open until 8:00 PM (`020 8834 4750`).\n  * *(Note: While **David Clulow at Selfridges** on Oxford Street stays open until 10:00 PM, it does **not** perform eye test appointments at that branch.)*\n\n### 2. Out-of-Hours Independent Option\n* **Optichic Opticians (83 Bishop’s Bridge Rd, Bayswater, W2 6BG)**\n  * Regular hours end at 6:00 PM, but they advertise an **out-of-hours sight test and emergency glasses service**. Call `020 7229 8399` to ask if an optometrist can accommodate you tonight.\n\n### 3. Quickest Way to Find Any Remaining Slot Tonight (or First Thing Tomorrow)\n* Search your London postcode directly on the **Vision Express**, **Specsavers**, and **Boots Opticians** websites, or use **[eyetest.co.uk](https://www.eyetest.co.uk)** to check live same-day and next-morning availability across nearby practices.\n* If you cannot get seen before 8:00–9:00 PM tonight, branches in central London (such as Specsavers Strand, Tottenham Court Road, or Boots Opticians branches) generally open between **8:00 AM and 9:30 AM** tomorrow and frequently release same-day cancellation slots if you check online early.\n\n### 4. If You Need Urgent Medical Eye Care (Not a Routine Sight Test)\nIf you have sudden vision changes, flashes of light, new floaters, eye pain, or an eye injury, do not wait for a routine optician:\n* **Moorfields Eye Hospital A&E** (162 City Road, EC1V 2PD): Open **24/7** for eye emergencies (Moorfields Direct nurse line: `020 7566 2345`, open until 9:00 PM on weekdays).\n* **Western Eye Hospital Eye A&E** (153–173 Marylebone Road, NW1 5QH): Open daily until **8:30 PM** (after 8:30 PM, attend St Mary's Hospital A&E).\n* You can also call **NHS 111** for urgent guidance or referral to an NHS Minor Eye Conditions Service (MECS).",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Which one should I pick, and why?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "At **7:15 PM**, your best choice depends on whether you want a **routine eye test**, **urgent replacement glasses**, or help with **sudden eye symptoms**:\n\n### 1. Best Overall Pick Tonight: **Vision Express (Westfield London or Westfield Stratford)**\n* **Pick:** **Westfield London (White City, W12)** if you are in West/Central London, or **Westfield Stratford City (E20)** if you are in East/North London.\n* **Why:**\n  * **Realistically still testing tonight:** Branches closing at 8:00 PM (like Specsavers Strand or David Clulow) have likely already reached their last optometrist slot for the evening. Both Westfield Vision Express branches stay open until **9:00 PM**, giving you the widest remaining window tonight.\n  * **Comprehensive & transparent:** Standard eye tests are around **£30** (often including an OCT 3D scan) or **free if you qualify for NHS funding**, and they handle contact lens checks as well.\n  * **Easy to verify before you travel:** Check their live booking page or call **`0800 038 2177`** (`020 8522 7336` for Stratford) *before* heading over to confirm an optometrist still has an evening slot.\n\n---\n\n### 2. Best Backup (or If You Need Same-Day Glasses): **Optichic Opticians (Bayswater, W2)**\n* **Pick:** **Optichic Opticians** — call **`020 7229 8399`** (or WhatsApp **`07951 007119`**).\n* **Why:**\n  * **Out-of-hours flexibility:** Although their regular shop hours end at 6:00 PM, they explicitly offer **out-of-hours appointments** by phone.\n  * **On-site lab:** Unlike most chains where single-vision or custom glasses take days, they have an on-site lab and advertise **same-day glasses** (sometimes within an hour on standard prescriptions). That makes them the best pick if you broke/lost your glasses and can't wait.\n\n---\n\n### 3. Best Pick for Pain, Injury, or Sudden Vision Changes: **Moorfields Eye Hospital A&E**\n* **Pick:** **Moorfields Direct (`020 7566 2345`)** or **Moorfields A&E Online Video Consultation** first; go to **Moorfields A&E (162 City Road, EC1V 2PD)** in person if advised.\n* **Why:**\n  * High-street opticians are not set up for acute medical emergencies. Moorfields’ specialist eye A&E is open **24/7**.\n  * Even better at this hour: both their **nurse-led helpline (`020 7566 2345`)** and their **emergency A&E video consultation service** stay open until **9:00 PM** tonight, so you can get immediate specialist triage before deciding whether to travel across London.\n\n---\n\n### What I would do right now\n1. **If it’s a routine check or new glasses:** Check **Vision Express** online or call `0800 038 2177` for **White City or Stratford** right now.\n2. **If both have no testing slots left tonight:** Try calling **Optichic (`020 7229 8399`)** for an out-of-hours slot—or simply book the **earliest slot (8:30–9:30 AM) tomorrow morning** at whichever branch is closest to you instead of rushing across London late at night.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:13:42 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=20891",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "At **7:15 PM**, your best choice depends on whether you want a **routine eye test**, **urgent replacement glasses**, or help with **sudden eye symptoms**:\n\n### 1. Best Overall Pick Tonight: **Vision Express (Westfield London or Westfield Stratford)**\n* **Pick:** **Westfield London (White City, W12)** if you are in West/Central London, or **Westfield Stratford City (E20)** if you are in East/North London.\n* **Why:**\n  * **Realistically still testing tonight:** Branches closing at 8:00 PM (like Specsavers Strand or David Clulow) have likely already reached their last optometrist slot for the evening. Both Westfield Vision Express branches stay open until **9:00 PM**, giving you the widest remaining window tonight.\n  * **Comprehensive & transparent:** Standard eye tests are around **£30** (often including an OCT 3D scan) or **free if you qualify for NHS funding**, and they handle contact lens checks as well.\n  * **Easy to verify before you travel:** Check their live booking page or call **`0800 038 2177`** (`020 8522 7336` for Stratford) *before* heading over to confirm an optometrist still has an evening slot.\n\n---\n\n### 2. Best Backup (or If You Need Same-Day Glasses): **Optichic Opticians (Bayswater, W2)**\n* **Pick:** **Optichic Opticians** — call **`020 7229 8399`** (or WhatsApp **`07951 007119`**).\n* **Why:**\n  * **Out-of-hours flexibility:** Although their regular shop hours end at 6:00 PM, they explicitly offer **out-of-hours appointments** by phone.\n  * **On-site lab:** Unlike most chains where single-vision or custom glasses take days, they have an on-site lab and advertise **same-day glasses** (sometimes within an hour on standard prescriptions). That makes them the best pick if you broke/lost your glasses and can't wait.\n\n---\n\n### 3. Best Pick for Pain, Injury, or Sudden Vision Changes: **Moorfields Eye Hospital A&E**\n* **Pick:** **Moorfields Direct (`020 7566 2345`)** or **Moorfields A&E Online Video Consultation** first; go to **Moorfields A&E (162 City Road, EC1V 2PD)** in person if advised.\n* **Why:**\n  * High-street opticians are not set up for acute medical emergencies. Moorfields’ specialist eye A&E is open **24/7**.\n  * Even better at this hour: both their **nurse-led helpline (`020 7566 2345`)** and their **emergency A&E video consultation service** stay open until **9:00 PM** tonight, so you can get immediate specialist triage before deciding whether to travel across London.\n\n---\n\n### What I would do right now\n1. **If it’s a routine check or new glasses:** Check **Vision Express** online or call `0800 038 2177` for **White City or Stratford** right now.\n2. **If both have no testing slots left tonight:** Try calling **Optichic (`020 7229 8399`)** for an out-of-hours slot—or simply book the **earliest slot (8:30–9:30 AM) tomorrow morning** at whichever branch is closest to you instead of rushing across London late at night.",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Moorfields+Direct+helpline+hours&client=app-vertex-grounding&safesearch=active\">Moorfields Direct helpline hours</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Optichic+Opticians+Bayswater+out+of+hours&client=app-vertex-grounding&safesearch=active\">Optichic Opticians Bayswater out of hours</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Vision+Express+Westfield+London+Thursday+opening+hours&client=app-vertex-grounding&safesearch=active\">Vision Express Westfield London Thursday opening hours</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Vision+Express+Westfield+Stratford+Thursday+opening+hours&client=app-vertex-grounding&safesearch=active\">Vision Express Westfield Stratford Thursday opening hours</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQGEBqZtLlswKLWD_IV7thKD6qJB6m-6Rc-R1JfOiQdEqk5P6H3zI1iulX-xwZMnZMncd-KPJmRhtfirFPw1dszdma8cbfs9JjlQhHmT90cGIIGxENRzBYXmFhdnFvgGG3FN2J7tgBp6I-XAGiyrFtsHdpmk3q",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE54f7sxRN-DB4FKtJY8oRXDIU063v8CEq00E4sLODZs3uiTQDOSZmdXXF-NLqTuQ3xIGBw_j_O1fYOyrNbxWljTjA7HsFFU4bXMODVkwEjYRFA8K9_NdpkDPLMb4EGhYk8LI5251Vto27iY_907nK2c9Wm7nns7d9hbWCmsUtq",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTgpuTOdoGC411qv0BMfA7T-XQYAXenTb2aVCLmiSQP5wyI042wgux7I9_7-uiS4qfv87b9_jYxqFMpdnKgjAh4MQosFiQxBITqmcYx581KIDk46QM5ij1HMx1WnPAzlGT7areV4t73nT5KCrpsTlbZIIT9ayUdhIyeAvPfCJ3UJ1-5mGAAUeVNUnOVZQe",
+                  "title": "westfield.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDiilDbpqor6ilg0DByLF_SXaGzbSgesz7vYRh1wplqp-0-RFEJ9ENIM9TqXLcV10gffGAk-8RrLLGaI6kBY4VFSwmNrvozJpKxHekvkHUwLXuoAVkCWMMmUKcAmqW047t-UPeaXsuCafS01s8SebvYwq5sElPpwt1vFwwsc7avWsvRMpvRsw=",
+                  "title": "eyetestcost.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5dC4kLLCH1DOxq8GbkOSmT6TdPiN3FIsOl4s0PCdh9IbVqvnWC04FpEPUApHy_4SpUiNYquByQL9Gtmu7jTZA2zlw-RyUTgCViPTbG30A6OpUx3ZBk2GJud1hxMdabRAfb0iL2OUenDMxM52D9e9i5ISGdopdCRy7zQfJ",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXZzKDs5dfXiDGWkUi7HNGTO0BL9vrN2UI72BaodrRpS2dFVtjyDrqedylBLrtC7zw3GFsF0deJWUd9Cm4l3T8WaLYY13fYXx9_BhxvYSWDVD8L7VhivIjlU6z56YBmJUYY7V5Pog2QrRy",
+                  "title": "optichicopticians.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE79RUnbYN4OOvMkakC4z51ynN6N2wDVD5JuDMfLFzCbP54YmNDLKmuUk42XsRgwTGYJ742iR5aL-Ji0QxkiMyd5cmztO3S6VPHhNiubzLOmHyQtcci7lTSE4g=",
+                  "title": "optichicopticians.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7FDYDe0rYka7i4-facvSO4a6qXrOa-ZA2aYTbJvBrfmfsimklZ2vzc-HkCT3w1OD-8QcQnYaEACyMmmJI-QD8U32Mni3FsID7okQSmcvP6aRfY8rnu9hbrQYlvTKQTkNFtU4vF2rp",
+                  "title": "optichicopticians.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIRnZqRTeJeQnmEoIvRDOkLfSjri3DU6eavwQWTuPlhMkct1mnmIRBO7oizI9Mpu7BHRUpZJOFaRzVwC0D77YloDsCvuGQ2rx40b4P8nTo-dn0VfC8KswEtI2ga2CeEr2RrYOD2Fpx0LSohzOX7ABI",
+                  "title": "yell.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK0H44WebBJW3FOxjlBjTeCIn8SEEJhxNaWvY0kA44-DbI0V6gJFAxJ-dyEhWyLq4scaZVjZzU49VfIWfz9XPIvug7iYVraabIVHSeYED_Kx7QGC8Ylg==",
+                  "title": "moorfields.nhs.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 253,
+                  "endIndex": 335,
+                  "text": "**Pick:** **Westfield London (White City, W12)** if you are in West/Central London"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 253,
+                  "endIndex": 406,
+                  "text": "**Pick:** **Westfield London (White City, W12)** if you are in West/Central London, or **Westfield Stratford City (E20)** if you are in East/North London"
+                },
+                "groundingChunkIndices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 606,
+                  "endIndex": 720,
+                  "text": "Both Westfield Vision Express branches stay open until **9:00 PM**, giving you the widest remaining window tonight"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 726,
+                  "endIndex": 873,
+                  "text": "**Comprehensive & transparent:** Standard eye tests are around **£30** (often including an OCT 3D scan) or **free if you qualify for NHS funding**"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 726,
+                  "endIndex": 918,
+                  "text": "**Comprehensive & transparent:** Standard eye tests are around **£30** (often including an OCT 3D scan) or **free if you qualify for NHS funding**, and they handle contact lens checks as well"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 924,
+                  "endIndex": 1125,
+                  "text": "**Easy to verify before you travel:** Check their live booking page or call **`0800 038 2177`** (`020 8522 7336` for Stratford) *before* heading over to confirm an optometrist still has an evening slot"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1,
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1228,
+                  "endIndex": 1322,
+                  "text": "**Pick:** **Optichic Opticians** — call **`020 7229 8399`** (or WhatsApp **`07951 007119`**)"
+                },
+                "groundingChunkIndices": [
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1339,
+                  "endIndex": 1479,
+                  "text": "**Out-of-hours flexibility:** Although their regular shop hours end at 6:00 PM, they explicitly offer **out-of-hours appointments** by phone"
+                },
+                "groundingChunkIndices": [
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1485,
+                  "endIndex": 1682,
+                  "text": "**On-site lab:** Unlike most chains where single-vision or custom glasses take days, they have an on-site lab and advertise **same-day glasses** (sometimes within an hour on standard prescriptions)"
+                },
+                "groundingChunkIndices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1862,
+                  "endIndex": 2038,
+                  "text": "**Pick:** **Moorfields Direct (`020 7566 2345`)** or **Moorfields A&E Online Video Consultation** first; go to **Moorfields A&E (162 City Road, EC1V 2PD)** in person if advised"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2123,
+                  "endIndex": 2172,
+                  "text": "Moorfields’ specialist eye A&E is open **24/7**"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2178,
+                  "endIndex": 2438,
+                  "text": "Even better at this hour: both their **nurse-led helpline (`020 7566 2345`)** and their **emergency A&E video consultation service** stay open until **9:00 PM** tonight, so you can get immediate specialist triage before deciding whether to travel across London"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2479,
+                  "endIndex": 2622,
+                  "text": "**If it’s a routine check or new glasses:** Check **Vision Express** online or call `0800 038 2177` for **White City or Stratford** right now"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2627,
+                  "endIndex": 2742,
+                  "text": "**If both have no testing slots left tonight:** Try calling **Optichic (`020 7229 8399`)** for an out-of-hours slot"
+                },
+                "groundingChunkIndices": [
+                  6
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "Moorfields Direct helpline hours",
+              "Optichic Opticians Bayswater out of hours",
+              "Vision Express Westfield London Thursday opening hours",
+              "Vision Express Westfield Stratford Thursday opening hours"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "0fkaa7rqKefY4t4PyJHBmAk",
+      "usageMetadata": {
+        "promptTokenCount": 2356,
+        "candidatesTokenCount": 1032,
+        "totalTokenCount": 5434,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2356
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1032
+          }
+        ],
+        "thoughtsTokenCount": 2046,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

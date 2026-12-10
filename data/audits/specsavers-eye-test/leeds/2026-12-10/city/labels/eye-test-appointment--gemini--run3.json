@@ -1,0 +1,131 @@
+{
+  "answerId": "eye-test-appointment--gemini--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:48+00:00",
+  "usage": {
+    "inputTokens": 4060,
+    "outputTokens": 2089,
+    "reasoningTokens": 1326,
+    "searchCalls": 0,
+    "costUsd": 0.02901,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "Yorkshire Eye Clinic",
+        "David Clulow",
+        "Ace & Tate",
+        "M&S Opticians",
+        "Asda Opticians",
+        "Leeds Community Urgent Eyecare Service (CUES)"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "opticians in Leeds are now closed for the day",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Albion Street opens 09:00–17:30",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open Friday 09:00–18:00",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent clinic offering NHS and private tests with online booking",
+          "kind": "service",
+          "business": "Yorkshire Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "open Friday 09:00–19:00",
+          "kind": "hours",
+          "business": "Yorkshire Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Friday 10:00–19:00",
+          "kind": "hours",
+          "business": "David Clulow",
+          "aboutBrand": false
+        },
+        {
+          "text": "Friday 10:00–18:30",
+          "kind": "hours",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open late until 20:00 on Fridays",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open Friday 10:00–19:00",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Open Friday 09:00–17:30",
+          "kind": "hours",
+          "business": "M&S Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "opticians.asda.com shows all same-day/next-day slots online",
+          "kind": "service",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open Friday 09:00–17:30",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "listed as closing at 16:30 on 11 Dec",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "open Monday–Saturday, 9:00 AM–5:00 PM",
+          "kind": "hours",
+          "business": "Leeds Community Urgent Eyecare Service (CUES)",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express",
+      "pickIsBrand": false,
+      "reasons": [
+        "£30 private test",
+        "bundles 3D OCT retinal scan, dry-eye assessment and UV check",
+        "White Rose branch open until 8:00 PM on Fridays",
+        "free parking at White Rose"
+      ]
+    }
+  }
+}

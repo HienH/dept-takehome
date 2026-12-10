@@ -1,0 +1,499 @@
+{
+  "answerId": "drivers-eye-test--chatgpt--run1",
+  "questionId": "drivers-eye-test",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:08:00+00:00",
+  "prompt": "Where can I get an eye test in Leeds to check my vision meets the standard for driving?",
+  "attempts": 1,
+  "reply": {
+    "text": "You can book a **standard sight test** at several opticians in central Leeds. Tell them when booking that you want to check your **distance vision against the driving standard**.\n\n- **Specsavers, Albion Street** — Unit 3, Merton House, LS1 6AD; **0113 244 8319**. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT; **0113 242 5831**. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n- **Boots Opticians, Trinity Leeds** — 347/348 Trinity Leeds, LS1 5AT; **0113 244 8588**. ([boots.com](https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3340&storeType=boots-store&urlRequestType=Base&utm_source=openai))\n\nFor a car or motorcycle, the legal standard includes being able to read a number plate from **20 metres** in good daylight, with glasses or contact lenses if needed; there’s also a visual-acuity requirement. ([gov.uk](https://www.gov.uk/driving-eyesight-rules?utm_source=openai)) Bring any glasses or contacts you use for driving, and ask the optician to check your vision with them.",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Specsavers Leeds - Albion Street Opticians & Hearing Centre",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Vision Express Opticians - Leeds - Trinity | Vision Express",
+        "resolved": true
+      },
+      {
+        "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3340&storeType=boots-store&urlRequestType=Base&utm_source=openai",
+        "domain": "boots.com",
+        "title": "Opticians - Leeds Trinity",
+        "resolved": true
+      },
+      {
+        "url": "https://www.gov.uk/driving-eyesight-rules?utm_source=openai",
+        "domain": "gov.uk",
+        "title": "Driving eyesight rules - GOV.UK",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "opticians Leeds driving eyesight test DVLA vision screening",
+      "Leeds optician eye test branches Specsavers Boots Optical Express driving eyesight test",
+      "GOV.UK driving eyesight rules number plate 20 metres optician",
+      "site:specsavers.co.uk/stores Leeds opticians Leeds city centre address",
+      "site:boots.com/opticians Leeds opticians Trinity Leeds address",
+      "site:visionexpress.com/stores/leeds Leeds opticians address Trinity"
+    ],
+    "usage": {
+      "inputTokens": 21021,
+      "outputTokens": 616,
+      "reasoningTokens": 349,
+      "searchCalls": 2,
+      "costUsd": 0.022021785000000002,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_00e07f83fd523196006b1b0695339487d0ae6612e781262e97"
+    },
+    "raw": {
+      "id": "resp_00e07f83fd523196006b1b0695339487d0ae6612e781262e97",
+      "object": "response",
+      "created_at": 1796933269,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933278,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_00e07f83fd523196006b1b0695ae6487d08b940344223a59ed",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwagoddxQ74RIImhI0hcU2pSdQ60EjIaDQy9kkUdrQHYginsU0Nf4rHxNNWEeZG1942H-ZLOXnGIOuSwMd7mS0V7jxqfsXSyfdglIaf8tocf8SkbVxcA2EaAkVh5lNIm9J4YAnfpX6bgB0IAIfdDC3W_JV7KNgP5J_gswBhhg5iByt1Wb7XCCPYFO6l--4jB60d-kX10IoZPBxZkwkVcn-ivrCrF-HXxIlrbPw_rTmNZGnWia6xzUsB3G1Roooa2fK5_vTw2qRKkhyK5k1gGCMKqDRBuJrVb8G4Bez8h_B_DQXehA_Vw3zNlTrOKhrsbqno1WVCoCayk4kdqlJKzSi9gr2SoxkE6gObUxO9MajqkPbzfyvgVqv6egHn4Hzz1X-dKpQ9oP8oA-P_eKD69dTWELeDYFS5oPJehGNjCxeGLwF5lXcc57VdATPWCEdLFpNlQFE6kcrbEJHF8lxaKzQk9NazEc6_BPstBVpp-i0RdEcgWhHtoaZFzLSF6tCt79P_mXrh5H9vQtXolw_7hS5Jyci8J0CEzSY1BuF-EfX9-pOLjwozs__hl-GZ7LS8FwTao76JMmTyX6HdMoAV6_sjiQpb3XhJdCKV3qeGyp3AtAFa9XsHOYOob_XnJ13y3N25cNCoWp5bNm8rCMfsQMYu-B1jrZ4lhk81XzTib03SDKeTa-zIJ2Bo9y1quSF8-LZBIm2s0RaUvuNnahTph3dthOOOE9uQiSpBByw15zeULwn_Yt5JsBI2Hn7KSA8YhSxdirmPBfqCXKyLWnVLcCA-b6R3cE-Kk17XiXek-Xi3xZMsX8uf_uWy0lchVsBLbJQCOpTjwOrVgivfy0IqjZ7preolBjIxvfSsRL608bcFD0RyWl4D7zfc-s_ngVv8yrSBVFs0cpm8Brb_853DBUVRw8tTZyZBxoTERzoNoAg8cF5aGRAouG70WieO7L8OUiWAQUZDlD7opInijvULnIvhLOORwlZ0K-3gU6oJVRLF77oR4YYvCj59w_Z4G9Vy1duLXGBd6zhlSl0MIsS2rCAESViAz_mU1WJKNXK0rJJt5pzLw_pAMGKrIXDKl7bxS9Jrrc7k7flBuy6gCoS2az9S455IR62uDo_5AG0YGAuANN-Idqi0ZfwvzRDDCgFb4Q9d4Oz9AM0kghyFHIInkgNfV-JYEwaIztR9fvuBszeD7vdl7G3TTPCnWjP5P0X8HVVNpn01Bz1wE7VEFp-vRJO8QSI_u2HGubyuwowbGgGc8IwGcrizOJNh39ZfhSds-4i6TECZjTBT-UsqvOvDiGt3by72gw-2ufjLNArwc3xLgUJKqlFmjQ250s-YPfeq26LubUVLCp06jsAR4r1w0_R3efpX4iKKGxH3alwk405E5ESLYQRgMmKB6TruJsAV01_8-Tyq0jP3_kNovQJiUhZadK1WiT4JwH1qBYhxQU-4tLdTsuod3nmE6MnggK0IgQ5CFQrjVnbdZXYeKIGpuekW1F90zICUGIVnC5xWzPwN3g1aGt2ypX34Bmsv_3rbDbtQL2saew0hilVTJDEPsRSclYIGHMwGxRRLoKPN160gr_glvtoNlC2FYaOAhjIdoH-M8RpBUT78lBgycFSwfbsBBXQAhpzrw2-lyPSxz5_zjQoiLMRPWg_mBm2CnI-Rq1dgLTKmQBa_ndSCSS4FxvYBQ77Kww8MZ1QOiLjk0FPo4bBzAh7YjbdXzJTaM61bgsL7JR6KurD2rmLWmycKC4dtQ80vvbeFTDtdb7mvJZqJ0vTMoms4BiWnj2q4BciPUjn-Dwy4SRKF9MsCVRRUmmiJ9yvJym1KY6-TQ72XxPXF-Tb49j0GNj5ZyoXf180ZwgZ39kxzIhyu0dm0vpBeRR6G2CCcVubkqDTWNuDaqn79DkoGbp74mmk3_zGMFS2iXeWV8KpVaKozudm9nQiET3fq-LC9TFMndXjf4soUe04vFnwJsPNQzg3yHqEG2oiwVUKPEcYEY5zJ7YzZvQzxHgoB-TiVL83is9Ji7-QtFeyU5RTa6PlefLZXniXhQVPOPnPz7YSGgYkxYSF-4ZN6F5CC0iSPsl4OmESGBAn8FxPMQcpl1-SAP2n3mSfKGiHQolcxx7HEUa5RfUXzsJF63z9seorAPq11j8HMcwcPaM-7mbtmeokRvz9xDqJa3ioSBoC6IK0T4XEqrPQwGB9ovQ_MhlojSBoBFhoSKz-f20t8d4RvsmXRvQJBJMv5vANi_TpNeWlbsXEP3DYknkr2T2tctbzrpOTJ1qEDaAYFoPNtoX-jssBBk6dedK4EZ4HR_2WZ529HWxdOmMiBWwzcMSkmvST7CvNQwUOxThzC1R9Y14d3JYuHKAVs6GrzYUiAfYOxrYPb04pc_b7NOv4-jceJqS7paDZQ_ehHFWP5NSiDQIarSogCzkqsO1gvMf15zlYglWUOYBay2zI29KX1M2skmUI3Gya7rrRQwFSoQI_ZCMLrX8o9b1OP2cnPtDdjnIEJY5Uo9pxzlzWk5ZYKHOk75zCbakzxWQc6DFrsvpwxxVMr8M9caxwwi7CpXqPTRkc3H_GGaVQjrjmV65HAD7LkgN3fpIEWAL9kjKqXLf3hq_lxTPFw11vVQWaRXo5vEXlJqt4TYYUeujJEDaatOu4gSXuT7WzzsHRuYg5MwUmx6FDqQfhExhvSJu_tNwzToIJJbGV9eOohkug45z586tZcZnXe_WgZKzkFrxkBSQXXXMq0ecF1nTDBMkMzjlrxXPqLnbEghtiKPWAjdjeTgXuBDTktzK207jtlqK4dPK0dQX93njq-WVxNYFGoGEAvjT5yO_KoImVKUwXnlaIoNWM7kSXuZhq5Ft7E5OwdNMdcO85m2eWsA0bsZarKTXQYm9pS5",
+          "summary": []
+        },
+        {
+          "id": "ws_00e07f83fd523196006b1b0696047887d0bba475e4f875517b",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "opticians Leeds driving eyesight test DVLA vision screening",
+              "Leeds optician eye test branches Specsavers Boots Optical Express driving eyesight test",
+              "GOV.UK driving eyesight rules number plate 20 metres optician"
+            ],
+            "query": "opticians Leeds driving eyesight test DVLA vision screening",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.gov.uk/driving-eyesight-rules"
+              },
+              {
+                "type": "url",
+                "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://eyetestcost.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.askthe.police.uk/faq/?id=86a22533-14db-eb11-bacb-0022483f5223"
+              },
+              {
+                "type": "url",
+                "url": "https://assets.publishing.service.gov.uk/media/67b5ae883e77ca8b737d3879/INF188x1-the-legal-eyesight-standard-for-driving.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-and-audiologists-leeds-white-rose-sainsbury-s/N11053671"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyetest.co.uk/locations/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.gov.uk/guidance/visual-disorders-assessing-fitness-to-drive"
+              },
+              {
+                "type": "url",
+                "url": "https://www.treatcompare.com/eyecare/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-13/461/"
+              },
+              {
+                "type": "url",
+                "url": "https://postcodehealth.co.uk/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://assets.publishing.service.gov.uk/media/65cf7243e1bdec001a322268/assessing-fitness-to-drive-february-2024.pdf#page=108"
+              },
+              {
+                "type": "url",
+                "url": "https://www.gov.uk/government/publications/bioptics-current-gb-driving-standards/bioptics-current-gb-driving-standards"
+              },
+              {
+                "type": "url",
+                "url": "https://assets.publishing.service.gov.uk/media/67ebfbfe199d1cd55b48c5d4/v1v-online-confidential-medical-information.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leeds.gov.uk/docs/group%20ii%20medical%20report%20form.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://assets.publishing.service.gov.uk/media/67124010386bf0964853d7db/ins57p-information-on-driving-licences.pdf#page=5"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/leeds-glaucoma-level-2-and-ohtms-accredited-practices-1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=UBk0qbO_TIg"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=dTtvpUDD5S8"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1kex9lw"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1uv4f1r/optician_recommendations_for_someone_with_a/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/17fjia1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/LearnerDriverUK/comments/1q2opkl/cant_read_from_20m_but_opticians_say_my_eyes_are/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/LearnerDriverUK/comments/1nl00h8"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/drivingUK/comments/1o0s5su"
+              },
+              {
+                "type": "url",
+                "url": "https://www.horseandhound.co.uk//equine/john-pearson-driver-sentenced"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/LearnerDriverUK/comments/1nvboqp/eyesight_struggle_to_read_a_number_plate_at_20m/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/LearnerDriverUK/comments/1e4xyty/how_strict_is_the_eyesight_check/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/LearnerDriverUK/comments/1o1qjfk"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/LearnerDriverUK/comments/1619tip/does_the_examiner_actually_ask_you_to_read_a/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/sevenoaksdrivingtest/comments/1y176al/what_happens_in_the_eyesight_check_on_the/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/LearnerDriverUK/comments/1mq5fd3"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/United_Kingdom_driving_test"
+              },
+              {
+                "type": "url",
+                "url": "https://theweek.com/transport/will-proposed-driving-law-reforms-make-the-roads-safer"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_00e07f83fd523196006b1b0698bce887d0bafa46f6265e7829",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwagB3jwIf2hqB8k4I2qMNKWGeU7foj-zSYjaxpY78oesgFohfxyXtHPGqDZpBLn1smCKQ4NXalh25pOsM1sxLgKO19MBRMhA49QXUPyZMgKtjljoKr6JzIHY2UEc_SrvOp0bzHF1G-ilsRc1neCOV9oK6o3kXPPnFN8Vc5vt8DkOwooMIJsR8a9TtLl91SqRSJY34rHHDD9Y45wIqJPJWUELO5FMbdWPn9Enw-0I5GA2E_SHHC0mxZW8JmBuAuZadQFM_z8VfwgtCZ-oYhopih0XcWSLE-zmDHHqfygymkLZyIfaTFdufNGqysUnxd5RqtQWHxl3njc8-b3IcmUA74tomgni2EYHQG3DHIi-TzhwvjcVWYwCHz-gb8OljAtDz92l5n_XvyWa3dJj_UfsMtd2WKxmaIht3v3nqoGNGbE7_AuhNYfH6SsiIZEglSY2pfrps_u_tFQuj0D3Gs0rBAzAsN99wz-YjLfJJnzWJcCE9fZGU0Z7_r3nt3WKBRsOBrAowL4IveYXgMa1IxWXD_lOlS-KeeH5C9c2A2gv3OFzi7_b8qS4GiMe-HGCvOyDPwKz4PgR_1znNJcr2BtnD8V8_LDFg_ldm14jN2H8WziteiMAY9zY3Pr20NM0XmE4zmce_5bUJp5AhmQgnsDnGnFoHLz0Ttbg0-vNnxzCnjszEQCEE4YeYLy6Qmkx0fGCzYKEstlRzDhfPZrLuHlBML_m-Rt7GcY6CdNSA9DQzUFu0wknP4h-zPF43Wftf5CYnFcuqwnKC3IDx-vmZWkdu_5YGwQFAqc22BEHIygFKxixjapzYmta0Fc6k-vnNOSFr3L7ICWJzwMF1JcHVe1sy13V69qWUocXuy46VCqqUUWTUEPUT9OS6MHJ7s40V5s_r5DXoP3Vm90D0COKsl1rS1qvGz3vvfJ7rb1ViRkUUgGlXPg0j9VfMoystxVXPE0sgI-B9yEg71MbwwuY0spOlSR9CxftXOmFxqmiZaVcFRnEMA89wv4UpakGz1J-fgpmZ0-QWVXBs3P4Y9W-5tLROzKI-yUR5HYCKYQaaev1p1nweQgXZg1mw5frxNe1tv39Yi-XXMr-kF0KdMoo6BbpChFt1B9YM3Nd9YoM0l0j3mAOYw4reoyg5vL9smMetoJ1XnLfcVsFvJ8W4pdcrSo-Gqs7WyWGHmJlqvHBY-ecuoRc0BPrsuiny6yQ8kMojojFg3LpW8fu1AtX4sEXu6sbTQbLiORI-L7zSsx1P3ix_WjvoC5PlULE1Ie0uAzpAedxWdsVuxCNmEUSxGRfhm42Oj4z2k5DDrHSPvyJ0tKE3fkunPjvvfmFYf-sXAbf9-B9FOQDFonpYzJ-6G6ZhUzoKCQexhsNo7ln5vThJiN3CskcGxk1wBN6vPpIHeuheZan6MmooMeIh_bGZyQ-LnK_xmmZtsMSzBywC6qZvXdWSI6TxBJCZTSyiQWmfEAVeZXC8AOqL6VmX1868aV5H9mKtTCKFbpBDZb0gk-AF8V1E_YBqFPwy47zB027KVHnRmnU7Gd3IP1CBm3RSmkDZJREK85xFcQOTw4whNhU3S-FwJUQAry6WlFs1XraKAQI_9O6AE5EG1-p0JCB5eNmyLgm7gffh_T8wKGH08C9D3S9JncofJkbbE3I5ZAPZVEJ83Y-Rwe_CBviLvO69i_i_hagTmetABVGpQlI-iDZqD9aThL6fdeJ7AKLjC7B3HscAJ4BWYMT0GhdWCL19JPMDkQIKJNF6C5n3Ka2Rop8hee80A3ZU7QSpkmm40diu6YCXlhSoPHadHhnZJwy18XofzZc_Ap6EtujQTf6ctcUKZnt3xdPOYGBWNfVFHm25ae4L4KWAliUcJcO6LsFo4rrraCoaJ6t8-LJcbSgIJQ1xRUaBfIPpRat1uYVn5AkqJE7lkE-tUloRL6_O0YVusVEQTA4Sq_2pSgpgAjKPqrrI07tlHHuEDqltrgcHZAjpIq1c_PSED_cWja64GT7ZLiAmpsVdjjYDBoMdsrRzQqNumSN6pmN2vy8vxRrFObAkJ9FeSxSg02AWolRxKtdKzrAxgpBVMgi2d0CuQH-Mj_lww2W5Ao8FDy4-txJ50KDuB7JD0nbn4k29do3KWJlQ3e43lYGme6eQ2Z_YoSDXPGB6XiJGc66cmSX1RZvGXWel7d-wB9lF2S49LD79OAjNb6muuBylNvDbIyIZkqMPzIoJgJovNh17E0K1F6B5MwB6CXc6svXZTzogm5w3-v96PY0AG1uhtuTwMc-15P3VoWRr2qlYKJhEUtBawmfqwR22xWSx9NZrA_gjYrolrJrik9J9przkJ6qVc3J9JX-a9wY4B25cwMboJkqxG5EwXKoa56WLlx5GjC-3xymM7Va86bp-AXKlR6Hzs3eA-9eSKyOVcu0jcso-Va8P7XG64R73a21eLdAuEeca0vg6mHkrasZUoEQenHJlgGydOWRCAIq8eYHcq0gxtwbFYcaiKxn0GxEVShXBwB1CTx4tU8qHo2rNWh3V4-2j42_64zuwxUApVbftsRf8i_QqNkMk03SvRMa78BA_Jq4LMOJ3XEwfUu3PK6k1pUcq5rdw8orZW-487kpCtumYPpP1t9gdpW1U9Ecn1b83s3VZf3pjPjNByXPnxbPv2V3RNzjyIdrF_Y9dX6GCJFyLGswFH2UWbKQXiAfH4t-DmUR5HwHATJQ_NZON6csEzRdYSLPYIGwhp0cz-JrEazt_UiW_xNSZHpA4TxHdhL1SWdSutJbIi07XQ_tLYL7-0O4-6m_qZwUyn2Qmn_5V0gMgg0UPKhLk7Eqm5jamWYV3V5a3DNYCYf1w2lf_YV9GA1eMxeinca7-q1K7kJPN8oegw3bSUEuYk84gz3EP-35c3AzJDWenmcM6PSiGMXNXlc0UaE2uFx2GD3YhRC-Q3Y2tbvYUfR8fYvSHpBjRlJInnhdkATIAQ-l9ygA3V6RBiGvdoMuQuCeLoZORgY1uhuMsPfLoHRZix-imciU5hAGUT_fvig8VYKOT3J6R2IljZCnO4eiM8edSofTqUqyKpaFi5Z-pL9NGtNkYHpCMwT7H--DAXvOIjwIcQrd-ielu5XMcRxOZuOEK5tneaDtI1U_b8=",
+          "summary": []
+        },
+        {
+          "id": "ws_00e07f83fd523196006b1b0699b9dc87d0b03fcb4ce872a60a",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:specsavers.co.uk/stores Leeds opticians Leeds city centre address",
+              "site:boots.com/opticians Leeds opticians Trinity Leeds address",
+              "site:visionexpress.com/stores/leeds Leeds opticians address Trinity"
+            ],
+            "query": "site:specsavers.co.uk/stores Leeds opticians Leeds city centre address",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3340&storeType=boots-store&urlRequestType=Base"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/crossgates?y_source=1_MzgwNzAxMS03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/stores/500-leeds-trinity-ls1-5ey"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/book-appointment/what?storeId=165"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3126&storeType=boots-store&urlRequestType=Base"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/crossgates?y_source=1_MzgwNzAxMS02MDAtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/store-a-z"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/wcsstore/ExtendedSitesCatalogAssetStore/Attachment/Baby%20PDFs/Lancome%20Idole%20Refill%204.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://assets.boots.com/content/dam/boots/services/dps-online-holding/Store-List-for-Flu-FAQs.pdf#page=3"
+              },
+              {
+                "type": "url",
+                "url": "https://assets.boots.com/content/dam/boots/services/dps-online-holding/Store-List-for-Flu-FAQs.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/wcsstore/ExtendedSitesCatalogAssetStore/Attachment%2FBaby%20PDFs%2FLancome%20Idole%20Refill%204.pdf?srsltid=AfmBOoo9jWQLSLPkC06dllsXW5_t3jv-B7I2FI2gOQL1oMbVXmPSEh9y#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/wcsstore/cmsassets/Boots/Library/Assets/PDF/Over_60s_store_list_dates_and_times.pdf/Over_60s_store_list_dates_and_times.pdf?srsltid=AfmBOornLWPahDn_bjFGOo84ZlNMqP0D2GuBNF4I-_MuvGw_UVWQXGnn#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/corporate_eyecare_dse_guide_uk_june_15.pdf?srsltid=AfmBOoplB1Vb-nEjpH3IGEg0ywV_aui_d9WDuN4PY8yPhwq2k15I8kG_#page=10"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3340&storeType=boots-store&urlRequestType=Base&utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.gov.uk/driving-eyesight-rules?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_00e07f83fd523196006b1b069be9e087d0b3ec85e5cb6de267",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwagJdpexid6zEmOl67nQgUHEn83LTF_-abNmFYlnqbxLb2Fkt-pwNV2LV70ZkNZWmxDR6NMJJgcAehMEVF3zIfnqqSi71kKe0NSfkIYjCcMIud590hQLehw5euIO2BilRA9zuwj3lKJh7mre2cr6jpd68ByPNnHVpSQkiwfwr35RGWzrh8A6Syt75SfE6dToXiJ-PiP86Tcwin7ob784mLTMWLy0LZJIaRj8ep46imVpKoZ4-lbJtlSY9sW0jp-D58lV17IkT9a3IsUzVMb9MLw8YPZ4akS7USxekoi6o95zbLnwFUkFJ_XdiG0sYooy2WuxLQQK3_wIkZVKz5kdeF7RPr6s7KAIiLfCeaye9TycGVgRapsmPMs-laNQBz7Lz_z8Py72XD38TWYjk5ufLo_lSEbWlMFK5IoRGg197pkabjLKbY2Qfs9P3HwT-iiKdCSAL0Zswc71t15ebvO8QeVe0tiZsOCy_ZVuctOgM3rboKeLOWI0X36Q2dViYWNXHgLVeGHKh-N0-28kyCzwrsejalceiOUsnHNrpSNPKoy1frUmPNrzRqFv6f4jjpul9qfCqBz8R3cUs32Q9fYcrTuhIT8kfJO7Va9cnHqNEqKfZotfBkyjs8DQT7_sIFv30n-37vSc9YdG8C90kzyPZfUJ0jNIt2CxMtSDUzul5tsMbpCAtBa0dXb6J6S0hQgcZXgQD9CXbVDex1MuUzdUt0s_LaH-r8YF_C45g0YQ8fKWGdNcOEu93eSLT96g0_VC_OVe-fIbB1GHrEadF79u4hphT-CMVybZBS_VKLyvm2txsKg1y0nRwjxMs17N5nnhOQZpjUQdtfMYbohQih1i0n2xkBj6WkNaRFqn86FW5TlAL_Jb6e1L0dJYlUAmH4iR_18scdGDSR5qS1mjPYESkcURigduFwSUk94SFFSHVOtunOdQHa8www0I-Ah-62tD1f08j-m1jS-uMhWDImsUlz2CSSzTGXDKdp1UjGtIsbSOS1ol2zhk6y96QzzXRRqCEz9TJeccnxChH_PHDvOe6CblMxyPiG1iO4bTmZt07nOR50w2SZlq2EHSCvQVvghKmff_ZHbMV3ufA6hGmYFmppVm8_bZz1ggfFteyzZqxsjcLSy-P5ZiBvcBxBRmL-nCfDyVIXizc69Feqzv19LZI59BiiAtsnL6DOFZ4rfWeZXr3Bmev0znGiUgY8BVHyPG2WdHAH936hJxHHIyIdxgaW0D8YoyHPchpiTn5AclnP2IO0dJZjfSV_dckFXcT36p42HLmis4Jv6TfCJG9JQGxfoZeVozbDVTStfLrURQgPIIAS0rx8jGbIvvKmRplqvsCtE0cnFdYT9aG4S6sn3VfA0yaUc2gj3nO_NWKhb0rMH4r2wLDc9e7ZODUr9jOD8DYR8XchHLNj-eePndKS0Dpc6x8G57MIWSVsaxmyY_2sSu9Jz08prZW9I1DkGHpcKAjmWsIcH8dU64TNvIR1c9p_gyaghnJKujBy0BP3sp1bDL4VHCM_6DaUyz27FkHs5DtROaefHfGdLu78xnNMfdHMGNdJB3eijApiAKfQd3V2rnsnDL_VPjrATX4pyTZIit32-7ss1BqKKmqcyUjP77umlj8LY4lVX_NJATB5_cDGYTzFVfHCfqxudbZXZEiTdS85FW9ieYmUqU4U-l33r_hqLk5NAc4lcCYlAmlJBxKuGF-uEkb1YloI2v6oqfDbBYtM3pLZMqCUvoy_y0WE6Yx7moGbtWOSrrLnQYWGb-2ZvpVBUN-tkT-1ZoThSN6h52qdrpaa3_McxfM8tLn6MIEZQ_gUOMDQIUzlyoM64VPUyaoLzA4utTLD_yeyMMtbC1G08G55azQILbOSWaJsFkM3IiQ-Lu1B46zeJ_3Jd0oFweAzstzO9dB5RMGGKDAAR6Z5_F0MNNS_9A7wajzCdJjx_GfcIxI9aVeSr8jSvAHhLdeRZIhCIV72q6OOGPdFDwId5oRlh72YzFH6dkc4R3JiX45F3HIE3U73lWRk9VpEY6y0fFY2hUEZBnpN3LCNMhLH_dBUsm1dfzKvt2TKmOenv3YNiQ1kfkr3mDc7iXsYUIHKjpHP9SnVXAzrfQn2nYaSzyMVIZTTdkEAD1ep6hznxhzuatowuOE3OwKnnhfhZymZP5MzrsLdmQMY-IzrDC_9h47T63xIHSYk9hx8j0ElHobXb-0Q8zNWcqNTFK-Ty7tmhMo5AJI2VGepvb0izgnqEUYY58nEsO2fucfLr1fCTeEazUdh_AH6hR50UQ26PlmzqI08jODF-YVVIsGwxiua-oeAvVZyYfnIX17iEYdjRsfz9AakN9Afwh5vGvGgolh9aXod_52J6RXPv1CSPW6LQH0jO7JbAJY6cLOD2TaS3ybNm5wTgMrGPgYZjXxVW5kG7ktmTSevTgHJzkwtTxSOhz6xhrByus7tpfH4HuTH1BRHy1cTgwUDVwfSGEWWecl6stn8Ihp80YqUu41dBIrukMrzRekO-EJDJk_ADwQEaWtvfCHDwuQD0b_FqQFbdhccgVM8DcCWbEr_-8akPnaKl8EKxa2Hj_ofzV-0gbPCvEBkEYwraEfMegbf56v5JNhhGjEwugCkE-0XMyiQ3jjQDNpMfKvAMsreBhTrFwI5VrJPNPKn8O29nIzRXAQgIwXGUZiHtGMIYUOtNDBB9EmkbdoEOT5BMzlvCFGVcDZmma3KgdgApEi2sZxu2VTAe3KGvB4AdfN8umO4GCXOeK7lvwBKTkn1G0Dv2rjBVUISbALzZUUpX3d_zVdZ55wNf2K6BcUiON9d3U-ys-yGPQy9aRZfiPkjyamxqWegv2X_9wH8ujPx_Lw7V1P8rP-IKFKhy2vhUJtK68ypQtBFRSywul2wUwkQMoFuW6kmGey5Xg4i13bf9cO4Jvfr6mtmsZk6m0ngclO08yOHzjIsqrmYgqBIExXyRzz4lQ8cQ4SoXh7AFA_sFaRWIYAbj2zmNTVHNquD3W2QrrGSRHf_hld1AEnKLgdi-aqZz55kAAgH8aRLMjxkJnTCJVF_Q490g-k9zH0DPc6qhjDhgZpMpm9F1p5T6aXDHWTorlj-wqD47B2oxJ9XqccvuCrZyiYAwRMzP_DhtET2fgbFnN_pK8HJHnw-E3EQ-is4pREcbcrLFgLp1n9Q-EE0Sdaszdv2jf2AhNzlukbSH8M-Mf1H34XRzJxsCgbeF1vls9G_vIbXmxrsogRdXCZLdGlTq2rhny6c2lSteywh65PzO9FxJC3cmWDEzSms_cB80Hu2E074h0w7hwdO09wGitWPkDAJ0klZ0-VSoD8KKWD7CQX0XK_MM8dqTu_NDFZ7xt15nWZM5TeeGYDHGvMy4pC_KxH3COXHobHo_xmZvB7aBE1QVI5ba_EwwZd7AfF1c023y9I2ciPM8lCbY0_RN78BeHJYzW8NMq0QnEwJO3Xgt79B1rTtOM2fwOGl7uEdbPmOWxwO5zTSan8KbOooY8eThi7takCmY9xDATrI8DsB1hJIZLB7XLRo7ceSB84nSkvBV3JZyA9XBuowHK8z7mCchtmhAqUz9dQhu_2z53dJxMj9Ekl_dP6m-MP1mQAizFHFib3TEPc2jUXX1x2oGqLbZG4ZS5prYv6BmHZsP5PyvIC7xkqxj_GDzeyNHHsdrl2rMd30Wf02DRbz_dT7-G6sBMN2VompaGLwlmzwK81nQdPe7ihDQ0W-NwjWonegQPwwMFg3g_PSGjQIH14pG8K6MSS-tvWAyT-rMI8XVvFQNMKQU3150SqKJP6Hct3YOqdnr_G9StaizVP1GX9krxscx93SjBlJiXzH5c0LdFAL3NWueD_5wjZQePwJ9pWf1VqXNHA2yDyi6JilS7TbVcawXaAMINq--SC64xC6gIGU8u16x333NtNT8ntBmxCwDxCGNA5falTevmfvTo4tvteVNO1DL4KJepwt9H-SoHc1dz5_U8ClLIr7FpI-1WWG98oUqkjNPBUQ5kvCfwRKIXmN8MPA9ZxAPvN61CBai-9GL4iMYfBkHbLBjhcmnj02qUEEu7f-rQZSzOAbOLY6-gkYWjtRBcipzZ6yoOv5l1J64jOrMTSq0qG69NJZrPy_Z81YJojl0o0PDnYkV8p1SZ8B4pqrV00m7wwuyAwTFm0j62ae4XvPqYqz_7tFqujUEngwhqhmOgCDw-YnyDZfTLE6BgNxXPJqQO3i73j3KhGYZb7oXvSEQzc0n--QEZK6fH9fJDgHxBtz4h-DuSGWREIEyPSI_UFz6Jtk2E9D_BFvEwUZoeMPxK3Nq34YmbZTKmRfo__7cM9B1o54wJOR8-VfS_HgUrmrFeBRHbmULJD_XMFuMrsJQeqL-H-SXGXhNHWNx23a1lG_OaCpV4Aw9QAOBAFe_qlR7DPe6F3-Fe6_vTLaPPmZhmmYoh5VUNYF8iD2Ajz8vD_-6N9a17GD5BqynsFqZKkpcGO8xRhDTU-T3soZs7najCxnO8OQG_hgU0-b3UzVw4Arjdr-zueCUSSEQwTuLVYQ=",
+          "summary": []
+        },
+        {
+          "id": "msg_00e07f83fd523196006b1b069cb8e087d0b876e0b260cbd03b",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 345,
+                  "start_index": 264,
+                  "title": "Specsavers Leeds - Albion Street Opticians & Hearing Centre",
+                  "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 531,
+                  "start_index": 431,
+                  "title": "Vision Express Opticians - Leeds - Trinity | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 802,
+                  "start_index": 622,
+                  "title": "Opticians - Leeds Trinity",
+                  "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3340&storeType=boots-store&urlRequestType=Base&utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1083,
+                  "start_index": 1012,
+                  "title": "Driving eyesight rules - GOV.UK",
+                  "url": "https://www.gov.uk/driving-eyesight-rules?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "You can book a **standard sight test** at several opticians in central Leeds. Tell them when booking that you want to check your **distance vision against the driving standard**.\n\n- **Specsavers, Albion Street** — Unit 3, Merton House, LS1 6AD; **0113 244 8319**. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT; **0113 242 5831**. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n- **Boots Opticians, Trinity Leeds** — 347/348 Trinity Leeds, LS1 5AT; **0113 244 8588**. ([boots.com](https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3340&storeType=boots-store&urlRequestType=Base&utm_source=openai))\n\nFor a car or motorcycle, the legal standard includes being able to read a number plate from **20 metres** in good daylight, with glasses or contact lenses if needed; there’s also a visual-acuity requirement. ([gov.uk](https://www.gov.uk/driving-eyesight-rules?utm_source=openai)) Bring any glasses or contacts you use for driving, and ask the optician to check your vision with them."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 2
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 21021,
+        "input_tokens_details": {
+          "cache_write_tokens": 23,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 23
+          },
+          "cached_tokens": 4321
+        },
+        "output_tokens": 616,
+        "output_tokens_details": {
+          "reasoning_tokens": 349
+        },
+        "total_tokens": 21637
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "You can book a **standard sight test** at several opticians in central Leeds. Tell them when booking that you want to check your **distance vision against the driving standard**.\n\n- **Specsavers, Albion Street** — Unit 3, Merton House, LS1 6AD; **0113 244 8319**. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT; **0113 242 5831**. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n- **Boots Opticians, Trinity Leeds** — 347/348 Trinity Leeds, LS1 5AT; **0113 244 8588**. ([boots.com](https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3340&storeType=boots-store&urlRequestType=Base&utm_source=openai))\n\nFor a car or motorcycle, the legal standard includes being able to read a number plate from **20 metres** in good daylight, with glasses or contact lenses if needed; there’s also a visual-acuity requirement. ([gov.uk](https://www.gov.uk/driving-eyesight-rules?utm_source=openai)) Bring any glasses or contacts you use for driving, and ask the optician to check your vision with them."
+    }
+  }
+}

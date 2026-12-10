@@ -1,0 +1,383 @@
+{
+  "answerId": "contact-lens-check--chatgpt--run2",
+  "questionId": "contact-lens-check",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:09:43+00:00",
+  "prompt": "I wear contact lenses and need a check-up. Where can I book a contact lens check in London?",
+  "attempts": 1,
+  "reply": {
+    "text": "You can book a **contact lens aftercare check** at several London opticians:\n\n- **Specsavers** — book a “contact lens health check” at a local branch; it’s for existing wearers. Fees vary by store, with Specsavers stating up to **£30**. ([specsavers.co.uk](https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai))\n- **Vision Express** — has London branches, including **Canary Wharf**; book a store contact lens check online or by phone. Its listed check-up fee is **£35**. ([visionexpress.com](https://www.visionexpress.com/opticians/london?utm_source=openai))\n- **Cult Vision, Clerkenwell** — offers a contact lens test and aftercare for **£45**. Book through its site or call **020 7251 1268**; it’s at **14 Goswell Road, EC1M 7AA**. ([cultvision.com](https://cultvision.com/pages/book-eye-test?utm_source=openai))\n\nWhen booking, specify that you’re an **existing contact lens wearer** and ask whether a standard eye test is also needed or charged separately. Bring your lenses with you. ([visionexpress.com](https://www.visionexpress.com/contact-lenses/check-up?utm_source=openai))\n\nIf you tell me your London area or postcode, I can narrow this down to nearby branches.",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Your contact lens store visit | Specsavers UK",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/london?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Find Your Nearest Opticians in London | Vision Express",
+        "resolved": true
+      },
+      {
+        "url": "https://cultvision.com/pages/book-eye-test?utm_source=openai",
+        "domain": "cultvision.com",
+        "title": "BOOK AN EYE TEST IN CLERKENWELL, LONDON | CULT VISION OPTICIANS – Cult Vision",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/contact-lenses/check-up?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Online Lenses Check-up | Video Appointment | Vision Express",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:specsavers.co.uk contact lens check London book appointment",
+      "site:boots.com/opticians contact lens check London book appointment",
+      "site:visionexpress.com contact lens check London book appointment",
+      "London independent optician contact lens check book online"
+    ],
+    "usage": {
+      "inputTokens": 12641,
+      "outputTokens": 624,
+      "reasoningTokens": 330,
+      "searchCalls": 1,
+      "costUsd": 0.01118496,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_03e516f4fbed8a96006b1af8eed0d887d0bad2da912d3e3ba6"
+    },
+    "raw": {
+      "id": "resp_03e516f4fbed8a96006b1af8eed0d887d0bad2da912d3e3ba6",
+      "object": "response",
+      "created_at": 1796929774,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929782,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_03e516f4fbed8a96006b1af8ef69e087d0b6bafba62dd491f3",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvj35JJsJnBZpAqlC8XivCmrpNBqvqgguHk1U51KzyCyXE1V-FJyUGXR12qMgrjKqFyCayB2yl0EyMZVzW4G5iI7BPf_uqrV0ocZTepQE72E8pC9r2W5rC2uwPjXjq8KqGwPzmcDjzixPNjuYOQ1O6ZnLj-yje7NFzUIsFm7rsr0khdJ2zhg1r9Pz4SXMQEyzHDo0_v5xoKAJhavy2PqY1B_5BTaq2j9gIalSYIq11xytRlJAnwWUQrTkjNAiAIzXOiWeaheEnJwFdkQEFeoORgdTzSsg1SlHhlpsFAtEgTI4yjjrk-r7xQGZsHrt-_X9uXQsKPzzpQjXyz1Kj1z-p4tHCCooajYBSm0zkOS0rYGpiWZeIioAfmwdz5SLFh9YJrbmZaE168iSVuzDwq4TpFNVsF0zAvScqXSceQB12w8j7uoXKWDfZJJDmwy2RK_CoTAonyIRgxaxkXd27j0hoPnAVLNECf88qUIgx6CotQDKIL8FG4b2wVN-Yi8SHD4RMIJZYFowRbZXaMkutLW0Ix9vWZ9kxt0dPpRa0yp0q0SltSzZL5vh4GY3pUuJkJOb5CWDlkodfiX2At6c5odL34g-GZZ5IM95be16w1PTe8vWa9GcyrB8n4WMUefnEYZzUHH9nqdIkIkFscnkBHn6i3wy3kPyrlF0F50EFidl-uB11Jx_zHwLokvMzdxznnw-52jcMo3U3MKyRwuKZUpDN42bOMw2pC6Nwu3KkPxMje-RKyHcodKKegwJHBbQC-COTHVF64Ssvpqv0xjEbfprfpqi6tAfMbvEyqMZLFZ2yE853TQQeB7mF4vP6ApxbAsB5Ys_5fxOaTZihpSVj7eE9gl45uMSANYdmfIe_bJDH1uNQpQ6sIjk5Gz1N6Y38AHyaLh-5Khbo9rSUSJkLSohKek4FAsFuKV72SBINSNE6teCbWP55MoLdzl4X2DttjrdMOZw7NcVKqcEn6UttfbU8acBXPbyhVt0gH-BWSPCidQn2q00_5I3SKPIhbFdc7p9spGJQqCPaw69bbMWfImspcvceawvfXlwnNMA5AmGEocy8gSrf4IIgeDV1OQj4ACOh3vISqzvwvjeyYEQJabQEU_lVLp9I7sYpU7cRf35YS7EGNcKJYovMH-F5ht7Blb44SVUPRdZwvStmLEOSzrMJMb-Cy93LiNe7JEGWw8HiyJgENa5jm3sX3Cg9j0IqZe6VFo6XKtYmXlMwwdAEDQMOIDg5Rsb1TV3oO9xpWnStFldQu_O6W9PPZ55WsodUYmDrfaA9sQVp_2tnTbBsgnpa3eKDvrtCibwLqEx2g7hJJWnLI9pUc59wU33CaN_gsv9W9FGLx-qWp1rXS2I3vTyAPD68TK8QeSqbp5p4-_UH1PMBR_dVwWYOBN-PQobVhETh1uZ5QuLs41YY7b3doi-SSrEzuAS_ZBWGCDhIQ6jZ4LvTE6aveb4CdKDW3EfqNSz0eRn7reDa4NYP3gSH3yt9zVq7LYNzV3-sKWLurX029iXUtK4Uez9-v1JdGWGFxshDDQu3I-l61OYLbiVGH88B92GBTKf3LpEx-Jq2Uw31xNemtj4iWumqplDZR2bufxl6ZgKj-Vkuwpm33jDCTgV_FrmXprFABcthUppr7Ot6MYP0CxN3i5XeUJPOfNO4jIT2A7ic3_1jcrDluruuf7RShQL9Vmw_0oKg2BjKoq5Hb3RcbwP7x67EBOcCms2L9Oc20kIWZkWZXbj-s7wRnlaz42HbjTeXbu7DNS93a00P1MSNUOcieKGgIWyNJ_IlTXZrKVvW_iWLhdrdlx8fdS4O95UIDQGJ-kS-rHYGX71isV-vTtiKb29FLh4GfMMH7-M2b0bdvjpIAMx4cJOCk090XzMU7qVJXTXLqNPfmGWQM44x2MrkbnhiiczI8MaZQw-D8OKjc6jdDVJ0kR67tX62PSyI_xekHSwJZYQootd5ygLyrqXeThqMLlyBg0-8phX3yJGtFKOb94kxKHhfseUu4s8mq3DdKNPsPW13aepg43tpCAFp0wkf5Y_aEAF0W-hxSuhCuaYhOXrEXndz7XtkTvPVqB4FtQq8BEtEAiFU2p7yhpcs0XHrdU6U_z8rKyCChx16eLQo4fLkein5LOvPFC-n8HtZfzvN6uUJTfxvYevsetCjd2EvwhgnfUFtp-MTrXSqFYpJLG8F2rXAEDag4dlwsHWzT89aojhWfzCaTko3vunn5NDo-REUOmwBUC5beP7YWLGZmSrnixYCfOBVB4PfR42rEc8FVfiKJcu5i5L48vhczhoCLCR8UFLIp1qzRAkbtOS5WNTmpOmV07GmyEidPjBCr4VSYGiNu3qbdR5nNwgTvVq2EyI2R58JGrs-XqMOcJTVMWc1gRaAJ23uz7q_U9Oljy5_tDdS8xvnjEXXxFMp8zt6lVycEJD2te06v3rBteS9ZDlW4PbpG489saKxsdmgiDQwyNW5-Dpgqv0RowEJSBSZ64HFfSn6DWuDb8ZnFdaQSUPUB6VQmg5zkNEPgwmq6b1wKbjV8QdnAidgWVq3oowypyUxHCkhUvmijsjGYmHohimjCzbG5B0NvADqn6T6xX7NIglGKBLyEN_dNtVEOjYZX55WdcoIWW1AxM7OdB_yK5pCwfbFr5Mcj9qO7QQj3FsJ2aBrCUKA6iCcDHWreuoWa_lirbKlmqYBOtlh1O-aSqyVjMef-rpd7PTNSrXdZCIK-PJapaRVnIeIEt7QjAL3kbT-FXWlw8jmKUxBfawcElxbE3kCoPSUFGF0Jw3hhIPUqzR_B-k1PuWO25bnd7E2VK_SNL_BHscg9Tn4dedsIJU63RDobe3q5_P58ynZzzT2SoJfcx50nNDI6UTjMIJhJYGj6ew0SrIaH6SbNvKeYWWQPc4x8gsknc-NVizyuOm70zdV0BOESHpzhByrWJei_-AgicPWRfbpbq2iAoj_DlONRK-XVvbMhg1CJKZZFcOjOhNnAU94QfB2dO-OS66v71MVT5T0IaaTKrioI6x-5QcU5ow1otc8wUpe45vhYVCJq3x7ADAfw1uETAU5LYYkQLQNtnTvT88XEK1tvVW8-FowOECXyzj_jG_hTRqvOm6czlRQtZTekPLgM7OWnvr5N0Te0AqZG6p989D5HBQfy9M2yTrrCofB8TbFq0nYhxc42cuYLOpjoQtOLiKJLYitvMGbZccDd-h0k_phDa_hrUvevmIvzegXAztGsnuPqneGYv5w1s2OhhbTGTM1XvmX2OI3JimpPeVxhyI3nB4WrXgACQNEvTTVcrS01ULZcNYgaS1tlnXN4eAcOwcmpAvKzI1GORnLV5OrFDi7HKDOrAZ6EB3z0rgt4wJ-ozv0Rcyc_xJJyafvfSg8HzqrE5P1sFC6UDcLSul7WYRNj9gKgAt9Ibr4AJfaNUPlK6xk7NH-QJ1VRDxhJTvzTZp0wcEIXg-irN8PO4VuWRm1YTxie_mSVwKOF2p4w3Y_WxVgvU1_urZvN23trCvhrOrkCstzZsrYnGXxHshX0b7f1YP5DGjoYBLobAA419VC4O0QGHYR_kTSg1Fm26--4=",
+          "summary": []
+        },
+        {
+          "id": "ws_03e516f4fbed8a96006b1af8f019b487d0ba160d9150dd7139",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:specsavers.co.uk contact lens check London book appointment",
+              "site:boots.com/opticians contact lens check London book appointment",
+              "site:visionexpress.com contact lens check London book appointment",
+              "London independent optician contact lens check book online"
+            ],
+            "query": "site:specsavers.co.uk contact lens check London book appointment",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.visionoptiquelondon.co.uk/book-appointment"
+              },
+              {
+                "type": "url",
+                "url": "https://cultvision.com/pages/book-eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/contact-lenses/check-up"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/customer-services/contact-lenses-frequently-asked-questions"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/book/brixton"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyediologyopticians.co.uk/book-an-eye-test-london/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/opticians/contactlenses/"
+              },
+              {
+                "type": "url",
+                "url": "https://laisopticians.com/pages/contact-lenses"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eye-contact.co.uk/contact-lenses/contact-lens-check-up/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.westlondonopticians.co.uk/services.html"
+              },
+              {
+                "type": "url",
+                "url": "https://localnewsadvertiser.co.uk/assets/admin/images/issues/444e80e07b996e3ee65ff49142e6343a.pdf#page=51"
+              },
+              {
+                "type": "url",
+                "url": "https://localnewsadvertiser.co.uk/assets/admin/images/issues/9d8c54f35aec253b28aef03ccb8010ca.pdf#page=28"
+              },
+              {
+                "type": "url",
+                "url": "https://localnewsadvertiser.co.uk/assets/admin/images/issues/b67dcbe226cadab6fa9239823b52bb26.pdf#page=20"
+              },
+              {
+                "type": "url",
+                "url": "https://localnewsadvertiser.co.uk/assets/admin/images/issues/b6549f32d812bb32c2e15781a082aa81.pdf#page=47"
+              },
+              {
+                "type": "url",
+                "url": "https://localnewsadvertiser.co.uk/assets/admin/images/issues/084c59411d89b1661a6e43005edb583f.pdf#page=18"
+              },
+              {
+                "type": "url",
+                "url": "https://localnewsadvertiser.co.uk/assets/admin/images/issues/290bd8f84bc068a2873daa44dfad940e.pdf#page=10"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=uLGNfzvWmkY"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=-541IM01R9U"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_KieranNanaPinkSEO/comments/zevygn"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/MovingToTheUK/comments/1y7sfhf/how_do_you_buy_contact_lenses/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/uzjqso"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/qoqmx3"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Lenstore"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/contacts/comments/1jpvtvr"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1eqd4tb"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1q694mj/can_i_get_my_contact_lens_trial_elsewhere_if_i/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1m2ldwx/local_optician_asking_for_40_for_my_prescription/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.wallpaper.com/design-interiors/cubitts-manchester-store-opening-youth-studio"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://cultvision.com/pages/book-eye-test?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/contact-lenses/check-up?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_03e516f4fbed8a96006b1af8f3011087d095d3119c9abeb94d",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvj36Xl1Q0PWOC69QeElLdWTrfvLqcnPk5aiqnvvOHBu7yTC98bIvFPwRLz7NSkseB-R9wR5Vorv8S1XFQqzEmYOoSrR4xWA4bJVnHMhpYWphmg6qwi1usZKKcQC4oX3mu1J1G1o7k8JP4ImiwInKOj6d41Wlxd-Tz5u5ZrujYOrVbrkDxQQqSE1aGtS_Ssz8WUTRKbQ_p7hENiuootvDcnT1WhjlExAn0mN7L71TIg8G2jBezkaEyrnQ43BUT_De0SvIaICdN2o2nnP8xfFV0BZ7hQVwBj77qu9Y2VPAsbeCPfeMODyMBBMWS4MYCvfjeVZ5GrKd5QokieB1VxF0Go9ujvyE6QIDh6ZR0rmpkNqwZkkoQDDcBNRIhfbW2WCqRaICcpxiuiEkDBWZ95MqSVR_JH4KmmRxMD72_KbNUrZJp9onM99A3vfBRDC_NaYfsDYP-5JKqCVJkfStXaQW-n5XaD-ESI_rlV6OZD8PIeQYEf8HgfL7SSPd-7L-wQaEAjms5CtDl8yDz1SkY3AiBQzQPp33pS9SQtoUzmD0T3-H87cxeHfvn4vBOQ9DBiyPMF2PgNJYPEIhVbO6dFgJU2pVDkuonKwgo1zRZYVJNslwIcyvLRgWnD4PJ7M6Vsl5kvCSFsp_ifNjLgNPGfRtJnPeWBoMq1e2pBR6t21pGtcYK1orzgYxv9lnmwUouc4SIEc7koS0fr1AA7DaFAcw4j0teNczOusIBN49prcZfCw5Ivmf1ZARljJ-7k5Dr7qeI5P4mOz4wyepMCnn-8z--Nspc4RglEkm8Yf8h3jT5Xp-A90BxS6g4xmygezup_Mfl4rxhMHzAL4QXmi7Xq6O7mRGvQv9mjjDEHz7dVvYqzifl9-dZap46YvyuDDTweweUVJ9mFaCPezQ-Itq-JYYn0G_QbtuOIFXO5Qxy4xqcevpAF7bvgehzDpYminMFpgCyNVXPy1mkWCkxpw6_4djbY9Lp-fE4sUX3ssCM8CxBx6PI8Ir60JR0KVmUcCplv2pjPhM-hylomdMH-aXWXs0w33ljqu6-fRnN5wiEzqd2kEeM7AHu8LyfaS5y2jTfZYDd6JyvvHGbaRP_e25kqQboo-QRVkvKd0t4Z6YX9FTPH2ACGfvHiZf-sKHvRvzG4nMDeMShSsc1XYRmwdJeLjCXyS560RIGUlDHJE4gPU9kLwJuIKLX52369tjh05wTBulfLorGNVnMA9VAFV43s0zcu44-p4b2qrYfF7B_LGWJo4Ng3ru1auUFA-QWYPljvTSV2_atfoM66Z3bJbef6iNJ08Htmx_8BoKA2r3Rfne4RZFHw7hUT7rSniKq1KL6mTqEYiCh-cKA39lMQWXUauXIIkYlhhfhdRcrp31bAbmdJgRz-2w1yiiIkk4TttE52KRNyJh28yeXkAP2mwGSwPfrfezwotLqKmshgB3nThSpwhepljj7zmgnQ_LGzFwa1J-yG4rEUPdO8uJwtTlt1xmBwOGvp_FnzN6pI4IcPBfpR0lj-ctonBglNPlBP_DDJHCMQiBjntyG3Iy9bznQAZ_zT84i5hgw-lfdIxP4SDdZQn1py4JOMLh4xTfTbPXdjNbMwLGvqMSXZvX98CA42c4fh_OWxa0lzfhDg2GIerOO2Sya4b1AWK7JM-BZKUMssBNQUiQjp1b2WX3T8jBQlBOlGyEenuDx5ju8C403l-0wCIoyAKo3SK0cDGp1lGhwkwIjY-Xu-06MLorTVvI-2bSGgFYQ83cPy3iUFOafW1j2BQp1ThvGEjeIRJif_NxhkQXh-xEl_ZQ4R_Q7PMRpJuqUlZnxjuGNP8KiEpEfNBN8hYzH__HoPfdYEzAFmY4HMXENYcFULDEYK-h5Ijf1QhxecDO4l7UdjkICf1sXhVBws0fmjezvDObz1Poog-Tuf2TDDoXKSxYLFe09gym9rK6kFjOjGbbE4RuTz8hoyHpHyakNVjnOunE6fOI7wP0QPOPoupABzSROdK4pVqCz-ScnHNbVT6o9PmaJPtdMz6SJaIICAMKiuzHHfDyLddJ4a1_-krHWrVQz2c7Hn4Chy0UjQvXEscksO12PSvPXTyM-YZmVtRGt1dWHYPBwYY8H_u4wI00uMsqRvVSbjlLRkQmS2i_lkuTAakQuBYPxJIdJ0IoHrVjO9gvTALKAaLrzt3wljXenQGVhh9TtjfrAkWpDr83W7leiahaMAgYTBYBux6CJIZnrojxTeupEPZzZM0ud5eMg9xEQbmyruzIcv20CWIDzdy9j4gsHbRzmaX-HpaH8LzzknxJhQHITTsSkSytInxFcL3_Sq2DArgYVIhF-PjQZJKZ9M-XNKu3NyC9NvM9a45cs5GC4BliAtOPlmOa98ucpnDpGDpfarzRbNvaSXtnCtjIGBckgVZtxr6FEqtfHdxoH13CRnaRmuN8Wtz64TYtjvjKdZojct_lmiITlPVzhK7Ly5S0yJtzMHNoofgNXFB3yX_Non19jgENFxN-hclS3Sp5-4kYSItMPuPRby2j6kM5l_DQHgvdkYEGvqGzYz8FYF5MmlfnFxUuUGIuiZI-vja_OksY8ozNHuj_UrdtschK8ykijSdsiaikPtnsIZh--Oa_MpV5JeNWpJpFM7m5cmpQVd8AqktnYkpzje58Wm8RSAqS5m8u7vYfUYnTAixA2nHG4H7iuF8NTvMwOVsbye3l2ivp9CI5LyOXiXtbidXa5F466vUcKqK0H8T4nOdNctvJ77IFNbNlOd4vMbUWzoQYxzASWIeU3mIVLik8eTYZ_P32f9qU1CYzmtHBcmTwCdkmojS7yay78BKNMTfHMFTVzzsRU5fgkLgcyGJfcZHjVabNjRr7sR7LKj288zCQ3gn5W0FmPo7j4mUU0JmckoKCbt2e6Lf-AIHGhSCV0B8Hy-X_qUbYjB6c1aXEZAVsIk2STPeHSop7hL0WyVaX2SpbsGBHKMnJwK5uyzde2DvZskgePAPbnPiJSWxHyoCpuScSZfZmq5n56ZVmaCeDukzhnehAggxR-J-5xRgOJQ0ihxCPLCMLEpW3jj4G_9Prc1oZhXGZUFSXPd8O5mpang9Jz3UCKnp9O6BeYPEJ7JbP2RIe2MEOOKZSKNy0RQKX575EjSffqr90yh2UZiewYqaKUoEln7y2Np4KYSpQ28jJUTrNKdH5kyGHR5UQ2g8Kx8bd31KBmOsL-lqDLTk9iljSqQ8dGIiIk_SKXLngG_7koXlTbQUDyGonfxQEltSGU55tN9EndzY3Zx2bsxy0y3i9TEYtxe71q0YkylJDmUPiVfbTwCKkFgvc-XYy8CcaHene-4vpSyJZSy0uxLXGfrjd1znOf43yWV2kle6glEfQfLNRKIuinTh8G22u5Ae_ivABEtgm8oOabjnjONd8Lmx-CgwZ80fJtURRGn9FS4QCKvxRp7U0hKP5ReoqshCAheNI-Zgj7Axhos-QNwHQSidFp-cN5sV8SoFfHGf-cHMHgNA_S5jpqDjRwG7VyvS69m_ZXhOjIZay7xeeqYMt4HHRsxnFeSsOu6oqG_1qZzjdctsCOaQ3HUH_Al64V-RaBu4oyhhnFicD_reHCEniMKHBUGYcfYj9zeFcGL-8oRSduZRmt5NYrShQLxz_4X5LtdMCdZ5VL3NOvBrzFDzu7FnXiYLcdrD39YmH-J_kVBOgsHI445MRxJiWrOWBvQ6dQFs_wmpW1-CEcuYHW1Q8matOofmKX_ZmkRPY8bD3JimB9lczy1c3Z0tnC8tJDzuIzoT3V1hXC-vdUH32ZYI384z3C4yS1hoUGM8g67qIgMZhA7D66i20YWPZkQOEmHHkDBX7ZspR1SZ8mtaXY9QlhOedETohyGohA0s-qHBnaTO1EfqL0FbeTOSAMoBzMkwSQYcuUHWJU3dZW979Vmekef3G2BwKI9j0VLaM58JLdkVnLC0rpku9wYmCZZI9qdajZHlGxleUl5LPUJESdwaDjYs3q9bamqVIGRBZYaxUh9GGx6uEPyHvGGjo9l2XFi9C8j673C7Wy9jC0iLfxo3zYRk12SAFeR7gABtTr7fUJVE3JNa5t9IErYaGlkWBlhHYYmxcddZhOQK785t9uF-xu-rQF5RLNby1vymAcrlPqysy8iwkbQhCpXUt8Mc9X7dJxbjWhRJ0DOeOCTPvC0AaqtSLbTcLqcw0MXDygv48mVXH14VqjEnE0GW8Y7FnEuu9gbQiL_FXMD37X_liYZNje7Y5sUKrKiJwt_oTKDOW7PzFxENx65KltGTGExzNlGfCHnVjSfXGGzSb3VOB4AIqOVm1hXax21IBxsv_WYX0QebzuyE75zhM-WUhfpDgPl79cecl_dCRp6Zl0vO1ZPz_FgcE2tAW8CGlwSmDwbT4nqYmGjooi-Zx214XkCeGRScmSSkvMoU8nYsJSMFg9cUL3_CdqWwEFDYGi9YiXppRYE7nLd6t7dxR8DPXrEkz2lfdeMI3RVpk9jUIjbO8shPCgN1cXgo1X1GFdhqcVY9HrTs_KB6Q30qYpW7rT23GCDBrV3erJ0N7W4QNz3Maa91wpDLvl4CCXUBaNHR11QcCqZlMIsVyfzhnl0qJr6oYx5zH9TJ9pdPrwozX5dy9GwLdtTstUJ96U4Eh3nTZADm-BE5I2JKH00FutzedsqkppCyR0ikzkX3MVPJeVZHypLDZAnYq-rRMkfIGMoGpjCoQOL52gKn1WjCfJ34cgABNim3OqWX_uOo7-hbdr1AhoI5oi_ygZW6zVRSIknrkd-YyLw7CsUSGIJppIAoYDtk3tEgQPSccotCbymMskf6Y_QdtE6HvLPkBagQYVBJ6Rfm5aAPWP9jv35AmKA8u-cSVC4SMAThDEq8RW0hHmkhM8697INWcybA5f1peN0IeqgIpXc3_s3Rl2-Im4EI3RA93t8=",
+          "summary": []
+        },
+        {
+          "id": "msg_03e516f4fbed8a96006b1af8f4107487d0966c05e425bf652f",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 352,
+                  "start_index": 237,
+                  "title": "Your contact lens store visit | Specsavers UK",
+                  "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 600,
+                  "start_index": 513,
+                  "title": "Find Your Nearest Opticians in London | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/london?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 856,
+                  "start_index": 776,
+                  "title": "BOOK AN EYE TEST IN CLERKENWELL, LONDON | CULT VISION OPTICIANS – Cult Vision",
+                  "url": "https://cultvision.com/pages/book-eye-test?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1124,
+                  "start_index": 1030,
+                  "title": "Online Lenses Check-up | Video Appointment | Vision Express",
+                  "url": "https://www.visionexpress.com/contact-lenses/check-up?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "You can book a **contact lens aftercare check** at several London opticians:\n\n- **Specsavers** — book a “contact lens health check” at a local branch; it’s for existing wearers. Fees vary by store, with Specsavers stating up to **£30**. ([specsavers.co.uk](https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai))\n- **Vision Express** — has London branches, including **Canary Wharf**; book a store contact lens check online or by phone. Its listed check-up fee is **£35**. ([visionexpress.com](https://www.visionexpress.com/opticians/london?utm_source=openai))\n- **Cult Vision, Clerkenwell** — offers a contact lens test and aftercare for **£45**. Book through its site or call **020 7251 1268**; it’s at **14 Goswell Road, EC1M 7AA**. ([cultvision.com](https://cultvision.com/pages/book-eye-test?utm_source=openai))\n\nWhen booking, specify that you’re an **existing contact lens wearer** and ask whether a standard eye test is also needed or charged separately. Bring your lenses with you. ([visionexpress.com](https://www.visionexpress.com/contact-lenses/check-up?utm_source=openai))\n\nIf you tell me your London area or postcode, I can narrow this down to nearby branches."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 12641,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4346
+        },
+        "output_tokens": 624,
+        "output_tokens_details": {
+          "reasoning_tokens": 330
+        },
+        "total_tokens": 13265
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "You can book a **contact lens aftercare check** at several London opticians:\n\n- **Specsavers** — book a “contact lens health check” at a local branch; it’s for existing wearers. Fees vary by store, with Specsavers stating up to **£30**. ([specsavers.co.uk](https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai))\n- **Vision Express** — has London branches, including **Canary Wharf**; book a store contact lens check online or by phone. Its listed check-up fee is **£35**. ([visionexpress.com](https://www.visionexpress.com/opticians/london?utm_source=openai))\n- **Cult Vision, Clerkenwell** — offers a contact lens test and aftercare for **£45**. Book through its site or call **020 7251 1268**; it’s at **14 Goswell Road, EC1M 7AA**. ([cultvision.com](https://cultvision.com/pages/book-eye-test?utm_source=openai))\n\nWhen booking, specify that you’re an **existing contact lens wearer** and ask whether a standard eye test is also needed or charged separately. Bring your lenses with you. ([visionexpress.com](https://www.visionexpress.com/contact-lenses/check-up?utm_source=openai))\n\nIf you tell me your London area or postcode, I can narrow this down to nearby branches."
+    }
+  }
+}

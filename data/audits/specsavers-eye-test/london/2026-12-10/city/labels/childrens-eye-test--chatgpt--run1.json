@@ -1,0 +1,69 @@
+{
+  "answerId": "childrens-eye-test--chatgpt--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:14:52+00:00",
+  "usage": {
+    "inputTokens": 1546,
+    "outputTokens": 348,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.006572,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Specsavers lets you book a child’s test online and has London branches including Brixton, Victoria and Moorgate.",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Boots Opticians says to book your child’s appointment with your nearest branch as normal.",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Vision Express offers children’s appointments and says its tests are adapted for children who can’t yet read.",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "NHS sight tests are free for children under 16, and for 16–18-year-olds in full-time education.",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Children can have their eyes tested at any age, even if they can’t read or speak yet.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "lets you book a child's test online",
+        "has many London branches, so it's a convenient default"
+      ]
+    }
+  }
+}

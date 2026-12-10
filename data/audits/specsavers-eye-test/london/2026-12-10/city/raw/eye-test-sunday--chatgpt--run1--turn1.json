@@ -1,0 +1,361 @@
+{
+  "answerId": "eye-test-sunday--chatgpt--run1",
+  "questionId": "eye-test-sunday",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:07:16+00:00",
+  "prompt": "Is there anywhere in London I can book an eye test on a Sunday?",
+  "attempts": 1,
+  "reply": {
+    "text": "Yes—there are several options:\n\n- **Boots Opticians, Sedley Place, Oxford Street** — Sundays **12–6pm**; eye tests can be booked through its store page. ([bootsopticians.com](https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165?utm_source=openai))\n- **Boots Opticians, Wigmore Street** — Sundays **11am–5pm**; book an eye test via the store page. ([bootsopticians.com](https://www.bootsopticians.com/stores/london-wigmore-street-w1u-1pw-3264?utm_source=openai))\n- **Camden Opticians** — Sundays **10am–4pm**; call **020 7383 3838** to arrange a test. ([camdenopticians.co.uk](https://camdenopticians.co.uk/eye-tests/?utm_source=openai))\n- **Vision Express, Canary Wharf** — Sundays **12–6pm**; appointments can be booked online. ([visionexpress.com](https://www.visionexpress.com/opticians/london?utm_source=openai))\n\nSunday opening hours don’t necessarily mean every branch has eye-test appointments available, so check the booking calendar or call before heading over. If you tell me what part of London suits you, I can narrow it down.",
+    "citations": [
+      {
+        "url": "https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165?utm_source=openai",
+        "domain": "bootsopticians.com",
+        "title": "Boots Opticians London Sedley Place",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/london-wigmore-street-w1u-1pw-3264?utm_source=openai",
+        "domain": "bootsopticians.com",
+        "title": "Boots Opticians London Wigmore Street",
+        "resolved": true
+      },
+      {
+        "url": "https://camdenopticians.co.uk/eye-tests/?utm_source=openai",
+        "domain": "camdenopticians.co.uk",
+        "title": "Book An Eye Test At Camden Opticians. Free NHS Eye Examinations.",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/london?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Find Your Nearest Opticians in London | Vision Express",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "London optician eye test Sunday open book Sunday eye test London Boots Opticians",
+      "site:Specsavers.co.uk London Sunday eye test opticians Sunday opening hours",
+      "London opticians Sunday eye test appointment Sunday open"
+    ],
+    "usage": {
+      "inputTokens": 12797,
+      "outputTokens": 546,
+      "reasoningTokens": 308,
+      "searchCalls": 1,
+      "costUsd": 0.011164285,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0e393e1abfdb9898006b1af85be63087d0ab877cb890c496d9"
+    },
+    "raw": {
+      "id": "resp_0e393e1abfdb9898006b1af85be63087d0ab877cb890c496d9",
+      "object": "response",
+      "created_at": 1796929627,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929635,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0e393e1abfdb9898006b1af85cb38c87d0aaeb57cd039ef518",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvhkTu9mhoNHHzvbIkbKvjhWTt8GuEAT5UYzCF2UVMhsoWzSFM7zyon1LHI4qi4Xc88kN1FgnTVr7rwn7VrNU9_NUNluZ-q8E5sb-kpwL8yP7JDsH-asRVzUxfxjRIZYYk30FBw2Z4DsL9SJ2-0P4ku9FYmPWERB6FZlNk7l79wU4O1YsO1MC1MAEUKUmEdtciNIQE7O9bI19fXM57Q3LCE8uJ8I2w_vUb1kK1R9bqenUJSF0JYUICeDK4D6ix00fbGj8LoosbyXJpTpHsR9_y1n58lkjKoFMxnVmVKx3-OttrKjzinOhHbZ56f35fsLjIp-cRTxARp3H_VvFMPhkOxmSrNfWEOr_abyRDJYu5TzfHtdjMWQg5ZNdTlJOukeZERNk1VsMmdTQSBTUd8USSho7eKT2DOff9Nb6Fpg0FLkonggueO8JrRhnMy8h4bsWL06EVeLl6y69Kk3rTMkX6TSY1QjpB25KNY8GZg7_I7nPt8tUEgzcvRrFMkc38DGPCWLdW2ItHCpjqdP0sAYeBgF5DxyQuBZWiM65GY-Scgs6ySwY8i3nClyhdhAV7XUamdgUn5u3ku4UcPnF-qxwfgyYn1L68sl00YhfaVPLdDB_V88SVALoJwJalhIPkRsYAah40qy3E59ngbpZkc55W4LeIa4fLcyumV49H6vI7FNCtLfUbD7eDsOUYXjPq80IKSPOYErigJVIXDsl7m1dL43PhvYEAdpd7NMTS2QQoV2sX9u-xPWNYeR7QZKeEI9H1By2lVRpXwldi3Bps9STy7RbNKckhmsFbxsPji0HwYxnkKy4zzJQMjk2Eta7uyR1VodH3fjJg5odTfG1WFIzDDCp4ufTfG-eUsIGv4mwhyT1XhW9sHAwgUmhwjH-9ymj2ePNsH1jqE38vMZv5QZ6y9NKGL0LJhTKi9qfLQUScpslmp-CiX85hSsG6ft6Q1ousGnfhNog5ZultXFhOLnSDQpvSyE3glMUwWqxPxNuZ851nAcBoM7JWxczfpU0MLMkOnsSaeWbS--o1Ps7EVmRVXk_UDv8C03362feZP3z4oAcMzz6fXNW5q6HW1nPqM5UilPGbXNy21YX1NaOBG6qT58ATj2opFJW25CCT_AenoQCkR-4BXhg668CoAx4pxcBKo8tn1ENcvRPwqNXwMpPRXyQexNvzpPm2R8CI8_Iu4Qw2tFdHWUvwQS6KfD8XZm9D58WPtiK-Hec_sHZre6G2o14ZNWn17NNepoll2z1S5fCc6UaMvLf0c4mO6j83hsMaUcus9jpO1wOfUB9UlOApOUSLUj19Owpy7FcuWEJR84592X4UGV-MY8zwQjWmX89AhIiuZLWIyDpi9OcmnDwvOZMYXwLaxMoWsNr07zISz49oz4PJxofDI9gc8btjPawILNNg_0bXsba8mQ1aLJJTZ_k1htTrvjp9Te0o1htNPX7a9OkYcVrQEss7xow8zALX2iCrnbSqS6aoKuzb1XP_CRD2I7Jx58KMqTWGrFWGNMrbtTduEN3PIrULVnMZbzvuj0-bMFjkc3dsYna40YKJu-of91R_lIIB0dcwbGkxqP3pp1a92taQ0Y4hbERjbt-1xPA46a2aJq-2jdy11dgQ_z5caRCoTMW7fqKJauuduJHOXrNjdohJQ5q8aDP97P-zvp6UFVaIO-bbI7zoqvymOE8bec5PbsBkXMJYQEEM7vnmmAs75W2a9CKQOYcXg9m_US2eVhBGwPDd5CkM2LIslmYK58xhdGLiHm5MBXCLFx6cdkWYcb2bz0qJlhbB8ZKp1kc50fwrkSXReVAxs_biM2R3m_N65I1-9ngzVMdZb_A0PujmtMK_pTc4UnzbpJC9Xfz-uqhuVYAKZCTixnIIdeL8qcSYJlNV4QRCBuEzTatx4RU_pdkVzIIijN82hAWPVBsEZJxtlrMaeHGL9SQy1whZyPuqoum99RxxVbd9MwszQR7x7c8bduZevczeOS-KU_cj1uirwirMK_kAQXo0Qw24BEsR4OI-0D8r3YW-rQwcmeVf4FsavkHrGJN1o9cvUS1AuCgw8nwE_1wQXFELmNz4frbiH3e4ZUwbB18ewHIMH2XlHmUfwj3FN96TyXBzLMVd8i06ssJZ8xHyQDoO6rgPdxH4cTa9vaP8rhmxsZyOZGHEmG0WbbUKM-QwVJ1lLCeQhkqSTM25GDSEjWf6-bC9wEd8ppZBvNzolkFqTOUUWAM3Bowm8i_a2pRrZoRky4Yxvl7WIavdkPSg0mxIFseBc3bmK-Lt-HhOGAdRlMBijtSpruMgIdoGB2t0q6x2iyl3zrlfVg8vtCFiEKrIQzTO1YqVY4GA6Z3J2FhnsQV_a40VadrfR4NBKqXOdgFtC0Gpv9aXt4YibfGHV-NoS65i0iGcQkUDcHMXEi0vPz_Henj1p749Cr7y7o1oXO56y8DcuU0RPjn3W5tmj5OpIlksngHP0_bpmpr7e_XmpQt1d_8RPUhnYD6VZAB4YjIljhOGo4NISxBhDsExODukSgVrZEftQv4F4r7PhnaL6nWAOO1KxygO6VubD_eC-lhK7Dw16AXgN0vUEElld1sfMYKheZCwTz18xGx6csOR441CjIzPIaIsgTooI3CwbEkysH-8tFLdPMX73fc2XWnryGrgsujQyxWY46immeWFeoj7R2B2xVXVDtR6kmmcirg64A31whLvdc08ufyz1z74Q-ws01cMfqeKiQCoG-72RBuIkRkjlzEMe50_WquEFn-5p8W_sjBSpCrbcfZKDxHr36btTVfjF9yeVjZ4of6aGNby-yDmZkjF_xqIavRgE2ZhjJg02qUkQPp_Fzepcw3mAetDl0HhZPFKtjou1GZlDWvOyNOixaw_QJxkZ7hpaIJiIYEQ0DKxCBAk-EPBmDxofipWmJ66vFkYlKDBK1JLdlietNbGEY-_hYK9I1QZYE8mnGmCUjezm9SfViKdzPYa6avA==",
+          "summary": []
+        },
+        {
+          "id": "ws_0e393e1abfdb9898006b1af85d083c87d0b0184aa5127e39d0",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "London optician eye test Sunday open book Sunday eye test London Boots Opticians",
+              "site:Specsavers.co.uk London Sunday eye test opticians Sunday opening hours",
+              "London opticians Sunday eye test appointment Sunday open"
+            ],
+            "query": "London optician eye test Sunday open book Sunday eye test London Boots Opticians",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london"
+              },
+              {
+                "type": "url",
+                "url": "https://camdenopticians.co.uk/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-brent-cross-shopping-centre-nw4-3fb-3361"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-wigmore-street-w1u-1pw-3264"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-white-city-westfield-centre-w12-7gf-3306"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-islington-high-street-n1-9lh-3933"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-hampstead-nw3-6te-3767"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-wood-green-137-139-high-road-n22-6ba-3364"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specstacular.co.uk/visit"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-ealing-new-broadway-w5-5aw-3176"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-woolwich-se18-6hz-3173"
+              },
+              {
+                "type": "url",
+                "url": "https://nexushealthgroup.nhs.uk/images/MECS-Minor-Eye-Conditions-Scheme-Southwark.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.harleygrove.nhs.uk/wp-content/uploads/2024/08/TH_Minor_Eye_Conditions_Service_Leaflet.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://agilio-prod.altis.cloud/uploads/sites/1698/2024/03/Minor-Eye-Self-Referral-MECS-Leaflet.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.parkview-surgery.co.uk/media/content/files/Minor%20Eye%20Conditions%20Scheme.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.cedarpractice.co.uk/wp-content/uploads/2023/03/City_Hackney_MECS_Leaflet-v7-Dec-2022.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://themuswellhillpractice.co.uk/_common/getdocument?id=91965#page=3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1rwyrc4/anyone_know_of_optometrists_that_are/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/uzjqso"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1cpbn02/spesaver_vs_boots_optician_which_one_is_better/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/qoqmx3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1ggd898"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_Hilliersvision/comments/fct4lf"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1dkp3m3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-wigmore-street-w1u-1pw-3264?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://camdenopticians.co.uk/eye-tests/?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0e393e1abfdb9898006b1af860b95487d0908a7fa7ae1b5b00",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvhkw5aodcFfnXyqQVI5B4-MADb8cMyVbIpHeFQr8EOzeR-YRvyPW63weF7Jd0OXe45WrVLmSeKBTdeuy1P6-YQrk4Gdrg8y70IBa4l2L3JSsah-zIzW8KKVR4T7MLYSATOgn1KkqQ9PgrVoQf5OGIMcuy480yxL-DIIw3k-9f4PgZylP2ukYDOJNCUvJ9PZtEu-m7gV_QNqdKZiygGuO-0lwpZtmD_70yt_TthYNfcJq0KfojY4jMjyRXpwsmq3RRqzA1PmiwJJ1GNRl0phqthwZ7NLwSKlPYhoGQ9L5lDlUuWCoIqq9ELqcI6I5f9iByKTS4uNM5LtNiuRdfHAREUhqGJ9jNQwQY3EtS-YMQl2bYx32Cp26WiYA-JiFQIX5PfTG9Udn2oY7Hh6buHwmnoSVZ5ECEZ99dCozBEIWWRfKlT9s8Cs2n_uyktaF7cvdjxAuhMNKNf_KQ0mj7y856r9U8YN1ZmQTOUFzEBoREqfp1llzFNf78wM_Gpnl_Ft6MmFevLbYTOohGE3a34bb7bEmHAhVywjWFoHoKz9LLa8QKkIUmxOVhHlna3SxWFGXddmXpenE-0sFxsWTcU_bfT9p4HdF6n9I-R1EjzoSW8HMMTjpbaFrpXpILxL7vaG7JivZ0thfKIKiK54SWq_vOAF51s3ahnlSyPG-4L3-PejnpKnw0RU4STiyPpLIr-M9z2SowVbdQDzNPsc3fo7v8wA8EJcivJ2WMqqB80q_cWckz8j6P82cMaJth5dmD-V6Oh3n2Op-kr28qwnjSZnmmSKLg6KUv5eOZDJ8jBFt6terdtuQMHubimaImSdEn699cdmUfmwz9q-CSi6DJf-HrXVyo2tDgjktA5VOiePG7C-IpKIJxZSfmRKF6M-2BIYXOjEqmm9Cj2N9ClOF8-tP3KEUnd3FA0-5vCywpmrJBgeIi32xBHMfxVUDD7sBOY1n81eg-ubRjWTFM_9BQwZRbvbZXHeCbrw0bETA2-xdz34BuZM37pmyjwMjlTAxLgToORB9QNcsMK0YzEYat7Rlmure0kmWTUtCnT9JTJATqDS5l_7zOSU3pBLXj9DS5O_oI-yaxY9H5kcCgmZvaMvP4tX_mutHahDm9KOQQdpzfGIU2858HmrHfFkTY4amIfLWPV80Scq4zzLy6DyplHYA3EhuM7Ys-KRymNBGL5ANde1jnbPlB_e3qRZWbqeEy6YD4evaSqmBAwB3Nk1UU7GiCl_vkr2N4XH_vBrf6ilieGXavWMoDphf29rZ1vTw8ckgnubXS0x_RLBDzoEqAke5vJHAkoIVYhG0MPmcdg2WQqS-TZGDqMiIWBZGAPBbjC1mDLYgCNiiCabekRfMGHnapJUjipJ8PtiNvGWf3Hmiht7Bh52YHZKv2bNfjWGXgbSHhkbNQxi6lqm_O2cn0IhCzodKE35jRdtvK7jCYZ6cnbmMQZHTFQ6cBgvv4IZMqbKckm2DwIsaeSwrVBVhnn_3vV0FFTTcoSyOhB94_wIClBTjaVGBvn0UfMVaCfJXYeF5PKZTSXZxZOZYzwIA_ElylGKqNYq6Of5pAk5gsIlWg5UloFMW2RVgfdbpCFNY86Brh9iA0sTOjJOkG8z7fP3L4hEkQRRfHr48auR3EAfO1rY-ML0kgVZCB8Z7C18aaicBXV8YFeKWdI3O5mjTQum8zLSFlefIRF5-zUb1xecISfrLC0-LNXIjXgonl-8jwSesBqB5SnmWLyYfaN129g1k_GQxHyYSmat8BSMhp8pHrj-7aDWfjJN9jclvM9ZMGq_UKGuEsa6Sl5519e253bAfI_eXYWh3cZU-WFdhCF8i5wibNZnXp8-1WmMwWYXDvfbNlkFxO3euL94Dd5G40em8Xc_E7CChmwGxDRcm8JGtCQLqj32Dadl3q-ubGq_v7RBMcgQR6W9cPlvDkVykPinAom_0PN71C-ZBClongQSGPYP6qvAoVrOQUw-WeFlbb_goMeGmd8QA1rhS3yH3p_FXlFVIGYzt9I-sl3MO9sbcQZmxNYvwpJd76tgObOQ46zR5MuxBdi3koXCU3h7P7HWwWjhBZYOeSALK8xoiFxhL1TQhQMEfj1w5E4RBe6ahfZPNHJ2p7QoMSfzuhP2bSA0GPuZM-lyBnbKa8fhFkJWCUnHd9DC2rVEDN1m_iWaTFaEIVOIxRRHOIKVZsG-0iBlj9qfcDGJAsgJ8YGDKwpEqdIuhRP1pp0niAcb8VLteUDaxw6fS_zApkUngWgknXmmqL8jdc4G7SbiS4P4Pn1iNWTPQRVz7t-jGao9sivpKXyGSkOcs371TEP8KweKFPE-l4Nm03YqlgrBzfyLwxh1xrHG7hB7WCM2C_u3sTPImA-8jLB6_j84KsGv5qkNoF59sqtzSw5znfvFkWwvqFuKnruG3CrfmRTZwXy_BhqF0jruBH0YgasvIGbWutnc4CFntGktUuDQXvZRwaNqCr7MrZ0jfaDUZgxVZM1Xi1eAeU7GPgxQvGn0OYnJuYAG3tdKmacI1g0hsDIipeoQNjYNEf6mRuPD5zHZVrxTPo8tgJ6YmCzwXlGzt6rf2v7nDs8W8dYPpA-IJHC6geL8ZvoW12W569HCCkmhKfPI5ezAJl6C2Re8opeStX31TgVx0UreHCNrMIQWzaeve1JeDsrKwt_Ee5GU1Ksj6Hr2XEzbGFKLyATdAjH3P271UII_BQqC4betRkxC88rBBRZ-BdWDgY9JSSsIqqfmo2Jf_us8_j1traMRGSHbdchN1cPFyPI4_QLblReydsHTa-gTIWzJJ3pGyPME3Ta9El6AoQgf10Zyz_3hdmYo45J2edYwX-W1DQ3L7p68LWNGEq5yD3_4r4gWGPq16YaZa1O4jLb4GaBwKVcMDDi7Y3FILlu8E4xYYhOYiwo3tkThyPQ5O_NeOV7qKDGB8CLO-eib-WKri95TWkb-fzPMK95plDosRFYYdjJ-uTjs9aCx3g77jkAZQHUFw4kL0TyjSdhfmFsl1NOppLbM_FFpc_53Lc881IBJJmxNURokbiBkuVz1k1aJKXwdwZJShWOj3GYb1QCPtx_-vVyIa_p_dymTabX6yoBoFJqIIEzIwOlCKH4wJq7Ow_nEeqpNcxA1-A6dW69XfDbBEq4ilWHHKMISc7Nuh9957w3a56SAHwRB4Ir5s-TeKP5IeG1AMSefiNqWF7jHlfeJCqhBHh_DrYCALAzwdDf6YDUOURhzTpuFLjKiWrpA-OpAGcpBDwUv9uVA2WsGUZuWgJ3dD9ZmCXz4cFrfgPEaW_7KsmwDnbh0hZix3PKst7JFbdWx816HEfn6d5Ii-7opXgwopdjju0cInBRfoV9xZTa4hTW0TqSlh-9JE1uiIebI-cErlmkc6Yl3lzZLENCaIqNIYdHTk1klRw0GtS0mPKOzkVvAB2HKU_RSzPirmIwTmWvoaPvj4AVa1acrl5BTZPMgxaxNO4JGKeaF2ulF96b6vecjn61L8Vhc1KgSxyyUkN-4SppqYHT0MP73SqMXG4KIIZHQyOKpVjCzCpirzVZIQF9ezVdMrgHUFKnHrnzSPycWfYmlfC7oOAeAyB_eD1joVQNbWh6F925CskB7tuRL338AO5L7Jxo9VWARuY_MeCVjSyJAFYOQY5-iwitXWFlY-dxymh2Lce_obwpjhG8tvvfHsG8Q-9S8cq-SLOA3Cu_jZapTVABUECRmk7Z7_qz7KnfQtp7irpCwFfqvg-h1tH5tkF7z2Udo_lL0YlB8Y6zR9xCYU1jILfNISNAtXCQqLXOsiwsxga3HVj0Eo4hx0FMpQ1yHlnMSB2Y6_qEoYImSSZ1xeWA06Yfj6EW_YjOxb8F_yGHYEzzpvDMUnxygolWxwS9AyGSmj24fXArFoRsbK4ptq9bsqCbnZFRqI2tT-jRC6rfVykdeTIXhMOesBRK9bHVHx5fARgr2YyhahcZ25gp65Hwe_H5BAhYFv4tbgOKMCOiSHUSsKfruPaZ8zfPlwcvGyAAWdeqRTnM_yPTGCP4uaxQiPl3cBGufMp7sH29o4UsA8jIbPwv_hhdXZz6SWbOnda1actkWE9umUxVUH6BzzZjVrtngLG2dDjlCUP31HgO93STP_OYV893lFlZ8ZK-L7xySlrQce0p3F0YYdyzNDZn81KXmRhd4oud96ThAIOK4vcnSJN40hmt1Qqo8B1J5dG4B4HmHcYAeXe2gDs6r7XbUuc-1YOETuomOBwI8RYQgW_H1958F0dL2ed_DQo1VMRlaoPfEhBiDclgkVrb5kYutrMOFTsukiSCZvBnWY0JRIRZ7Aq1jm5OIaxn2vQWqizMCgkrKxl78i4sglIGkl-mm-Jd7XPPD_mkZD-1AKaQI8GflfKdybalyi1Krqfkaz74rwWQi3g8de5js6DQBS10tBafMYGvKPYSl93A9hKoPsmkkv66ZWHlLs90N-rtzbggtSn58aCxuA_6u0RpSXmKtR2KZBY5YBqBST44hf1dBsm9rdH-bFx7-JWRl8ItImtIncVOHqrInq8fugjsAHSCzbM-ywzU3o0F6uxmhwsYJV4znJHz5UhJzB91yk_I5RQBtieA3wXVA27zHykM6laAvXJaIOcBPHHXwJ6Jf0YZjPHNuMDVPShc5DR1wv60WxAUUZYRzcMK44Tb0BvtT0CMfH_gZCU8BMbJaWGrtkQjIwiRJchUYuH5D1ibI0lMD90dzuagPaY7rIghE1Km98GASY9OXSDIXEZ6RcRYzxKZIfIxZ_Dg-bmVJquXn85U8KW63DRZnNQ6aDTHKNZZcWc59wR5otqTkpc-jHpP08e1IVabWbW_FP2ZCyipNfg6q23Ifs-2Vhk1pxYlH_SYH8yL_gWYZO1XGqKW_EaRYHbJkq6q3VneJ9SWSwGNq8CodqxD7AUnCWpZrG7mB1_hsuxjoeKDAH99wWoA3QCvn_6jM3-v6EfTwNPdrnaQyR0viPkES4BsncA3uYkp5RsEenn1WQ1LNqrGsvRZ4xTwUyj_L9y65zBmT51x64sMQWT7y2viRgxiHntMyuSeZP54mb7WzzGp1S1vqCG93RKPmJYY7DeRxXPjBcIz9NotD-BIgCkgirEcjBF0ofm0WR6-6MHaR1TSCXl7gxwhgO5F35IvmM-F9B2Ca1JVbgBwJEW3z0mRGxGJ--9JNmwLbkiTNRX-tUc5ma3uSd8z8",
+          "summary": []
+        },
+        {
+          "id": "msg_0e393e1abfdb9898006b1af861e79887d08e1d78288143377c",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 265,
+                  "start_index": 153,
+                  "title": "Boots Opticians London Sedley Place",
+                  "url": "https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 479,
+                  "start_index": 365,
+                  "title": "Boots Opticians London Wigmore Street",
+                  "url": "https://www.bootsopticians.com/stores/london-wigmore-street-w1u-1pw-3264?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 654,
+                  "start_index": 569,
+                  "title": "Book An Eye Test At Camden Opticians. Free NHS Eye Examinations.",
+                  "url": "https://camdenopticians.co.uk/eye-tests/?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 834,
+                  "start_index": 747,
+                  "title": "Find Your Nearest Opticians in London | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/london?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "Yes—there are several options:\n\n- **Boots Opticians, Sedley Place, Oxford Street** — Sundays **12–6pm**; eye tests can be booked through its store page. ([bootsopticians.com](https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165?utm_source=openai))\n- **Boots Opticians, Wigmore Street** — Sundays **11am–5pm**; book an eye test via the store page. ([bootsopticians.com](https://www.bootsopticians.com/stores/london-wigmore-street-w1u-1pw-3264?utm_source=openai))\n- **Camden Opticians** — Sundays **10am–4pm**; call **020 7383 3838** to arrange a test. ([camdenopticians.co.uk](https://camdenopticians.co.uk/eye-tests/?utm_source=openai))\n- **Vision Express, Canary Wharf** — Sundays **12–6pm**; appointments can be booked online. ([visionexpress.com](https://www.visionexpress.com/opticians/london?utm_source=openai))\n\nSunday opening hours don’t necessarily mean every branch has eye-test appointments available, so check the booking calendar or call before heading over. If you tell me what part of London suits you, I can narrow it down."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 12797,
+        "input_tokens_details": {
+          "cache_write_tokens": 19,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 19
+          },
+          "cached_tokens": 4321
+        },
+        "output_tokens": 546,
+        "output_tokens_details": {
+          "reasoning_tokens": 308
+        },
+        "total_tokens": 13343
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "Yes—there are several options:\n\n- **Boots Opticians, Sedley Place, Oxford Street** — Sundays **12–6pm**; eye tests can be booked through its store page. ([bootsopticians.com](https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165?utm_source=openai))\n- **Boots Opticians, Wigmore Street** — Sundays **11am–5pm**; book an eye test via the store page. ([bootsopticians.com](https://www.bootsopticians.com/stores/london-wigmore-street-w1u-1pw-3264?utm_source=openai))\n- **Camden Opticians** — Sundays **10am–4pm**; call **020 7383 3838** to arrange a test. ([camdenopticians.co.uk](https://camdenopticians.co.uk/eye-tests/?utm_source=openai))\n- **Vision Express, Canary Wharf** — Sundays **12–6pm**; appointments can be booked online. ([visionexpress.com](https://www.visionexpress.com/opticians/london?utm_source=openai))\n\nSunday opening hours don’t necessarily mean every branch has eye-test appointments available, so check the booking calendar or call before heading over. If you tell me what part of London suits you, I can narrow it down."
+    }
+  }
+}

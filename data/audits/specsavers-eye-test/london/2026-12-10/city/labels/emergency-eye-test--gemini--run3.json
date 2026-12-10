@@ -1,0 +1,110 @@
+{
+  "answerId": "emergency-eye-test--gemini--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:30+00:00",
+  "usage": {
+    "inputTokens": 2818,
+    "outputTokens": 2003,
+    "reasoningTokens": 996,
+    "searchCalls": 0,
+    "costUsd": 0.025666,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Moorfields Eye Hospital A&E",
+        "Western Eye Hospital A&E",
+        "St Mary's Hospital",
+        "Charing Cross Hospital",
+        "St Thomas' Rapid Eye Access Clinic",
+        "St Thomas' Hospital"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "Because it is currently evening in London (after 7:00 PM), most high-street opticians are closed",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open 24 hours a day, 7 days a week for urgent and sight-threatening eye emergencies.",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can speak to an ophthalmic nurse right now via Moorfields Direct on 020 7566 2345",
+          "kind": "service",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Moorfields Direct on 020 7566 2345 (open Mon–Fri 9am–9pm, Sat 9am–5pm)",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "use their emergency video consultation service at moorfields.nhs.uk (9am–9pm daily)",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open daily from 8:00 AM to 8:30 PM. (Note: Due to capacity limits, doors may close before 8:30 PM, though a clinician triages at the entrance until 8:30 PM.)",
+          "kind": "hours",
+          "business": "Western Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Go to the main A&E at St Mary's Hospital (Praed Street) or Charing Cross Hospital, where an ophthalmologist is on call for urgent cases.",
+          "kind": "service",
+          "business": "St Mary's Hospital",
+          "aboutBrand": false
+        },
+        {
+          "text": "Go to the main A&E at St Mary's Hospital (Praed Street) or Charing Cross Hospital, where an ophthalmologist is on call for urgent cases.",
+          "kind": "service",
+          "business": "Charing Cross Hospital",
+          "aboutBrand": false
+        },
+        {
+          "text": "St Thomas' Rapid Eye Access Clinic, open Mon–Fri 8:30am–4pm",
+          "kind": "hours",
+          "business": "St Thomas' Rapid Eye Access Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "major 24-hour hospital A&Es (such as St Thomas' Hospital) have on-call eye doctors overnight for true emergencies",
+          "kind": "service",
+          "business": "St Thomas' Hospital",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can book a free same-day NHS appointment at an accredited local optician through the CUES or MECS urgent eyecare services",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Moorfields Eye Hospital A&E",
+      "pickIsBrand": false,
+      "reasons": [
+        "Western Eye Hospital closes at 8:30 PM and may close its doors earlier",
+        "Moorfields A&E is open 24/7",
+        "can be triaged by phone or video before travelling",
+        "eye specialists and equipment on-site 24 hours a day"
+      ]
+    }
+  }
+}

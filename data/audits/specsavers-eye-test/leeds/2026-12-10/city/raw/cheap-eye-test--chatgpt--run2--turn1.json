@@ -1,0 +1,426 @@
+{
+  "answerId": "cheap-eye-test--chatgpt--run2",
+  "questionId": "cheap-eye-test",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:09:42+00:00",
+  "prompt": "Where can I find an affordable eye test in Leeds, or somewhere that has deals on eye exams?",
+  "attempts": 1,
+  "reply": {
+    "text": "A few good-value options in Leeds:\n\n- **Specsavers, Crown Point** — the store is advertising **50% off its £25 eye test, so £12.50**. The voucher is valid for an appointment **on or before 7 January 2027**; show it in store. It excludes an OCT scan and people already entitled to a free NHS test. Address: Unit 5B, Crown Point Shopping Park, LS10 1ET. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai))\n- **Asda Opticians** — **£24** for a standard eye test. There’s a Leeds branch at Holt Road, Holt Park, LS16 7RY. ([opticians.asda.com](https://opticians.asda.com/having-an-eye-test?utm_source=openai))\n- **Eye Room, Leeds city centre** — **£30 if you pay online**; it’s near the train station. ([eyeroom.co.uk](https://www.eyeroom.co.uk/pages/prices?utm_source=openai))\n\n**Check NHS eligibility first:** your test may be free—for example, if you’re under 16, 60 or over, have diabetes or glaucoma, or meet certain other criteria. ([nhsbsa.nhs.uk](https://www.nhsbsa.nhs.uk/help-travel-eye-care-wigs-and-fabric-support-costs/sight-tests-glasses-and-contact-lenses?utm_source=openai))\n\nPrices and offers can change, so confirm the deal when booking.",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Specsavers Leeds - Crown Point Opticians & Hearing Centre",
+        "resolved": true
+      },
+      {
+        "url": "https://opticians.asda.com/having-an-eye-test?utm_source=openai",
+        "domain": "opticians.asda.com",
+        "title": "Eye Test Cost & What to Expect | Eyesight Test UK | ASDA",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyeroom.co.uk/pages/prices?utm_source=openai",
+        "domain": "eyeroom.co.uk",
+        "title": "Prices | Eye Test Cost | How Much for an Eye Test – Eye Room",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhsbsa.nhs.uk/help-travel-eye-care-wigs-and-fabric-support-costs/sight-tests-glasses-and-contact-lenses?utm_source=openai",
+        "domain": "nhsbsa.nhs.uk",
+        "title": "Sight tests, glasses and contact lenses | NHSBSA",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Leeds affordable eye test deals eye exam opticians Leeds current price",
+      "Leeds free NHS eye test eligibility NHS official England",
+      "site:asda.com opticians eye test £24 Leeds opticians",
+      "site:eyeroom.co.uk Leeds Eye Room address eye examination £30",
+      "site:specsavers.co.uk/stores/leeds Leeds Albion Street 50% off eye test £25"
+    ],
+    "usage": {
+      "inputTokens": 18869,
+      "outputTokens": 701,
+      "reasoningTokens": 400,
+      "searchCalls": 2,
+      "costUsd": 0.02184635,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_08cb3d51925afdc6006b1b06fbe52887d0841b7b15981a87aa"
+    },
+    "raw": {
+      "id": "resp_08cb3d51925afdc6006b1b06fbe52887d0841b7b15981a87aa",
+      "object": "response",
+      "created_at": 1796933371,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933380,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "ws_08cb3d51925afdc6006b1b06fc7b5487d0aed648ee8ef62c9c",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "Leeds affordable eye test deals eye exam opticians Leeds current price",
+              "Leeds free NHS eye test eligibility NHS official England"
+            ],
+            "query": "Leeds affordable eye test deals eye exam opticians Leeds current price",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://eyetestcost.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyetest.co.uk/locations/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyeroom.co.uk/products/leeds-eye-test-leeds-eye-consultation"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC02MzgtbG9jYXRpb24uZmVhdHVyZWRfbWVzc2FnZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/help-travel-eye-care-wigs-and-fabric-support-costs/sight-tests-glasses-and-contact-lenses"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyetest.co.uk/opticians/bayfields/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyetest.co.uk/opticians/specsavers/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/whiterosesainsburys?v=true"
+              },
+              {
+                "type": "url",
+                "url": "https://www.francesliddle.co.uk/eyecare"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC12%20%28V24%29%2004.2026.pdf#page=5"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20%28V30%29%2011.2026.pdf#page=33"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20%28V30%29%2011.2026.pdf#page=17"
+              },
+              {
+                "type": "url",
+                "url": "https://researchbriefings.files.parliament.uk/documents/CBP-7227/CBP-7227.pdf#page=29"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20%28V30%29%2011.2026.pdf#page=23"
+              },
+              {
+                "type": "url",
+                "url": "https://www.healthandcareleeds.org/wp-content/uploads/2024/11/CUES_draft_Involvement_plan_v1.5.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=yR9jlJ2NfJc"
+              },
+              {
+                "type": "url",
+                "url": "https://www.womanandhome.com/health-wellbeing/money-saving-health-tricks/"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Eye_care_in_the_United_Kingdom"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/NHS_Low_Income_Scheme"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_08cb3d51925afdc6006b1b06fe667c87d0ab13d295b3ac59b6",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwcHcPjZcsN_9NdR5TzeIPWGyyE5YKt65dpyxPI78fVEaxGqZSdqkXkrQsgU8FheL0FUT0kq1f_GkaMcvlbmgHCr2EoL_Q2uF26tq40x4_baZobFBbgcjYDoQ103MwOm9I4g_R0MxXh0OKAhQeSQ6XbCGI490S6_S6c6gJnZ0lRs-0rkNLHI-hohvZTH5r_mjXMOHOspG6u0_RqdCV4gb-AMaGfwMm_8pcYL8LkgMBbBZOeI85pUTnoaYMl-ePzJiI6phhgFwzT2S2yRDgivE-rwWSvAFQ1fV1agqM9wWyCfkIjdmq8zkR2MdbzCO-qUODBCkR2VZRB8J_T12pkn4tD9q1HEKDoKRY9s26xkvXT9nXly_dAaDx6evCySjfpp9shgQrjpWBazMGjz8YOAJfCkiu1Y1Qv5WUDfiXvwtYx23cX6rbtwt75viIQr1MPLJL0ilMom7AU0-b0X2yRtZO2SbWQQqAl-a1S2V5XPjTqhN44_OSRJJWKowYGhGv30J-1Xs89jCDhPdKBZLEH1BP51227AG_cFvRrAarjchgPeZ-_PREBKASOumePdTsi_onDsUz5jqAU_cOXOlgtMX_DjhqjY35R_yziE9TS3Le6XDQmbM_5KZYwzjJcTyHOKFNFJ4dn5lh1m2IFB56-KJo6ar7E0LVzPYy6-vjDfftTxgk1wikr9RRZE_pVWW9eT8ZIfuNWjxUqMO1tk5OWPMrHzIEEshIbSIqN-ckumzZiV78V9CxIhLo0PW4aF1N0o8bduD6G4RU6nqtWBUV6yS1aubclAJ08PE996Rwh0LP4dUYazTOn2tBra8qAntV22ao979lAlK-Eb66TgZJjVlyG0LFRhUo-hzdQ9fbDm2xXsQzk6O77758KBKzoe4at37zcba5SsZQtIoiYWTpY9V9UpJHIynGQFt8HUFF1qk3d9ZQw9vWFc-Sbu4Vkw7EKdl-AUX-nHauGIOe5t1EWA-MPt-HN030EVmVQUE1UESoYKWbO6WJuRodv4HpAJWBzEtBTtkDQeDSXxWjq9d5CVnK_MfNRlIjw8wR457JBdZVYeKdyw_Y52jhqfixykba7vSOq7qTN8_TGS4mIfth7RrlFs06hWQmLQe5SejDTHAarvkwxVXhq5gUJe47Zr8LngIBH4ef-g1gEK_TiTzPJuaPr488wcK7jAR4T2AoEtq_TydxjBA2MBF9Vdua1uaBKCYLRhBu_Qv2BlF1azpnChd0Acd4WePCaueXY5a7EVcHMygQIXpSR7pu6nAH-CFvDjNGiK64SqNpV0s1CUp-RIWNM-s8uXgf8ShU16yKQXdg76eQT4knnZl63_Z9P-A5QEWVKuX5uhOsVoBT6k5odZZ2QMUEVZklnzA9sYu0wI47h0DNpL1bWOcanbmONCKaPc8OaPAqFxCNW4DFsy44f-Zk099nDN4UPAgl6vRv-DS_UCdLbCnk1ZcnWfqGmX6jFmEwrhJFk7w4rDbNuYxTg1hOonqZPfUSoKMu2GI0ayTroSf3F_f8_q5daAP3smjWqWfvwYJP_MBQsRLy42ajfWrn_mbXv1Tw-91lCMO773ndyUOM2iCutaTKOg4q1Z6_efpkwuTFR4nldntG7P98tM7lgZXkCRNbTBPMVdpw0d9JKePOxhSdUbEW80gC_25xTS3mqaoiZAJpRoAJPd5Rky-D5c60Gj35TDJXQHxrBxALL9t0oRtuyVt6JUx2EX8V62JJr8wT9Dnc72Gld0S2ITFNl_jh39aTk19hhR9pMzdMBoeJZAIwqp7NqhQrUCjjNqq8_mTM12FHb0DcGbzGPeVKQk0FMuVdw_St72HYIBY4aMurM2Vt9xWf7Nvja-ch7Zqtn34suuTyKO3W5waCeD5Ay0OCxQJuVvBjCCvy1Y7unCeCU4OAGcBRi45I-jXmIV8O1yg9WvUUoCsCoYd7Fb9DabEtQIJ4LFx4JsBnaA_BCYpscICOVhXxMewjHrrLeg1jJay5lA8yQiie3BPKL5IFSP4Wr_7niUtHbr6Q75vAD8b1usPY1j73MwhXxEDrkj61jBZ4_4ItFOCg7Rlhe6Li2_TGxv9s_L00elzJ85cbD4c9fPAWJF-9og7qdrqfnYViaIzd4VMIg8aEuSTnvY57KlnKVbgNGoFUn_vnpmczkOmpMTsDw1t1idOXvEVBV5HQSqIlAJqUz6Y7PEHKVPW8XVVsej2khLRrYBDA3kk5Nf8dZwlk39we1_EYDH5FXD8Kuo4XeXNfOPVzqgxpCWM5iy4SVsbC0oTAf2Tiemz03Xj6mPbtQtyr_4Sb01Gq95HbVrt4sddY5zmhAOrKOrtQaFHvVZSaZd05HdthoTak-rr92FJ0DIvZq3W4C91W3MmP18xx1D_ErwFVrNnL1Sew6OkCsO-kqL9u43BACeek5_OPHVtNL12MEZSSzAElwBXzp0oZ_cdiqzNWbeX1W7Cz89r1jrxoNaInI2dAcspgrfZv7s2Fi1UFFZG0c4vUlHs3pNvnlJeM54k2TC8CMgK8x28TrqGW21gR6OAvOvWSa9j5sIUDPk53T15Pi6MAf4grw5TAmHVUd7gLgUhOAPtN-6q0Cm-2zqoWKrxBwrPiu6Xoicb0Kgn8nLpQg4ifrdmYBceVhCkJ1jN_pd0HQpKqnHh5iD-fu-2lUZvRey6KlEGs-erkr779TZojX_gFlL6Z7i-cW_3ds4WfKu9uT2_stXHoYPWJYsFULCic5rZyKQWoMPGaW1HDqmWIQk_SQ_6OX9FtHzFh0Rpk_RsA1nZvjy0ZQ6eTjld5I0SNIEjraAq-hTVMIXAHx2lILDf1PC0Q6ePeBwb9PjgXAZ8Z6n6VCgh2vaeBAZFAIg2lENYVrq9NXlYnWd__hx-4MgR0TOxERNxzqCzPcffvvpaE9RyyzL0doL49as-XWVK3GgcXPQDcavgkfcJdjceQoApvQ5zqXe3b5KPs_jKGxys6DhVWy7xFaq8a0njf_tNJqrRo8TFY-6nP9HGlD54rvPO-WyusqGbeqrbvUbpav6NkJsjRkpLTUoAJNJjnOpEnQUxZFWQgRZemrHcwy5l8aLbsqexylP4kULlkqe9kSPjQZRuS8dq7g86JSfHvWr7HTF-PCw192prM9JcmGVYhkVOegGloHpKM5lUKKanmN3wyIbaIpgYzVzKXQAgDz2AzYyeoOw8E1qtH8kRqzuS2sEeqztRcXNa6s-iTIhUGLgQAo51NUJPhsPaTH-YhG7uFGq2AoTAPx91jX_WmMWd4Bq9LluNL7a6RREtv_4cFzg2aPcpW-g_hvHGL7WsLHYFYH7GHYKnzJwqS4zfF6vhVAivz6RCMqQrbEcjRF2QiSWnUWGtIJ-IrIomIn1VBkpp_l_kXcmOBdaPFONtfzy6DZMIiz4zJCly6KEmaE_RelDBM2j3oGJJu80P60WzjDQZ6qJGazqDLObdoSqXtz9W2_5SQ1Q-e6At_Y3DDdwsB9W2sW6mx_aEosbXAZ8THFHGfpHeVizhwgSBlJpUtQ7hHxheEKsuv411MDG5xHajv5SV3GIijiRRqzCDnGemyMj6IeRNAkewZpzZsLIyzuReKxGX16DGsu0lZsyrNZ1K0LDTE_QWqKmNn61wGAT4N2HqFC39TjRXLI=",
+          "summary": []
+        },
+        {
+          "id": "ws_08cb3d51925afdc6006b1b06feef5c87d0be8b9ceda4f1423a",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:asda.com opticians eye test £24 Leeds opticians",
+              "site:eyeroom.co.uk Leeds Eye Room address eye examination £30",
+              "site:specsavers.co.uk/stores/leeds Leeds Albion Street 50% off eye test £25"
+            ],
+            "query": "site:asda.com opticians eye test £24 Leeds opticians",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leedscrownpoint"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyeroom.co.uk/pages/prices"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyeroom.co.uk/products/leeds-eye-test-leeds-eye-consultation"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://opticians.asda.com/having-an-eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyeroom.co.uk/pages/eye-test-leeds-city-centre"
+              },
+              {
+                "type": "url",
+                "url": "https://opticians.asda.com/"
+              },
+              {
+                "type": "url",
+                "url": "https://opticians.asda.com/national-eye-health-week-2026"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/help-and-faqs/how-much-is-an-eye-test?rate=4JVgjVJyzRiTDc5o8OkVEAvVqGgpu0ZOdoEIEKgbABo"
+              },
+              {
+                "type": "url",
+                "url": "https://storelocator.asda.com/yorkshire-%26-humber/leeds/holt-road-holt-park/opticians"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/Premium-Club-Poster-1_0.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/Premium-Club-Poster-3_0.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://staging.direct.asda.com/on/demandware.static/-/Library-Sites-ASDAShared/default/dw832be563/George-assets/documents/George-Maternity-Stores.pdf?cm_sp=desktop-_-Womens-_-george-_-PLPContentSlot-_-210722link01Maternitystorelist#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://opticians.asda.com/having-an-eye-test?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyeroom.co.uk/pages/prices?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/help-travel-eye-care-wigs-and-fabric-support-costs/sight-tests-glasses-and-contact-lenses?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_08cb3d51925afdc6006b1b070122ec87d09f498593f40e6282",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwcH8brQsmbKx24fZC5249o4rCqgZSGX446ZjzpbnlkNDNWOSuO94h56jzDDF07mEt_F986RC4DW2uvwpEjIm5ri8BP0fgf15rPPK5tPm3-Bvi9tXMn4I1_yxIa0MYwHgYhcrAY6n3OaauYirlL7bBtSYtSKEXjRBRnm_a6xtl28fhlCfbJ-0RwX9EeAS2yEarywR1u-Z8vVYXMeYMcNXVgvAQ62385lrS0OoIduSm0P2Dmo05uUPApkTKIOk3GKMvkGuMmnXpfo6G8zaCTgPjBguVh3UWtAXuPHsvLzBSjtycgvCe5UVGqCOd5XkcSuYmhE9WjXyXII3a9JPtQLa0KRLj0ZBjJYrtNT_30Hb6GA-4pzUepCZl_SkEogGCOGeYZASjhlkLIFMlevAVME6ecawn8auIHXYqFK_NVMuIvtfSI7qfevHzeFow_dAOxSiSYc9bo0uDtApreoF9_7eVov-eOigxSAWhSDpx_-uPkMWN2d544wsY__Uq4QmNE5Vn9x6Qsxk7Wf5pFFD2vd1FeyrTkSpRBvC_VcDsl3-cntDHWxa8chVVvJS-MdCVGmo3jAZcFqFZccvrMHnhul48nl5DFjrFXqc3cID7SIxJOdBsyEKikPE5SBqLX7IMJUcKYo8HS-MNDrFpZIkYyzJoxoMjRLJBu5B652qEy_cWWFAePmmF-prQEPzFkoEZ0jRp7KmILIk360ql6HnsPUxnrM1hnLojTPvAnA-DVFy3TKO9RhoqKnMDuCNYZwL5qDlplGEfDxvSMD2R3PUwlKKgJ8umLt2XbWBSKp0kYMPAZZlkg9xg34Fi7LUTAF2_UweHhwA_hHMJtiECIWRUe7g_qHidR-VbXzQmttDwVptmuaBxIBaGF2dms6q2ZZCuvjlUwf-SoDbfwYyFIlp2HLVQLEn6tQRDSA_yby4g_P6mT8tQCYXt8Thw2L4VdtvsuMscAyZn-7K0KtKFtYVIvhl3LoUxGvkj-KQBqdjf_qkOzEOJafj4OZX0MEfE0eTuPx8a-oBRLk0D6Y7K_pGkJ486_UTA2Z79CZzJBhJL-3TIjTvjoEenyAFUqmdRtCCp2UVypUUvqQoHrnGWGU9mjCzNFUZRlP-VCmQpBm3iVULmfO1T9ldrtgnLQ4UPJRTR1ue4G4_IMXdD9FgjofWbqxAnaSmUANt4A_4mj_xgTSxXfazCCPVRJwosx4bXcjSt5HM7RfXmPY2T_7Xpw6ZHwkMd7Na8UdqP0wsQbhnT4rTNxdLYxDOQ96wV1T1vVBHE3nlj3_eouHjghK1K1Yep26w6-oQ-rxqmvU8GCPDai0Iq9MxsXD7Bvya5T_g-pOCK53JukMV2cZThuXyBKAgWlsbQCkADPceSOqGRNldcPrsBCsnZnkfR8MZ2A_rD3vpX5xIbeSzo-Zk4UNvvemezwm8RnKLNT1dusKnI2MPl3m1Yt7egb2PlTDHW1rTJHuplKm2B5YLYdR6fwT3p9Kgg-KuRP1bcPGMiOu0OPjcdhT7anTjG93_wgGnTIDOlE58NV2QZjcn3Po8mjQCA2D-7u3bhbegJp2TzauIWvCtz4-7mf5-t3-QQA5XwNtTzfmQhx4IAFZCGT2lV6wIFCA2gjKU5eAzFsr-WHwwfgsnea3mVx6Csr-B7IVNY83wC8fpJmpten8jsYghANGC3uRuUZ-SXykQjlgH4SESUBfvn-piOPiVwlUU4vmiNVu83B_S-rx-nGWVRbi2DpP_h3tXZ6dYo3FTzaNnAHipNqQg7DkFhxB8hkJPIjhrAnnIuvjwHai6edPIRdktFeQlJswsPfMeovSzdWs0bKZvJCf_Xdt5sz6oou9WHWUCALkHx7cOEzOA-CeguIn7ZowO2fiaNG1TCRrqQ3BwlU51klJncmpuRomtxbcs_PSooLAc0splQfxGwvEr_bCUoOvN7igGmSuTgbjVB7SSobqqUpRz3EKG_8EOJ5UU84t_TUSM_mMXNkepmenDvULtO7M84qRxN45fZjF9U7ScaHoIbeHsggaUWfDLEjH8A_YvBCdirPoov1ufft5yBq9PJ4ah4s_H_ECv2uMYAunWImCIG2pbWtpFNIKuiyH1Y4AalcC7CnoFMjBoZLFI8xXJnIboXmH18gC0nnHcJ8-y3e79gDc3W44Q7wEt_aYIQl-APgs_J_owdZPohQZezNHzo7xvs61xhJl85uGGjgzkRq8i7cCoDB-zIbnFI4lnpiU0fFJBLcvwnqKfl58pavQquNQP3zr5dZBJ34PSVi2T-B19XyKtF7jjS_0p9GqhFaQO0jXw_DN4ZZMXHdL7-jPUPsyJhtjWIGdJRsYlTGLi2eT4c3QSOG2d7WZIAE8wMEEzdCqa7mYppG6676N2ONY-sbj1w9WehbGrw5v4KNWFzMwwj3KpuoFB5Olq9KXkNZDaB3D8dLGAdpporZXqqTB5TSoIGcsaLMPVJvejeCxuvyNwuGK0qm0OP5mUjdmkIBwevrLEwbcSrzR79wWdTlhtMs_uRfCUo-khqWktv8McLDI_TcJOvvGue1Q7n586yP-HCNESewJGqYJIuSsOamm6K7Cl-Ch-ZN9IOBRkKQcIZ48uBSXKhG2wiRNweSKXU4j9hiEYm4t9sHxbauza9w6q87ekjWJHiLx3vnGTe7u6i-8jEt8xWx1KMMun6wiOteM7FeVu6z6-kjyWMWfd2JR2-MxW0M8uAKZt4sWYq_ywRRG8XGZDkfP5WYMQELvnCC6za0ZJU5sI5J6QnjF_f4RN-gUm7rDH5p5uh3MDnouOo9U2zkm4fTfJynKj-4q8FdpKjakLWH75iECaI-30g4Up2vEyhptQZgfqVTFxmT6HH9rMIFM9zZUcqXfIk31R_XI3Fcs4ULXqi6PrI7neZzqfoExlV5j7C5GQA067kpYaxg3laZEB8DBFrTqROD_-hrCReovAyNIQutTThgsmZvmvrtaU0a1l3G8Bhd-JGzOtf0XFkIQt7Jv4EamxGw3jI3TlRCxKBA2MmuOC1sJ2eTKYlZfH5WexVWHekxpsFs5Aya3DN45diECnO8k-0REfV1RgQ06sKFNZukjttjRnwwt1TM_nkUmfl-80GzWBkkw56kVjzTem-YexmCpxnUAjr1hu6Vap0eT9IiV-R7TaPvP0m8Oan4QcAzX4awYN8upmYb524zPv0R-ZIuYU8cXG1nCHLDkZcIyvlgO8HyXnsLmn9zdj7TH13GO4a7l_E86kDM6ya9jaYE8OS6jCNeitKyhyYMGRNDtBqmtIHp4RlWxVa-FGRnjBeI9G8US-62Z1hetesr1u3gA9e_wCX1mjYbUULpyXlXX1pgxEF8TWdxugsi9Zwv3C1dVAsqZQegO1L6d4Pmhj7IL9r2KrqhXzSkvdVE2eqe7KnzdR0sEZznEZVcp_1QjPjos-9oFih-6iWJHi6LNk4WJjsu7pFg2ag8tXtU5KGcEDay-8VC1ilj3quVMLSx7QYZAFPKG65qE4KmOKSSvx8wyXhPCJOFIgKyu1aVCdMwWJliDYkCb6zYrzIUZwAXUjfZXXKIgR0LjEJSV4JIXomDud1cV0Cw-Lz_-px_KMzgaqqDcyubZ0a9MAuSdLyNUdsurFwR_r6s13_8HuCY5DMlJAf-u9zjvarnvTadA9x4gjI38rFaKUVUIZy6-_5wJY5w3eL6Z0J-X04nM24oDAzpn12ss9QpfkCd_-mEAt6L46kwkmyGG9oTR50BKFzZLUiYumCQ3PKRDBvP5YxpNQZJ_KusWxqyrqMVGA_21pW_K8_-r-eW4edJeytrkINI1mBdLYhTEu4lkzjGCVpzdce_g42T4t9j_NwSTyw3z4TGyc-X1v5mY_8J_uO-hTyWJ_z5LM38lTijoQON0wIycwtnQMYcnzN95tinc5pOOt7ECbf8XYZy7MqC8331NyOuDbjrUP0BwPw89JHzB50VQgy4GV8JimKnfiDgI6HJj07_p2zknkHMBI_SRQ2vaDF259on9Qcu5_4gbNJKaT2siRbzprDQwlAwz94huzsnaCovmGfpMyQa5PNn1GwMOpgOAArntq-fxDm5J5G-1uMSRt_SM3wD07AK_yb9tAKIqWBwSRq6qTIHSmrspv3BzP0_Hh2MhFzMJbJL2xjFBEmbBW3QgoQEx65Ig9LdiKTwNssC28_Gx5LuZMWGZ3XrY2dZglEQ2gotGmskFe1Vo_iySnbqzzZ_q48EowrKqGSdvtvQAHNdkVDh68685VSIUXbGX1xWjm3AFMtsHaKHTgnWybyMrh30qVvxn5dtZyEvtowD2h6eJjs7NkjNCs78AyX-KSGXnthlYKq5T4r8QBFDOnnoVwxXNrJo4D_3hBiQWIVjPB0QwWpBRl93fJQTxgrABNwjzPCrCA9OB2eUPzgcjnV6wp9MuyVNjq-BGf5FkVisoZm7Mq9ESLkLVHZceC2bM-n0jeGwpRlARHKUqZLsujB1z6lKObpZ3Ro8Dj9yPfxZWu2Yyg3Xxf-vQoJQA0Ndswb0ZYSp-R_EyftYx1KFkT-hCWwIYQpkxra6DESc7G-U4_tSDa_aHrUvMF0nZyyA1vwc0s5o0GO0cNwXcw2TVyvSIi415tryhMgdhpqdklswpaNK6ZrXHmvFfZDcp9f1rhP1R9LSVzLoaAnTQN9PAMMvuADPK-knw9xZ7FVt5ho_-kyJa9yAlATeIRe81nc7k98ItW_umSaykio41JUbsXHKxO2kA9b267LWS83C_2X9LXu5Mw8j5PnCYziZd6hYEF7QVKbY-3W8zPzQFPI2dKUoXUot0NSGOUziO5zjHQxpMN_OzVm1zqWIlUX19eYBFDxvkooc1_UnABXBZE6JROTy_PpNhtQmEXARy_oEx1YLm5tQjzXnperPJDYSPz2iJg7Nr0-vOdOCdKar8rB2Om9YbZYdQjNXaXmi3GGjfIyGUGwfk8dOE",
+          "summary": []
+        },
+        {
+          "id": "msg_08cb3d51925afdc6006b1b07022f2887d091145409a0a9f301",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 443,
+                  "start_index": 352,
+                  "title": "Specsavers Leeds - Crown Point Opticians & Hearing Centre",
+                  "url": "https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 645,
+                  "start_index": 558,
+                  "title": "Eye Test Cost & What to Expect | Eyesight Test UK | ASDA",
+                  "url": "https://opticians.asda.com/having-an-eye-test?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 813,
+                  "start_index": 738,
+                  "title": "Prices | Eye Test Cost | How Much for an Eye Test – Eye Room",
+                  "url": "https://www.eyeroom.co.uk/pages/prices?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1126,
+                  "start_index": 974,
+                  "title": "Sight tests, glasses and contact lenses | NHSBSA",
+                  "url": "https://www.nhsbsa.nhs.uk/help-travel-eye-care-wigs-and-fabric-support-costs/sight-tests-glasses-and-contact-lenses?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "A few good-value options in Leeds:\n\n- **Specsavers, Crown Point** — the store is advertising **50% off its £25 eye test, so £12.50**. The voucher is valid for an appointment **on or before 7 January 2027**; show it in store. It excludes an OCT scan and people already entitled to a free NHS test. Address: Unit 5B, Crown Point Shopping Park, LS10 1ET. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai))\n- **Asda Opticians** — **£24** for a standard eye test. There’s a Leeds branch at Holt Road, Holt Park, LS16 7RY. ([opticians.asda.com](https://opticians.asda.com/having-an-eye-test?utm_source=openai))\n- **Eye Room, Leeds city centre** — **£30 if you pay online**; it’s near the train station. ([eyeroom.co.uk](https://www.eyeroom.co.uk/pages/prices?utm_source=openai))\n\n**Check NHS eligibility first:** your test may be free—for example, if you’re under 16, 60 or over, have diabetes or glaucoma, or meet certain other criteria. ([nhsbsa.nhs.uk](https://www.nhsbsa.nhs.uk/help-travel-eye-care-wigs-and-fabric-support-costs/sight-tests-glasses-and-contact-lenses?utm_source=openai))\n\nPrices and offers can change, so confirm the deal when booking."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 2
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 18869,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4345
+        },
+        "output_tokens": 701,
+        "output_tokens_details": {
+          "reasoning_tokens": 400
+        },
+        "total_tokens": 19570
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "A few good-value options in Leeds:\n\n- **Specsavers, Crown Point** — the store is advertising **50% off its £25 eye test, so £12.50**. The voucher is valid for an appointment **on or before 7 January 2027**; show it in store. It excludes an OCT scan and people already entitled to a free NHS test. Address: Unit 5B, Crown Point Shopping Park, LS10 1ET. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai))\n- **Asda Opticians** — **£24** for a standard eye test. There’s a Leeds branch at Holt Road, Holt Park, LS16 7RY. ([opticians.asda.com](https://opticians.asda.com/having-an-eye-test?utm_source=openai))\n- **Eye Room, Leeds city centre** — **£30 if you pay online**; it’s near the train station. ([eyeroom.co.uk](https://www.eyeroom.co.uk/pages/prices?utm_source=openai))\n\n**Check NHS eligibility first:** your test may be free—for example, if you’re under 16, 60 or over, have diabetes or glaucoma, or meet certain other criteria. ([nhsbsa.nhs.uk](https://www.nhsbsa.nhs.uk/help-travel-eye-care-wigs-and-fabric-support-costs/sight-tests-glasses-and-contact-lenses?utm_source=openai))\n\nPrices and offers can change, so confirm the deal when booking."
+    }
+  }
+}

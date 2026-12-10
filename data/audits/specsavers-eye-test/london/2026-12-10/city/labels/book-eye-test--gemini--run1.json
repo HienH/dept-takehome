@@ -1,0 +1,128 @@
+{
+  "answerId": "book-eye-test--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:14:43+00:00",
+  "usage": {
+    "inputTokens": 2943,
+    "outputTokens": 2088,
+    "reasoningTokens": 1141,
+    "searchCalls": 0,
+    "costUsd": 0.026766,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "M&S Opticians",
+        "Asda Opticians",
+        "Ace & Tate",
+        "Eyediology",
+        "i-Optix",
+        "eyetest.co.uk",
+        "Doc Clik",
+        "CitySight"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Standard private eye tests typically cost £25 (with an optional 3D OCT retinal scan for up to £10 extra).",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Their Essential Eye Test starts from £29.95, while their Advanced Eye Test (which includes an OCT scan) starts from £54.95.",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers an Advanced Eye Test (including an OCT 3D scan) for £30.",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "They have flagship locations (such as Oxford Street) as well as neighbourhood branches with online booking.",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "a private test is £40 and includes an OCT scan.",
+          "kind": "price",
+          "business": "M&S Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "offering private eye tests for £24",
+          "kind": "price",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Has several London stores (such as Borough Yards and Clapham) with online booking.",
+          "kind": "service",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "An eye test costs £25, which is reimbursed as a voucher if you buy glasses within 12 months (or free on the spot with a glasses purchase, and free Mon–Thu for students with valid ID).",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Many local opticians across London (such as Eyediology or i-Optix) offer online booking portals for private and NHS exams.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Lets you enter a London postcode to compare private and NHS opticians and book available slots online.",
+          "kind": "service",
+          "business": "eyetest.co.uk",
+          "aboutBrand": false
+        },
+        {
+          "text": "Allows you to browse optometrist profiles and see real-time availability across London clinics.",
+          "kind": "service",
+          "business": "Doc Clik",
+          "aboutBrand": false
+        },
+        {
+          "text": "Most high-street chains and independent opticians offer free NHS-funded eye tests if you qualify",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "this university clinic offers free eye tests performed by supervised third-year optometry students during academic term time",
+          "kind": "service",
+          "business": "CitySight",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express",
+      "pickIsBrand": false,
+      "reasons": [
+        "best value on the high street at £30",
+        "standard Advanced Eye Test includes an OCT 3D retinal scan",
+        "also includes a dry eye check and UV assessment",
+        "cheaper with OCT than Specsavers (around £35) or Boots (from £54.95)",
+        "OCT scan add-on for just £6 if you qualify for a free NHS test"
+      ]
+    }
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "answerId": "opticians-near-me--chatgpt--run1",
+  "questionId": "opticians-near-me",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:08:08+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**My pick would be Drury Porter Eyecare**, assuming Russell Square is convenient for you. It looks like the best all-round choice for a routine eye test: it’s an established independent practice, offers a broad range of eye-care services, and says it recommends additional scans when they’re useful and explains any extra fee first. You can book through its website or call **020 7837 3276**. ([druryportereyecare.co.uk](https://www.druryportereyecare.co.uk/?utm_source=openai))\n\nIf you’re nearer west London, I’d choose **Kensington Eye Centre** instead—it includes a 3D OCT scan with every private examination, according to its site. ([kensingtoneyecentre.co.uk](https://kensingtoneyecentre.co.uk/?utm_source=openai))\n\nWhen booking, check the eye-test price and whether any scans are included.",
+    "citations": [
+      {
+        "url": "https://www.druryportereyecare.co.uk/?utm_source=openai",
+        "domain": "druryportereyecare.co.uk",
+        "title": "Drury Porter Eyecare | Russell Square Independent Opticians",
+        "resolved": true
+      },
+      {
+        "url": "https://kensingtoneyecentre.co.uk/?utm_source=openai",
+        "domain": "kensingtoneyecentre.co.uk",
+        "title": "Kensington Eye Centre | Independent Opticians, Kensington W8",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:kensingtoneyecentre.co.uk eye examination OCT booking Kensington Eye Centre",
+      "site:druryportereyecare.co.uk book eye test Russell Square eye examinations"
+    ],
+    "usage": {
+      "inputTokens": 27887,
+      "outputTokens": 713,
+      "reasoningTokens": 531,
+      "searchCalls": 1,
+      "costUsd": 0.01317188,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0200d32e91fc2dad006b1af890301087d09f3bf4f521403c9c"
+    },
+    "raw": {
+      "id": "resp_0200d32e91fc2dad006b1af890301087d09f3bf4f521403c9c",
+      "object": "response",
+      "created_at": 1796929680,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929687,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0200d32e91fc2dad006b1af89142dc87d0a29a503ca9ec0221",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGviYHqF3SUBrOY3W9ZhHcF1CTb5-ViB0B4wV6bg8SpuYxCeGbD8UOf4el5HXYB6MZvBjuK9pqpUQ--tvGwTxJiIqqXxy-YkU_w2wE22v9Bp4azBp0NFx5ZFYBhEis5eOVsTphfBcW381iA3j9m_lLmVEE3yFHq_q-3KHrnvt_W70FGcq7NuU1Q8RTpVDjd-ptGHncaDY0a8Hf9GCEZbEkW8CUdfLY82CmMVYnoKAZTYWdbWAQxMp1jN-e6M4W9J3GWjiXEf_zsti1KsBnhOCR7vvuvFiyf38MXyVXNtaEGicedCVOkGO9bm-j8kOJ2ecust_3rRV9ztZbozrhOm7xLF6wpJJA8WDKpVYmiPjK3TKSVcCYQPpBBXRnCiRv3D91BVW4t6VLJjNA7k7ZAfKQtmqQsZvRsc1P_owaBBPu6JMGCehiH6HRv1sBvPVCETx43obUEJt3mlMHSDK0HukOMh0nVFumfrY1xi8u17hCh3WkfAreSKSbqW6cE7K4Ll1J84ONbMMxQNbEW-I1vZqdIo_EyFF2CCc6csa7NMkUW3Gp6eQQDTshYSucSIFFLXqQ34Mtl7PqbFbZ5WScrU717EaVT7y7i_1vNVRzGk-u4fPYiLKayznwnzw96DzFV0msNdDZbAcpYgovBgM4QXwteNS6NLGgodt9D0JhQWTLbVV9QlHV65Z3Fuk5Z1vadHp2xpkpb3mmM4_XHHjcYa_WE097qSiO5Jh_bUvdqlKRs06lrVBsG3ATtHDmT5Xz4hLijOkGQg0RoHGETr6Ju5O8GDngNzOKNtmEoYz7LCM8KvI21aBbD1ywUqXhVOgC_KwsFqBOpC_3vWivqPKm6QNNzjsf5muoDmB3mRtvMtSOsqsmcvmUlOsBu2cIkczg6ozJX_FeklkRv8i1DwC3MUYuuH9ZxhV8-4PRpxy232dFto8WGD6vAt8uzWqCxEaE644eYliHekhGmEOILkLiUUBFMCXknCWcYyQw5jcUjk46tMecK7kRl3komWxqdgUrpAr1O2hNfhuS9U48b8f5FaeBFvQ9Leeabj7TEdi7fyKsWSQznPzCzwfMDSlcxgiBTtYvIN851GYiXGi20e4PgY-ZQ4cvfsVJnMXuS9fQMozEzQX9aCMylDUI-_L8fHtZRoS3SIS-0tXWt_SutCUl7sb1QcxodLxRmNpnVt8ZVTQYRdJL8eWsWA6GVsEoqSUatqv2-DG-CJZlGNtsYDzlw7bPr4xvDgt0ogbAwkYrosGfWOc6Dv3vcQUXb_8oOk-BSyxZCmdPYaOvGTthy2_cByJoWr8wQhpjJfs0Kyk6M8aDkfK17XJdo0Pjz7lGO2tqvEjoL4S5q2qayY1bz3sawmsAi60G8C-pexluMmB2RKBtCZheHcRhgqD-cojHOSBOuNZSyApNMxRFx7a0x9SCr4UG-U2JgoFE7EvTwuZLhhxxdoyTCZePCfHXjhCy9tfYoDXfnS8kr7UlD_jL9h_QPjTeBdvaDFdLTNMK03D-r51gfz7kTA69TumnaH-4rBtFMioAN7nuHTVwz5hWojgffNcei5khmrYzxDUA5YwR9foc4RYaFaNWrrZ2FNfb6UgJoSkulUX-vnlpsZ1EI6lhLonQoEu0W_Ip9hIBNdeXW28e6er2-1q-BlEWrv706BD1coPKOqncHxROu9uYCoMVhpD36sm8FtBwOpB8Jod698QBhGke9qS8a-PPUVSi8217B8j1PAEpLM-VR_-tKQrCb9XjWBMIVF4g0aQ_Jo4euihmpRL0MV51z4L2g-YheWrmTjJYWA8SQvcybd2RJKHBoaHQThfHqGBYmIbbJfzgVcg7LbZD4DGYVzjFDEhnFqSCbTiyIc970B3mypV4mhFVjaDFYXh_n-WGDyhj5T8m960trNLqufYjQ00gc0y5ET3ocMenSC1Zi8CrORAF6JuhAthdyVNiSwGnLQ7f7cLoBPBbbR0qBZ8sS81kybqgXzExe1t9sy93i0UtOC6lXDTVameqfIUlZYwndWYqJ4uBiSbzb0feuhvPTn0EMNLa6KpudmCN3lCL-Kx4OyH9ah5kyaRWU-5M52S2PIqCu7bC2s6ienqJGQkME9cSlTWNY_6nUfYJ_8ZzUh_VpveSVeQ7rjJ93iyNFJaeG7pQIFG-T8Je5vuzVpvjPK8xlIHk_UzmRJHUcI-y1IDr5zq_1VdSDjoCXtY60nidmUY9lhPxMDsKuuE35jybmwB7O-mOWd65ltTy4sRvMjmEQI2xsO3cEm5As9vw8P4eenvJoAD5vmMm0yxloGiSFHO64gJiABm-b6uZOt9ezmJ32aP4YKc7Dx9kBRvLxUev50yMXJk44A1-P3VJgTTg8Jrql8iO_RJ-mv20fC5_Ptf69pB2pn1jbZSWVJGH3nV-0xIzSoFJ-ELa2SF6zvMvMTIR12D39rlyNNFVAHAeNTpsLiuU74KyChRny5zdJActiz6jgaLaRtHLuvv6hCijiDSmBtC4EQHg3R1vlWO0GM_LUR-NZK78XzQj0sTtQSFMRMfjKmYmCrn4WTZHdMyehsExi0Dl6vAT9MozrGL1p69b2HqoyTMoG2DeFKZF4DURooBrshycbHLW4Sd-tUMM5izIIopNowvBD_g-oC8r1ts2-DvGv3BC0uQqoq3w5ZRf3n0oFhrdeI3GJxFd4lJhKAjN_5sXEgtQiPPQKvQiNIMJQ4aS41CCeNbC19fXsp73qg04XGRx7Yint8hMUa5VBQL5EQG-OrfPDKkrCKvNaFWTD3iKMSgHn-i5uEm4cwYDsQXHw2SH31xCpZUrYLy3MBiF62W5QUWKBkLfc46L9Qa7_jVQVSbedboDWaZkmoupTGhPCPMAkkiSTOKVm6W6wNpqgZHEF5ON82x7bSE9IF167lJE8BQslWV_dfPuZwihaEuLmmRif94HUm9NsR5CEEKHBhBpIKzWVD52lXGWjLMGjdo8vQePWN3APmiITQnoLcTdmEGbldvas_2ZcrD38UA4tu_WWNiMTkgS-z3b1UhJJuhGrmYQsoS276BBrAQ4ZQvBpxRvW-iBPRg1K3gBpSlEU0TruPA5mslLfYzvvEz9KzZKslclp4BWnv3ZJFGOag1gjitoQVWWe8Qi1fdbfpKKNxaamtaxBhcJtoAPqX1chbtSZN-1gv1QNMLLKwqCliECV-H6APvEVrUDYJ-0n9hSyVkjBXTfH23lzB_vJuuZzIuZ_o6YSCuD4YXep0T1JXuV_Tkz8AUoHLDQtcLbjKRBzB7CpwIoarkZ9r21dF08co5YFgnoWlGA3h1tublr8latfpJJt9hQdm7R_DcZk0V_W8R1FK3w4hyelJT5Y8hnDORvlEg-UvgIWYxPP9TNbBFfURY9-DlrnkvaSmbSrhQzT9xGXkHJQkwAyW8rH-cp-6QGKFwUy27c9isxdXnFhsz6Syrm6oGyK7soZO_UI38FNiyVpxnxtxDTvj2Ua1ZLNrAQmcRK0TVGtNJVuObl0NfPv9NnnBGrHGjPXQ77AXA7gi4AmqRxGwVN99H95065RVq9gCDY9vM3NO3hnnLFQi46XYPmG4D3gdQlFelElvL2gt1oYw_QFlx07xjJzPHK3DSoXCAcDA1S9ZB4M-p_laoq8j0sxoN3N5Z7a9I2RP5qcHxOLeaJismGh6MN3fKHvkVrz9j9PnoEvTOfzHuk3_YBR_NZDgdG49urSHF4-jiZeE2wcZcAYcyxq-H4G7SkPA0M5FGxaSfUKPcVvHot64QCFuOs1Ss39htP2uPk-dBSF2HUypZnkezvCuUQhRggRXBIf1x3etei1_OVZVY-h_zHSf_KNbix9atktOryDgqevU7vRqX03q6oP9-bsYtQHIjUfkHijB8XxAs3GYr12lrwcpsg3XK4imSw0oL0AgfNAoerthSUFKqTOnqHlw0wUgweGmvAL09f5osSfLRc4EYkpze1N-7FNcU4jAEbNcGoRkk2ul9WUk7tC371D8Bll8wr-1ZQLAXLj2ObP0DopdE42iaGXCEKWVKafR0G3UCfJbxfhLVDKIomtooy_rXIvii-xqDAD7H_yX3Q_YCpRPj4XzLZ2-0diMJoKxnZnIIkhT64fWojSbpF1sQR2OSj_1bsbPum_wnUSfE3GwfsRdVhto-_aXBc1Tmd3GL95VvVBcnbg6r604lw_RX3ur1ctlqvk8ALD6B4HZXWuacJ6eBtL2Nikyp2KMNa7FMZhx7Lfxr_oBoBKqrYkBf6pphzByyCk8JTY3uYTGKDpkAb1ftVC5tK5ypAhNU_nt2rGn-SoUHSeVnOuhGqOgxqMBqA6-jRpMvVS9bBU2m-SbTbFJbFwMsNcJ1hl21EyoNS5dweWMAEJ9XyOcj6TPhrnoscqIwu3RXhh84-uKpitKEhJ_55SV11EfRaa--z8QvDkixWeX6zKop9Uhv-9Ck4Mc6IRa2W0sqa7qpBsPPYIaHhTD09qFlroy-0NbGsDIhcI7QL_-Bxb5Nc1pDcjKx2Sun2uj1KqnocvsFCjeTCLHddD_cdGpxaljH10PfRIwfbQ1nLoou5zXB77aSHCIUCW-kIIN5kdXWwp1pKgbhtX6nNjORPTPxsH2fGcGGm9_HdFJOwsxlPTKZRk-cWtJ3CdIbxmN1LfpUR4skikvv3yOJOn2A7C6ixDTO71rQO8pXQC4eyP5AmQO8jpnbO98bZxAzY-t0aYPIYYi-xOUd-iMALXNDJLuF1e-kLnlByI0HlWQGoSpHa2EvhvbFtVwUcuEgh4AFmRrfIlDK0z9HTCbznQ0XYidSuQjkQ1FaNadTs6hiIoAMvrV8oGUtx2sw3ZJTXYvaGy4IPugh-WUlQ-7vUWtkUOX-ShdxMYvqk-qSsVZSJCWXeSOBhibufS6ferQKgaQneeu182x9l59FXPRKqIDub_QnAYO8DrsW662ns9K7ZWGzJhRtAogAT0Ua4uiXNxkEGlAKXujOftYLYa4cZ69R_3nQsdBMdf3BPBbJjCpYgQllNhL2n-9u9FmORQGZYNAfQoCLUH2-RN2-vaZI_u5Y5oZ4Rzf7rp-OqIyqJ8U0_zUum7YuCgUQ1KarGGA24yyf6tfu7GuBNfuZmoLfhlAUSSSKNO5OhUTtHiNR5Am_qJUZl9I5zzPB3K39S8OpHMOAMEKONB1D1W4qq1MznKRjwVbppw4HZ4KHoXG-OPaJYPCxjhDw7aBJwoi-ek6iHFU9eyEPDACYckO0Mj4qjL-vxR4nWexoa4M6dtxeS18SG887nY5z2ka-A6JJhMPau08cZpGOUHV409rLpBcvXSbc-RgVq2EWgyP40TE9BMo3cThblwSUD8NUSqds9y57Zzz7V2XOBCLnFJWPOQsRsrpB52h5FGApon_pkqpoF4JlJ-iJTZR91IPKPnSfA3nGCeVg0G6LNNRlJopWrf5oHxis3jjzGALCAs32tXdtaqVnRtyWQp1Fu9TBpesR2qhmTqGSYJI_bZCq6WQ7ln5vXmqsOy_sh0qNjPy5sQnD5qfTj6DcjQY1iKPFpGr4wWicQeyDl2fal66HXZeRRHt0QSl0sGIJqR8mOq0lAN0gkSqNhFc3PisIlkIGzDh8vrrSXN9MU7g3WuG2E3bkVJGwzqy9qjQu3x0lD_na2Xs87EHmIPoqFHeOSjY7UtfYP0C_TWi77AJ7E930RhUwTMb4xMe4OXaW2xa4AFessmmdYYgCKUwNFJd4FGFZt47THP_aY5liAeKh1JSYtCWpK86nKweF4wU7QptSgjCvzIG2iDJ93GCHuaP35__Eof9Nek1I-cDP3_D_iwZDtw49UflqBOxM-HylO75mh8hihVNvii8UOi8fDjBHprUIJxA6qWhwyqyavvWPiTxbyJOOFwYk-stDMo5fPh3wDvkduSNHML03KQmH00bvNGqoFeirEix2ReaXUiqf8o1qLw_Jrl_wV2fSPqFiIh8bxa72phg5T0_bS9yvcBaT8rAkWijDsdzxx5GtqvCtS7uLje6Ty3ZhGgR7qkXhqS-exHlxukeiV9pAVJ-KrAOPC_Tid7x4GPSCYZLuDmgweHi6H7JePZ0q5ama5Bz2fBGptPz_iyDBgQc-X9caTDpbj4u63X1d0dZgnzM_5iJVkRG_H0x6O17dbvXT-jQLHEAiMrVWG9yJdm_BEt43AqcAhfumM3vkT1B9g2lFmUaiOnhMC6x7nK-PVHBbRLRrEUGXR8r2c8d_xLESUsBGsQTbipogEePuXjyS-EDzr7pDr3uIZ5pRwQGr66QLs4_fJICOSIOsBMVEjSXz1M3z5b9cFXW7LvcRFqSz_9DUhAA_qUaKPUK8bWzuhQsFXftM-mIFipd7eoisyz8ni0K_S3Ib8-ctSrSos5FGKACq1e1DIVfGX28VHCclCq62aNNE_K-kuaa_v72RV2_wMccy71dwtHB9WU6GgzShl1ETUS-qDBbghEMc1nXZK_tlOvuvavYfI4tFAT8=",
+          "summary": []
+        },
+        {
+          "id": "ws_0200d32e91fc2dad006b1af8930e1c87d0a9fb62de647d9177",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:kensingtoneyecentre.co.uk eye examination OCT booking Kensington Eye Centre",
+              "site:druryportereyecare.co.uk book eye test Russell Square eye examinations"
+            ],
+            "query": "site:kensingtoneyecentre.co.uk eye examination OCT booking Kensington Eye Centre",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.druryportereyecare.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://kensingtoneyecentre.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://kensingtoneyecentre.co.uk/kensington-eye-exams-nhs-eye-exams/"
+              },
+              {
+                "type": "url",
+                "url": "https://druryportereyecare.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://kensingtoneyecentre.co.uk/oct-ocular-coherence-tomography-and-retinal-screening/"
+              },
+              {
+                "type": "url",
+                "url": "https://druryportereyecare.co.uk/eye-test-russell-square"
+              },
+              {
+                "type": "url",
+                "url": "https://druryportereyecare.co.uk/nhs-eye-test-russell-square"
+              },
+              {
+                "type": "url",
+                "url": "https://kensingtoneyecentre.co.uk/contact-us/"
+              },
+              {
+                "type": "url",
+                "url": "https://druryportereyecare.co.uk/visit-us"
+              },
+              {
+                "type": "url",
+                "url": "https://kensingtoneyecentre.co.uk/specialist-services/"
+              },
+              {
+                "type": "url",
+                "url": "https://druryportereyecare.co.uk/services/dry-eye-assessment-treatment"
+              },
+              {
+                "type": "url",
+                "url": "https://druryportereyecare.co.uk/optician-near-great-ormond-street-hospital"
+              },
+              {
+                "type": "url",
+                "url": "https://www.druryportereyecare.co.uk/?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://kensingtoneyecentre.co.uk/?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0200d32e91fc2dad006b1af894e1b087d0ba721859fcc365dd",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGviY3M8wydmSw9t9XGOcsdO_b8b9q0ot3O5aQbj0gE3wplQ1kWp1yDWBUUZQGYLgRr2eC3wP06ZoF2iwFNbYUuofFI3cX81a8Ju8x7CRJkZWdMvhgP_h3o7aDfie0jiUnD9FLteha1LdpSiRyKiqNj-YrbD4XtU_s5DRdr45Epr23rBzUKfHcE7zVxDedtkHn38meYfkJ-OizQb6GgaWl8rbGgugbNUCC19HaV_bdtktxeklCiCE6bh8plK-MV2H_PjzpjpuUussfxu3ptcgccRvfsl6YcryGSsu1vzrYIKE2ZpRk0XBUkbkj8RtxcjxDaCg5VOekY_ea2iG_i6v5NvOiw2lq5S5PnLoKAEayQJy8Gq00TQ_8zurVIkR810PX3wVTGw1UorvfUMQy-GERvzEuzZrrCI1mEwSXHVjtX52ZVHE1oUycGD5KYQlpRlxz1GS7PthMlRpwPfw7j-4tMx02yTz9G1LVG-TJ_H2EeDPMAqbti5m3P6l1uP8Rd4rSgkSdDeOmh6aXxyROqqwwUUpnCeQBlLpg5sAxGWpuD-Vp9N_nXbnb5BOKG4usT58mS2FmScTF6s4lsGuyBhcDo2USpTMabsqxKnSWDQabmeBLH5Sp-kPtMcUwd3iwBrG8h2KieEg8_Lh6FyMCJneOVD8MLOTO0nSevHfoxfrNjXgmOppAHAL2otmrp11JopdKuFptE3ABxYDIsA8xKDwgivTC3BWEU1k2V1rD47iuVtUsjIewlrUk4GF2V2YOzaPCOVt0E9KcXMCuKNwatEJxNqb9tnyNH5QoE93jH1CGo4dNtuzMZXWtFnBnO_dAWisj4HoC_cr8iw-3rfXY9iJlAIDSv0JssIT5fPUO3v8mUTq6PKCn2C9-BOCOyUlFIGuy7EnaUo7JsjSqNInTC7paARzIFuEhnsUaG6aQ3j1dj9y1A9vW5hjJi-9Y64Jum4cFSZOJ0uqFJBmGMfc4JQlIPuA4AiTegrPdy71mAV_Hs0I5knSqPaXCt1rBkhcPQ5R3ChzTvNZ8TFXV5M3Ey6x4ncrl868oPT4DeRQ2PCEapVTqXMe35_fdl9jRINtb-LqF14uZ5JjjpqNlMfh65zMFgLGzvszbbOhtgg81QU3zl72lZdIoHn-KdPyhReCqGARxmyWRGecZaJormL3Lx72FqDyC3Auc8NNn6doOoAKIuFsWUwAq8h_WKXeHVKEuVBxpR2SsRi_r0o2B8Zt3mKInH7hg0m-PinCkR0kIy9FSu_x1h-qVPd68S6JRRjZDULe3QhBYkGFZp6xU02LjRX1cCf2BX8X_wuNrjrEaF3JqFJvYV7MmVxu0SK2IfX4_is_k5kskyJOevzfQ6AlLqUiRpyoYPY3mU4grbKEBqnww0U-u5-WzrSxW9i7lGDP0Y6T6suCsSXT1bH-YHCIw8RDiZePDgoRFSHuzx-kMdADTyTntT4YWedDKpZWuPmuZ2XNG9Qgg-5qPxmOPhYUpxSNTfijcVTmjQibGly7_oAbXDxq7_smAdkkz7qzAWL1e0_4TgShzGdwkXV5GQK8yoac14VdSzyOO5Mf03zP9eF4z6mQDDKxfsuqMlfQfKQiGuNxvEZ-1LO5YeKNMrDyGBHlS7wkP_lxxA7agjJhzdznXgogJEhDwbAq0C3vbZkPjU6g87EZmErsHW888g8NGXuw_-bpk7ib1Rb88fqV8ThFE-ZZKojLcraLM0AXXxVo6BTIR8Xw6n8JohbOr1sS6FTnkVnYwC63fsd5yT1ltaQYb8B1RMmiAzbnmvJd3gBTmBAH0GYp0n-h7jeqt0AVSBNG4QWWLFf5ihtAKF6XZyDxkX6mjJv2JoREgNy92NIZ7crDdi10eHqzL-P-YJKySOY94MOFv3k3T7GTTRf9Ehq7q4jnO4EB2g3kG1S2RyEA6J2GdUfWaoy7QnGghaDgvQ1xGy9J9pR8lPQtt2PlmRZkTM40CAy5z6SB0-eb8SBMVtdSH3BWziwBy_3N_bKVJg0TxYsQPy-tuIROnJkJcAIdYfX_d1WmTWGqfiC7sdmqr3E6xWCsW_3vCeE0JSEBsE-IoZnHlJu3cFPcoAyzYv_S7IyKx8d3i4GIYGn99Ti6op-TMxj1CTrCW2ayDjQqntyDNx1dI8h2zuowno8XATgUpIlQa35Q8AEKST-o3SUS6JGJyskEYRgS5Q6JpP23Xyn0Ch-kp_Mhcs_h3ut4zmsh8bGeYAeVA3A4u59a0MTz_FDqzR2C_N7ySKizVYVBRyttIF71oraCADR2m7_6Lki0Qve0ea0_ZuE8tRj22xhbb_cTY-_2CTBwWa8q1r7fh5Xv5yKxXXgT9uUpQhVpe9zsqEEw-a3dh0pOM0wrmr-UU7hPVHjP9589LIQ_5V3WnKzG-dQMJFfwHOdex0SNEXGNglhHQ7LPb-3oLSShN180OVaC2zou0l-A1SZHxwltZ4jXafV4A9NLgKTTR9qJoEY4ip4E36oQufkT2cS9_XRlVLt2w9HOfBA72BSYqiFvu5_JZ3NkPdSSn5D80VpH-nX8V7SkpJsQ8lysmnr-zBfZcCGt9B8daQ_t2n2HlDyJTgfIOdbNPzNT0zMRJelClj7cJocaojq7cy7zr5j6DNkrf9jzGkjH07Q5GmOTBkFv3YOxVorQw_i6WjPiNpBS6a1iCNSNMZzBmTPgHiI0RLy73d1bOqJB14M4JTXpmQjseeAu44ouD2Eg3cZRrVn2Eo-9RB0GQz4hwykAV-8zcB1q2BZVLMsBRgzafGUCpLHQ9soMSTqMIjUxzGpEXRNwRGtTHRUvfPctEumTGsNhBHT4N6DG1j0SvPwbWwTv-yoGGwnPZQZh063M96NjPq2-eqlEfnvCMN4R3dHFeVAOI-SjC2I6LD1nNNF27Z_hmtdoE6mSAViygwrtvlqlP3-3GwTmy2tqLvXpUAKYzxSSaiVcE2pGPiz1hoAu_b4byAX0s21i_sToB5hncU2HRBa1632LWKm1zxPmIBMO6L5oGZXKeicL6DQgdlI7taFstUDoQqikrhE5b2QhsHAccW-yzd7AwoEmU-tSA3rtC42SFl1vCor3M3hQ7bn_BNGl3TvU5YuozuXVNQTPYHulb4LcAyK2gT4ihR35R_HR6Qb58K1PZ6xTRN9Yf4wmnXyIEGQQAc0lKWGjRgCYZNB8socSgez1ChlcBdyCU-wVlTCAuPyqlM5Y36cNedwrL2_2cGawr347s0ZYE4ZoMS9vJfUUEQg4tgOgN6levNyPiUXfJzOSC0C6Fym8cl-zg4EtF9lkl52pQZKGy4lW98AB62ECmZBf9GsXO31OKBoEy_kIrCWetAo4tSSI8cMVC1LuzzY8TkdJbXMNGZ-DbUjSNTHElpKDwRjsThFz7fllb8_PmlMkpZ8s2unNi0gIc5oNk6bfD6Uxvhy6-_zPS2vYjbH_nNJGhhD02fFkrg5G3npZQs0OOUPWntMalMrJKFCwEa0DrsQcx7Sie6wZ-TUOIAvzONWW8Wk-Sty46ejAgo81rf969gbVk6xB8rOImVCUQM2zSRuv9WGY5hIaNxGtcQevfqentAhnk12xx-VDi5SjvKNOzB_jdFZWibz0KJ5s7iO-_9CB9h1N_PwiMlDEa9wTPiREZ7shHJ2aDR8ADKVUTwZbWoaviRKLPx9HIq72iWUu75J-JZtXY2pcO6hGBRkqKNOQfCkNj_HcYpHqp82VN_JuiGHBTKbo5opROzPC-5eiI807pC2_1SggyPlAv6Fj3k7vQ7iSV6jDa3oxiSmm_Bdftw2lsAdhRcbiyo46KrRu8HlW1lGdbZLRnxEr5DwowZ9VrWX3Lk2Peh2Vuy8eO8GeQD1pz7pyNhRYCCgim0Pt5maacPLVHvxF0g5Kz4uvfqj7N5fTYJHvLp7OvUFuFZpNKl_QM6r5Wf59iLMxe99JJUNFW9Rl3yRNFfypBI76cCuZoZfDOSTOz0XlydDphrXi9HJcytGvSbTKey-TfN00z2tNBOzEpsPa2baCebePu-zZdj4lVdFxUfd-hv5ZMkxvsFh-ah-RfHes7FvtQYWr61cobhLPSN7RyGRwAho147xgLkjoAhmbljsBPQKUwgq8cev2YW99VLXWsniEIaq0-PsPT005pfBb2EYTGVlHOQYkNrRIIwdUar2lacrSl2PNFuO8ydHcaHzm0Et2cGyqzp2wortCoku6DMt2FmZrP1WzMmedFtI_AghO3u-5WXXQNSsyXqlPksu0m9Gey7x63WuX-xsDTngasWugx1KK0MWdNAsvNw94BKg_SEcRL4UWOJaKjt8IkOyNN0iSFjea4Jcx1d4y6E0C8kk3hJLRqxDwQec227nuUT2_I7XayIIG-3P5wzHwcNPYA5dPXyNA85KXFYxSn9Eh3wHKk89Oa7rXjG60HSys-WePO1NwfeQ2EhUtBDi7uKHMWAEyDsc_RxM1OyA0GBZ3SJvP-BlOYlEbIXIQjJM0AfKt4_-CmUPMFU_16zmRwcbzNZ4lO1Xj10CLySzpB2gbJBSuaHmJ9sX0nPWV_HUSbcfKloCL8231GzEwolDlOnrAkW6qOPHesGyXsMtgxIC91Ygyuyp8Vhmruvm10I7_mW0AY2w2tUwAYoHs5UjDUk6B-jx3thClRKjLPC6kxKQQfh_YReHwrHi3RfOIckdXYYF7NT1siwEI_ZuTyuGeeBqM0N3WBQLyzgGfh4qLj7QNUfrN6GUOxmomOO5cpaDw6_k0B55UvMocNu9_gvMNp5YELixlCN_mrPVRvUDcAch3iHubbCyJM4O6BPkqT6gfhbYtzSro4mzT7BVYis12YwIbxEimvSBJ6IDyPQiqryy2zoEWaUffvOCxpRqugQhVNivCJDF1T9XOeGFLtHMGu_Ibjt5IMnE7x5_qTAiCRmiaV9KhAV5lwrFD9pFObl1HrfZh1dWZ6JzYU49k-K6UWrMLZxQffnnhveuy5H-RZYCBagZeyzdMnxnjIPYotvC88H2kwnct9vty0o3uC5iGJi95nflFhiVgsqJLXZnvxQ6V1mpV6m-CMFW1gq31SfXCQIeUm4i8WntTlo5sZqgm63NG8-OgZJhI_StE4GNDmRyHraTh8gwGyI8w0hwZg_bB1M1wCAcp4ClWDJmUkY1GKxMQjiII5qp8Pp1dD0HI5q7Oh8ZQK2Fo2Ze9wSTon-dpbPfvgpAWW9Vver4p9WqBGs6toZLeEqJFWHbVNvlwhhrhw0pfhsr8BMhhJveEUNVTnfFwmVJ0aA0FDweBBLUEXMAM-6GO9wAODVYPn_VERttcZySGpT-iFZFXbN0j_ldprReF_3D-vqLwCBtpaEtbUs7zkibneadlsgUo3nU3x7t8_vRHGj-mFJE68AbLoBJjBiorinpsfXTqi1FTMHk2gc6UKlbsW3JESr8iQaGpc9bRjn_SKv7cbLQEaKgXUeFBg3lzlVzHkqGI2v_65_Tdk9-UXqMapZLvi0PR49DkV8Q8176pGVT0knbqy4Z5tpNRvDx98bKEAv8k1-A4QicyDq4cEKZZ3gAHSZugzey1LF20dJPMO1NnZmWnXMcyatyYGHwVN2GkErWgAR3ahwMkRkj5m9ljF6vkXOwuNQtqSQ_lhPQPDigFvH_qAa9q_QK9tC_O1DchxckcuYQzUKfxb52b7sbIWQkYcNdDFXJSy4_bB9nyi08HGa2FLEMBLn3-QtRknLjNW96M4rYaUgSZgPRQ7u1HsyBwP4cTGcwwhu8i-MZ5FwZwLrR6jqidm7yHHOKmj6zauCGgVrELnQvrYsuiUaceaxkLhU7OV5M2W35Q8Yg0u7U_JedQtElRs4q5PJCsDbKzG5WPslNzf7eZliKv4px9_t-bseiUqm_3kgI7iPL18x2eXjU57yLmhIqb7h1TJm2LoNI6lkSgIubtDVHAW56k0LOYZ_CL5BhM7QPZgYYcTmANvRKjE1Ic4fw=",
+          "summary": []
+        },
+        {
+          "id": "msg_0200d32e91fc2dad006b1af8963d6c87d0aeb98182f35f6b0e",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 478,
+                  "start_index": 393,
+                  "title": "Drury Porter Eyecare | Russell Square Independent Opticians",
+                  "url": "https://www.druryportereyecare.co.uk/?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 719,
+                  "start_index": 636,
+                  "title": "Kensington Eye Centre | Independent Opticians, Kensington W8",
+                  "url": "https://kensingtoneyecentre.co.uk/?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "**My pick would be Drury Porter Eyecare**, assuming Russell Square is convenient for you. It looks like the best all-round choice for a routine eye test: it’s an established independent practice, offers a broad range of eye-care services, and says it recommends additional scans when they’re useful and explains any extra fee first. You can book through its website or call **020 7837 3276**. ([druryportereyecare.co.uk](https://www.druryportereyecare.co.uk/?utm_source=openai))\n\nIf you’re nearer west London, I’d choose **Kensington Eye Centre** instead—it includes a 3D OCT scan with every private examination, according to its site. ([kensingtoneyecentre.co.uk](https://kensingtoneyecentre.co.uk/?utm_source=openai))\n\nWhen booking, check the eye-test price and whether any scans are included."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0200d32e91fc2dad006b1af8848edc87d0b73516f87fc1d4eb",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 27887,
+        "input_tokens_details": {
+          "cache_write_tokens": 17134,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 17134
+          },
+          "cached_tokens": 4463
+        },
+        "output_tokens": 713,
+        "output_tokens_details": {
+          "reasoning_tokens": 531
+        },
+        "total_tokens": 28600
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**My pick would be Drury Porter Eyecare**, assuming Russell Square is convenient for you. It looks like the best all-round choice for a routine eye test: it’s an established independent practice, offers a broad range of eye-care services, and says it recommends additional scans when they’re useful and explains any extra fee first. You can book through its website or call **020 7837 3276**. ([druryportereyecare.co.uk](https://www.druryportereyecare.co.uk/?utm_source=openai))\n\nIf you’re nearer west London, I’d choose **Kensington Eye Centre** instead—it includes a 3D OCT scan with every private examination, according to its site. ([kensingtoneyecentre.co.uk](https://kensingtoneyecentre.co.uk/?utm_source=openai))\n\nWhen booking, check the eye-test price and whether any scans are included."
+    }
+  }
+}

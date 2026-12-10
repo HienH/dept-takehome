@@ -1,0 +1,54 @@
+{
+  "answerId": "free-eye-test--chatgpt--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:25+00:00",
+  "usage": {
+    "inputTokens": 2108,
+    "outputTokens": 252,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.006736,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "My Eyes Opticians",
+        "Eyes London",
+        "Eyecloud Opticians"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "My Eyes Opticians, 68 Exmouth Market, EC1R 4QP — 020 7278 8480",
+          "kind": "service",
+          "business": "My Eyes Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Eyes London, 130 Roman Road, E2 0RN — 020 8980 3872",
+          "kind": "service",
+          "business": "Eyes London",
+          "aboutBrand": false
+        },
+        {
+          "text": "Eyecloud Opticians, 15 Kingsland High Street, Dalston, E8 2JS — 020 7923 1852",
+          "kind": "service",
+          "business": "Eyecloud Opticians",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

@@ -1,0 +1,825 @@
+{
+  "answerId": "eye-test-sunday--gemini--run2",
+  "questionId": "eye-test-sunday",
+  "engine": "gemini",
+  "run": 2,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:10:47+00:00",
+  "prompt": "Is there anywhere in London I can book an eye test on a Sunday?",
+  "attempts": 1,
+  "reply": {
+    "text": "Yes—many opticians across London are open on Sundays and offer eye test appointments, particularly in central London, major shopping centres, and busy high streets. Sunday hours are shorter than weekday hours, and weekend slots fill up quickly, so it is best to book online in advance.\n\nHere are reliable options across London with Sunday opening hours:\n\n### 1. Major High Street Chains\nNot every branch opens on Sundays, so check the store's online booking calendar to confirm an optometrist is scheduled for that day.\n\n* **Specsavers** (typically open Sundays 10:00–17:00)\n  * **Central:** Tottenham Court Road (10:00–18:30), Victoria / Cathedral Walk (10:00–17:00)\n  * **North:** Camden Town\n  * **East:** Stratford\n  * **South:** Brixton\n* **Boots Opticians**\n  * **Central:** Sedley Place / just off Oxford Street (12:00–18:00), Tottenham Court Road (12:00–18:00)\n  * **West:** Kensington High Street (12:00–18:00)\n  * **East:** Westfield Stratford City (12:00–17:00)\n  * **North:** Muswell Hill (10:00–16:00), Camden High Street (11:00–16:00)\n  * **South:** Clapham High Street (11:00–17:00), Wimbledon Quarter (11:00–17:00)\n* **Vision Express**\n  * **Central:** Oxford Street East (11:00–18:00)\n  * **West:** Chelsea King’s Road (11:00–17:00)\n  * **East:** Canary Wharf (12:00–18:00), Westfield Stratford City (12:00–18:00)\n\n### 2. Shopping Centres & Boutique Opticians\n* **Westfield London (White City):** Both **David Clulow Opticians** (inside John Lewis, 11:30–18:00) and **Optical Express** (12:00–18:00) operate on Sundays.\n* **Westfield Stratford City:** Along with Boots and Vision Express, **David Clulow Opticians** (inside John Lewis, 12:00–18:00) is open Sundays.\n* **Ace & Tate:** Several central and neighbourhood locations offer Sunday eye tests, including **Covent Garden** (Earlham Street, 11:00–18:00) and **Soho** (Brewer Street). *(Note: their tests are geared toward adults aged 16+ and are £25 or free with a frame purchase.)*\n* **Independent Practices:** Some neighbourhood clinics open on Sundays as well—for example, **East Street Eye Clinic** in Walworth/Southwark (SE17) opens Sundays 10:00–17:00.\n\n### Quick Tips for Booking\n* **Verify optometrist availability:** Entering your postcode on the Specsavers, Boots Opticians, or Vision Express website will let you filter specifically for available Sunday appointment slots rather than just retail opening hours.\n* **NHS Eye Tests:** If you qualify for a free NHS sight test, it is still free on Sundays at participating stores.\n* **Urgent Eye Issues:** If you have a sudden eye problem rather than a routine check-up, many routine opticians cannot treat emergencies on Sundays—call **NHS 111** for guidance or go to A&E (such as Moorfields Eye Hospital) for serious injuries or sudden vision changes.",
+    "citations": [
+      {
+        "url": "https://www.eyetest.co.uk/find/weekend-eye-test",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.aceandtate.com/ie/book-appointment/london-brewer-street",
+        "domain": "aceandtate.com",
+        "title": "aceandtate.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.findhours.co.uk/pharmacies/boots-opticians-hours",
+        "domain": "findhours.co.uk",
+        "title": "findhours.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/stores/victoria",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://stratford.opendi.co.uk/1473520.html",
+        "domain": "stratford.opendi.co.uk",
+        "title": "opendi.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://camden-town.opendi.co.uk/1473841.html",
+        "domain": "camden-town.opendi.co.uk",
+        "title": "opendi.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://london.cylex-uk.co.uk/company/specsavers-opticians---brixton-13830922.html",
+        "domain": "london.cylex-uk.co.uk",
+        "title": "cylex-uk.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/stores/tottenhamcourtroad",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.odycy.com/providers/specsavers--camden-town",
+        "domain": "odycy.com",
+        "title": "odycy.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/london-tottenham-court-road-w1t-1be-3388",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/london-kensington-w8-5sf-3373",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/london-kensington-w8-5sf-3373",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.stratfordhealthcentre.co.uk/pages/minor-eye-conditions-services",
+        "domain": "stratfordhealthcentre.co.uk",
+        "title": "stratfordhealthcentre.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://pecelc.wordpress.com/newham/",
+        "domain": "pecelc.wordpress.com",
+        "title": "wordpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/london-muswell-hill-n10-1bs-3170",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.doctify.com/uk/practice/boots-opticians-camden-high-street",
+        "domain": "doctify.com",
+        "title": "doctify.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/london-clapham-high-street-sw4-7ss-3174",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://wimbledonquarter.com/space/boots-opticians/",
+        "domain": "wimbledonquarter.com",
+        "title": "wimbledonquarter.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/london/london-oxford-street-east",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/chelsea/london-chelsea-kings-road",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/london/london-canary-wharf",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/london/london-stratford-westfield",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.davidclulow.com/stores/london/london-white-city-david-clulow-at-john-lewis",
+        "domain": "davidclulow.com",
+        "title": "davidclulow.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.yell.com/biz/optical-express-london-6479350/",
+        "domain": "yell.com",
+        "title": "yell.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.davidclulow.com/stores/london/london-stratford-david-clulow-at-john-lewis",
+        "domain": "davidclulow.com",
+        "title": "davidclulow.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.coventgarden.london/brand-directory/ace-tate",
+        "domain": "coventgarden.london",
+        "title": "coventgarden.london",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/opticians/ace-and-tate/london",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eaststreeteyeclinic.co.uk/",
+        "domain": "eaststreeteyeclinic.co.uk",
+        "title": "eaststreeteyeclinic.co.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:bootsopticians.com london \"Sunday\"",
+      "\"specsavers\" \"oxford street\" OR \"stratford\" OR \"westfield\" \"sun\" OR \"sunday\" opening hours",
+      "\"ace & tate\" london sunday eye test",
+      "book eye test on sunday london",
+      "\"boots opticians\" london sunday eye test opening hours",
+      "\"specsavers\" \"oxford street\" OR \"tottenham court road\" OR \"brixton\" OR \"camden\" \"sunday\" london",
+      "site:specsavers.co.uk \"Tottenham Court Road\" \"Sun.\"",
+      "specsavers london open sunday eye test",
+      "\"westfield london\" opticians sunday opening hours",
+      "vision express london open sunday eye test",
+      "site:visionexpress.com \"Canary Wharf\" \"Sunday\"",
+      "opticians open sunday westfield london stratford"
+    ],
+    "usage": {
+      "inputTokens": 234,
+      "outputTokens": 3950,
+      "reasoningTokens": 2592,
+      "searchCalls": 12,
+      "costUsd": 0.197976,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Is there anywhere in London I can book an eye test on a Sunday?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "Yes—many opticians across London are open on Sundays and offer eye test appointments, particularly in central London, major shopping centres, and busy high streets. Sunday hours are shorter than weekday hours, and weekend slots fill up quickly, so it is best to book online in advance.\n\nHere are reliable options across London with Sunday opening hours:\n\n### 1. Major High Street Chains\nNot every branch opens on Sundays, so check the store's online booking calendar to confirm an optometrist is scheduled for that day.\n\n* **Specsavers** (typically open Sundays 10:00–17:00)\n  * **Central:** Tottenham Court Road (10:00–18:30), Victoria / Cathedral Walk (10:00–17:00)\n  * **North:** Camden Town\n  * **East:** Stratford\n  * **South:** Brixton\n* **Boots Opticians**\n  * **Central:** Sedley Place / just off Oxford Street (12:00–18:00), Tottenham Court Road (12:00–18:00)\n  * **West:** Kensington High Street (12:00–18:00)\n  * **East:** Westfield Stratford City (12:00–17:00)\n  * **North:** Muswell Hill (10:00–16:00), Camden High Street (11:00–16:00)\n  * **South:** Clapham High Street (11:00–17:00), Wimbledon Quarter (11:00–17:00)\n* **Vision Express**\n  * **Central:** Oxford Street East (11:00–18:00)\n  * **West:** Chelsea King’s Road (11:00–17:00)\n  * **East:** Canary Wharf (12:00–18:00), Westfield Stratford City (12:00–18:00)\n\n### 2. Shopping Centres & Boutique Opticians\n* **Westfield London (White City):** Both **David Clulow Opticians** (inside John Lewis, 11:30–18:00) and **Optical Express** (12:00–18:00) operate on Sundays.\n* **Westfield Stratford City:** Along with Boots and Vision Express, **David Clulow Opticians** (inside John Lewis, 12:00–18:00) is open Sundays.\n* **Ace & Tate:** Several central and neighbourhood locations offer Sunday eye tests, including **Covent Garden** (Earlham Street, 11:00–18:00) and **Soho** (Brewer Street). *(Note: their tests are geared toward adults aged 16+ and are £25 or free with a frame purchase.)*\n* **Independent Practices:** Some neighbourhood clinics open on Sundays as well—for example, **East Street Eye Clinic** in Walworth/Southwark (SE17) opens Sundays 10:00–17:00.\n\n### Quick Tips for Booking\n* **Verify optometrist availability:** Entering your postcode on the Specsavers, Boots Opticians, or Vision Express website will let you filter specifically for available Sunday appointment slots rather than just retail opening hours.\n* **NHS Eye Tests:** If you qualify for a free NHS sight test, it is still free on Sundays at participating stores.\n* **Urgent Eye Issues:** If you have a sudden eye problem rather than a routine check-up, many routine opticians cannot treat emergencies on Sundays—call **NHS 111** for guidance or go to A&E (such as Moorfields Eye Hospital) for serious injuries or sudden vision changes.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:10:47 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=24303",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "Yes—many opticians across London are open on Sundays and offer eye test appointments, particularly in central London, major shopping centres, and busy high streets. Sunday hours are shorter than weekday hours, and weekend slots fill up quickly, so it is best to book online in advance.\n\nHere are reliable options across London with Sunday opening hours:\n\n### 1. Major High Street Chains\nNot every branch opens on Sundays, so check the store's online booking calendar to confirm an optometrist is scheduled for that day.\n\n* **Specsavers** (typically open Sundays 10:00–17:00)\n  * **Central:** Tottenham Court Road (10:00–18:30), Victoria / Cathedral Walk (10:00–17:00)\n  * **North:** Camden Town\n  * **East:** Stratford\n  * **South:** Brixton\n* **Boots Opticians**\n  * **Central:** Sedley Place / just off Oxford Street (12:00–18:00), Tottenham Court Road (12:00–18:00)\n  * **West:** Kensington High Street (12:00–18:00)\n  * **East:** Westfield Stratford City (12:00–17:00)\n  * **North:** Muswell Hill (10:00–16:00), Camden High Street (11:00–16:00)\n  * **South:** Clapham High Street (11:00–17:00), Wimbledon Quarter (11:00–17:00)\n* **Vision Express**\n  * **Central:** Oxford Street East (11:00–18:00)\n  * **West:** Chelsea King’s Road (11:00–17:00)\n  * **East:** Canary Wharf (12:00–18:00), Westfield Stratford City (12:00–18:00)\n\n### 2. Shopping Centres & Boutique Opticians\n* **Westfield London (White City):** Both **David Clulow Opticians** (inside John Lewis, 11:30–18:00) and **Optical Express** (12:00–18:00) operate on Sundays.\n* **Westfield Stratford City:** Along with Boots and Vision Express, **David Clulow Opticians** (inside John Lewis, 12:00–18:00) is open Sundays.\n* **Ace & Tate:** Several central and neighbourhood locations offer Sunday eye tests, including **Covent Garden** (Earlham Street, 11:00–18:00) and **Soho** (Brewer Street). *(Note: their tests are geared toward adults aged 16+ and are £25 or free with a frame purchase.)*\n* **Independent Practices:** Some neighbourhood clinics open on Sundays as well—for example, **East Street Eye Clinic** in Walworth/Southwark (SE17) opens Sundays 10:00–17:00.\n\n### Quick Tips for Booking\n* **Verify optometrist availability:** Entering your postcode on the Specsavers, Boots Opticians, or Vision Express website will let you filter specifically for available Sunday appointment slots rather than just retail opening hours.\n* **NHS Eye Tests:** If you qualify for a free NHS sight test, it is still free on Sundays at participating stores.\n* **Urgent Eye Issues:** If you have a sudden eye problem rather than a routine check-up, many routine opticians cannot treat emergencies on Sundays—call **NHS 111** for guidance or go to A&E (such as Moorfields Eye Hospital) for serious injuries or sudden vision changes.",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=site:bootsopticians.com+london+%22Sunday%22&client=app-vertex-grounding&safesearch=active\">site:bootsopticians.com london &quot;Sunday&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22specsavers%22+%22oxford+street%22+OR+%22stratford%22+OR+%22westfield%22+%22sun%22+OR+%22sunday%22+opening+hours&client=app-vertex-grounding&safesearch=active\">&quot;specsavers&quot; &quot;oxford street&quot; OR &quot;stratford&quot; OR &quot;westfield&quot; &quot;sun&quot; OR &quot;sunday&quot; opening hours</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22ace+%26+tate%22+london+sunday+eye+test&client=app-vertex-grounding&safesearch=active\">&quot;ace &amp; tate&quot; london sunday eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=book+eye+test+on+sunday+london&client=app-vertex-grounding&safesearch=active\">book eye test on sunday london</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22boots+opticians%22+london+sunday+eye+test+opening+hours&client=app-vertex-grounding&safesearch=active\">&quot;boots opticians&quot; london sunday eye test opening hours</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22specsavers%22+%22oxford+street%22+OR+%22tottenham+court+road%22+OR+%22brixton%22+OR+%22camden%22+%22sunday%22+london&client=app-vertex-grounding&safesearch=active\">&quot;specsavers&quot; &quot;oxford street&quot; OR &quot;tottenham court road&quot; OR &quot;brixton&quot; OR &quot;camden&quot; &quot;sunday&quot; london</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=site:specsavers.co.uk+%22Tottenham+Court+Road%22+%22Sun.%22&client=app-vertex-grounding&safesearch=active\">site:specsavers.co.uk &quot;Tottenham Court Road&quot; &quot;Sun.&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=specsavers+london+open+sunday+eye+test&client=app-vertex-grounding&safesearch=active\">specsavers london open sunday eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22westfield+london%22+opticians+sunday+opening+hours&client=app-vertex-grounding&safesearch=active\">&quot;westfield london&quot; opticians sunday opening hours</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=vision+express+london+open+sunday+eye+test&client=app-vertex-grounding&safesearch=active\">vision express london open sunday eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=site:visionexpress.com+%22Canary+Wharf%22+%22Sunday%22&client=app-vertex-grounding&safesearch=active\">site:visionexpress.com &quot;Canary Wharf&quot; &quot;Sunday&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=opticians+open+sunday+westfield+london+stratford&client=app-vertex-grounding&safesearch=active\">opticians open sunday westfield london stratford</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQWTGy64ZSJtEdVgAHEyIIUKzyiagrKvoekHjmLQYu-Et1Q8J9dnA2Oc8YWSiTVzdoycL6-WdSHRvGQ6RFPbaEQF0_SaEToopvnNHQXrVtVjOqoVNmiulvqoDkrQ-rat8n9h4pDA==",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1pkt7C4Aba6tZdBHfCoRueh9hk34cfOtxwjQuscf19NDi24lgYv0ojHxQ96SI4Gent3JROAbEgS4RVWPij1-6IbobM9mnhCG75uTSDF6T7CsQl8HCjuWsWZUCDpW4CkXYUGe_Bvz4pdfBMaFMy-B3kJ8mDHOIizxB",
+                  "title": "aceandtate.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRxjsjudgt2ojrhJValfunaR2z_KrY5ej_vXt4CMIj0q605XTWmCDMq_BbLUBh6zpK7Mbys0JO4BqH5y5ipmvFVVwqTzi60a7VgYpVD5SdT6Ci3I-RU19NarI_hlFRq21-Y0k5j53m2q_GJ1rhDj-RGc0=",
+                  "title": "findhours.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzAdYox3AD6hlvcomeFJXcp0f_tI0VGgR4BYHhdteDELzUlXm6ckE6vm7RwZt9sDPxyt2coHozLQdjn62M1w-FlzUVJkmR_4hgcCyrkxENCbCBW2LtdUq34oOsH9ryEsqVxA==",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkb3Dbc_PDayjetSKkZwPHoP6lgBDxrzjiLN4Z1EWc0E_-IwV2fryRTaZ_XOlTbTU8sLE13xz5U1kSHqSiks5ZcviDU9UEUJY7A_fposJmzOvLM16ZOAl-RlLa0AELc8LO",
+                  "title": "opendi.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEh07UAppATqDY4FvlULuofOX6pKGjnqkuKnm3pnqONEgBHbYDsIkzV0Bj4HDcQB3_88r3opcaA32pyFZcfiFRwucBExzXts0Yh-jZLjrZrckHMKbDkJFA9WI_fsbtN7ieI3g==",
+                  "title": "opendi.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIMjSZdUqx6hqCAr73LzRP7r0HJgbIJBnZsEu1jumS1iLFf-e_AJb7E9Pzl2XSQnS72gdiFrYL1tUItS7oj95qC4G_UE1aO5snrp-ocTQAVg9RoyMLl_WDmIGBqjQ26vQ97taaeccfjwfEO2pbEc-D2_CaUzKAX7CM8XEwoR9q2leBRfa1I5o=",
+                  "title": "cylex-uk.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPByPUz9Jxi7j-npi1snEOOooWBYlD4V1m6kdd4bw6M8I-Au8Zvm3nh6XRky4IAJuE8Vcct7N1NUH0kvBIP6eLG3eByI-zI1x-aPq9s_6eb-k0I4r1jeIxmqtbhnvkMhYM8CCReGkc1TUfwA==",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoZOpklp1fHwa4GFz5AT0p6fiiJ2M9TJz-lsuoQOqhqZFjNp6uIAjbV_Yh1qq0MSCheRG2lKHLAUv3hMm2UtAKYOcXDAkKcez5K2UM4e2Q_vTV8oqsfMTRBNBUXAiNHSrOkXpopD_8w28_q_g=",
+                  "title": "odycy.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbGgInIvtopwoGEmXXxWUPwMG0kP4zXtZHF7xHc4gfPXJIDOUshjTCitfqqU_3DJfFoOWXTzSew3ae3DIrfz3RAffATzWFuMuHYhZUI2VuK9I_msjRDweCFRXI5-br2M59C5cQib-9vDSE6VeVnPZnx7uuBUUmhHOpHbI=",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUK162SYJtFJny732IuohE6Pxmoclq1ULzaT1NuiWbB1A3mUz8s0irGA79qj97pCz687XZeAv8MAAn7LJ_Uk71fCiM248KVWDOCO2cjwOvie1HvUKHXz462gqycpcfdiSyjiK8RcNCead6q_VJqFM7xCqb2KR2ED-Sp3gnYg5A83U9mw==",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvo8K6V-3d_yadzQxPDr-gL-Ll00EYhMIPIbRDWSWPvq5ydYcfoJ1owywNc1y4LAVsVSHdXIuXwWfHRmrcWHP3l9VFjFd_UwocpwgWANrXbm3VqELfZVE9Ur9iUNON3OuAOt5-HDSYuxffPbZSxUD_l6aE3YmuR587",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxKYbK4lutl7JEuytClgMpuc1t06vNc2NzBiAGT4CWTLv6XRxPiHbrSLX36TfooaD3IT9IO4MPaHn74HFpboUCSjRKMEm4fpRsqFaqlELzbobHy5Ay4DQSk17e2v4V2DWLnOiJh8UQhZ26uVViGhOyFFamkRSYuMs=",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAQAit6m2A7agDSawcfbMgFg9Zi4baQfco3VfTbCFSC0B9TKrX6vfb8NvnqloaVnytahFRGLa8EJLrtc_NPQQfj0117gUj3O3gETCjdrXf5EnXdxFdBrg4RepFRS7te-W2qYQlV0gIpCpV6IsoqFO4Q61xTUGrnXr7xRZfizTYvxM=",
+                  "title": "stratfordhealthcentre.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXovkN0Tu5kKm1xKyDPgL0LbkxpRRgsEv_m0-rywC3QOGftcomZn5P50qaR6l7YedX2vUvxKLQmcxH_hMpKOU5Hf9tBQr7iBXu3ATOG7MlsU8HFT2fxfVDog==",
+                  "title": "wordpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRZlQCMGKSq98YKZJNcoeR7sdYtqVOeF6l067fs570WHcjW90FloTRvXxFNGISmd77f4lkzdlBPR6HxI-wS0qA1DRZyC56kt3ueeOz46IXuIfSk1BTbQ-KWrp3Q8mOkaLD890tjPVgOoDe8n7RvJPPaa3Kw50gEizHn10=",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE_uiN48ck4P2g0DVGlHGY-ouU6b0O0ROQlcLr8qt27Rfy_2gqObiwSzeddE8FOteOKl26ONJ0A7tswQYKC1l6CxJxSJfF1Vya19WTnA96BejtOQsictNkQ2ITX49JWzGhjqBo23Irc07nJaMrYxeM7pXTMwp2wQ0ix78G",
+                  "title": "doctify.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzCzdMPsJJEK2mdw0a7VprvP1hEl3oSctBz0Z6afTCAvXqWxzqzGEoHHzJjnx67pKHg_gGw5SHlsF7VLRnPpzQNEhOD-F5qJeVNQW-NIpxzWMGWTH99YBH8CWE8N_cdp9zCtqfpp4RD2yOoO-Edq-jkDnmZ-1YllfCnCgefnI520W7",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHM1gVgHR5wHrbvsbItvX6y-4Rn5IQ04dSoKxIw8uwukp27FIv_q7-GnqBTq0fsQEDheA0gmBIkZ8eejQFdkuwwYIEdlC1IBF39eDrfAW6HSqZVw4sL-IEl0pcwm0fKPjztoG4dCb0_kY=",
+                  "title": "wimbledonquarter.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYaNgqyoq1QYMtpEWE9LaFZzJGhaChb4mEVabdNWVON1KD8g4s1_j9zn3FW23Na7b-gHrQcFFbwJdrfdKzeHIvuxBX1bjMrywacR4DbTCjolP0-JLFVDQ6IbklEpgqx8bX1ZTsxBnY-cutWAlBVI7eSr6xNX9kwjJ7wpVNarc=",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPnwIAuwzPUnwbzeo2l76wLP6zyvg5aphOhfkxcfE9Dc7MsBiB62pxEJWKNiR4OZkpjd1sLv8-6I5s5arPYRiNkJ1TWWQq220zowJ383K89iPmfiHGrzKS870tltIh65vRoxHxHbiI5LbzzrosyB6X7_jucP26dR9tjsHvGORj",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiy-RsQpMg0y3d0eYGdZoTv8261SIsEN2z58dZSHkfhlQc9Lz9n_nYe2BXTy9yNUJBqhB_PbvEzSXa4SXQAZJBX2NNEw4uyB5VcxptFZUW1Dm_wUxycgg-VkeWZCO_VTH2yfAneQxr84oR0Q0mN1XAsiarTjWaWw==",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgfyRCmy_uO8VREKWNLYVQDX7oti3Yh-bk2bXWeyrLO1IUk_1vlWk81aa8fZtI3FVJPNyJrYjwji-Z4RexySqtJWwVFbRtNZoflHmU7ub4afwiWxe9_AZLaTD1UlaKz0h6mBmDvdrPLnU8NBV4OZTfkq-9QEDdB8yIZl94TF5a",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUZVuWQhv0QLS22E1DVl8TO1H8YXI5I-SYxevcEbdGE5MGip4NmCjimI9AvFDYasn5t6ADA58ZLQQwYBy8cYBYDiuDTcqA_7UNT2nwyxF8bTst_zWwuGU-Zm-LuwEi15jSoWWStrHRl_UXf7FK0SEy1ND4JXVhSugZQHf6wstlkXExkJ7IKn-0Xvco",
+                  "title": "davidclulow.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo6lZKeXjpSo_3uGxTvTlOqx3leVUJdS-dj-A398ukYJSzKfoBGAv4uibP13NbrdfqPt8pIlhCe2YCAnFeAk3BUydKazhiBC1S-KSekKfW48CCZqgLghxv6pDjfqTNpWwZ_3mAq7ypCRvGDVcL",
+                  "title": "yell.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5YctpbwMnkXDz6dfk13TtO1w2nnQvN0xyd_A4tXjNVeiZfJcm3AY4nsbUhn_UfUKngKQOGUFcSID0KIeXxdCmBs0jzCm5xlJ_YJM5bKe1oGmoSpXqAxGwv1RLhPNFx5MlfrsKlr6iodOsx17cqEcWoySIMK-4JUiJohlNqp-aAiClFCfs4QUfrgOv",
+                  "title": "davidclulow.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbN8OsUqRmjtAhiDOKEdTCNzRXCBDy6vv0EuAn8P_P0qnUtAexXl069vLaeQQcKfTJQ5s-uxRWDrpBv0Cxzj53u3gdAzIlvkTQ6b5j6pLZIkkA-u1HX0xYuagQQ2vHDqaCjIDgb1WEsAQftb20ZQ==",
+                  "title": "coventgarden.london"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNhqSTzDFM2K8iECpLibl2Vk_vVNRLT6v_-MyIaj9OpvC-tKGX90m8hZQMrOHkRfR8Al05PaAq6XyKxa_9Hx2VXtGieaybD1tzoSh1MS8jrwe90zR71lKR6aMIm964XXWotEb3aTCvRXpEBvC_",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG48PCJT8Nn2AVHpi2gTzLsZ19t5wfRCBKnEyw61xNom3hVUmrVQNYjs7n2d8gAi4sVt1_ZkjL7P6fD4fTyu_jyKd7DTt0gbeFIP3IUgCE5dKJO38OoUhaXrjrag==",
+                  "title": "eaststreeteyeclinic.co.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "endIndex": 165,
+                  "text": "Yes—many opticians across London are open on Sundays and offer eye test appointments, particularly in central London, major shopping centres, and busy high streets"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 167,
+                  "endIndex": 286,
+                  "text": "Sunday hours are shorter than weekday hours, and weekend slots fill up quickly, so it is best to book online in advance"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 389,
+                  "endIndex": 422,
+                  "text": "Not every branch opens on Sundays"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 389,
+                  "endIndex": 520,
+                  "text": "Not every branch opens on Sundays, so check the store's online booking calendar to confirm an optometrist is scheduled for that day"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 525,
+                  "endIndex": 578,
+                  "text": "**Specsavers** (typically open Sundays 10:00–17:00)"
+                },
+                "groundingChunkIndices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 583,
+                  "endIndex": 632,
+                  "text": "**Central:** Tottenham Court Road (10:00–18:30)"
+                },
+                "groundingChunkIndices": [
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 583,
+                  "endIndex": 675,
+                  "text": "**Central:** Tottenham Court Road (10:00–18:30), Victoria / Cathedral Walk (10:00–17:00)"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 680,
+                  "endIndex": 702,
+                  "text": "**North:** Camden Town"
+                },
+                "groundingChunkIndices": [
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 707,
+                  "endIndex": 726,
+                  "text": "**East:** Stratford"
+                },
+                "groundingChunkIndices": [
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 731,
+                  "endIndex": 749,
+                  "text": "**South:** Brixton"
+                },
+                "groundingChunkIndices": [
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 776,
+                  "endIndex": 842,
+                  "text": "**Central:** Sedley Place / just off Oxford Street (12:00–18:00)"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 776,
+                  "endIndex": 880,
+                  "text": "**Central:** Sedley Place / just off Oxford Street (12:00–18:00), Tottenham Court Road (12:00–18:00)"
+                },
+                "groundingChunkIndices": [
+                  10
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 885,
+                  "endIndex": 933,
+                  "text": "**West:** Kensington High Street (12:00–18:00)"
+                },
+                "groundingChunkIndices": [
+                  11,
+                  12
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 938,
+                  "endIndex": 988,
+                  "text": "**East:** Westfield Stratford City (12:00–17:00)"
+                },
+                "groundingChunkIndices": [
+                  13,
+                  14
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 993,
+                  "endIndex": 1032,
+                  "text": "**North:** Muswell Hill (10:00–16:00)"
+                },
+                "groundingChunkIndices": [
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 993,
+                  "endIndex": 1068,
+                  "text": "**North:** Muswell Hill (10:00–16:00), Camden High Street (11:00–16:00)"
+                },
+                "groundingChunkIndices": [
+                  16
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1073,
+                  "endIndex": 1119,
+                  "text": "**South:** Clapham High Street (11:00–17:00)"
+                },
+                "groundingChunkIndices": [
+                  17
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1073,
+                  "endIndex": 1154,
+                  "text": "**South:** Clapham High Street (11:00–17:00), Wimbledon Quarter (11:00–17:00)"
+                },
+                "groundingChunkIndices": [
+                  18
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1180,
+                  "endIndex": 1227,
+                  "text": "**Central:** Oxford Street East (11:00–18:00)"
+                },
+                "groundingChunkIndices": [
+                  19
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1232,
+                  "endIndex": 1279,
+                  "text": "**West:** Chelsea King’s Road (11:00–17:00)"
+                },
+                "groundingChunkIndices": [
+                  20
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1284,
+                  "endIndex": 1322,
+                  "text": "**East:** Canary Wharf (12:00–18:00)"
+                },
+                "groundingChunkIndices": [
+                  21
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1284,
+                  "endIndex": 1364,
+                  "text": "**East:** Canary Wharf (12:00–18:00), Westfield Stratford City (12:00–18:00)"
+                },
+                "groundingChunkIndices": [
+                  22
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1413,
+                  "endIndex": 1514,
+                  "text": "**Westfield London (White City):** Both **David Clulow Opticians** (inside John Lewis, 11:30–18:00)"
+                },
+                "groundingChunkIndices": [
+                  23
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1413,
+                  "endIndex": 1554,
+                  "text": "**Westfield London (White City):** Both **David Clulow Opticians** (inside John Lewis, 11:30–18:00) and **Optical Express** (12:00–18:00)"
+                },
+                "groundingChunkIndices": [
+                  24
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1577,
+                  "endIndex": 1623,
+                  "text": "**Westfield Stratford City:** Along with Boots"
+                },
+                "groundingChunkIndices": [
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1577,
+                  "endIndex": 1642,
+                  "text": "**Westfield Stratford City:** Along with Boots and Vision Express"
+                },
+                "groundingChunkIndices": [
+                  22
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1577,
+                  "endIndex": 1721,
+                  "text": "**Westfield Stratford City:** Along with Boots and Vision Express, **David Clulow Opticians** (inside John Lewis, 12:00–18:00) is open Sundays"
+                },
+                "groundingChunkIndices": [
+                  25
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1725,
+                  "endIndex": 1868,
+                  "text": "**Ace & Tate:** Several central and neighbourhood locations offer Sunday eye tests, including **Covent Garden** (Earlham Street, 11:00–18:00)"
+                },
+                "groundingChunkIndices": [
+                  26
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1725,
+                  "endIndex": 1897,
+                  "text": "**Ace & Tate:** Several central and neighbourhood locations offer Sunday eye tests, including **Covent Garden** (Earlham Street, 11:00–18:00) and **Soho** (Brewer Street)"
+                },
+                "groundingChunkIndices": [
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1899,
+                  "endIndex": 1995,
+                  "text": "*(Note: their tests are geared toward adults aged 16+ and are £25 or free with a frame purchase"
+                },
+                "groundingChunkIndices": [
+                  27,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2001,
+                  "endIndex": 2177,
+                  "text": "**Independent Practices:** Some neighbourhood clinics open on Sundays as well—for example, **East Street Eye Clinic** in Walworth/Southwark (SE17) opens Sundays 10:00–17:00"
+                },
+                "groundingChunkIndices": [
+                  28
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2444,
+                  "endIndex": 2556,
+                  "text": "**NHS Eye Tests:** If you qualify for a free NHS sight test, it is still free on Sundays at participating stores"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2560,
+                  "endIndex": 2831,
+                  "text": "**Urgent Eye Issues:** If you have a sudden eye problem rather than a routine check-up, many routine opticians cannot treat emergencies on Sundays—call **NHS 111** for guidance or go to A&E (such as Moorfields Eye Hospital) for serious injuries or sudden vision changes"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "site:bootsopticians.com london \"Sunday\"",
+              "\"specsavers\" \"oxford street\" OR \"stratford\" OR \"westfield\" \"sun\" OR \"sunday\" opening hours",
+              "\"ace & tate\" london sunday eye test",
+              "book eye test on sunday london",
+              "\"boots opticians\" london sunday eye test opening hours",
+              "\"specsavers\" \"oxford street\" OR \"tottenham court road\" OR \"brixton\" OR \"camden\" \"sunday\" london",
+              "site:specsavers.co.uk \"Tottenham Court Road\" \"Sun.\"",
+              "specsavers london open sunday eye test",
+              "\"westfield london\" opticians sunday opening hours",
+              "vision express london open sunday eye test",
+              "site:visionexpress.com \"Canary Wharf\" \"Sunday\"",
+              "opticians open sunday westfield london stratford"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "H_kaa7m3C9_OjuMP84i2gAE",
+      "usageMetadata": {
+        "promptTokenCount": 234,
+        "candidatesTokenCount": 1358,
+        "totalTokenCount": 4184,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 234
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1358
+          }
+        ],
+        "thoughtsTokenCount": 2592,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

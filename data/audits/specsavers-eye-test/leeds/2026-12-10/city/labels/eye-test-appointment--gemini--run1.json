@@ -1,0 +1,108 @@
+{
+  "answerId": "eye-test-appointment--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:46+00:00",
+  "usage": {
+    "inputTokens": 3923,
+    "outputTokens": 1965,
+    "reasoningTokens": 1203,
+    "searchCalls": 0,
+    "costUsd": 0.027496,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Vision Express",
+        "Boots Opticians",
+        "Asda Opticians",
+        "Yorkshire Eye Clinic",
+        "Eye Room",
+        "David Clulow",
+        "Ace & Tate",
+        "Jimmy Fairly"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "even late-night branches like Specsavers White Rose close by 9:00 PM and won't have testing slots left tonight",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Crown Point Shopping Park: Junction St, LS10 1ET (open until 8:00 PM on Fridays)",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "White Rose Shopping Centre: LS11 (open until 8:00 PM on Fridays",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Trinity Leeds: 2nd Floor, 312 Albion St, LS1 5AT (0113 242 5831, open 9:00 AM–6:00 PM)",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "White Rose Centre: Unit 54, LS11 8LL (0113 272 3545, open 9:00 AM–8:00 PM)",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "£24 private / free NHS",
+          "kind": "price",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "open 7 days, online booking available for NHS & private tests",
+          "kind": "hours",
+          "business": "Yorkshire Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "online booking available for NHS & private tests",
+          "kind": "service",
+          "business": "Yorkshire Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "online booking available",
+          "kind": "service",
+          "business": "Eye Room",
+          "aboutBrand": false
+        },
+        {
+          "text": "call a couple of branches right when they open (8:30–9:00 AM) tomorrow to ask for same-day cancellations",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "highest-capacity clinics with the most optometrists, so best odds of next-day availability",
+        "retail-park branches (Crown Point, White Rose) give a better chance of a gap than Albion Street",
+        "both stay open until 8:00 PM on Fridays",
+        "standard private test is £25, free if NHS-eligible",
+        "OCT scan is only up to £10 extra"
+      ]
+    }
+  }
+}

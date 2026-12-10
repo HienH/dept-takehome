@@ -1,0 +1,69 @@
+{
+  "answerId": "cheap-eye-test--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:16:14+00:00",
+  "usage": {
+    "inputTokens": 1784,
+    "outputTokens": 349,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.007058,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers, Crown Point",
+        "Asda Opticians",
+        "Eye Room, Leeds city centre"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "the store is advertising 50% off its £25 eye test, so £12.50",
+          "kind": "price",
+          "business": "Specsavers, Crown Point",
+          "aboutBrand": true
+        },
+        {
+          "text": "The voucher is valid for an appointment on or before 7 January 2027",
+          "kind": "service",
+          "business": "Specsavers, Crown Point",
+          "aboutBrand": true
+        },
+        {
+          "text": "It excludes an OCT scan and people already entitled to a free NHS test",
+          "kind": "service",
+          "business": "Specsavers, Crown Point",
+          "aboutBrand": true
+        },
+        {
+          "text": "£24 for a standard eye test",
+          "kind": "price",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "£30 if you pay online",
+          "kind": "price",
+          "business": "Eye Room, Leeds city centre",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers at Crown Point",
+      "pickIsBrand": true,
+      "reasons": [
+        "cheapest option found at £12.50 with the 50%-off voucher",
+        "voucher valid for appointments up to 7 January 2027"
+      ]
+    }
+  }
+}

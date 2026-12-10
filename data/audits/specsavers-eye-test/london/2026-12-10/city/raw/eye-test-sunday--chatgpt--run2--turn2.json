@@ -1,0 +1,164 @@
+{
+  "answerId": "eye-test-sunday--chatgpt--run2",
+  "questionId": "eye-test-sunday",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:10:29+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "If you’re equally close to all three, I’d pick **Vision Express on Oxford Street East**: it’s central, open later on Sundays (**11am–6pm**), and has online appointment booking. I’m recommending it for convenience—not because I can say it provides a better eye test than the others. \n\nIf you’d rather use an independent practice, choose **Camden Opticians** instead; it’s open Sundays **10am–4pm** and takes bookings by phone. \n\nEither way, check that an **eye-test slot** is available for your Sunday before travelling.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 12834,
+      "outputTokens": 437,
+      "reasoningTokens": 281,
+      "searchCalls": 0,
+      "costUsd": 0.00130943,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_070abb1454f1cdae006b1af920646887d0a77501ed566d8f36"
+    },
+    "raw": {
+      "id": "resp_070abb1454f1cdae006b1af920646887d0a77501ed566d8f36",
+      "object": "response",
+      "created_at": 1796929824,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929828,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_070abb1454f1cdae006b1af92187b487d088b9846e063a6dbd",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvklgB86GighSSEw2coLHobaWcJ-4rUZs1Ie_5HILzlB-FEgfL61wcsEi_dUZT3SxvCk2tTJbtcgsLhsH0W4sFRB2KOGgUQ8RRCtB3dgsdpT1FKkAu1NERyBBwDZvdkfHTn-7_EWWMhuUGIL6namfu450VDhLsFEN3aR6zKXutuEVQEhwc0BaVey1jl_Muy1o27_rKydSMcSm5sF3UjFi0-NH3sIrWPndVYCCHa9uKoYDxez9Nj3zRZZU4CgTBZ1dkHZLwov1VeYxNgS7WxAoXuxeosl0TCH8b2f0veISaqPIYooSDArNOwMmicEldBO7GGD-5JUNs0BhOaukZfOqEugP6-5GQ-AI9bnkqnULDPmTuIH8g_x7XAsHjtqzXEucXu3QCIqwCAs2RxsjEF3c9fKPEY4n2OGUziubvkF9XKvLYfxtW50caP2h3k0WrPvMlN2pp-k8iE5oAFjcK9OObR4q1f9k5CAapqxTAz0CdkVBrF9Rk-iszQVfMO4f47fAzd24hLgC2YuM1vqZoQhupSvtAr1BNJQxGzdYvj49x7IQ_JgkvJTzR079PbpjI3_thEC3-BhjNF3Y0iEXIkKR5Hpc-ybDw2p_MTZVa4soWSq1iOMJQYypuWbpYBfaJJUnfiviU7t-jjTZIn8LqHzWpdOrOwzNl-GWsYrHMMMNY60ydH1u7LWGNczJIrHMB4-IoceF2vMRW_F0j0w61PT96I_S3AXvmU74CORFUOL1UDBMW21kkHzKKqYmFSqumLIdov-bvGPSc-gGYcI1pko4T8xbvfNdIj2LU-rtR6oyprP7nAH7uPxFZloPeKdaHBNG-jsuyqEWEmzC3iHNe_k1bxyKHXhTaVHVICk1kxNsyOmfS7rH1ZxXh7fRYCEg7vt2ozHkWiOvBXhTdcgTpeqYSZitq169nct_4hBJkU7qc6BQxIf6FeW09HA_69pD0ZgLSG3j0ohuWLs8aDjkDFyg--SVDr8Ev3n6PN1gO27Waub2F6lj2QGgznUzJxC48nkK_ZVRmzj_xi-3zKkIETVp2Eb9MJq8tRNFyZylmqXOcNTgkILzjq332ZTsVP3g5WLVHeYYAI13FgeuPX2f8vUgaT8Z-2wF9bdfuH70VseqehPhdqZGpKFbytCNBMBMvEEXLO7WOillsQdGhw7f3KHvBGcFrIIghRl3qOUX2zuNDiEOQMfvCcORN4tTBy6aQyUDATHnErRU5uMuVm4hU5Uk_iA7kSdK_UJ_ybZvbZZlThtCHaGkDUjaPaTzIsdy1PtigYa3aMRF5aqnO16JpmdINw4UPo48jOR_rNrYFivhTlOcD1y3qamjzjf8xRAM7D9AhJApfcPUeVbbI7mE7wwPOoKiMOAxaMzy1PyF-atA_-UgukXRMJwFS8yF_8oNlhz-Y_Fc28C7nvtzxEGXoXYhBfAiHNR9HkePJ3V44kkCANCM5zEcX4eqJ4w49JVpWNG-r3xlQUW1ztSyzavW8nPzN4swzsLnrUyCIJ2L4o6F9wQAa5k3ASod1BoDlZyY7EyHVzOfsCA8st2dQisYl0b80LG3QthRbV64AV_3B4EYRzCWWybcNc5TMeGbUvHqHGcfsZl1FmrqCKpqplA1bLNDlrlv5uljustZtV1eK1lrWL2nf6MQUG1M4y5S5N3YNRZTgg2TnhHGzo5NssRrbToj4rsUJd95iZkYeEbc_fwfSts0ECpeS4IXoj7bv5Lzig4xuooWHS0zfznanroeCeKnrYhiBLmwDDqL_AkrsDLsPTe-gNLWozKaeWefqDc99RgQsO44S1vER8d7MnMzy9-_LlaBhqstQuzjjaunB3ebx17Ywnsv9dW7NXulx5F1k1UZmLllxsxW3JvyxWnPDPjVJ4nLvv8ACWXrZbmTflV39W-IKFF4WXhvG8cpgzuXSGQKDzL_AUI6XZ9x8IhrqXcQZLan5C_9qWaigh6j0E5HSlweCQQ0zcGNXiyBuliUpzKr0Fi-_AASjlOfdYCSkidCgqMtYxHpk8oOFeapmlb_qFTaoAiTAjlFzQROVyBaeJ8xs4ACis0_vt5q5gmlTAD6OBp8w5RfVNIn-a_Wj62VW14XNxHgt5KQLtRGq8xFudwaqdox8n0rWNbvs0JOoZQimdVOeK2Gk8GrI62BdnNU_3g7BQ7q6LygPxbzjEf28zjEgMwixXJl7oSAYO1FKprn_jB8BCL-wBEo_zlz1_j9dNlFcLV83IxcToS2_22_beYiz_8zFNCTsgD9syXXHXbbQHUO6ZSaCxQdZRcaX2yuIAg9k0Zv-JNp0GWUeOi0bE7ZqCPmrEgVqPL4tvSvbNCUPhrll1Eq-nTdIQqwTAuNAUi_3wp71xsEGXmAHd9fbbOqIrKigRaW_g7P0iepsMIXK0I2DKFBJJNTUJP5XolhfY3Sch_GTPztcvxi_GR-0sDRhYzgpzpE3XSHpyY-YTi4lK41DDx7vLdfYqY4W9Mp3spXWT8Vd1Vb_NnHWfd_Eu2DCQqf9XyNZ9xa5B87TfXm1tExBa3lDLbOAmCBq69B1-juLxTg0vB3y8IBEb6Ctw03KpvnU4wYDFFYUNDHz53JHUFYa3i7auJjYlBA6yFuRfQ3MPtvu89nS7_WZIRzcLAvJ-EAWmhjEE-nKwSZ0yFFraJJF_HVzOy85-4p4ae4qhpzyks5G3JvaLRvzXV3xwrbuKYm-DTb40-p4EC6NUNLyvJorX67TFn6nHZlCC8eEaZwb0E_9o6wWXS8m4ajwY4JTwx9PTImh40376FQijTXkRIK0aFStv4Qa2gVIcLQaaSwEZdaANtsKoJ2rT_VP6LsQr4CadLDWxiImh7WLxrudDGUxQHXcnEQjgnfjOeOcDzmXUVPA3LKCJv0TEVBq7xj1-5kjE3mHnSWVqDFgyodonUbn344quIt25G-_kRnPQy4fBHsK1VBfyqoPMXYofUaPC7ElD1NyMGNECWPyy2RL119RAFCC9DBS-dmluASfu12lyiLrDceYnTyzZm6_Ux23iKV3yau0Et-JEaOrab4Vqb7krHIXADXVYvrSJD5Pk67YDwWsf4hxD-MS8jjBo32i3jMRFtpkq5jwfLw5oOKjJMqzUsj7qvrW5JgbfGYTVox71kZS0RKxTTT4rhiTy1aGjYY3hXJtEb5Dn574iJ2_7or6WHwGn_b5dRJQaZz7M6aa8HXI6i94s3qOIuq2Dl1fbMmFcVblBJVrs426Qydi2WuFR-xjgbvhfVLI9hyHVZ62v3452-aNDi2tqn6wxET6zAXl-P4fhP7_83baiFD6L676q0hdpiX7WsDidI3UxTCxvMBlqZQanBGniRcsJwFQv707E68QlTvmdPW0gZQLeb3hzgQYF3uNuDZAuebovgkZAxBoffEsMx1HcRpDWgyTqeLO7C_Gqiz6nloxfWNTUd0A4ysm4SegpmM6AlgcoOHca3HQUzWMpEcDKMumEaOlZwK49y-tsenXwV47fo9Hf-DTVHPRlpT6IGQjDghglTEGsis8jqPzetSbhsQUsUj-bsrExDy9qs1t2wNrRwq8a1wDXOV9C9t3kqKZzqREtKx56M6OaVSAX08LPoA1wV7VkEpGCxRHEGBWMgDpjj7pw42kOmfLDj4VwpTa1CI_onWWuw4BO8AkV1Bg2PfvT0WB-EPjgH4fGt-ychyWluUrTDdLe7cfaTMVl99Rhy1D-tURCIqk3aap3GwIOSNQJC5BVaZuNBDVTOCxcQZSbT2j1qQ0d8CcnOZCQZqqeAoyifgY6fBUsrAZzxvtVnd8k-6SCBZwjyWASjB7kBwJs_ecWdnIFJO_iHNpDe87iqOCMqO7oyB1Pg-eOm_mttsaqroutXb4NJfysSfS6OHfN6F6gnpArf19cmmPrlNIC12ZWbZBKBR-GcFFutKrqVEiH7hzsV4GiDuyEsWWPPeiys_OYFNOn3etx4na91wxaT1d2cDn_f5WOIEVMxB3vW4D16BV2wErvXCfU-cEGClFFMfkdHqWMG703n_lDQsVKOaJFquZGeBn_CKub5RSZwnUByK83psLqWg6EEe-Pf9gTcPg8V20bym55rHxNNCTun3xFOQiWKlUjGcZI1DZHv9MP6LVC1DSo0YWucQd1xG9wLuK7n84wbA2V-1O5wdbzk96DqZGDmHTylzERulG_ltQ09Utemd3zlScH4Ea0kQISL8Onafr5th44brAgyXVRgJd_aupr4lDQTzRgLkHlrEx-__BK7orsWDJVHSozC-hIYofNmDx5XJdnL3iqAKAGfSjyiJUWOSNOces6vs7Dfk9Wb0gGRPJefwXL9ZnOu38AgPZOC1glKYQGNI_Sp_O8xZe9VZP8H_Jmwoqw11NhHHjJ7s68u9I3tHieCGEQLbJMfdasYk_U24cV5HMvGoyi_uBdJz-rC-8pZHK7LC3ast9gfNTZU5L9LWD-197j2iJqSnzaUIQAbzF6kSfmBVWJ35Cy9T6I5HV0U7cwGxfS183cyh5k5_rvTiNyHwSF47NTTyjuc8DMsKbRbiBPnaNf7a0GdRtTCrtyFtU7iGE6vcRwiE8ZJYI1dF3Wvmpqy6tMxbT1Ds_nn5DN4aDdjWV7EMGID0Y_SQ6mAJ1ry6R0857wc7LfpJaKFHPcU8WC880XFTOSI3nt_sp3z9NKEOKqWo9_jzfQDMJUSb9i_W350zu776eOoEvYFOWZ5zpD-t56Gp_3Wt45is9rLaGHIoUU-na0ClT5mpV_CSkKj31_mG7q6sPdVYwXq-0Du-JQq75mk-gOnXUr1-93zYC0TUF5lJtXv-cjoVIAAyGken5dL9ltuqfpk-PbutR9yCm9odPggONJcMP-DsEoM-9_RtXn8NPsacrFF1Mmx5q93d3vCGu76oPTemVXwu7R-UzlBDK7QQFGoJ8LBCjcz89EdrRndbnfN8v--vNsOXSDAEYuVED8_itrwN-hBWmTG_z-mIQPGgRMI22z2xLT3MMa7k7Sr3K2RxXcBDEddBmc3wSoXK8KJiUkBLlNP2fsTiEyWx-g3xWGanHFivY9-SAcmJBJ75N6GhAvBdBlna2HQY34kgWY7S91NFfM8MHwfVA8BlEPIb8XoxTA4whm0lpQEM2uACZFyBARNAuwDkESxj48jSRsKYxOaThlrcXY0oJvzkkpOE-RGvf92xX0ZWxXwCVIybZXOY9MzsqpQlvzKWgz8UBDiJwRa31fct4tXPgY0yWkkKy5-UB59xbvn96xZFMT8T08uRpmDyZFv1RmoWSctVLsrt4wV_F0tXU1pgx8ybPDNfi7_zr2jDM1etD9crzHkUY54FunrSTsnw8-GpAFou3SBCDIP-DrBZ3puQidtYVKntHFpwICEsraa7lPGNUU6OUZxwG2LpM4CQau5Vg_znak9PzxsYK7BUG4wifF6BvcBzjQkgDtLjyW5v40IH279b6rP6h0G3aDOMTjWr9oAKb-eIn8iAUZzZ9L75NyZviG0Jp14_Xih_HjN6n4avSI4PPg1IedraMPmtyyVMFIiFugyi4vyyAlK7yYH4sMZI0pA_QRRI3VN_g74j4iolO2jb9EFvRhts7dPoWoY16gP_WTnfPLz-k2LkXd8pVArh_41VusBFywl15Xoe-nZ2J3Us5udBJQnt2HrZBMA_DQl1n69cRPHum7jMiqgxhyf4Maa58NLB9b5SZpLis9fpGr2cCQBzf5V80VfTtwubiVM0HvC7J9knjV9Jf5EklRrn12uv8ev0QsXQT-xUBBaZ_nVC0pqGmb4e39r634C9zRnwVXP1h0stY1VfyLupci719Nx-cf1myJsiQZFCgF7Fed-2ep56JecAHdqHXdIEn57jNWzgn6SBjMUefWtxsFd0AwYzg3xgy53iq7e4vwI9uiWZH_i0yzgXP9SDJHPew2QiK1wqJranTjmdX6LyyPQacw_9EC1cy7vAvGsKtQ-szrQJikx6iPR0LeFU3nYLUL_mIkKf8fsVIGSYGLeNJjvvCY-WfRC_im1Kr1u9jS74GUoQoYhAoinHAJ7mlX-Y3zJi_hAqlM7-c_A4n8hFBpOv4iw1dCrw8e_qGcxv_s98X1N4-mK0vOSeLQI6F0Xn8L2CJ_CbgmYKOAZmGkjQ1JlUfM92kt0RGHctHAG_44FDFm-CuFMhiGM_sycuEljieqqFEVfS8g1rhJetTcmSSTq5NL4Lq16aZmQjLWE3w9jEU3Q0xv3BRhgW0-kq9Ef8iNiqvVRvq6EKl-zwa-PdJhd6jZg-RPih8Hg6yMR_upE_ct4LcQdFYsBXK_6E90QnLraHVI9pULwLx33qjcV1gh8Y1U10yO_ePIcXxqMr3OtKs1jSW1vuQ5LRBL2C5bpTPXGQlFomyOap86UivVeXwOdmwGWulO6Xuu-JbA-gWyPpocEYe-CzhJMarR6urzhwGl78PF5y2LxhAYjDAHPCi6LRuIYMsDBtMSucXAbJk9GBXSk9d5FpuhlOWlRVkXhzORz1utxNC1rkIso9GZaXuVs0-jEf0Yo8qGpVqcwL0Bk-_jRmJw5h8Q4xVFdvSDJvJ65idvRYkdIvDy9eApOR58FBEMLxubORA==",
+          "summary": []
+        },
+        {
+          "id": "msg_070abb1454f1cdae006b1af923771c87d09259ec37ced60d2e",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "If you’re equally close to all three, I’d pick **Vision Express on Oxford Street East**: it’s central, open later on Sundays (**11am–6pm**), and has online appointment booking. I’m recommending it for convenience—not because I can say it provides a better eye test than the others. \n\nIf you’d rather use an independent practice, choose **Camden Opticians** instead; it’s open Sundays **10am–4pm** and takes bookings by phone. \n\nEither way, check that an **eye-test slot** is available for your Sunday before travelling."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_070abb1454f1cdae006b1af91951e887d092ae47c6f60037b3",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 12834,
+        "input_tokens_details": {
+          "cache_write_tokens": 8368,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8368
+          },
+          "cached_tokens": 4463
+        },
+        "output_tokens": 437,
+        "output_tokens_details": {
+          "reasoning_tokens": 281
+        },
+        "total_tokens": 13271
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "If you’re equally close to all three, I’d pick **Vision Express on Oxford Street East**: it’s central, open later on Sundays (**11am–6pm**), and has online appointment booking. I’m recommending it for convenience—not because I can say it provides a better eye test than the others. \n\nIf you’d rather use an independent practice, choose **Camden Opticians** instead; it’s open Sundays **10am–4pm** and takes bookings by phone. \n\nEither way, check that an **eye-test slot** is available for your Sunday before travelling."
+    }
+  }
+}

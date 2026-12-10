@@ -1,0 +1,339 @@
+{
+  "answerId": "contact-lens-exam--chatgpt--run2",
+  "questionId": "contact-lens-exam",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:10:01+00:00",
+  "prompt": "Where can I book a contact lens exam in Leeds that includes a fitting and check-up?",
+  "attempts": 1,
+  "reply": {
+    "text": "Here are a few Leeds options that explicitly offer contact-lens fitting and follow-up care:\n\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT. Their online booking lists a 50-minute eye test and contact-lens appointment for new wearers (assessment and free trial) or existing wearers (review). Call **0113 242 5831**. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds?utm_source=openai))\n- **Yorkshire Eye Clinic, city centre** — 79 Albion Street, LS1 5AP. You can book a **Contact Lens Check** online; they say it’s for new wearers wanting to trial lenses or existing wearers needing a check-up. Call **0113 511 0786**. ([yorkshireeyeclinic.co.uk](https://www.yorkshireeyeclinic.co.uk/?utm_source=openai))\n- **Eyesite Opticians, Halton** — 198 Selby Road, LS15 0LF. They describe an initial examination and fitting, trial lenses, and ongoing aftercare. Book via their appointment form or call **0113 260 0063**. ([eyesiteleeds.co.uk](https://www.eyesiteleeds.co.uk/services/contact-lenses?utm_source=openai))\n- **Paul Khoo Opticians, Adel** — 467 Otley Road, LS16 7NR. They offer contact-lens appointments and say their contact-lens scheme includes eye examinations and aftercare; book online or call **0113 261 0088**. ([paulkhoo.co.uk](https://www.paulkhoo.co.uk/contact-lenses?utm_source=openai))\n\nWhen booking, ask whether the **initial fitting, trial lenses and follow-up check** are all included in the quoted price—fees and what’s included can vary.",
+    "citations": [
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Vision Express Opticians In Leeds | Book Your Eye Test Online | Vision Express",
+        "resolved": true
+      },
+      {
+        "url": "https://www.yorkshireeyeclinic.co.uk/?utm_source=openai",
+        "domain": "yorkshireeyeclinic.co.uk",
+        "title": "Book an Appointment - Yorkshire Eye Clinic",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyesiteleeds.co.uk/services/contact-lenses?utm_source=openai",
+        "domain": "eyesiteleeds.co.uk",
+        "title": "Contact Lenses Fitting & Supply | Eyesite Opticians Leeds",
+        "resolved": true
+      },
+      {
+        "url": "https://www.paulkhoo.co.uk/contact-lenses?utm_source=openai",
+        "domain": "paulkhoo.co.uk",
+        "title": "Contact lenses — Paul Khoo Opticians",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Leeds book contact lens fitting check up opticians official",
+      "Leeds contact lens assessment fitting aftercare book appointment opticians",
+      "site:boots.com opticians Leeds contact lens consultation fitting",
+      "site:specsavers.co.uk Leeds contact lens fitting check up"
+    ],
+    "usage": {
+      "inputTokens": 12694,
+      "outputTokens": 766,
+      "reasoningTokens": 388,
+      "searchCalls": 1,
+      "costUsd": 0.01126153,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0754e17eac18da4f006b1b070fc07487d0ae3b6da86e58d16f"
+    },
+    "raw": {
+      "id": "resp_0754e17eac18da4f006b1b070fc07487d0ae3b6da86e58d16f",
+      "object": "response",
+      "created_at": 1796933391,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933399,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0754e17eac18da4f006b1b0710528087d08147dd90e9094602",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwcZ8NV1DdYOaA8gs1GSHxBUT0E-2eQEvMhhPIjH3mJ5h2axKoksB95kPEQ-UNt2PT4-f4dP-eQSQFLgBo0eJgkblTCcJ6ewBI2KP-PLkkndq-g0a5t9GogVQmpyplj7TYRnC7Gjn-LmMCerLd-T8XQ_o7jd1aMGe3-KHYvGS5LZTDkOVv3LAQOkCu5hjwLCltw6ix2WpS45o0E3m0Q-Hj7kcWvvMESQb4e_C6xQoZgjaXMsG8i9pWAMHM6EMINJejhrKwLlz4H01rxmP3negOnLq-e_apCPm_K8cgI_nz7JPFwkyO8JINRdwMxr2je4J6u--XOlCfE7mxGARFSCH-x_OK-BAwvnZrjq9fEFP7CW03NK1OBagb8kBw8orTA7N7m14ZGffdTS8_QkK-3gi2qk88XaINGLyYMabPGAXCb2XK7GozFqPxBPvrd_yj3rhKY9MfxVlb1esXYcVJ5kXxwmnKXCtbgp9ZDaISCFIKl6jgi-xgpURpWs7UuAhm80jJmhVX8HqkCEbmxTsLsUk27Pr1--Iq7VCucXa4qhtbgA_A62LhBSTxfdUF5L8mlj5s6uCC5Dic9TQ2xP7wzmEcvIuoldZ5XdgNcBnuVfKsz2cs-UNxtdzU-5Jc-aR5eFvxbSOTAaPL9Yhp8PdDH8HqOTXKG5QX_XCXNciJTOEB_KGVoeXc1UbvjNXg48g26t9WqqqC0O9J4NWEjdH2NGnFpVSdwdSJ9osz5p4nIqJsC2PLYVUwz5Bv7lo6_EX5gS0dfVBSkbRpMUFDsMI0KTvzX3-fKwg6yF7oKUyknxYwiNohAj86Db_rYJoTVU2PE_NrRZQFboG7kwGvfHFHRVm0qgughVoRoEzNtg7mqyIDL8pufPB5u61EnRIm9yp86vuHaRgmx1FhGWhXOkPigfpJ-DuW6Es5syv_-zy0GSp4Ckj3wOqUIh_RRvQD_5CilSzLecWohKFSfjtHWQFwJGYH7h7IeERpyTaWs0jLSpGzpFX1J7vb7yD9oi3GXpL6wu2jLNmFi_DJ3tSy0bIkg1XNLL_GlM5x4JIg2balNBocyjXTYr6ouxQZ8RrPTTunw4GRvRA2wPk9jGAKn9peNT08RgPc4VSQFESdBrbVQQI3Q4RLgpg3NVxG3LwSfU8npHta4LidnJ3mmVs9ruu4otOatU7ocq7VxO9obkzi_se3ULfx6ME_sQeeVNGoAOup9tmsY_TDPmYK6sbiRbcdnrNtbN6aW8sg5JMQP0NM4tUM8Su9EnIYNneRjV_QGUPYZf9GvfaGyQysRd_caEMnS-AjlqZjd1TlIRAUJCQ69sBdkIDTtljaHqX7HIjNwNqm6F3Pwo3RM5fEO5l2AW4zVb1ttUo9iOhWUJ9FpjjxVsQDm0cI0GINp2SDZNFz5cF4lmL4UBRj1BxKdoLZH6_4Mc0Dpkt3YJamzEEHe_NsD0PMse9yZZw3tbKOb8JrCWqGKrMlcTZnInLO64d6w-DRGhYOjN21LfLA77Quqa6elYPMYOfqfNYJ2WzYCgrM2LVMcn6dPhUnv7s8XwegLXaRJQov719nH0z3rwchfis5pyjYo2jGwCIk3P4FCoqvtaw69aBynCi9Sq1R9Ga3BxEv_vKKpp-j2icTd9zw6KpghdsQW50I_enFd-b_msWNHbuyxIIad0e5ekEZYrgLlx30XA0S4L0Y1X_1fzBszuNDYKC46w9pie0n9xX4bTKGUvnFM68j9WxpGvEwqAL3al3buGAZ9Q-jgweBx1U_KhoT2Al5MvD0-PNQ0syDZsMdHWQbcjzUPk9LSAt4q4cZaPkAt0ivwmkWWB-LlwcYDc15w6oZGhjNjFNrfXoUZGoWixBJ4RtdUzqq4x5lWbvGu1UNkn9Vyq3V4hrK008IZ1D3-zt3hG8OoTfE-lmOTAitqjfm4xOmllIh1GUlg2990fGhcgzWg8mBXfUBNHCGkTL7DW2vTKYTIueQkikgGqHMi23B3JOaPf_9T655C9Zi3tkxQ0jMiOIo7ICAwaNHER4OdxMS9xrEw1BY1zHJn482zogDfHM4KoxYY5Dc_peCMDuCfDLTEQDI2AK3NoAqIxcBV905AD6YhRWAF06G17_b_ji3jeRtCHBJVw6PkgCt_-QH6o2Vdpqd2E2nlZj12tswGNzK8qSCIZy8biQ5g3mSX5bUIsvgflbVN5cspYbiBM2n-d3yZsbLMZL3uFqhQtY9kDpgMkbnHKMj7DGB3rPC2ZeVZbl4-4JRujHVF14yEndUAK-r6c8gdoIIOWULY9lrAiaNSNr-sBly32taLx6SCylu4xzlqW9NhismZsRDzHDJDVhhyjUXnIfhMxv1RRbOTOaP5fbwfoqrfF9QC9yHuDmkum6NKy_52ksepD0Iu7BW8b7YummhnBfT5afwWz-uxEpYwbWxiSXZlJzrcLS67-ZEXs-apaKVqgyMWrzJ9b0wurOzJxMMqE9DZlZzkCsL47DtImhB5eXHp-YuXZiSI-5fvYbyfB6wM7HD8SjW6QAi_sdzBDafmBAxgurcL6hVp__HcxBGqGSVP4D5hbAsQMqIIWdmdIreVI9dXILHGX_hXIQKy-8wXGVZ4lMo94SEVMMQQXu5zZ6e4dpTpX_MYWbS62e6xCLlYguLRm8dsAVtn7hdomRjHrv9Fi9PvRp-0KeQ5HzsuS_slIArlnbf16naf6ZAZzV53yflTy9ghVQkDbdqmEpFuZ3rTTK_Sj6U3QyskFai0=",
+          "summary": []
+        },
+        {
+          "id": "ws_0754e17eac18da4f006b1b0710891487d0b5a14ff98226526b",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "Leeds book contact lens fitting check up opticians official",
+              "Leeds contact lens assessment fitting aftercare book appointment opticians",
+              "site:boots.com opticians Leeds contact lens consultation fitting",
+              "site:specsavers.co.uk Leeds contact lens fitting check up"
+            ],
+            "query": "Leeds book contact lens fitting check up opticians official",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/optometry/what-we-do/contact-lens-services/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.paulkhoo.co.uk/contact-lenses"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.paulkhoo.co.uk/contact"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yorkshireeyeclinic.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-white-rose"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyesiteleeds.co.uk/services/contact-lenses"
+              },
+              {
+                "type": "url",
+                "url": "https://www.davidclulow.com/stores/leeds/leeds-david-clulow-at-john-lewis"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aveyardopticians.co.uk/about-contact-lenses/contact-lense-aftercare/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/book-appointment/what?storeId=165"
+              },
+              {
+                "type": "url",
+                "url": "https://scrivens.com/branch/leed-2/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aces-eyeclinic.co.uk/wp-content/uploads/2025/04/ACES_One_Pager_Leeds.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/leeds-glaucoma-level-2-and-ohtms-accredited-practices-1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://plr.cht.nhs.uk/download/979/The%20Contact%20Lens%20Service%20A4#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://labourtoday.uk/images/The_Post_119.pdf#page=8"
+              },
+              {
+                "type": "url",
+                "url": "https://www.royalberkshire.nhs.uk/media/zi5fdwu0/contact-lens-clinic_dec22.pdf#page=3"
+              },
+              {
+                "type": "url",
+                "url": "https://device.report/m/02e7ebcb49f8e4fbfe8763d6b9bac053050c05057e286be146bc39b1fb063752.pdf#page=9"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=4uHqWYs8YJQ"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yorkshireeyeclinic.co.uk/?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyesiteleeds.co.uk/services/contact-lenses?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.paulkhoo.co.uk/contact-lenses?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0754e17eac18da4f006b1b0712ff8887d08a75a19f7afe9d16",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwcZudff2kRYU7YkYsbyEGTve2_bavT8Z4Jf-Z6rSMIHbnY8QccoNxdD1ynP13iv1W1TaXGTi4LZQOekt3NUbFa2ROK03Vcn4HSVxZvWQ1KceQH0jpAs5VssWXEuSVY6R7_Bv5IUYS9X37E10h-x_p0h3SKcxRbRgDAkye-HGrRTh6imD3SNIko8_IITG6c7cevV4Fw6Rw5OC5gSNe15pjsHlAZdzQz3Ln3OlpeDaZJrEzMmHRO7G_MIcWo9Ou2vPrzbLxmWAYSJbnfHu4yZJHydmo0ErG17-gSpC3draSZJC5ETpGcHq5cGvYPLpGIdnhZ4JrjKPw7GgLmd8cKVn4p42tLGZlIHMzSHmBqKI7R3njCKLqu8MZHVbXwCZkpVZzdcqaR99XR-Alslu509CUGqaUFzvC5uNaA2ydsdg2Nb7hB7dk6rHoyBxV-j2XnwDTQYaS7uGHENyoV3-ehP9rnt5BM3Y_bZ9gNQ5bx3U-wFM919U7pTPSCzIt4_CDXXfhbgcIFXjpdtbLV5L1XwUjxRanfVOLZdJinGERmC0_c6pVKBLKyBzKLr8TU3dcUv1MdTOTgWhzMTmSS5eStPxP78lRAMsAKSbrUh6M1LbqoDBYHAW5jq5Bw-JNcRSn4Wd-rPOeb8Z35RCEXawWjBjU2CX71devr-kT0lGctdFp22tNXA7panYtPXHipqap_verxkib1VlB7bC-2Em9a__8VL2lVNP7l5TJavPIcSXMavujeGX_VbDYpypDv4NdAjl4ih1LHFh0HqO8zplFBfsZW73nDV866wY5r-PTxaC4gtaXBmcwcU9W9_l-93e_EHFFQMAwuMeGkBb8KwTORJiFoX0KPO5n-q2NUDmPLBZreOQhALwE2j97M9D59w314zpNmpIPlACPhqD_tYOhuFcLkO5TcLPAKI4jiiPybcUtuJI2kgoc1MOMRIZCMw0fXr8EJ2370oE3QNUkuV5hcdwh_SFYSvPixgH91vLIMQM9zw5zR6uPtQKjyTlI5JhljP2E1ogaoo0VUa8qe1Nky05qj5O_jWKDyM94JQLrMkOpLFZ2ziwxB45RgCtzP2ghNrjvud5cFEDdWDyMz6WUXCY65KnbdxeMpD8wvN-iAADAQdD5vMnIp9VMi8i1LArJZjIfOI3ro4QFiTQzdst-1J7uQzzbNDO9JuYTPmNpO-Dd_EJJvqHekJdXGP3DXtfglriEGocbDnk1eMbJZ3wEt16bqT9UC-NmKvGbRzfwcnhh1EwM60tpFR9pQbjIzbajYa5FQIcfPRyIe_ATtFJaT3gpgTK56TRXJ1fgynzpNtAYM7qjWPfZaJR58PqcKr7xc_tIe7ySikyqpa7qoZSJbEX6ZL8ZffF-XFQZ67gzI5fDAA4bnixN5tbetgnPYLRM6DZzPybB-c-A7v2HGWLP9FN_BO2b_yAwobXpUNh7avaeCsZeMcDVk2qO--XYwpD_Xruz8JBqBfB82QwOHYqhaSOQak_L-2Ti4C2NhPQ2s1SMLrnPEi2gXiay_v0s65I_cAvD8lEaK9KKsW6BAt1SvwwFQdhUUy_El5aYm9IMJjT4VkUa9EEMjtUQfH4POhbDHLg_GwsB-KPPyOeez4i4sbI_0MJUisZLcrorbrH-uxw_SAhV1uuBklHS8L5LUaiJB0MYRGIjmHx9ayJk3Qbl708mY5iy2WO_b8IIY_osiA1_PcRboELfHVnDJ1LsoPEOZYHEatY-BZw7Sn73QR3A62O9F3gbdweG7hC6N9wqOrcJhkB9fV3AghqHV8UFB5fuPTYi0YbgvCSuaf-GqlfzRc-Jl1gVntkd_JQ7c4tAhasbUm8_RHsgzSQ-uyPDUWa5Prl4lVN-sti18-ZfpdDACH0xTBz5Hygm0YSTdiN9bWnL1NV88dFDLhLULZbG7nFTik_j1qXbRsXuioB-GBkFVpH7tyicO6Dxlm3hytM1wfp9CyvUyftLQn5iGAsajkytfyxX8VBouRK7dp84ShM4gj2uxY6FakqmQ5ZHRNqobI-8O6L3L5GIKMMvZGt7vvKiZQZ8NcCXJLhCWHniAlR3AnLRN1h_EPYZ--vX5ggUCrkCLLEPWkbUJx9Uuc5pd3z3v2XIMjR1boLSrXxKEm3EerT00H3NQHqSAfCGQr8BwA3T4wwklTucnuLqIWAF7wz8e5QXtzEDQv4QRtKwgmhAqWdyzOtpMnpZbsGXgAhJuXu-ZHSH0xl92V1qd3Ztl4hXDWMDui-i6puS-fA4Kig1FDDTAIWATohXd5rp1UBUGWYweebRdufSdOG_-_UscASEYxJK4ckI9UUdFmGPhArhegYdQ1tyKn78ykx2B6eKh3VYJWeCJY6dgddQRrvbWQ5_7wVHF0Ll90ln50rZz5zKBtJ6bWBlmW3-g1yOGobIFqEzuhK0u3wPr2kqxt_W2IB2mEbiMO_y6piwYWbKtUHHiPRYRaoq_Shy7St4Im9VNk6WwA6rPDUg-vTo0YNt6i3QfYGxRagjoOQPfRyTTfAm2bJ9XPKCDDXf6Jaq-5JaeJMExjxUBN1zWG_-QNed49_VMcZdhMLmOIAqPRxgrVtI4VXtcqk3WUatdxuAAJJzEl9bQP0FVqKtGzOne30h_66_XNioEoUPJ86q_C6pBLvkWvvxS5b1w3KrXAeHbgHZc_x3fsPBoUtjlmLpmvVNQJPlu31X0xAn4b8JIAvrt5gfFsYWTf2i4tUwXLByuxCyRxLd9ZyqtbUPAd829E2P3AgADNT79zHvMAS_Bd-Hny29MkEBuJH2AWCA2fH0tu28K34EAHMDJePS689chT6tvuJVtTvmDhJphDgotuZtm8xYzuYRY4TKbjYjo1Czpq2Pzjy17mYpMaZXiXSFb1qCtdRm2OQ479oJr-ha8DPvSKrLJfrzDIMIFkGDNCOjrEMa0mLyTc8fhhz1BnVCsTS1_Q5MBezDLy96CBfVhD0aOYG0gmBAjTLqXI9GpwJ-EmVuihVQvVAoX7e64_dNLTU7ROvdnrstN9iO6ym7AXCdVkNmplcvjNnjuB5-55vfoz72tYrwrbLPwvcJ8kL-KRrlCbtil7YfAbhRi6b53DA2Af2e8lgzHrGrFYkprkaWkGTTn1UR6GqAHXFz21MCaWnkza7WnldajP3nwMEWeiwwv0VW-tS9zW-NZRz5nz58qUkZnU8nXLI_i5aH6njw58rkBGtpKTphi_AdygV4PHufZy49ellzMtNk1hc7syOIu6WFXjxDFkjopKbh4jba19QGoHaAYaewwloHZ1P499CCcJZ1LshqixqPxOJaBeEjqPq9aVnW-OkHL2CCOluQ6-ho1Hydpf7dzTtNg4C6wBkrM8aILpoSzS_bXjRx8XrttzMkTL6wKX8HvLf5lGxtF-WOVkUflSU18f0dEnt_tGgAsxvWFS4CBX46SONZawu9YOX5_SIAvJ_Brm98MZLXQC93J0qchnuUQPVAK0dng23wpyvPGxmHSDuR_u8RSpanP9uJHvmkSTXEhGv1ifK3erfCIkc-PZDCic0oFjbcPF-rybJSp-uDOpCqLDUq462LiyqVXay6owW6tWu0PKADwz2BthJOL6rSOh6GrqT7U8B8e0LxIeTE3L-scny9FvB4Ok6aVx9QgGHpld7GPgrBvGj8fd9VdM39PFT-55AzO7Xqt0LPvdd146f4SampUaIL9shCQsFc33QwcCTEdPyTRukUMxvHJPvfDYinNH2sNZsRiBR-w9wCrhDl6JO5qMIlPEsOO20-GjI0UPZmtxwd293rvaJDT8jox-LEKtp13JgqgZ9CuEKP-IF0U2CTcwkzGMhdrsfdjtUz2ZcJviyuul2sSfIJFzQQnrGt0dIAYNIEK7gmI_0owp7OOKqvNgn_XeTB9CSQP8czW2_pDHNN2Dl6zwxwSqNbxFW_ABAtylI02YS7l2lrM_2ACjZWXE0NW2gUvnFkFT1Wz3_frgstqRvdZWWXY46cBsAcjWAIPNnbYa_-5c8KLx6_zDD--PnZN_pjPfMDqPi46iQnuCXiHIz5mwC1nihgWRAFEX5n_JwD7S5_I5fQNyT3IyPhBj_GozRI_dkfTp5_FPMWkRmEgajjMrlKwf4-0_vIRed_7vJ99y9oSWV3VDswNUalCaHfFTnKs416hlhJj1GjROKkLOshvZhQweQW3WycfPX54YBJri2_NkJb6MNRZ0tFLaGenfRuCLwMh1VhktT7rAn95MqfD5g3WVZ5IAUPI8E5ZbAWoFs4htyaIfQWbXScgGvO4bsEai_r2ipKsgqwjsXFvFoM5xuIc0ccA6qTLUVUxx1EgRLrsWhfbDXrLSk17Goza-kKFDgShk8M21azdH9mLgNSMDRkdEXqHb1UlMJAE50MdwsaRSlT2RKy3vU6T9CRnGaW-4Yd_IvG7VqveJNTmUwZ2R3le2DPXQMpuErgI6g45vtfA75oH0lLllKEVoeLyLzz0Frzdy_2J3pfhowdmlqzMNCX-djGnWlOHysDpHWM-aJt3zQY4PVbS5orpz1rORUsBJLBVxSmX--0f7ydpkg02Jjz7GMFLxfzy4kEGbasOQ8lDfu-1WqOdDF9LOXgoWBvYHD4X9ZrPj8CQXFWBvfGkdW3wLz-vO0HQ3Wqv-r9KfZgqneiLomuDJM92B6oooQX-YOirQ5uQE7ELNfAIV0w2XLu4D3afdVJJA_LScnAs66L6Fh1AEll56zuwgTGzj8E9sbq1D7dznZRd4JBrA56QoZMmbNtHId8IIfWRTIlRC2JXq_-UeSFaxwP56ZUTq1D1bsUzYbL-xwSkTV8GJco41F4y8Pswgzpm9OTUosiKrhPtkuca1panKaSxf0JlKmRRUB-uKtyXu4oMzblek4ak3cQD5KNMsrI9xBEetb2R1d2ynMRcOtaSdj75PHjE8JcX0TCTW0aksi-Q6CvFUAw2HrEpV39CzcA0H7e0WQVwwYvDKAEw65nTNFpA7_ruUCmh41Nim02lBrGD4tyxgGfIeJ-An0374u3yj5SNl0-QtKjmSb6X9-cbirse8-TPjOOCBoh4fpJUiAk98SVNscUnFfxBRBZbJSnR-0xL3Rli-grbkpse2gZYLLVywe8idKKoD1-GW26jpI_kHVKOKGxh231BcgbOHX13K9P5q0xlG_uCAp9bTXhmINdBV9soaiIDbTd4O5yZEX6Ku3mOjR_Xlqj66iFLUXq7WaMEeF9hJp1FugvJ1Eu1xZ-tZcAJJMs1QFzuoUuitx_6iTTXUdQ0gNWH1Lh0RQ1hg1ZCGgnYM_wCVoW4MDrbwzA7R4NUH82PS1EFBEOsYUfkGDEC6Wfr-wEdVz_LKZX37xcsGOXUVjyhDEFCrdV-LvPxT7onIccDt2vXRwUv4JmbiOIZIUAtP5oc8iBAZDE0dJ8RBvnYVY0i5_v1S6pya8dQyakLXiOtluRczD53ER-oIqDhyriz08XXOyn3lM3YEnrNBSBGGmJ8ekzZyPajK9FZM1T3gmVIDkVnLea1IySfkrs5kAUw8F8uf6wOGwylc-iDfh5zK1fBeYrZrRA_2BJb0CfVYC9G737Z5UaJ0SF0iAL2oRMSinI8MBOuCzHT7v6Wv1M-jpujh8ZAuo1gAJoqq59T39kYnaVtj8TdF_PydhG4CpjxHfOTZKUjPmmq-7c7uvmvlqyJItKx1t3gCdXnETln3BUcFAX8lmmwy94Bj4ChtYC0ukNkZ33Ywd-ZikJld13ssRWhBk33Vvg-3WIT0Gf1ccWouz8BMvH96uVdmZOl_x3ea3JFYZX58QsYqbZYWDnCfgAL9NStKpUAAXqPmd1TD1rKXS8_Txu9X5SqE_ysNk75KPoD55WljyRhLn5NV03l65tftR8YGG4mIsAl4C70JfV7T6uB7sU29SRHEwwvZSGKqVT_Dv7Gnkbv281-XcD6Qn6wXo1U5jTLsWChlGK-xqN3MWsuUrckAAiQ4UR73QO_gFK1GKlgRqjJXh9bUAcEuXGey0F5AG9KS3yiU_FcIyeX8onUjv_sqA8Cb8wgnbR2YH_7NbGO24CCeZWL9cIRkPLp2J0WYEUYrQALio5A8qd6s8UOf1duXYKOmVcJxtZE133jpNkimPAb956uQZbCBjSVQd8EeRo7Npf8eBg0ZiFPagFDyXoodSHxUkdagBwSpfiBLbz6KT_S52mZin3Mq0eJ_YG0HsX0oOQodUxfHxuacoiH-KD0CyCA7TZ1cYY_8UzQMJlQYR_QNOv9kesTQ66pWdB7w5HPUvcuGWC0Z8ii0fumL4XGAGkCr08_ggCKSjfIYo7Bc6NVK3rtsbajf9_7uxDEcMqcT1x6ZNLtecqAM1DBeX0BFp8_ur8zFmt1Mw9hS-x2J91t8zzQGDyxeR7U5TmB_yV4qaGZoFJsvN7NGFiaW6dFX_hvqcnzpuVbL7pi7W5EyioqIdGRoLz6ZQahJM7i-DfGMJp4msFWNZh2jLq45cPcI7p8ESgkJJaqv2D8fhxTTLBcyPe0_5qUTWBuSEm6fNQ==",
+          "summary": []
+        },
+        {
+          "id": "msg_0754e17eac18da4f006b1b0715203087d08c496941fcb1313e",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 420,
+                  "start_index": 334,
+                  "title": "Vision Express Opticians In Leeds | Book Your Eye Test Online | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/leeds?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 739,
+                  "start_index": 654,
+                  "title": "Book an Appointment - Yorkshire Eye Clinic",
+                  "url": "https://www.yorkshireeyeclinic.co.uk/?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1042,
+                  "start_index": 946,
+                  "title": "Contact Lenses Fitting & Supply | Eyesite Opticians Leeds",
+                  "url": "https://www.eyesiteleeds.co.uk/services/contact-lenses?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1333,
+                  "start_index": 1254,
+                  "title": "Contact lenses — Paul Khoo Opticians",
+                  "url": "https://www.paulkhoo.co.uk/contact-lenses?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "Here are a few Leeds options that explicitly offer contact-lens fitting and follow-up care:\n\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT. Their online booking lists a 50-minute eye test and contact-lens appointment for new wearers (assessment and free trial) or existing wearers (review). Call **0113 242 5831**. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds?utm_source=openai))\n- **Yorkshire Eye Clinic, city centre** — 79 Albion Street, LS1 5AP. You can book a **Contact Lens Check** online; they say it’s for new wearers wanting to trial lenses or existing wearers needing a check-up. Call **0113 511 0786**. ([yorkshireeyeclinic.co.uk](https://www.yorkshireeyeclinic.co.uk/?utm_source=openai))\n- **Eyesite Opticians, Halton** — 198 Selby Road, LS15 0LF. They describe an initial examination and fitting, trial lenses, and ongoing aftercare. Book via their appointment form or call **0113 260 0063**. ([eyesiteleeds.co.uk](https://www.eyesiteleeds.co.uk/services/contact-lenses?utm_source=openai))\n- **Paul Khoo Opticians, Adel** — 467 Otley Road, LS16 7NR. They offer contact-lens appointments and say their contact-lens scheme includes eye examinations and aftercare; book online or call **0113 261 0088**. ([paulkhoo.co.uk](https://www.paulkhoo.co.uk/contact-lenses?utm_source=openai))\n\nWhen booking, ask whether the **initial fitting, trial lenses and follow-up check** are all included in the quoted price—fees and what’s included can vary."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 12694,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4343
+        },
+        "output_tokens": 766,
+        "output_tokens_details": {
+          "reasoning_tokens": 388
+        },
+        "total_tokens": 13460
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "Here are a few Leeds options that explicitly offer contact-lens fitting and follow-up care:\n\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT. Their online booking lists a 50-minute eye test and contact-lens appointment for new wearers (assessment and free trial) or existing wearers (review). Call **0113 242 5831**. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds?utm_source=openai))\n- **Yorkshire Eye Clinic, city centre** — 79 Albion Street, LS1 5AP. You can book a **Contact Lens Check** online; they say it’s for new wearers wanting to trial lenses or existing wearers needing a check-up. Call **0113 511 0786**. ([yorkshireeyeclinic.co.uk](https://www.yorkshireeyeclinic.co.uk/?utm_source=openai))\n- **Eyesite Opticians, Halton** — 198 Selby Road, LS15 0LF. They describe an initial examination and fitting, trial lenses, and ongoing aftercare. Book via their appointment form or call **0113 260 0063**. ([eyesiteleeds.co.uk](https://www.eyesiteleeds.co.uk/services/contact-lenses?utm_source=openai))\n- **Paul Khoo Opticians, Adel** — 467 Otley Road, LS16 7NR. They offer contact-lens appointments and say their contact-lens scheme includes eye examinations and aftercare; book online or call **0113 261 0088**. ([paulkhoo.co.uk](https://www.paulkhoo.co.uk/contact-lenses?utm_source=openai))\n\nWhen booking, ask whether the **initial fitting, trial lenses and follow-up check** are all included in the quoted price—fees and what’s included can vary."
+    }
+  }
+}

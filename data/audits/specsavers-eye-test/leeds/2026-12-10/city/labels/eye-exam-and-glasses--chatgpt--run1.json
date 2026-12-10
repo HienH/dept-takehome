@@ -1,0 +1,70 @@
+{
+  "answerId": "eye-exam-and-glasses--chatgpt--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:02+00:00",
+  "usage": {
+    "inputTokens": 1764,
+    "outputTokens": 978,
+    "reasoningTokens": 595,
+    "searchCalls": 0,
+    "costUsd": 0.013308,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers, Albion Street",
+        "Boots Opticians, Albion Street",
+        "Vision Express, Trinity Leeds"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "these Leeds opticians do eye tests and sell prescription glasses, including glasses for reading",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "It offers eye tests and prescription glasses.",
+          "kind": "service",
+          "business": "Specsavers, Albion Street",
+          "aboutBrand": true
+        },
+        {
+          "text": "You can book an eye test and browse prescription frames there.",
+          "kind": "service",
+          "business": "Boots Opticians, Albion Street",
+          "aboutBrand": false
+        },
+        {
+          "text": "It offers eye tests, including NHS-funded tests for eligible people, and sells glasses.",
+          "kind": "service",
+          "business": "Vision Express, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "They may need to make the glasses after your test, so they might not be ready the same day.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers on Albion Street",
+      "pickIsBrand": true,
+      "reasons": [
+        "central location",
+        "does eye tests and sells prescription glasses",
+        "standard eye test is £25, cheaper than Boots (£29.95) and Vision Express (£30)"
+      ]
+    }
+  }
+}

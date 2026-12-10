@@ -1,0 +1,616 @@
+{
+  "answerId": "contact-lens-exam--gemini--run3",
+  "questionId": "contact-lens-exam",
+  "engine": "gemini",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:14:38+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "The best choice depends on whether you prioritise **lowest cost**, **a relaxed independent service**, or **specialist clinical care**. \n\nIf you just want a straightforward recommendation: **pick Specsavers** for the best all-round value and convenience, or **pick Eye Room** if you want a quieter, unhurried independent appointment in the city centre.\n\nHere is how to choose based on what matters most to you:\n\n---\n\n### 1. Best for Value & Convenience: **Specsavers**\n*(Branches in City Centre, Headingley, Kirkstall, Crown Point, White Rose, and Crossgates)*\n* **Why pick it:** For most standard prescriptions and first-time wearers, Specsavers is the easiest and cheapest option overall. A private eye test is **£25** (or free if you qualify on the NHS), their initial contact lens assessment and trial are **free**, and their standalone annual check-up is the cheapest among the big chains (store-set, **up to £30**).\n* **The catch:** Appointments can feel quite brisk during busy periods, and they often default to their own *easyvision* brand (though they can supply major brands on request). If you join their monthly *easycare* plan, routine eye tests and check-ups are included.\n\n### 2. Best for a Relaxed, Unrushed Experience: **Eye Room**\n*(City Centre – 9 Mill Hill, right by Leeds Train Station)*\n* **Why pick it:** If you dislike the busy, sales-heavy feel of major high-street chains, this is the standout city-centre alternative. Their 30-minute contact lens appointment includes a dry eye assessment and costs **£35**—or **£25 if you pre-pay online** (a £10 discount). They also offer NHS sight tests if you are eligible.\n* **Best for:** Anyone commuting through the train station or wanting to take their prescription afterwards to buy lenses wherever they like, without feeling pushed into a monthly subscription.\n\n### 3. Best for Complex Eyes, Dryness, or Specialist Lenses: **Simon Falk Eyecare**\n*(Roundhay – 456 Roundhay Road)*\n* **Why pick it:** If you have struggled with contact lenses in the past, suffer from dry eyes, have high astigmatism or multifocal needs, or want specialist options like **Ortho-K** (overnight lenses) or **scleral lenses**, it is worth heading out to Roundhay. They have a dedicated specialist contact lens director (FBDO CL) and hospital-grade corneal mapping equipment (corneal topography and scleral profilometry).\n* **The catch:** It is further from the city centre and priced as a premium independent practice rather than a budget high-street chain.\n\n### 4. What about **Vision Express** and **Boots Opticians**?\nBoth have convenient stores in **Trinity Leeds** (and Vision Express is also at White Rose and Seacroft) and offer **free initial lens trials**, but their ongoing standalone costs are slightly higher than Specsavers:\n* **Vision Express:** Good if you want a **no-minimum-contract monthly subscription** (*Complete Contact Care*, which includes free eye tests, check-ups, and 50% off a pair of glasses each year). Otherwise, a standard eye test is **£30** and a standalone check-up is **£35**.\n* **Boots Opticians:** Their standard eye test (from **£29.95**) includes a **Dry Eye Evaluation**, and their Rewards Plan is handy if you want Boots perks. However, their standalone contact lens check-up is **£50**—making it poor value if you plan to buy your lenses online elsewhere rather than joining their monthly plan.\n\n---\n\n### Quick Tip Before You Book\nOnce your fitting and follow-up check are complete, the optician is **legally required to give you a copy of your contact lens prescription**. If you plan to order lenses cheaply online later (from sites like Vision Direct or Lenstore) rather than staying on an optician's monthly plan, **Eye Room** (£25–£35) or **Specsavers** (up to £30) will save you the most on those annual pay-as-you-go check-ups.",
+    "citations": [
+      {
+        "url": "https://eyetestcost.com/specsavers",
+        "domain": "eyetestcost.com",
+        "title": "eyetestcost.com",
+        "resolved": true
+      },
+      {
+        "url": "https://eyetestcost.com/contact-lens-check",
+        "domain": "eyetestcost.com",
+        "title": "eyetestcost.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/contact-lenses/direct-debit-package",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyeroom.co.uk/pages/eye-test-leeds-city-centre",
+        "domain": "eyeroom.co.uk",
+        "title": "eyeroom.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyeroom.co.uk/",
+        "domain": "eyeroom.co.uk",
+        "title": "eyeroom.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyeroom.co.uk/products/contact-lens-appointment",
+        "domain": "eyeroom.co.uk",
+        "title": "eyeroom.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyeroom.co.uk/pages/the-contact-lens-appointment-35",
+        "domain": "eyeroom.co.uk",
+        "title": "eyeroom.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyeroom.co.uk/pages/prices",
+        "domain": "eyeroom.co.uk",
+        "title": "eyeroom.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/services/service-directory/eye-room/N11004678",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.falkleeds.co.uk/eyecare",
+        "domain": "falkleeds.co.uk",
+        "title": "falkleeds.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.falkleeds.co.uk/services/contact-lenses",
+        "domain": "falkleeds.co.uk",
+        "title": "falkleeds.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.excellemagazine.co.uk/post/julie-clarkson-fbdo-cl-a-specialist-in-complex-contact-lens-fitting-at-simon-falk-eyecare-leeds",
+        "domain": "excellemagazine.co.uk",
+        "title": "excellemagazine.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/eye-tests/contact-lens-free-trial/",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/contact-lenses/try-contact-lenses-for-free",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/contact-lenses/contact-lens-subscription",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/contact-lenses/in-store/faqs",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/contact-lenses",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/opticians/boots-opticians",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/our-range/contact-lenses/",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visiondirect.co.uk/info/all-brands/vision-express-contact-lenses",
+        "domain": "visiondirect.co.uk",
+        "title": "visiondirect.co.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Boots Opticians contact lens fitting price UK",
+      "Specsavers UK contact lens assessment cost",
+      "Eye Room Leeds contact lens appointment price",
+      "Vision Express contact lens fitting price UK",
+      "\"Simon Falk\" Leeds contact lens price OR specialty"
+    ],
+    "usage": {
+      "inputTokens": 1809,
+      "outputTokens": 3252,
+      "reasoningTokens": 2032,
+      "searchCalls": 5,
+      "costUsd": 0.09710350000000001,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Where can I book a contact lens exam in Leeds that includes a fitting and check-up?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "In Leeds, both major high-street chains and independent opticians offer full contact lens examinations that include an eye health check, lens fitting, and follow-up check-up. \n\n### 1. High-Street Opticians (Online Booking & Multiple Locations)\n* **Specsavers** – Branches across Leeds including **City Centre** (Merton House, 80 Albion Street), **Headingley**, **Kirkstall**, **Crown Point**, **White Rose**, and **Crossgates**. They offer contact lens assessments, fittings (including insertion/removal training for new wearers), free trials, and routine aftercare checks.\n* **Boots Opticians** – Located in **Trinity Leeds** (347–348 Albion Street). You can book standard or advanced eye tests (including OCT/optomap scans) alongside a contact lens fitting or routine contact lens check.\n* **Vision Express** – Branches in **Trinity Leeds** (312 Albion Street), **White Rose Centre**, and **Seacroft Green Shopping Centre**. They provide initial contact lens assessments, free trials, and check-ups (with routine check-ups and eye tests included if you use their subscription plan).\n* **Optical Express** – Located in **Leeds City Centre** (14 King Street, LS1 2HL), offering private eye examinations, contact lens fittings, and aftercare appointments.\n* **Scrivens Opticians** – Neighbourhood branches in **Horsforth** (78 Town Street), **Hunslet** (Penny Hill Centre), and **Beeston** (6 Town Street) offering eye tests and contact lens assessments.\n\n### 2. Independent & Specialist Opticians\nIf you prefer longer, unrushed appointments or have a complex prescription:\n* **Eye Room (City Centre – 9 Mill Hill, LS1 5DQ)** – A short walk from Leeds Train Station, offering comprehensive eye exams, personalised contact lens fittings, and follow-up check-ups with online booking available.\n* **Simon Falk Eyecare (Roundhay – 456 Roundhay Road, LS8 2HU)** – An independent practice offering standard fittings as well as specialist contact lenses (such as multifocals, Ortho-K overnight lenses, and scleral lenses for keratoconus).\n* **Daniel Hayton Opticians (Headingley & Horsforth)** and **Middleton Opticians (Middleton)** – Local independent practices offering combined eye exams, contact lens fittings (spherical, toric, and multifocal), and ongoing aftercare.\n\n*(Note: If you have a clinical eye condition such as severe keratoconus requiring hospital-grade lenses, specialist contact lens clinics are also run via GP/ophthalmologist referral at **St James's University Hospital** through Leeds Teaching Hospitals NHS Trust.)*\n\n---\n\n### What to Keep in Mind When Booking\n* **Book both appointments if needed:** In the UK, a standard **eye test** (sight test) and a **contact lens fitting/check-up** are booked as separate slots. To get fitted for contact lenses, you must have had an eye test within the last two years—if yours isn't up to date, ask to book a combined sight test and contact lens fitting back-to-back.\n* **How the fitting & check-up work:** A first-time fitting typically takes 30–60 minutes (including eye surface measurements, a lens trial, and a handling session), followed by a 15–30 minute check-up appointment a week or two later to assess comfort and vision before your final contact lens prescription is signed off.\n* **Cost:** Most high-street chains advertise free initial lens trials, though you will usually still pay for the underlying eye test (typically £20–£30 privately, or free if eligible for an NHS sight test) and, at some practices, a fitting fee unless you join a monthly direct-debit lens plan. It's worth checking total upfront fees when booking.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Which one should I pick, and why?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "The best choice depends on whether you prioritise **lowest cost**, **a relaxed independent service**, or **specialist clinical care**. \n\nIf you just want a straightforward recommendation: **pick Specsavers** for the best all-round value and convenience, or **pick Eye Room** if you want a quieter, unhurried independent appointment in the city centre.\n\nHere is how to choose based on what matters most to you:\n\n---\n\n### 1. Best for Value & Convenience: **Specsavers**\n*(Branches in City Centre, Headingley, Kirkstall, Crown Point, White Rose, and Crossgates)*\n* **Why pick it:** For most standard prescriptions and first-time wearers, Specsavers is the easiest and cheapest option overall. A private eye test is **£25** (or free if you qualify on the NHS), their initial contact lens assessment and trial are **free**, and their standalone annual check-up is the cheapest among the big chains (store-set, **up to £30**).\n* **The catch:** Appointments can feel quite brisk during busy periods, and they often default to their own *easyvision* brand (though they can supply major brands on request). If you join their monthly *easycare* plan, routine eye tests and check-ups are included.\n\n### 2. Best for a Relaxed, Unrushed Experience: **Eye Room**\n*(City Centre – 9 Mill Hill, right by Leeds Train Station)*\n* **Why pick it:** If you dislike the busy, sales-heavy feel of major high-street chains, this is the standout city-centre alternative. Their 30-minute contact lens appointment includes a dry eye assessment and costs **£35**—or **£25 if you pre-pay online** (a £10 discount). They also offer NHS sight tests if you are eligible.\n* **Best for:** Anyone commuting through the train station or wanting to take their prescription afterwards to buy lenses wherever they like, without feeling pushed into a monthly subscription.\n\n### 3. Best for Complex Eyes, Dryness, or Specialist Lenses: **Simon Falk Eyecare**\n*(Roundhay – 456 Roundhay Road)*\n* **Why pick it:** If you have struggled with contact lenses in the past, suffer from dry eyes, have high astigmatism or multifocal needs, or want specialist options like **Ortho-K** (overnight lenses) or **scleral lenses**, it is worth heading out to Roundhay. They have a dedicated specialist contact lens director (FBDO CL) and hospital-grade corneal mapping equipment (corneal topography and scleral profilometry).\n* **The catch:** It is further from the city centre and priced as a premium independent practice rather than a budget high-street chain.\n\n### 4. What about **Vision Express** and **Boots Opticians**?\nBoth have convenient stores in **Trinity Leeds** (and Vision Express is also at White Rose and Seacroft) and offer **free initial lens trials**, but their ongoing standalone costs are slightly higher than Specsavers:\n* **Vision Express:** Good if you want a **no-minimum-contract monthly subscription** (*Complete Contact Care*, which includes free eye tests, check-ups, and 50% off a pair of glasses each year). Otherwise, a standard eye test is **£30** and a standalone check-up is **£35**.\n* **Boots Opticians:** Their standard eye test (from **£29.95**) includes a **Dry Eye Evaluation**, and their Rewards Plan is handy if you want Boots perks. However, their standalone contact lens check-up is **£50**—making it poor value if you plan to buy your lenses online elsewhere rather than joining their monthly plan.\n\n---\n\n### Quick Tip Before You Book\nOnce your fitting and follow-up check are complete, the optician is **legally required to give you a copy of your contact lens prescription**. If you plan to order lenses cheaply online later (from sites like Vision Direct or Lenstore) rather than staying on an optician's monthly plan, **Eye Room** (£25–£35) or **Specsavers** (up to £30) will save you the most on those annual pay-as-you-go check-ups.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 20:14:38 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=22858",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "The best choice depends on whether you prioritise **lowest cost**, **a relaxed independent service**, or **specialist clinical care**. \n\nIf you just want a straightforward recommendation: **pick Specsavers** for the best all-round value and convenience, or **pick Eye Room** if you want a quieter, unhurried independent appointment in the city centre.\n\nHere is how to choose based on what matters most to you:\n\n---\n\n### 1. Best for Value & Convenience: **Specsavers**\n*(Branches in City Centre, Headingley, Kirkstall, Crown Point, White Rose, and Crossgates)*\n* **Why pick it:** For most standard prescriptions and first-time wearers, Specsavers is the easiest and cheapest option overall. A private eye test is **£25** (or free if you qualify on the NHS), their initial contact lens assessment and trial are **free**, and their standalone annual check-up is the cheapest among the big chains (store-set, **up to £30**).\n* **The catch:** Appointments can feel quite brisk during busy periods, and they often default to their own *easyvision* brand (though they can supply major brands on request). If you join their monthly *easycare* plan, routine eye tests and check-ups are included.\n\n### 2. Best for a Relaxed, Unrushed Experience: **Eye Room**\n*(City Centre – 9 Mill Hill, right by Leeds Train Station)*\n* **Why pick it:** If you dislike the busy, sales-heavy feel of major high-street chains, this is the standout city-centre alternative. Their 30-minute contact lens appointment includes a dry eye assessment and costs **£35**—or **£25 if you pre-pay online** (a £10 discount). They also offer NHS sight tests if you are eligible.\n* **Best for:** Anyone commuting through the train station or wanting to take their prescription afterwards to buy lenses wherever they like, without feeling pushed into a monthly subscription.\n\n### 3. Best for Complex Eyes, Dryness, or Specialist Lenses: **Simon Falk Eyecare**\n*(Roundhay – 456 Roundhay Road)*\n* **Why pick it:** If you have struggled with contact lenses in the past, suffer from dry eyes, have high astigmatism or multifocal needs, or want specialist options like **Ortho-K** (overnight lenses) or **scleral lenses**, it is worth heading out to Roundhay. They have a dedicated specialist contact lens director (FBDO CL) and hospital-grade corneal mapping equipment (corneal topography and scleral profilometry).\n* **The catch:** It is further from the city centre and priced as a premium independent practice rather than a budget high-street chain.\n\n### 4. What about **Vision Express** and **Boots Opticians**?\nBoth have convenient stores in **Trinity Leeds** (and Vision Express is also at White Rose and Seacroft) and offer **free initial lens trials**, but their ongoing standalone costs are slightly higher than Specsavers:\n* **Vision Express:** Good if you want a **no-minimum-contract monthly subscription** (*Complete Contact Care*, which includes free eye tests, check-ups, and 50% off a pair of glasses each year). Otherwise, a standard eye test is **£30** and a standalone check-up is **£35**.\n* **Boots Opticians:** Their standard eye test (from **£29.95**) includes a **Dry Eye Evaluation**, and their Rewards Plan is handy if you want Boots perks. However, their standalone contact lens check-up is **£50**—making it poor value if you plan to buy your lenses online elsewhere rather than joining their monthly plan.\n\n---\n\n### Quick Tip Before You Book\nOnce your fitting and follow-up check are complete, the optician is **legally required to give you a copy of your contact lens prescription**. If you plan to order lenses cheaply online later (from sites like Vision Direct or Lenstore) rather than staying on an optician's monthly plan, **Eye Room** (£25–£35) or **Specsavers** (up to £30) will save you the most on those annual pay-as-you-go check-ups.",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Boots+Opticians+contact+lens+fitting+price+UK&client=app-vertex-grounding&safesearch=active\">Boots Opticians contact lens fitting price UK</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Specsavers+UK+contact+lens+assessment+cost&client=app-vertex-grounding&safesearch=active\">Specsavers UK contact lens assessment cost</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Eye+Room+Leeds+contact+lens+appointment+price&client=app-vertex-grounding&safesearch=active\">Eye Room Leeds contact lens appointment price</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Vision+Express+contact+lens+fitting+price+UK&client=app-vertex-grounding&safesearch=active\">Vision Express contact lens fitting price UK</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Simon+Falk%22+Leeds+contact+lens+price+OR+specialty&client=app-vertex-grounding&safesearch=active\">&quot;Simon Falk&quot; Leeds contact lens price OR specialty</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVscQmDdKNdTCeSg7trqXRzVIn1uVD0K8hvISru41OfB35l42nVZv7Ocb-pkzjo3ddzWH2h9GxKrYh9n5uf942YpmBTuufhYsmNOxNMtFQ6158dBFLQuz6",
+                  "title": "eyetestcost.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmak_GBmqz5l2CkJ8g4Qcf-KUBvFZGlbEreN6zzLgBW8z2UYIKV5mxtmEMIGl605CqdwjoKeAv-H5tx4cWMMmzVDEw6_LuzoSyV1siDXbtDiwZw9BWKl3-uepj0vyMA6E=",
+                  "title": "eyetestcost.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD1RE8pCZmdsK341jowCVgM2zbaWXKy7UPaupIIfekaUz7jUOdJL2dB-HUERkin9zcUxEyyPyqbynB5lJzrO987RPBimcjxlyriSWHjj1tVLV3MWQz5BiiW0DG8x7QkBxlGOf_cahsGF9gVBkZ-jbi-TeGvP8T",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj40ZTKmTE-D4Ok532qo58Tmgn8rN7TETgMGUMVSG8EuwXl5mAOYgFq8Lfa3WfEqNR4mQfcdDDkYHVjs9nBj0dLBe85K2ixPWNClAIiVee4syia9agYt7vXDOAV4Xlv8tkB9pREQGCa-Wye0EcJMyu",
+                  "title": "eyeroom.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7PPQOOgliwc4Y74__V8CGFMPcFRyXcpAfBcG-Ql5uTA-TXqLreRs9liRiqN6M70Q8WfECI_118-45p-vxF_uy22bk7TUcsKRoBvEtfvT63Q==",
+                  "title": "eyeroom.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaMWUInIrefd6qdQUqCBz0EobQRsGFtC3mAvl0dDDwXFqjDKNZ2ftOprl0_HaWDy-69KLFHYJ-_j-GCR92QiC60lxocHYRwQTPTLnmeaqCiVo2nIfdEJ-pXa8XnyH8TgEI9zWJLljifyZKRLKz2y4KjA==",
+                  "title": "eyeroom.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKG61IuDuOG5qKlHbwG91nOgc2gd1wPYKk8v9xq50TduDNmdtAnrADnDSessi1T3WZnY-pGkxKWzcVcYLnZlTX13QciIPGK-fcrHTc4N5-RFheT2N5F-7MvFA9wzZsT_HZrOm1rFlQ_vQ3G5BaZ1aJOrTCEiY=",
+                  "title": "eyeroom.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPqeuPeG_HDYYNtM9uQpKZIITeWaBwgPhgtpZC0GiaZGv686T5UTayuLYTdcZmwhBgE8SQshcHH387uVSrFSBSINxe7QgDbLMwBigBuc8SUCnwe6RoUbNv5571KA==",
+                  "title": "eyeroom.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFUfvfou2ytB7jSFcCCfkSzjtQpgVYkV83ja8yIoq-r57-Ibef2Bl2igz4hoCPXlDbQlg1orOblfkMOmjrHCraIYPJxGvvTqwCNaqv20sWxGDUHRzk8n3XJKh-fbE7tBxfybUD9bY0ivkF5ucRsR2DgJQ82r74",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9j4j7WwYPkMdqvrxRFL6lrj9EXBRbQOrG7iowTK1ekThZCct8PV2LNqdJC8rtGweqa7lUtkATpEbvYLEZqidk0O4j_MoFsarOaTacp2q9wpqfpQZ_YoVN5w==",
+                  "title": "falkleeds.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELXUP1i4p_MdLiXSQIJQgQY7yo5jp_AdqJuyZ9A7768PRy_R6LYIGig_c0dudxRfF4FyU_KXCjR3pKt1KguL9_JZmfQVOclWn0gJqKcDjZ4O68PyE1yNliKooX6vUO7zFkSAMea6UDFyg=",
+                  "title": "falkleeds.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcoVxX2nnlmylPuWdPUE-9JqjmDfRr2xToNbTy3k1uZNCQiGobI6ZPDMivKYZsSEAlEWMNxMWaSiEIXTvaEjpfYuEXMbAFAqxRSg2HCNZvnTIiyzktlMiNSxZv9GnZYsHE1EroRE87dCv15QLK-DyA7qO4PY9Vr5UuFcsP0BMVZL5jFCihWY81y2HFSN2M7f9wr2KSxVR4nR8E5Nx9HNHHyxON8jjyVh6liyDwGnfonIbhzJMv5kzqTiDNGI8=",
+                  "title": "excellemagazine.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWtYBlTIJbqHln2YUi5g_nH8Cwr758GGj3iP8RuL1TZ4rnB4umQCAts40APBch_agtoOvFUAu7Df7nYFbjsjdKe-UJc5wmX2PsGhWdn-e3ogcuccVfXNiibKfBSaZNiB0dGwjYA3bYU8Inam_Xen51i8R0SlWbEQ==",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmW3mDr-SNM7vDeDHa9f6rrvFz3JWC_cMiQpBcjsmP-w5sAcGRgye1J-Sl0D2FnZsIrbwMSbDyxEWAO7UGAHafTc4HZyvxp_i3SLHsVWhPmjyOSUMNBIboSLOxVPgajKyIuDGyTd69wiB6SIKsMzdqJkUKPnaGLLvTmXEdyQ0=",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTvD6Lf_WxwDU7luWatrvpjgqKA1w2ciGpkLkZ8CcMYmOhQ4bIQPWtqnIcv0PJmwWn3-Xlh25S2ixFkM_-uO-0iu_u-rJ6-mteiTg0jc4ENfBRUKSMJBZdKiBIpab0Tj5GX3v_kEAag9tjGaLUCcCFe-pdcK7V1Nk5vYJW",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnBb3KekQpDajPL8nJ1Fh1799_-j5RhLhT0V_W3Kelgsdtsc-gnwaq8_9wsTPdchIWcujgSrUadYEZsahHlPcJGXg3nOhNpQlls63kP02NnehFLnffNapWrOkei3khNx4SN061njCZ0d3XOx0fnqig",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF53shC9H2EFoLa2xNAfbh6MP0_zGCNMtBDb0NGYpniIlxnz7L0brsoXqUbh5gfsUA92o71-H5W2jpQ27o7_63VKeIyAM7m5TzrW_PJjm_BZRQHYyGK3vbqWzzgoy4hO58MOg==",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVUju3Ko44fOKQ_TpcAeYqe6qKffw6CoDvMOQ3KqWh3iPUvrSdjZqvFL8qsw7ZcQeWGuU5CsGoXFGIsozjkVyyo4gsRePuSRTdcfAcqjIw4CsaRlmA0sfCRBfMMxTAIsBEtYSLbvqHl0g=",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8TP1ZeEXgn3weSHIYaJ545NrXty-cDnHRNBCG4CGJsRKgYuDwzcFG_jWBPgZs-ZzTRq_XVIa3WNuqS1v1yG8jnppbhmCvREZuHy9w2VxZuAK8yfqt9QXfM3iSMeKrUXQDTYcfZf33eaH4nnDGoQ==",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFNwngve1IbSUtIVHIN3W60ETWhMQ3PiwIqypeSie_zrMvsxa_PYuHZI-AKfw7tsZiGLINGP-ZbYa4Nj6ZDnAtMLdzGJ9b6h4cX1lcfM3e1cWDu_Vw2yD3iTOEs_4PZ2Y_gmYMJIiOmFZGeyc20SKbP2mVmmv_IiKV0hygHe4yKXlw",
+                  "title": "visiondirect.co.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 690,
+                  "endIndex": 720,
+                  "text": "A private eye test is **£25**"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 690,
+                  "endIndex": 818,
+                  "text": "A private eye test is **£25** (or free if you qualify on the NHS), their initial contact lens assessment and trial are **free**"
+                },
+                "groundingChunkIndices": [
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 690,
+                  "endIndex": 921,
+                  "text": "A private eye test is **£25** (or free if you qualify on the NHS), their initial contact lens assessment and trial are **free**, and their standalone annual check-up is the cheapest among the big chains (store-set, **up to £30**)"
+                },
+                "groundingChunkIndices": [
+                  2,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1100,
+                  "endIndex": 1187,
+                  "text": "If you join their monthly *easycare* plan, routine eye tests and check-ups are included"
+                },
+                "groundingChunkIndices": [
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1251,
+                  "endIndex": 1312,
+                  "text": "*(City Centre – 9 Mill Hill, right by Leeds Train Station)*"
+                },
+                "groundingChunkIndices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1315,
+                  "endIndex": 1447,
+                  "text": "**Why pick it:** If you dislike the busy, sales-heavy feel of major high-street chains, this is the standout city-centre alternative"
+                },
+                "groundingChunkIndices": [
+                  5,
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1449,
+                  "endIndex": 1592,
+                  "text": "Their 30-minute contact lens appointment includes a dry eye assessment and costs **£35**—or **£25 if you pre-pay online** (a £10 discount)"
+                },
+                "groundingChunkIndices": [
+                  6,
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1594,
+                  "endIndex": 1645,
+                  "text": "They also offer NHS sight tests if you are eligible"
+                },
+                "groundingChunkIndices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1926,
+                  "endIndex": 1960,
+                  "text": "*(Roundhay – 456 Roundhay Road)*"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1963,
+                  "endIndex": 2221,
+                  "text": "**Why pick it:** If you have struggled with contact lenses in the past, suffer from dry eyes, have high astigmatism or multifocal needs, or want specialist options like **Ortho-K** (overnight lenses) or **scleral lenses**, it is worth heading out to Roundhay"
+                },
+                "groundingChunkIndices": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2223,
+                  "endIndex": 2378,
+                  "text": "They have a dedicated specialist contact lens director (FBDO CL) and hospital-grade corneal mapping equipment (corneal topography and scleral profilometry)"
+                },
+                "groundingChunkIndices": [
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2580,
+                  "endIndex": 2723,
+                  "text": "Both have convenient stores in **Trinity Leeds** (and Vision Express is also at White Rose and Seacroft) and offer **free initial lens trials**"
+                },
+                "groundingChunkIndices": [
+                  12,
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2799,
+                  "endIndex": 2991,
+                  "text": "**Vision Express:** Good if you want a **no-minimum-contract monthly subscription** (*Complete Contact Care*, which includes free eye tests, check-ups, and 50% off a pair of glasses each year)"
+                },
+                "groundingChunkIndices": [
+                  14
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2993,
+                  "endIndex": 3073,
+                  "text": "Otherwise, a standard eye test is **£30** and a standalone check-up is **£35**"
+                },
+                "groundingChunkIndices": [
+                  1,
+                  15,
+                  16
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3077,
+                  "endIndex": 3174,
+                  "text": "**Boots Opticians:** Their standard eye test (from **£29.95**) includes a **Dry Eye Evaluation**"
+                },
+                "groundingChunkIndices": [
+                  17
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3077,
+                  "endIndex": 3231,
+                  "text": "**Boots Opticians:** Their standard eye test (from **£29.95**) includes a **Dry Eye Evaluation**, and their Rewards Plan is handy if you want Boots perks"
+                },
+                "groundingChunkIndices": [
+                  18
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3233,
+                  "endIndex": 3292,
+                  "text": "However, their standalone contact lens check-up is **£50**"
+                },
+                "groundingChunkIndices": [
+                  1,
+                  17
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3440,
+                  "endIndex": 3581,
+                  "text": "Once your fitting and follow-up check are complete, the optician is **legally required to give you a copy of your contact lens prescription**"
+                },
+                "groundingChunkIndices": [
+                  19
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3583,
+                  "endIndex": 3725,
+                  "text": "If you plan to order lenses cheaply online later (from sites like Vision Direct or Lenstore) rather than staying on an optician's monthly plan"
+                },
+                "groundingChunkIndices": [
+                  1,
+                  19
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3583,
+                  "endIndex": 3753,
+                  "text": "If you plan to order lenses cheaply online later (from sites like Vision Direct or Lenstore) rather than staying on an optician's monthly plan, **Eye Room** (£25–£35)"
+                },
+                "groundingChunkIndices": [
+                  6,
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3583,
+                  "endIndex": 3784,
+                  "text": "If you plan to order lenses cheaply online later (from sites like Vision Direct or Lenstore) rather than staying on an optician's monthly plan, **Eye Room** (£25–£35) or **Specsavers** (up to £30)"
+                },
+                "groundingChunkIndices": [
+                  2,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3583,
+                  "endIndex": 3847,
+                  "text": "If you plan to order lenses cheaply online later (from sites like Vision Direct or Lenstore) rather than staying on an optician's monthly plan, **Eye Room** (£25–£35) or **Specsavers** (up to £30) will save you the most on those annual pay-as-you-go check-ups"
+                },
+                "groundingChunkIndices": [
+                  1
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "Boots Opticians contact lens fitting price UK",
+              "Specsavers UK contact lens assessment cost",
+              "Eye Room Leeds contact lens appointment price",
+              "Vision Express contact lens fitting price UK",
+              "\"Simon Falk\" Leeds contact lens price OR specialty"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "Fwgba__uNrLN694PncS8uQg",
+      "usageMetadata": {
+        "promptTokenCount": 1809,
+        "candidatesTokenCount": 1220,
+        "totalTokenCount": 5061,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1809
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1220
+          }
+        ],
+        "thoughtsTokenCount": 2032,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

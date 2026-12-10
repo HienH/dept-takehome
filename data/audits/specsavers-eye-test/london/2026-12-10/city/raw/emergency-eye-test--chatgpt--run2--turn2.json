@@ -1,0 +1,164 @@
+{
+  "answerId": "emergency-eye-test--chatgpt--run2",
+  "questionId": "emergency-eye-test",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:10:45+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**Call NHS 111 now.** For sudden blurred vision and eye pain, NHS guidance is to get urgent advice through 111; they can direct you to the right eye service for where you are in London. \n\n**Don’t wait for 111** if the pain is severe or you suddenly can’t see—go to A&E or call **999**. Don’t drive yourself. ",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 13282,
+      "outputTokens": 448,
+      "reasoningTokens": 333,
+      "searchCalls": 0,
+      "costUsd": 0.0013698949999999999,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_01a4311297d5d29e006b1af92e367487d085f987819f1b5519"
+    },
+    "raw": {
+      "id": "resp_01a4311297d5d29e006b1af92e367487d085f987819f1b5519",
+      "object": "response",
+      "created_at": 1796929838,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929844,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_01a4311297d5d29e006b1af92f3ffc87d0b52970585553e2f5",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvk15AfoEADO6mNFefMizc5RnM3-pzu8aWu4jYat60h8SI2mtPiGxU-Yw_H6CgHW3S7zENx154gwSAfQzMggSAlw-2aa6BPHJ7jxV9kBQano31bLHyrRKS7wPKv5QhY0qqjUqSxfCsUNLn2MtsFZK6yRmu1kzZ0pFppeKuzj6VpDNCMe0itm2tLNe0dIbjr2AeTEo0b54O2-fEORA_EluR77UPL4yJKZyui1-r5pEiszPncOI9SqOm2UWU59Po-p-JhtXyWIPN6r_vbwyTpMfJUKSOzccKnO87sYM94oncoEP8t8ZhqlhVZZM4GfRMMTggrKKDToW8Utq5mbVePjqLLXSoOA7ZR5U-lMc1v2nXyjHB1XtQGVI-9d5H7g2wVjICjzJ4AxU85mQhIQvflayjsskRoE2NdL5QjPWmoH0QAgkL_z_3KQSg1dZiMtzvbWGlODEwb3PWJPc2EywalP9utkymrQpuEtOC4fuEq4SuLtVY9hIn2wXcS4SvuolxAQrcIct67SMyzFpuh82f5wrpOmpE1GGbk4HUDR24lDyzlb5jd7o-gn6-osMjrq72TwN8wZty9XNQKj58H22tfjmQB5fYlPWnp0yZCi37dT3DwjobrT1GOq26rcVEsnoIwSkjoVJGh5qo0SlcKZXg6XLXYnF3RA2uGxK4RHSyPHsI0FTioDg_THXgB_Sec6JxR9mtbO92UHeDZDKC89mYK2o94WWSnbOp3qvM7K36_Ir-B_Uw0KLv3oWd0ct7chMPwU3wuCceTCUPjenk_yKOBPJ00Itef1oXi_mESZWCAEBRP37xwtzA3WARoGgXcaRHy_knSJ8oqK9eD5pAl0DpkZE9AeUskat2mLP_5ACnH5yTW4osOuwd8FeISQC-rg0LFVP4_p5ukg1RzqHOPAoEk7sYYwZLnZzM8t-7b2vn3eym6SE7RdinlNWkjKOhpolZe0BHRDAI4QTCinSmUosVggtkeCIFQzyJ_k39r9B5G3mnjt311XDwr-o3O26KCQHotJ7ZwVPhPBvhYNgvvPxTOvTY_iHy8eAUwVlYwHJ8duR7fKbpBkyfJBDgO05yYsuqJS9iEmUK2jVa8huknNIJHe7dLXd0aJmTb61Wn9Sbe4hilSsZQKAEcnGGOUC1K7YQhWuAEms59qVsmowSrgdrVA58HSeR4E5V8r_E8KrDnXL0P8uODY1wdCUKDVfyeGcNlWolUVTLqvaWmULr42Nk9iv-3k6CfYCEDarFhDDBgE9M037igQVa-GCgpF8DM-vyNmDo0Jk7SN3gh-GvARQ1nY8WntU-882IqxhfShEpvzJj9UKmO3SUn2wXqQBEc4zI9S4BMY5_wwHh_Qz9biAsGWzopbXFd_nG8dm-z7xt6jmU7II_8ThDaSo_4yQ7Qjie1qKQeDMywLwJvRPSngh9NcwyM1Zvk8f-JD4xFi6s8PEyB21kK9VfPItBp0HdwvOHz0jwG4GJRgJtqRUofb60GrMXDLvFbX9v8tkAfnnSHezhSpTpzMwRT6osP99S0N3lVlOnB9BholwQ-WlkQdj7kZoq0WP7WHWKrbhPaWhzbqOdG6RAgA9RicTAgWl6XoUs9L_MC0rQjPveTvv-Y5P-K-TTaWQjRujCa9et7-LyENiTGoB8klr_Gy-FKpqhJE_2okLE1bMEQnJNa_qyeDfQAblX7qZFYftCCNjr2R_d2oJXgw2sPG-Hlgl6NKv5amq2BJoovjKgHQqzhCKLajsGGeAwnnVHVETRdgDhmMPgQ45y7PGGdg38mrKtG46v3i2Y4xBAIv4wpzEDpgRbOKSpA3bPJEAdHIMVvYZb5BkVGz2nTETcArxBfcpSuuVy9wg5fFG8MYW4M_rHhc3BbAM6Dmqk3jXYsOWx36NKSiBhv_zLjfe9ngU1pcbgvzNsJcfdT1IOL13blFHZmAPau2GI4YgOB1r0gdhB3he0iO2XsUa_-kUssT6k0JM_eeGvHE2R2qEQEC0iL9_iCvh2mfN-63Rl_PX6Q3nf8sUkekJl6-FdDkZekRVbxRNZaHK3LrS0uSq33C_NAZfrh9QbzydA7Aepwb6rn7vHeDhGo3G8LzJPgKRr4Rzn6-y-R9hIS_Vp2Qu_UDkceBVS62RnuwIPTSVTvgsxXB-puMYb78s2uArhW8G4n2ZaExLWH6islKZmOO3R4DDLh_uQDVPWnCz7qadhveamQwBsmTSSaQGSHFOhCvu5IhZeRHFXO1sg5EwO2pD95OXqv3d3xw6BpbULGjnanGCf9nIsW-CFHYqUzG_G_xd4D7JIqVdSbnAgyT4HaZ6J-f9HgF7j6HgmDTg9oHNWUxwlBMjGrK6PjxEbJxbZz4QByNe9gnoUx8x_gvLTAtyI9qT58xzFiRkf0WHy9Q3ezdsaseq0f3DkXW-JVfCqeoIjn2ahvstP1islL4Dbm4Qk4Dj61gkYTX5Upu_c67HsaVUXcP-0oE17JZxI5lrk5NagCnb4rXTOwKOOCK7hKpFJVd500502MDH-PX8iyIUTivG2Ja0nt7A1azZE-IO3Qy3gF482CZLfRNoVtmWrpZfbQEZu13ACJAr_xMaQk79MSowgyz54r-foqSl3dAC87sY_IisHTjIuv59gzQxMV4C637nUQnLywE3HSgCi0E20CafxTuu9_CkTIxV_YZKqsZhUMMaYZnyphgeZsTg3b1HmHbs2GsNRo1jVx0jS-nlD1yGb6FKTEGY0rjqluVVjIN9zBIIoNLn19AF1UfgpAHQHpFXK2oaP9aCLbJEWxI9aU5kNDYHSK9e-5DtascVXVvUvWYZq_7XOmU9oQN-JGKXIqztt33ZqJXad5V-M9PopjUZqZGRuP3m3xCHKiWCpQQ21sdcET_p1JAmRnczcUJ870l6ixizG_4tzpPO86tw7Qd_iuFesYlIoIekJku4jy1F8WD0sWlqqVR_7Amis8EG79anK-lNQZhMBCJkQLWgFrxe_z230bIXu5hrxSD-eObzehCNI4V_LT8pr8gqH5gcJTOvZBPSLB_VgS6uEnkrWlbSzmXdpZA8T2RFhK2fFka0vPG3WbmYfsJUnNDUxZ5FKMOT3Vs5CvD7VX5M-Vz6oBIWXf9bi95dXYAhn6fHXmtd5xUxDP75bnqxcEiwIgS-Iswj-ql5OhBjUZqCNMIhOoencT_3eJMuMRledDf7XM0ANULcU1ou6L01AAun588pxwIG5iV8PFCL6t6gZo8WkK7nV7Nz4aoFUcqnrBmhnTTx9ogIWr8-g-3xlUpnWZgdElG9zAUjE5K_qaMZpHWTWWxMs4Dz9LuJ7j3PSIRma-WpushIiv1IJuX8KhrTYrRHygwaQHcUOHgyrT-hGximFn_USdDtX1IbY2KMBwlspCiMoW327iyDBRtRqi7pErRJ9x92cQxOUTxLy4h14aKxyHrDrUbuVHXk4fGAe0KRCzvIdv42JmX2zdwGUa28NmLAT0zo_wq51aUQtoqqo8dgNlGRQUV2ASQfh4V0gOPvj7H3upkRfFbt4VZMl_DboADIbKpZzSARO7MwwIAyCebq50f-DdxtJtUABalA2hywTTh09vZQgw8aV8iSM0a13ZZeItmVRnI3GM6mdwE40sH3tWK4M3rM55rWFwgtkm3gJfPIz63KflEefXRz4XyzBjWenBLf_BYJStwSuQ6b7J802tPq5wMd5ZjjxcH5eKTsGD9zK-T3uVL41vepGC1otXac8Ql6smYW_3eh1eFmzRDOmZjovBC2qvecaM8AgP1HViIpo5YMJxY11-Fj-8XuBCCIFSu0-cfTsAHarxeaPiWCbZl0Kkyc0pYkUqC5Vf49SFZKCUDJZEl8vgViZP-x02TXnKfgJf7xKYy_EBNDzh9kbMp23Qi6rPBUVJ7cTVv_EuzrZeC-7YXcaFRJaVSWcvZpT1-uRAliBTAgmuMWM138jF1Cf1Gb575Z6kZOYLW7Xx0ydjqq5gBX_msaIuEeMfJ0ee-FTVCTC_xiQvGEqRozkRauw_t3SmBMIHeCawNDZx5q8B36eCOAH2Xy6w60jA4WKyfFAUnRcfQZ0c21JzoChHwSYfbVinF6eBKbxZ5W2gXgtuvaadTzKfizrFk0rgMvCRN5w_JmmjMgJhnNkesmFYDr-621su7DwBotbD30NfBvuQppYffmYlYAhN6o3yqA4UHn46Ha3SeilUDnXoCoz3oBAPFSTc9B5fjpkNBTrBmiOdP-QpVbd9P6ph3Ymf97wQkwlD4lpwYYtwlFmyf90UumMHyuuXRD8qPN4xLhElsLn4EI_ZzfAEWBObw6SBO-BCUCfMWiSJ89yX8D-90LjJXTew8NjLJQospYoiShtqvBRGdUvVy22j7e9wutMgIrQbNrDCBqyXK7MQQbIgtFz3ALXfDpTQ2Q1cA2JAgDvJjeEYcJ6fN57KGa8MrMj8df5oxn3tAqIrHN_IvuC65813uhcuO3Ob4lUkWH4tS4iEtqufmZMOmdFLKemiSYstoogQA-9UveWXbcXVjAZS1YxPGfha8iPceblXpfyJJlIGWyMSQba3YwiCUhifqzRWl-J5p04pZ49MnbH0HeG5C2USoQK0fZwWmM4FCrGtsm9AYqr8Yr5o1Sbf0jpM6_gKAFeIMMX1dDYKbznP4FR4lergYVrD_X09dEc5Ci-mLi2TEgy7gBaIhK6-uo1I6ph92LGocacEh1o0goun6wYAznniVYjyrPqZwFRSuxrhEOE3eYkhZ8TZqJAq3OyP04sCrseoh43glJpdumBbKoO2IRiQYVErubnZe_9GqFc2bfxogaVksH7anmx-Myc4eSIuvH7qFQwU2gLnqcCFZtuYsHx57g-39sMWhx8dd_ZIOE_FigM9xI9pcsNfepXjonW_HauG0pTCzsZzCgch5Y_z1CkTuFNeYjoR2LbLeQLhA08nYK6mFwB7O3cXUhAi5QHOa5sVvPBU2XGGrvJm-osK0uv50e1FwS2VrjS-g43I0kAUnEWHcyGu2gohie94w7IMwFQCe3xP93t4SpInfAHhoh4vl0HYHluehaf6VBIGVp8ChZ20IoaWXGgq4T7Psj62XHgFDX1wYcHYaBSobdSvcB8rSzQFKanAxZar39oqQB4_xanJWR0KuHsXH_M8Y2yKb_ojpoJ1JrQ7p6kj26geNasCrvWV9VJ5jZW7tlLff7D86h7Sq1TYF0DFpNT9rRxeNHE6kLoHGakGV0eSExhh-GL9QVApPWxT5BVG91lTzK0GLyHNIgrBpoCGhC-nrK1hi-S83KLLscjQ2CB8LwdTE4_PgXWzRvbfUWOWxk8Ht_rkyZRoYC877txkHpGubRzbMIqe-RpeX8Ly4h0-b9Y9fetWaj82Wzg20e5UF60ofBi3p9qg_99zqg0ASac-1HtSs0lKNY9HG8TPdZjiq20mA-74IcauElSNe2B5JKjPRDHGWaq3M3TgxTxgo55hXwz2gaNWnFd_Uk39K4Q4iqlbgcgF8IwiIwI7zMYeAW9k_ZQcixxUeyDdd_7tc2Iuh9Gk0G7qU366BPH98-Uv3tLKWoa752aWkJR1tdp7hI7NrWTCxIeY5zWxN7bHzW18BdAUxVjpL821DTHDwE4uAm7G4Ey_6H1yVme-8xcDn3ovl9whwcXb0y-oo9fP4ev9WKkP8nIvNN7o1TJfEG_1gWnj7hVUBE4LhXPYRA-dHRX1litnScFvsdA3dKjASkybqmjVdUM0_Am9HNrVk58BQyQbsLsu7BBQV7sq-h4HJHHpZ4r0CoBo6iZl1yS64VOw7oGF-WRh7Iq6sW9t_PhRdxKAZKYYLLpiiKXRTTQmWts9T7ImiHmvgujWwxkbHZX_IKtXuvu8ansOdPOjb0vLvCLntIlz7KIZhzB3y-0Oq_TiOCBmvjXj8CXPRzsyF2f0KAO_QAyMWVim84vl593dFOJtET_4OBait0Jesf8fKHh4RhFHbXrkMzQjFUGIq_ERulAasNKC3oGsDDMOBxcDrkhuDO7jIqNeIchsOiWSSM_Q2VJtc7suJOVf9DpMH3mNM5dpvd2DhyzwgFgG2Wf2yi2ag4on6RudaL-RGq5wS6wv4QQocKGnc07QQfSM9oC5BwXNMV9XcQY5qiArLk4TORvDyYifiDFtAHZWYMng7BnVLzmhyLz8ZnDSZ7HC85AJzg6wryi6OehFO8cGzxxSwkRWxG8CwNO_9GmR39Jm5a2bo-v6uoZLd0dmouESEUJ3zIt3oF0-WknkzOQbWCg8ZSNZ6SGjXOvrnUxngnIcNd2ZRv4DTp6_1bVyW-t1ew7tvFxZ4emIH3_zW7cQuWk8Kaf0gb9ntFggen1VRlZ0tLQ0kGtbSRkNNA4eJHrAA4SyohyJyc0rjJPLhfKSJyIDiOjaVOewcg3oSZBNCK-iW203LEZa81VVLdE4iTIR0E7PhfmCikv0lEjPMM8Xk7IKbiYYQLoMmGPKJjQgslp9rbzP0XBSCh8nrCutVrY-9hJyCTFAr9H0o1cOb3tiL81mJPtKsfyg7qFDfPHhO32lhVjKFJRQ3OIqQGMkYsIyGs7_dNWxGws-39mvzHlwn9uyBvo9gndXLEJ2NkAwUWCj-kUuQPvBW33SWZGw1sUVCTAxtS6OE_9PP9iLhfolAuS6AozZyPJzsWU62Z4X9O4csFg9YByOuYCcuDUeVrS6qKBLDwXt_uBZ_8W9qdH-sA9Lb5UnLXwp6tIrY-ps7hskaBje5RI11659qIrdc3Ky_neVPqyZKUpFz2EDv-LLMe1r5MLZk7p9jn5nc2TdK96TvX4-ZB16GesuwmWBNXBnt00RjCf6UDtgHuGnP2_disSsf9CwIyynCu6Er_cpC5QuQ5cK7YmheZgrwll7O8x9fttEjznEgZXxnIr9S4U9NFyt_vktw8NQDbQhzYXowpPdVbm1Fhva-8ZmcF08NFkeb8sHscCXQqQ7Q",
+          "summary": []
+        },
+        {
+          "id": "msg_01a4311297d5d29e006b1af931714887d0a36278456180955b",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "**Call NHS 111 now.** For sudden blurred vision and eye pain, NHS guidance is to get urgent advice through 111; they can direct you to the right eye service for where you are in London. \n\n**Don’t wait for 111** if the pain is severe or you suddenly can’t see—go to A&E or call **999**. Don’t drive yourself. "
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_01a4311297d5d29e006b1af925fce487d087fbf1f883b49e06",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 13282,
+        "input_tokens_details": {
+          "cache_write_tokens": 8807,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8807
+          },
+          "cached_tokens": 4472
+        },
+        "output_tokens": 448,
+        "output_tokens_details": {
+          "reasoning_tokens": 333
+        },
+        "total_tokens": 13730
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**Call NHS 111 now.** For sudden blurred vision and eye pain, NHS guidance is to get urgent advice through 111; they can direct you to the right eye service for where you are in London. \n\n**Don’t wait for 111** if the pain is severe or you suddenly can’t see—go to A&E or call **999**. Don’t drive yourself. "
+    }
+  }
+}

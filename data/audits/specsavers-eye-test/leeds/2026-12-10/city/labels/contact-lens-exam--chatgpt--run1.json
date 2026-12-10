@@ -1,0 +1,64 @@
+{
+  "answerId": "contact-lens-exam--chatgpt--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:16:31+00:00",
+  "usage": {
+    "inputTokens": 1702,
+    "outputTokens": 376,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.007164,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Vision Express at Trinity Leeds",
+        "Yorkshire Eye Clinic",
+        "Specsavers"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "book the “Eye test & contact lens appointment” (50 minutes)",
+          "kind": "service",
+          "business": "Vision Express at Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "It covers an eye test plus a contact-lens review for existing wearers, or an assessment and trial for someone new to lenses.",
+          "kind": "service",
+          "business": "Vision Express at Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers a bookable contact-lens check for new wearers wanting to trial lenses and existing wearers needing a check-up",
+          "kind": "service",
+          "business": "Yorkshire Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "the chain lists contact-lens fittings and online booking",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express at Trinity Leeds",
+      "pickIsBrand": false,
+      "reasons": [
+        "clearest fit with what you asked for",
+        "50-minute appointment combines eye test with contact-lens assessment/trial or review",
+        "central location at 312 Albion Street near Leeds station"
+      ]
+    }
+  }
+}

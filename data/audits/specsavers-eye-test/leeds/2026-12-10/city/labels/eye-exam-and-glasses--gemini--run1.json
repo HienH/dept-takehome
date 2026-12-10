@@ -1,0 +1,117 @@
+{
+  "answerId": "eye-exam-and-glasses--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:08+00:00",
+  "usage": {
+    "inputTokens": 3861,
+    "outputTokens": 2019,
+    "reasoningTokens": 1168,
+    "searchCalls": 0,
+    "costUsd": 0.027912,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "Scrivens Opticians",
+        "Asda Opticians",
+        "Eye Room",
+        "Cubitts",
+        "Jimmy Fairly",
+        "David Clulow",
+        "Bayfields Opticians",
+        "Daniel Hayton Opticians",
+        "Goldwyn Opticians"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "These offer NHS-funded and private eye tests, plus large ranges of prescription frames and custom reading glasses",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Boots also stocks off-the-shelf non-prescription \"ready readers\" in-store alongside custom prescription glasses.",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Like Boots, Asda carries both custom prescription eyewear and budget ready-made reading glasses.",
+          "kind": "service",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent optician at 9 Mill Hill (near the train station) offering comprehensive eye exams and independent designer eyewear.",
+          "kind": "service",
+          "business": "Eye Room",
+          "aboutBrand": false
+        },
+        {
+          "text": "offering private eye examinations (ages 16+, no NHS tests) and bespoke/custom glasses.",
+          "kind": "service",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "offering free eye tests alongside their own-brand frames.",
+          "kind": "price",
+          "business": "Jimmy Fairly",
+          "aboutBrand": false
+        },
+        {
+          "text": "offering NHS and private eye tests with luxury designer frames.",
+          "kind": "service",
+          "business": "David Clulow",
+          "aboutBrand": false
+        },
+        {
+          "text": "Boots, Asda, and Vision Express sell over-the-counter ready readers that you can buy and take home the exact same day.",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Boots, Asda, and Vision Express sell over-the-counter ready readers that you can buy and take home the exact same day.",
+          "kind": "service",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Boots, Asda, and Vision Express sell over-the-counter ready readers that you can buy and take home the exact same day.",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "high street chains, supermarkets, and most independents accept NHS patients, whereas boutique chains like Cubitts do not.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Asda Opticians",
+      "pickIsBrand": false,
+      "reasons": [
+        "best value for money",
+        "all-inclusive pricing with coatings and thinner lenses included",
+        "private eye tests among the cheapest (£24, or free on the NHS)",
+        "free parking",
+        "off-the-shelf ready readers available in the supermarket"
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "answerId": "emergency-eye-test--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:26+00:00",
+  "usage": {
+    "inputTokens": 1435,
+    "outputTokens": 159,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.00446,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Moorfields Eye Hospital A&E"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "Moorfields Eye Hospital A&E is open 24/7 for eye emergencies",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Moorfields A&E",
+      "pickIsBrand": false,
+      "reasons": [
+        "24-hour department",
+        "specifically for eye emergencies",
+        "sudden blur with soreness needs urgent assessment"
+      ]
+    }
+  }
+}

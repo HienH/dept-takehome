@@ -1,0 +1,67 @@
+{
+  "answerId": "oct-scan--chatgpt--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:18:27+00:00",
+  "usage": {
+    "inputTokens": 1857,
+    "outputTokens": 431,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.008024,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Scrivens, Hunslet",
+        "Brosgill Opticians, Street Lane",
+        "Boots Opticians, Trinity Leeds",
+        "Vision Express, Trinity Leeds"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "Their booking form lets you add an OCT scan for £10 extra.",
+          "kind": "price",
+          "business": "Scrivens, Hunslet",
+          "aboutBrand": false
+        },
+        {
+          "text": "Choose their Advanced Eye Test, which includes an OCT scan and Optomap retinal scan.",
+          "kind": "service",
+          "business": "Brosgill Opticians, Street Lane",
+          "aboutBrand": false
+        },
+        {
+          "text": "Book the Advanced Eye Test for OCT; Boots says an additional charge from £25 may apply.",
+          "kind": "price",
+          "business": "Boots Opticians, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "Their Advanced Eye Test includes an OCT 3D scan.",
+          "kind": "service",
+          "business": "Vision Express, Trinity Leeds",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express at Trinity Leeds",
+      "pickIsBrand": false,
+      "reasons": [
+        "best balance of convenience and clear pricing",
+        "Advanced Eye Test includes an OCT 3D scan",
+        "published price of £30 privately, or £6 upgrade with NHS-funded test",
+        "city centre location at 312 Albion Street",
+        "straightforward booking"
+      ]
+    }
+  }
+}

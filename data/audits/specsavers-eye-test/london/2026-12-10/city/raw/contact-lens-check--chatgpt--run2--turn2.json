@@ -1,0 +1,295 @@
+{
+  "answerId": "contact-lens-check--chatgpt--run2",
+  "questionId": "contact-lens-check",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:09:53+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**For a routine check, I’d pick the nearest Specsavers that offers contact lens checks.** It’s likely the best-value option of the three we discussed: Specsavers says the aftercare check costs **up to £30**, and you don’t need to have bought your lenses there. It checks lens fit, comfort and eye health. ([specsavers.co.uk](https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai))\n\nChoose **Vision Express** instead if its location or appointment time suits you better; its check-up fee is **£35**. **Cult Vision** in Clerkenwell is a reasonable independent option if you prefer that, but its listed check costs **£45**. ([visionexpress.com](https://www.visionexpress.com/contact-lenses/in-store/faqs?utm_source=openai))\n\nIf you already get lenses through a subscription at one of them, check whether your appointment is included before booking. And if you have redness, pain or other discomfort, mention that when you book so they can advise on the right appointment.",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Your contact lens store visit | Specsavers UK",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/contact-lenses/in-store/faqs?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Contact Lenses FAQ | Your Questions Answered | Vision Express",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:specsavers.co.uk London contact lens health check fee up to £30 2026",
+      "site:visionexpress.com London contact lens check £35 fee",
+      "site:cultvision.com Clerkenwell contact lens test £45"
+    ],
+    "usage": {
+      "inputTokens": 19507,
+      "outputTokens": 587,
+      "reasoningTokens": 371,
+      "searchCalls": 1,
+      "costUsd": 0.01205909,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_03e516f4fbed8a96006b1af8f7b2dc87d08a8508b67384c35b"
+    },
+    "raw": {
+      "id": "resp_03e516f4fbed8a96006b1af8f7b2dc87d08a8508b67384c35b",
+      "object": "response",
+      "created_at": 1796929784,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929792,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_03e516f4fbed8a96006b1af8f90b6487d0963e4e1554a97796",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvkBezwEgaN3H83KiVZfjuIHVttU0RgKNwzzo1rlrPhZGPDcgjqvqdurD97YzX0e7bY6P25ItiqervvHnVhfTGH-r3XfSruiknUGCMKEpp2tE7xvDednOIAnhs5DvThhMMlJUAQHbIBPnqkkQt6WaRNMo28Rgf56fNffbAZmZlbqV1oNHxuK0Hlt5YBXPTxqe2hM_x8L47I-MhiYe7DYr7dK5-7g-eoKXSIDarQKuUAe-NNbDpO4JGoh8zGRQioIPRGKFJWxUBAPUyaBCRjYVcKTXYvxIUwMxprwmpnmDqfs3rvi4srG3R80RgKF_l66LH-VuBR5QLfwDcjy7d4XtRkXibV6Jb8zgpH8TnA420DuedRpmhLuWE9x5wjbckiq9KYXJ594XlGmYbH3cUSpeG-IqHpocQwjgAHOGzID3tz8zFujat3UG3USppx9LL6G4RAH7nk2apOUXCuvs6kslfvDWhoUXxbVBGQ4n3EyZ7YosSYdnrG6kh2RFaJoYJ6cJ8e-Dqm8TXdiUuJF_4geUBM4KHxPelhjGuGMWH0oDavBa5BCNv8xteftXuK15AuLktDcIJe5jroXMVRXIpbI3Gbz8Eb1dO4YkUCXwVphYA2RTmd8uFvBBwq6TpAwvfH3W68ogTMZmrEzQtsQBefcWZGNgngbibButGw0tu_NliP7obIHnr7U2c-JCkCCYY9060-JUxjXqgmXViOq0gUD744c4eMAkOhEJZ9XBSbvXZbGhLJTBt_VTQ_tvVjdkxoq62FCYQs_mZcFDZOmk_KWqhV_3NRmhrn5MIrmRo4rHoSz3hXNPdGReljGhAg9Be_GyRkdAvwq3UWw1yDC_BDlshST533vZ1_EIHUxfPKGHCWuhDdo5o1LnZd_4LWehA28FgkwaMUm62zeMdae1fciHXP1llFVXCBC8FTFwgvQF-wkXC_O2TKSUHFOkd4nLc0lzucn5hfSDGa4akHvsIOcIZgdCjV01sE7O_tvm4y7PcWhzhuEw9oANYzVqJ2Jbl9KhQHeUSnug4AjlQ205b-yTIqqo48PPXQnCPZrCKINBvkPYaakXucsh2m5zOC68vGlvX1mG53eBriM8JRh-Og9Y9zj8h9nMrPT5pSDB2rHXO0m6FHmfGWqf2isxpAVB5bkuSA741-o8eUcN5V72cTyeUt30DRlrYLrrM9_EanudLu__voj_OUBywFCQB0iupzrRRBrqAsfyNObbw0u6B75KwrsSUcqANphy22pPyR08ibgWXIyEMjjJL6LhNI-hs2AlVPcVbRGmdrPtKFcMLE5JnLXXb2BOcr4eC_AHAiPB_yRJ1OeCnkKPvcfSaHqklAiSjLFP4RtmIK5KFuFQwiuzjM52M7QdnBkVV7Vva16Gpn58T541_O1LO-6usgGN1_0Jk0dL9D56QHo7dlDFzZsEMVTe9AvTrFVSTKKeO00m29b_RJZfu3OHzlzSL5zAWPOuls33r1eL2UeUEHGhRZ7_q6uY878RoE18n_8er2lJEc3sZDteo8hroiTs89Ezsyx8ZtCG8iNRrPWgoJQj9YEkBYPFIJuSZwqGL5xZL0IIAae5oQ1vYJ-4zrD3jPjrdREk1L1aUDAgXiZyVW2AJUkc9H2mC6fpPTrCXw2YcayqPIS_Abub27j0iUvqsQ1lFPWSU54QgcdJUHXHwLuNDVqs0yZorS7aY-px87UFC3f3TKvxLNlG2EA2aJJp5OGSTVvqwfpciJqZkvkpa9h3Tiy6rE_dOrd2ZvkFv2YVUMlMa2y2UNCRTrgkP4R96qw85NYJtjdt1AC7zYIv23R_OTsjhh8iOt-DXoO0BL9ODVVNBq9OtAi36YmDyCGzUvjhyiIWxo39rLUv9_LfP-Sg10v6FWgFzmHUe9OUqBe72r4BNpBe_rEvh6dw3FsnmF9TR-dzGt_hXSCyurv_cJpt5qUTwXOMlx8Ru0oHHgIkhMCZ9Ugkxncvkx0Pm3nI2I7AwmL4XOnd71XWSyxuLXXm8pTayPKeLvT_pwCzAp5O1NxoDrDFnXmIDfetnp3wNjIiJMFhKRA1aU78K-KMXtLQkv32fIS0l-UfsYXeDTuXn7ljkIkvDbU0S9-ETuVAvnR57zaEWhGCs4QsIEueMhp4wcolKsujt9agod9SXrEQwNxvxxdG9EF2p5pP7bTZALtphymCZIaAKxKKOHpuZNm5CZdyNqwWZmE43DGXA4eMjdKrQ5g5gyfWYeww0kDnBpviVbzVBedt0bCYhya0l4ixEjenmGEYU5AQSoTZhAAKk-PXwJRSrO3z9SKDCVp9DKavuQqMCBdz4cicsj4BPPHg8NbwaHcjUTxw-gNTrb9xaFPsjnzKJUfdxZHb6iIS6qOhgu64ateas4KFyCG6VR1U4m44Ic6yYQIrr7srxNmEbNDpzyKFG1DskOuWQJFbFsWvKMlOFUJS5eRSsgUkEidBZ1GhtqiPvDLaPT5jwjLtqcknDch5vXH2oo8k9KXxF1xY3I1o3CJQUJ7mZLKlZNbbSK5kn9RkWQu6y6aY6q9S4V3w9lI5GVvMkAjAoI1w2oM_fKbrXacVFVDcGRZWGvKwr8CTxAKK4Dcza5FJ8W410TD-EXDY9gqItQuaX9MFzutoUFKYTCeQtnYvH2KTSTZUwLrPgQ7qHjlMpMgPQTgzmc1n16PmfAXtoAlS_mqyoXP42pd48GyPY8TbRmuMi4HnXho7CQMRa_7Yf2hCMcXjmWHyvcllCxSoCBBHvAAv7OPlhlyImblBhcXGebjXpMaTfcjAfe0esRZMEcz69WEvRqRFwmadmoWgEUbFb315c1whpYfRJe3-02zZfHhmKcOXMOOKmeuzmmzHl_GytGWFD0YhhpPeY_xX81D9k220EZ3Ro1447bE38o5M9oZSTXsx1ywJb-68ZkGVrMFxfcFbUHumTcfO2y0JtT2c9mxXberXIIm_8t5Eg-SZVVrZah4bfkZ5fOvXFcfWXx0GWspLqCDxHtS4DwxA4KPzLdW9Q2iA2DE9KODbSvxq-CHWAcHzeIOrSPlWPl3UcZzbBj6up0Zs7erwxr4Ewu0f3NCPIU56cCPOMymrgQhEnFwTQJ1cTUoAQRalEJrYOghlksRBjS5GZEE8SbPfIIkJLEdHNzq7PebaZOiDAl-_etWwvySlqypR9_hZ0Lkrkl3FaD-AYZ_63LLEIN6Ap_CoyDKGR3gjTJrM-S2vfIPfMUX-QaavJF3y2iNpxONnTwpADSZEo6KuoCXP8LhQUWCWq_wrVb99HaSC4FEr2ALwZBf_KiLhzbI4ck0oyAN6lX0Tg144cB1PBpTYFaXe0EP0oEDz6whWptpLU3PjB2ppMEI32KAYtbWAYQnKDIkkATE0t6OtV5Z7EJL6hrQPlXHuMyrvtAxJnAcyO65LvQDr7s72HqHy2yrC0p3jHlEJnJ6bVBPQ4Me9n0c4IZRrx9I7aWrTyVnRlC3sBB3Frq822sxBhRlza-cO5isrHIk2OpCjVSGnEmJMTIh7y1T0WWM9Cuix8YJzuCMF7vVLIi0mIPDqMKlYMVVHW3pa3I4FaUapEw7bnaWvpuHRvWHwMZHqxlWjzPdvrCV78Fq14H11oiS84HKJS5QGijhFwJKrQu4Z7qItBbTu91sZx3aniF_rv3ZuC0uAWXJfJKDGP96YlHqwKGGBA-G9YwmvDwyIoa3NY0POlD58bCLK7qE0-kvYAH9P1r1ZEk4ZZXCgqObyEx2WWFtzQf5sltLPg6okbtvpTig_M-Ry0OKVwmKHt7sIJ1a5V4kJYGQDheKP4QPTVhKHIg5dUcKjZcsbnNsu81J9C7MGI1JrRJOw-pinxjQu7oSORJUU7mX3vNU1BWHBkSfckQMDtusutU92ScM_-KpK4sHf0OZGK2FAg_z5UZVAH-qlrTs5yrzbDqYf8nZtpO5EcwCreUL6o-xGZqBNEI3IPYEcDjWl_V-LHcQfiE2u5yGGP_Ok4t01Ak6yR3HaIW6V2zmsGFZwISon1uYKXkUNDdBgaB6Z1_3bSN3Nhe3pfO-d5Oq9-CgAWthhyV-zRDApOCTmONuZ5qp7BgWCAIY6emMm97amu5lUclmgKy_jws7U2UFUxkQkZcbfq-_RWEd4xZxmUbsSRmBQ9sgfTm9svcIq4UNAhtSQ8te3sarAKUg5Zq64BQVYODjb7mRRQXydJ1-67H3_Z38yG9hwL78KQdFeH6nKWeC0E-6NfUdyikDSllmh4VtJdsGFmbPgGHLXGnLl5vVREx4RCgjHguYByZIP1v_4JSbzeHfq97XC2nS66V3g3NIQDRZHXq0ZnUgMamLqbdbrey0pIjczwynIRE7cf_Tpic-S63EZVt_gWKfG6pWMgrLke-GLczV3Z0yUnaBmkxEBt752OB9ULUKw7KAQGW3jxe9DZcbQlyuTmfT5iCFWyo7G4df7FXm105jRIQ5k8ygzOVu9Y7J7clMlA5VNwCvwU-yLeo37sK0aE8-9puHyCYJ97BAx0SMUI6qn4XuhVJIUStQXspQrUItFPdu4BMLshYk9Vgb1U-53oy2zHI4yKerdk_8pZ5Yrc0_L029IH9vL5k7E57IPJtw3g9uhNtc6UO0eeBelCaS7TX2_gOpaQUgbk5GQiilS7VfoPrqifME-2X348fSibXYDHMVmirsUyV08icPhE9ASJON_l6W3UE-Gd9f8rRZZUeCt40IBFj4AxUGKktYrZEXcdXqwXUi7b8sudInEF5gSqCQss4yh2eYB_yx2-SpNVXJ_iyYG34WI3O_pygttCu7s2DYycpNCS6JfjJ3FvpjbV6bSffZWbZW75-xNmVidihHuTwL289z9lfz_2GhIdW-VKlW91ZIvDCpVRJGpVPnSnRKl_4_dNyYgrMHoIvq6nUv-hfASQ82OAaift638TFdk0TOycrqMV3o0yxlKi1sdE85lQKoSUzlUux7fUhfaxPuyg4i8D-kvnlriWeOyyx-vPsr9MIQ-jr277qFAT9y6ES_9pzKA34kSW9K03IkQAUtearD3UcbYQ-Yzcg4wPOWE1rx0GcNH54gXUs=",
+          "summary": []
+        },
+        {
+          "id": "ws_03e516f4fbed8a96006b1af8fa32d887d0b313b2fc1e16f73e",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:specsavers.co.uk London contact lens health check fee up to £30 2026",
+              "site:visionexpress.com London contact lens check £35 fee",
+              "site:cultvision.com Clerkenwell contact lens test £45"
+            ],
+            "query": "site:specsavers.co.uk London contact lens health check fee up to £30 2026",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://cultvision.com/pages/book-eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/contact-lenses/in-store/faqs"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/customer-services/contact-lenses-frequently-asked-questions"
+              },
+              {
+                "type": "url",
+                "url": "https://cultvision.com/pages/our-prices"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/eye-test/appointment-types"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/contact-lenses/direct-debit-package/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/contact-lenses"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/contact-lenses/direct-debit-package"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/contact-lenses?replacementFrequency=Daily"
+              },
+              {
+                "type": "url",
+                "url": "https://cultvision.com/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/contact-lenses?lensType=Single+Vision"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/soft-contact-lenses.pdf?srsltid=AfmBOoq_jYSLIr1FtqTZqOzw_MKn9BgyDKtKvTqLvagQ0LdAh8m1p_LS#page=9"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/soft-contact-lenses.pdf#page=11"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/soft-contact-lenses.pdf?srsltid=AfmBOorsA8u_1_RyTBL1OeAgpp06cxKhDq-9oyJ1Mk_b1A3-rQN5vyU5#page=11"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/Information-for-Relatives.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/soft-contact-lenses.pdf#page=10"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/contact-lenses/in-store/faqs?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_03e516f4fbed8a96006b1af8fd3f7487d095c46fd5ac4820e0",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvkBS41PefjqB6u38pONYxcoCR1ys3lPuozeztO20zFMVn139U04WIaGc3OJDXiYLh0bU7NHCEoU_xWYBeU6S92xX3hYjo3Xz8m15nanUzjFmf4h5CwNO-Ep_h4GEQfsvcvI04fCXq6A7SrLmcqu1PBRuVF_o0TvxqaqCIR71L8W9acbi9vp5ZscXWVI7qKG4GtKlj3QuzX5FNZg3j-NKJGdytgAnLk8-gmssSu3H0ahK_ehJhqzFFPTf_rws9PmWHXUZHwyL45DQPGt51bn-yz1gKMJyT6gv3T6bOLec2ubFRJVK4ibULac-M2YQu-DSd3Zw1-kCuGobC5l-FkCH223cgLo6yVJlLN-aXpQCITHQxVH34WMqx4jRz1oKpp19z0_ghgIALxToXN1hCyddFC5m8ydMkHP_D6nhkRpOwHJ7NQ1CoE5zAN9uJ3OYv8fknzz9x9LXQNbzUE_zGV5u25EoEra3buE_y4iyZZ8Yb3651Rwzf7NFTs2DTrZ_HV6F4Sqn1GFh_GaXb7VrZbl_dvUI7MjcHAr867crbaDfbiS53ghTuzOp5l7agycjRbYjF2TvmAo5_3EH1Om98NnRJgsrpwylgLdHjZaBNpA_C12raCqbaow0zCu6VkC6Bj3SwVboGKGKX8KIFTXxnnmwBOvYaf4hHdai5nJpdtS5QEmH_1yEiGABJIQ7o4Kkf6Pyo3FCHjG44a0s1QQuNff-pibeRornFGxsFHv8BtRH7iBmV33X67JImCUhFJHK0iC62-O7c42ZuiSdQ_dYYt_OM4p1mkATGGUq8zYhNmZjnjsntoEZWSyAloAmTG8ulrK0HRKRHxmfWxIyETjnRUAYCtGdIyrMUoqWvSW5xU6dMoPYuSH1O02jKxLMghsSEPmfKylxa7YFKfJJUS58vuuglAeWePvR7dpmbBYlIN7R6tYryT4FbVJFkfA_UhuKI_mNGc2BrXOLrv0bjO6KeUNq2OGXc95nnKZ8-5ROnXTrzgjLt4Kz5V8L2ZEzOiFB4Yc-Y_i2oK5d88kA39ZvzlzIU77UWJXjTKxCba277qjUFtq5MpJcSWX_wGVqdLbczlMPmMXrv6yJ-mmcAkP2Atk74hDxQmUlOOEnWjFHW9k0sAVSSQ11rXuhxYq7KTQucWWjTJ8AK9i5No4FVjdMz6s3lPNBYf5lF81DYassEeyW98v6Sy6_6hMnj-5NMO_A_KMkdtZ6aPCzu4C4iyqVv7UqqrVFFQ5p4eVx6XqSlNSYiFSpS1KZuan4nbgPu4CTsqXx26_lKLwQ8n5jQkV0vXZx5erKl1Ky4meceAuH7UoGkciNb_WPt7im9ZgryBd_dF5agC50JSSyjKqnJaNomO5cA6MqUvam1FuMoq3vRmXSdT75TfzdCFk6KJFXgm9FntNMTuH0tZ6Qb5_GVUmIngP_SSTcwuABxAOJXzShPI8LoUTpvdm_o1OtZeBFJRhlgqaMzI06xtr106vqukvajB2OWWf9vySWbwG0ls1QLmKsAk6eYEjoC8UPPIPBEt0kYW_zMOQJyssC-iJdJpxod87S5uhA9iVUgmnsaA7GZNV-KdRP34EfnJ5H3g1_fHyTOqwlRfkmrhEIonmwR2_4g0J0jnNSr3hpBtjy6mue2z7W53VZbMBRJopNJMyPMXjooY8zCaXIrpE9gPE6DzkMjpTE6KUTZu57k8kE-DYoel2t34rCGrUePRVAiP2UhtPQnWVxDI1uZrEIofvBVLwK7ODsVmJsxp_SiADSYR-nfsg0CUPpIU22XJDiZ9wytFwdfH5CLpGCSCLvBrsP-3ROTl0xW6eEPFmrrj6Ho7vvZoLIASSVQvtoGx-XleiFLHzOhNrxEvJMUKQugjacfB7kqtWX6p-B1fMyVYJsp1wczIu1nCOE5Fahq8-_hho90jYh6HQsKrkqz1Hf1tD2p8BOUmT30ahDefuAEgwN-q_BHT1bVD7QBdme_pob4WT-XgXbwWy5zSe4qiDsZDpfJV8DN0G4uAhFRKIyWw0y-ydYwZd3pMh7yPGPigVhJvvi3aHp4p5J4UBwYw3e3PTPoeRYnQ5dJUsG-L2hHvSYhzbcthObhQLFFKpFcRSCFu-LfiUFEpeUbtazUcriW8H2jDXhMSAEWfWvg6JwFIoRM-cXAWxuCNaUIpgSYzKJ0hS5LwB5WbaHqi0kBqJG2jYRyUVzsffxDa35kO6EKKbFyv9h4XWpwmtQExlX7AqILaBeqG6LsP-mOp2ztCivA2Gma0AlDgtl6eLVDdkL5wIcPYsXomhSj_3_U71vUXW_EMbL7fRdWAJgXnwzrm3vGEAO9l18j0uihxEux4flEqncgCxNobeHrlbmDaL61US7CVM718e8G62fYjTMcvAUVUsjzhCuif8I30iR4T5ow2kdl-IGjmsj9Ww6CTeNQ0GB72zjwTpKIXPzUQXOy35tvDJECUwZwSV4S_M5BdGAfBnvPka_i5cWXz3yD90U52tm-84sQnatFvBYQNTuhHY-m29yGKS-CF-UrPbUQvmS6-nvfylwPepl3fgLomMTWaWM7eNpQcxstGl8SaZT0JqeRFIAP6jinHT9pYHiemLjiwfsNeyojjRAKzY2KOlYB3b_WkZsFPdNpKz8nIDwe5lVJh0YZ_oCCJ3ukX1orYZw0qewLYw76jRv9a1cdMa-M49yQOytznxHKceXuzYA-u9Gp2D9T0LcjQ5zoeYbEo2Wzbl3qoFHm8CNHQOZR-fTY_c__grUREBU7dXDbEWi0i5-9bFXI8grDV1gV-JQQQfNRWfJOw5fsjGltbQD-rn6Nx2ynIgnvT8kELUOfsxVRCnPDzbtfY70Uo3gBjHEHq1f0hCRcl6YMbq_yL0I8JFLFj7_t-vPyBLRAjjBlvO9fWoz_dCkZkF4tN1oTcGVNlM9EOWrTNfvr11ZhDLYrh4oBtx8_GDNccihvnwwaaMCcH2ptBXv4OCladlFaIzN2lOqDnR_k3Rt7t3szI3o7VbSnUI8zM8ZEIZqmp8YM8lSNhR327vGzhbG-I1N2nRZB3O9qFH1xZUYEuhUOpchqumrrYZptogvWGS3KMNdGCBPQfSkvpG206Us4eQhJpbV2B1JEpor7Rx5jR1FFoEPTHzjceFlCettX1b7TGQq7qeVO9iq7XzaPsErgzwWL6Dic6YcRuZVD4GU4ETeH80YVagdxJ0outlNEIu-1_J7ZMf5SInERltrMCThh-YJS2vl9WSdxy00K_cmOStUUl54sPs0XBSCaPp8I0ReqUS9YO-vXAoh4UV8qUrBnOJlw9BvuTB4rY2ph5PeEOS75VjxCVwO2waW3fX00yLVwCELfEpySahBdbM9HIqZeo-BF6lHYTkaBAxqQUsthDo4uSecKlRspMnJxRIKYAQ3TLmWF-0ls9Wl8lNCU5sZUIzaLyVeItPIY9cwdT-4w3yBakx6EbyvzN70sBR0o2YhqR9iJaErL85u9a0ITSKJ7ZFnifBHJieOdX8AV7tLFh-TN3cGfkVgxqp1QUks-vTaQQkRwRu02dOVfCF1PDtKmHKpLf_Qx7GanGytMDsIs3Opw8NIas5_SOFQgmKTbIeS9k7fSFq_I0n8Xt0jWWYkohJXdyxMGCMhl0C5YckCgj7bbnMcHXSoaM8jvBAq08MJdO_YUUlwMLpU43mF8RZKnXcsDPADjGlf1Rfz37s8YJsGefjogtMr_I15isQuG-jtsBXEROek14Ys_cIKEVBVsBl_ntab1coTGcAKuwTak74CZNrSNbeX8Q6oO95OgxOGF4wmOGfk45rSLiZEyY7mhbm_OEoQJdw2g_av9uzf-_j0HRkBMhj6xKAI9JufSE8MoaOmRjtEXSjZDBJHMlw3Ux5ldHMQzaLz76pUPtNDRpPSX6_L8xWnnEx-MroXtaUTooDUeeJu8MlFl0F-1Pas-4TtyAzdUEvn9OkdvRC6dVmXztUiXhdYKlyrF7dRSn6Of0R9J_HAXqEwUhLFJPVLJEQG69f-9xVrez53ybXzLZ-DBEH8wr--lPKvbs8Ge3WyMWlgWrm85immSRZhzEf97DQXadPBRGXtAnJo0UV8RmBqjKv4VBwy3LX4J746sTQLoYA5xtrc4zrbmVSsB9aIPEX2VrXUc8eokiFPK1VDhw7QBu0shyAWmxL-PyDCFCTpcTWL-qxQWCHQiZe2IHbMcsOLYYKYHFUUFexHnEj-s9WuAYKjQ-QzcbwZzv2TqwWxA9fJeaYQm5ivcMdhUDE32RLxoIbslxIA1Ok6mwrU1L55CTjttgyYZvnJPhxfsYoDEjL_POonnSw9DZ-Zi10wsiGRtrjdtoQVwQWVft0q3g7PPHBO29BEyO-a0KTQvu-m3sYeXb3En2bi9abiR9oG_ceJVBobDY1PyfwlewH1YFEzeJjhDyWMkwD3eHNm7gIks1amzoolC7w5-V-fOut8KdgN13QWYjJRd61DoFzrPDcfBBHc5h0QFenTkyOzSKcNRB5YlX_QgcUg3P45BLOJek8BAu-SSxOtgfastKXBquou9uThYmaOXDqT_cqKN7dpEXPrCd6QDSc5QpaA25vYYhz-tawDG4P11Nmh4fTE1jXnHKL5q7PMrO9NEi14uJRjxO5G-JlkHqkfYD7uF1BlzydC301md6Ma4x0M6armrpJSTrfEthPshp9ZyRMek0AigYHf20B",
+          "summary": []
+        },
+        {
+          "id": "msg_03e516f4fbed8a96006b1af8fe557c87d0be454da09641160d",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 420,
+                  "start_index": 305,
+                  "title": "Your contact lens store visit | Specsavers UK",
+                  "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 760,
+                  "start_index": 661,
+                  "title": "Contact Lenses FAQ | Your Questions Answered | Vision Express",
+                  "url": "https://www.visionexpress.com/contact-lenses/in-store/faqs?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "**For a routine check, I’d pick the nearest Specsavers that offers contact lens checks.** It’s likely the best-value option of the three we discussed: Specsavers says the aftercare check costs **up to £30**, and you don’t need to have bought your lenses there. It checks lens fit, comfort and eye health. ([specsavers.co.uk](https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai))\n\nChoose **Vision Express** instead if its location or appointment time suits you better; its check-up fee is **£35**. **Cult Vision** in Clerkenwell is a reasonable independent option if you prefer that, but its listed check costs **£45**. ([visionexpress.com](https://www.visionexpress.com/contact-lenses/in-store/faqs?utm_source=openai))\n\nIf you already get lenses through a subscription at one of them, check whether your appointment is included before booking. And if you have redness, pain or other discomfort, mention that when you book so they can advise on the right appointment."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_03e516f4fbed8a96006b1af8eed0d887d0bad2da912d3e3ba6",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 19507,
+        "input_tokens_details": {
+          "cache_write_tokens": 8684,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8684
+          },
+          "cached_tokens": 4469
+        },
+        "output_tokens": 587,
+        "output_tokens_details": {
+          "reasoning_tokens": 371
+        },
+        "total_tokens": 20094
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**For a routine check, I’d pick the nearest Specsavers that offers contact lens checks.** It’s likely the best-value option of the three we discussed: Specsavers says the aftercare check costs **up to £30**, and you don’t need to have bought your lenses there. It checks lens fit, comfort and eye health. ([specsavers.co.uk](https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai))\n\nChoose **Vision Express** instead if its location or appointment time suits you better; its check-up fee is **£35**. **Cult Vision** in Clerkenwell is a reasonable independent option if you prefer that, but its listed check costs **£45**. ([visionexpress.com](https://www.visionexpress.com/contact-lenses/in-store/faqs?utm_source=openai))\n\nIf you already get lenses through a subscription at one of them, check whether your appointment is included before booking. And if you have redness, pain or other discomfort, mention that when you book so they can advise on the right appointment."
+    }
+  }
+}

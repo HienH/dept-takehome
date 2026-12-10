@@ -1,0 +1,356 @@
+{
+  "answerId": "eye-test-appointment--chatgpt--run2",
+  "questionId": "eye-test-appointment",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:09:14+00:00",
+  "prompt": "I need to book an eye test in Leeds as soon as possible, ideally today or tomorrow. Where can I get an appointment?",
+  "attempts": 1,
+  "reply": {
+    "text": "For **tomorrow, Friday 11 December**, try these Leeds city-centre opticians first. I can’t confirm their live appointment slots from the listings, so check the booking calendar or call to ask about cancellations:\n\n- **Specsavers, Albion Street** — Unit 3, Merton House, LS1 6AD · **0113 244 8319**. The store lists Friday hours of **8:00am–7:30pm**; its page has a “Book appointment” option. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D))\n- **Boots Opticians, Trinity Leeds** — 347/348 Trinity Leeds, LS1 5AT · **0113 244 8588**. Its listing says it reopens **Friday at 8:00am** and offers online booking. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340))\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT · **0113 242 5831**. Listed Friday hours are **9:00am–6:00pm**, with online booking. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds))\n\nIf you can travel farther, **Vision Express at White Rose Centre** is listed open **9:00am–8:00pm Friday**; call **0113 272 3545** or book online. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds))\n\nFor the best chance of getting seen quickly, check the online calendars now for Friday slots, then phone at opening and ask whether they have any **same-day cancellations**. If you meant an appointment **tonight**, the Boots listing says it’s already closed. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340))",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+        "domain": "specsavers.co.uk",
+        "title": "Specsavers Leeds - Albion Street Opticians & Hearing Centre",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340",
+        "domain": "bootsopticians.com",
+        "title": "Boots Opticians Leeds Trinity",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds",
+        "domain": "visionexpress.com",
+        "title": "Vision Express Opticians In Leeds | Book Your Eye Test Online | Vision Express",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "book eye test Leeds appointment today tomorrow Specsavers Leeds",
+      "Vision Express Leeds book eye test store Leeds",
+      "Boots Opticians Leeds book eye test Leeds",
+      "opticians eye test Leeds online booking appointment"
+    ],
+    "usage": {
+      "inputTokens": 21083,
+      "outputTokens": 1396,
+      "reasoningTokens": 1007,
+      "searchCalls": 1,
+      "costUsd": 0.01241471,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0b1f41a424c5b8e8006b1b06d4a1d487d0994e9b3fa4934f80"
+    },
+    "raw": {
+      "id": "resp_0b1f41a424c5b8e8006b1b06d4a1d487d0994e9b3fa4934f80",
+      "object": "response",
+      "created_at": 1796933332,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933346,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0b1f41a424c5b8e8006b1b06d541ac87d08d4b312528802341",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwbr9n-N0T-KFkPnpMGQr-aYpvFxdppVwFYxcojNw63vZX8CrTtO233T-eWLfr_2schVTRERfW8r4DjxBgFbXTuc7iSU2cqHxMQ6vtd-ZBkqH2UIzDKzc0H1K8yLP8MM7EfldPcJoH03lXUCrCs24nN8hNhjYeAlnpRnlN0XVk6lPNXGeFY_GZcakbc3Qi_DX9d-OTOEZevnv9aoQ84f27U534JsEn9QoGEKTcZFPiMcafiCruUeWjbxmStVnyMAtPVkCUz2RNtPY7n5BMg7CWx3_KE2Y8CQ6DxUbc1f1MwGM6Bgn8uSid1XZdUHuAtVy8FH8GFqpuszwBX-WBdLIHiOR9v1skRtQuXCdgNUIv5Q8Ll36bwAhWtitRsc-pfvpOMRtI3wDzGf_DSsmJPeVB9rtkY2XqXWwkTw63qzPZ6mOpid_6Gow220UvEMCJnxgmOcjH5z_BHCv-5scTpP28vOQEX3F5yosumXUX0juRtOInLePHsekUuwl0V-KfdnNajmfyxc7tKjQS75ZA-jfosULuQbTbBsxnCQs4NFsyWQLZoGTHtOat-__wrPZ8Sr4YY9Sg_2yoOWniQEBMRDSciYQdKU4_XX2QAFtHqJOco6QKiK6-XZMUPb382StuUtqvOfaE131APyqJbbuBG0XQDGxq66K4xKYW7u-a049vZD4UODRor42DYGUxgRwDGjPYmKFUfaahqxmjWelz7_uE0g8SEO9MEse1Xv-jEBrFhw3oJWYd09yRjlW2LqJWb5G87kHYNq8Rm_K4Z7_JEoDo_nzyrnx7d0w8IwTVceoAkjxh6tG6A6aBy3t9so6d4k-2et67H00j-PMbSnUhrQAkldJ-JRA7FmgFGPmlSMmDuhOg9h8udNm5nyrUAUT_uVEqUdT9V_b4woyFb0ZTC0ZQkKRRP8psr1wg8D8TzhCLfcdAmukriBujI_ZmC0i6bBLvaJnqagn0DUcbPlyXN8zODtv1EYCWSVZZDUhRi-vPifMlqVywavpJHIM1jDLkmmp1Vdx_Ak0Z1kvhmTMDO8Q2ZTXogx7-TAm6BP8PIyU3lyvx3fNlbUH83uLR0esYDpEaGkjW4yQN7SOfaIhW-IQ56gTutpHZBU9a-PdPPcP2OrObBTZpaeZCTnxug23v0wQHdkO8Z722wYz9G-g3MhHvCHeZl7m7DN2MiwyNzvfonELx7y8hx11X1QUnWB1NQZs2QFhLmm3SOup5YugNP7_y2jlEpTpLHRDRRqEP4RFGoWCiN1yQOYvC3IzLEc4wUK5YaC0oF4jDW7kv8x8VF82RJO-M9u220QfmSxghC0rd4s1riRMS7RCQKmZlZapnKWurUPt6zFbBCzhl5slax3gOx8eSkLyNplQTOnGXv851iTicYeIGHnIK5ZIS3xm7TYIIPF98GG2SqQ9jl_v_sQPsvDMuOwVxveK0iI5mQakResTT1iOJW7CeKi8gKIO5W6Z6kQz2arZ6dIlzsVNhFJllfFh2X8jfFKngGsX4BWYc9JP3yOYKqOuhr1sA-4GHg5VzcHvSdZFWWtg1bmUnCeclsqwVIv6EecwCxW50a3SFybRDh8Bx6ENqAJc2hl0oe2jPB9dtOzoqk2083Rob_31rNMHlglvDNkkX1_5yoIAqAOp62_Qo3ITpgakkhTxBfxgyH1KuvXk0JGxKtV7zNJ0DkazZwieZtep2mcqPx58IF_orgKYp8DSXC3ZcO1gvCDDiu21pRTW-2s90X9fhN3Oo2H9oRUIeKN8hI2mVcHHkufKIPBcGO0EFAa5v81vbdvJXMVzoPbjoDzrW7dhcKvOwEfqVnl8_xJ_aipc-MxOO2E_rbk9ZgCo7E5fhuhb0g_We103lL2LXidAjacZY_0XoN_2A3OIUNq26l_lArEJoH9kixgmoNF3g4EboxFEh5HJCWUQ9tWf5jlyUaQuy0jB3K0pADu3jw0KuwU2PB5QvGU3J3ZS0N5iq_W2O8yseCR914ssQxbaDm78-Vl5tulXrQ4XehxweOUwyQI235RYvPk_S36I98Yub0UDAiFAL8I0iSLt5kcgcIB60jgXH5Lo4-kVbBSAQFnBZ-7dJZIEomfY5SXM38Z1yeKIBqvSEjxQo7voFiRRZhquh81Wz3A9H7EjrlSMRltXzahhTESAK-2x7RRjWvNVmCo_lTifbfX_oX4fGGN82IUTBYtooG1_C_aWifgZ5GoAvV0cYHEHrLK7m6aDhTanbeLF-jRWRZl-1zu0GcqoiVDIKu8_n1O4bOcSfgZ0z9JOJKc2QGoha-_fa6x7PJu_0q5Y2gZ_unmHZt99lLKkUBtuAankU5nMYxihlGSbDDbOoZZS7hPfYwJ3WDbdgmnSZ2Wmp1JwFlQTCBQQqed-yV34u2ds6oG8vKh_mjUqg7KSKtzVhzbyU2UIFQGESZlHNeat07TkV5Of5uS_lq6MTwPILo8aZxbyLI3qo0qwIh8Ye5-gZgUDxCyZxi2LRUIBtOpymDCdFFGI8_meqhrRTyyc-Snl8GF59vyN814ecYuLMfZb5pm-SXtN89qcoCjLgAvFAJhSVtc3_ZaVlfe4CuA4ZpXc3Nmbh3vnBcbUxcOoUy0humxliq-90sNgRMV8eAIBtIUNlID_OvX-E_3ARvZDntEzdTgE_Q_-B92qb3reu5x1ixqxRX84hrxpsMDkD4KaQCDnrUf82orR8OtnO2WKY7i-hpB2fd18cISs0WX1wzoXRfAzKqXzdGtTiD0Cv0QQXrvY4BMI7SbkjGfuH6t1wp3B215uPYOfYYAfu4aMaq8wuQU2jnKz0A5y4frxAdQvZJzImDCgzEfiJwyEOXwTjvblg31WEd-uyHvpIYXWTLkzoeJUZI6ubALF_bA6JfKOWHByNUpiKvIYZFOJ8SgY2jmcNftio5bJXVZYqTjWBxcJvgmLcfVFTgZm3rbyxN0d0il5MDNpLmytdxBcsoy8gG1sahVgqXYiGZRoPj9bQ3h3PDsfSLDe0mqcBU7_w0cccz7rvWVLyvRbXhJSic_R4d8sA0CXO5BBf529M2dsqQ5RszEB0q0Oj_wFy1CyNEyctm0M9Ozqbot0L4k-aKbk03o_E1JZ3RB8U01Kb_5RjPruOLuSalTO4JPbnay1yWDmXFvCL_00N6cZMBdODuRLC8L8pUB68-5Gv2tThAA_wt4kUh4FFeQwuRAzSvSVfFiwfZtphgYDMnemKKOw4PA_er3KqeY1e45YCJU_jJw4TfP2I-_q-aSqNQh98o4Gqly7pqsNssUhk41obWE7OQeL3y6f0N0lYtKEImrdCaJjVYZIPvCfRCpVUTf83ccuRCzvW92yctSTb44cCFAx1obS4Usq793dEzp_4ms3D1HWme0JLMeSzSms1rTj_0MZQ46XPZqa2tDMtB2656B9FZmcGfZ4Lp_bBRNuwytU3XIDgaj34bAtactHqd8bWNyKvuUqZJt1fWOCsBRRoSjMpsHYkGrTqavifdxzoTA2p1nzcirGpA7L6BhJuoY3HWsxyiQV5CCnDPP79q7QFl1nzrMxd63TamN3jFfnqi8u9EaJjyZlX2090x-BdDI0ZNZPwzDzDdXOZ6AdV-HnWNDH18wozTO6PHe_WqTFCHXwUvUzXJBoJWzn4SHwZdm8WV75qZNWLDM44psPi_Rgsb6xgS0gaexbkA0m2RX1uVtGPrKde-zPANwRKecz-kQwkN9iQmWX-raAmUFRew265CmFiSn2pkamZNKK5UpYK7KATijJkMrHI6GjlT2jkjTjWJu7gsF1y3V85N6OYtvghUgLlJUZcw-0UWr_brQIT_XLlmX8AQiFvhFr_bQIF-Ry6Ha7E83VqwtaxPSn_WJnwYA5WEFMpjHPyjuqiDSeFHJSBLOSmG3RB2mllNznGGYMo4Yu8K2iNWChPHMEI1VGEIqTTm-RHODY58R6C2gYZfOoyTSeukJ0DDh_OUfT8uRIuyts4iAPLJXFle7S7XpHTTpMdSHLHR8LZdtONWxJDLmkyyCIKcrWHEq-JPPR70Ca2XyryDIf1iGhqOUCqP1Rg3BKA_wIEaOXIasS0jKCy72UiIcUvQ1dx1YwAPFdWjZYXsYV8p2Eh7qH2UEsziBj7wT_dpp7yXmYFM2Z2ZMGE7cgXG_TVnqUzu_n5lJM3aSUY4MM1F1lIdLVTsUb2NvS2bUHEZ2B6r6sbePIz-MKg==",
+          "summary": []
+        },
+        {
+          "id": "ws_0b1f41a424c5b8e8006b1b06d660c887d0a62c675097c85786",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "book eye test Leeds appointment today tomorrow Specsavers Leeds",
+              "Vision Express Leeds book eye test store Leeds",
+              "Boots Opticians Leeds book eye test Leeds",
+              "opticians eye test Leeds online booking appointment"
+            ],
+            "query": "book eye test Leeds appointment today tomorrow Specsavers Leeds",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/book-appointment"
+              },
+              {
+                "type": "url",
+                "url": "https://www.trinityleeds.com/en/shop-listing/boots-opticians"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3340&storeType=boots-store&urlRequestType=Base"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/book-appointment/what?storeId=730"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yell.com/s/eye%2Btests-leeds-west%2Byorkshire.html"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yorkshireeyeclinic.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.inhealthgroup.com/wp-content/uploads/2025/08/LMY-Venue-List-19.08.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://boots.scene7.com/is/content/Boots/FED/CLH/Opticians/optomap%20store%20availability.pdf#page=3"
+              },
+              {
+                "type": "url",
+                "url": "https://plr.cht.nhs.uk/uploads/350/suop0062%20v3%20review%20May22%20PEARS%20A4.pdf?time=1620989041#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://img01.products.bt.co.uk/content/dam/bt/a-z-directory/leeds-a-z-directory.pdf#page=13"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/leeds-glaucoma-level-2-and-ohtms-accredited-practices-1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.cpwy.org/wp-content/uploads/sites/128/2024/10/ICB_review_updated_PES_Service_CUES_Leaflet-V2-v4.pdf#page=3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=zat72pq3Czc"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1kex9lw"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1uv4f1r/optician_recommendations_for_someone_with_a/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=c6QYvOWhfh0"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Vision_Express"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0b1f41a424c5b8e8006b1b06d8a37887d0930efe7f4e1e26c3",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwbrOCItIhY3_zHhGZJlXlCfnlJQl209dWMGcFJJSnJWTRIUDcUeC0cDplVz2pNn3R0Gy0JsuEZWkJIQCt7p4cs9Y077dzlHmYvUwjJlng0akQ_ssNSMIcDZTqdc0eSw3gD9AU27VvQ_DDwujIac6nehAfsziPz9l-AsZWkD4PU98ntPvQaM_NteCv5YhI-q1vz0mgqsD_-XOAPd1Ktt6n1ysXhe7haq4wkKwcQb9y9AWEW_eQbyEu1moShmqc9abd9p4sHQRRQV6w-0PIQqvnvGoBoTIt8NWkymUiBss7JwZQPxGZp21MKoyze9FKeuTJcrQv7V1HAHytXxjP-ngkRqqfmHlv8SF_gdSDInSLm3KPrsBovBtqYwxxCfNxzVPmfHRTGM1ppFxQNNyQBz4kNbfA2MXoebd4fwJGfcW8cPNFbnxVfye3EaVmGSEmxEZ57k5NONA4Rg37WMVbApyumJWzMqVk9RaeYnB-QPRJz4Ri3vfzP20eV-8ZboP2eXPxHR9CY09hg8UmxF0N3Qogk7O9QGvDRafjcgBJI4Rp_frDURv6-uPnFdI-kjOo7W7Kxl-VOAXcnwnCwzb-rxJkc59WxpF8Kt8xJqSRJiQBPDxMqhXZLAFZ_Am3qJQWe8yIevt2WBFra8WD697BtPNMcEGjdnJwMhO1Rsw431-uMlgBPtMmunAiBJQJpot8MijQc01lhkU2R5AqEwCILZG4KFzR2gg6rtljlP1YBykKSSpvenQO0JS85BtdRLjxYEWXeaGEu7tkdVIC6CBMZEFrrxcvHPIlX6GuZ0mEGhkbuoEEuS4kgfzCrcSN1DP_eEu1midSkCVOYSsiJEt5AGShCZ8pUvMXhCKFqfzbyr9W-er5DHg4RHZx49wp45gnc1UBn2VjM92xVdpP9ytXpybspXRVS3Ew3fnOB6IdZh3RRPIf07jwn5AAGHGZvrCyasEeZ-gCsF72hAwvixzEhvRHKsMgXhNeq4rrjQwjvewjO8c-hoQrhsWQuc0tBUbwv3FWdOZrzQD8IKgpwYB2VUPV7m-XaU6gV6DSPxtOI1BvJCslvgKCbhx8uerhXXGq-rnVxLhkXN3uSh_9jMprf_bHlpFn03ClRmDHDoLd7ioAd4HOtrjzGf1rst7fEiAc4o8H6H-uYEQ9vRYy4b7JTfkHRzGyN9Lhe-15Oejy7mEDCwK4vIJgaAOQrEdb2Tcee5SDJTd1BDByoKUXiALZvVo6o7KEbzY8svEmx4xsg839dANtm9g9NGXdCgVG69kW0GyQAgG1zAFjIAXPD7jbYymDX0ezCwnSr3z1l55UPJHF4j6KH7N3-hs3-sxMhZuUgOu61sQiaDfM1QzmBkfnPTPIduc8qyTKSLbzpXaYjp6fvrSRQHNM7sgwpIyIBnxC0N3yGzE4apxud9jgaR0FCqxptf_x0HK36-rBbqmGIL60y8kBJ5Ghhkq0l5GDVpX_sSfaSKA0lQyX9-zLC6KckDTrTrjKom93MdmwR7wIB9Dt40kIM56JXPhyW-WungpMZBjMVOmc49bVjr2yOTyY5H7RRB3_4srCXaYz1nwb7ZxVQ-Eqhp-iOloQlgYcXyzy270ybUz-6G4ZVqUETix1OYDZ3G0D7-n7gKCOeaJAuwqd6erVCss0k5-atIKHzrBEQH8MEoIwXWJJ8eZn5Fa-3cWcjQQMDeSDU2Q55T5CH_k6_0x-p6VgbKNpORfMUyviTiV_QMm9HB4EDOjNK7NX-4YDP4hwyVmE_mjBHMLAk6XcZEPUBFaUP5rQEHP0ASHJ-793G5oqQnzua4tgq2pEQyC7snKE7_oRIqA8anv9-vg1lYLM384FOGW_QhqeVbMaZwHQ7J1Q-LDdA2HESvKtaDKN-mw7zFhtWXTj8pKuqVJ8A7y8ltwMq3CR8IxYyW-O6Hw9d7cNWE3aw0rBDFCUVqEcTXnW7bS7XiIRJU6acBPFnp11ak-q9877cZ8HS8SYEpkzhbwZhXv3HnADgAqQHgQWQdIjsRCl2Ci5eKSY8ersdSeZyWD9KNOl3tPfyoMG5lN0VhR07UJb3CuDkOEw859YJoRLdEGkrs90IjNty6g1JqhF0-lkw57chJX2_pNosf_3OBNSC_FazV5ufMC861A-Et4Tk6R3rSMUliDawhI9UUJrUngVzVm0YHRKxc3LP1udE9kQCwmDMPdKXxzbrDQfWMf8ZW8sRZ9WQS1Cj-xenXfGFwjfXjp3_SYATqRoAzzfRFz56bxMfYj9EeI5q366qiu1YOo5XEy9QiZ6BKXhQkLIw5SadD4y2Io3PI-qEQz5UU1NQ04JaO3AKeanlTEsWR-tRnvy0oURb9dRdR74AsVlTbajKqZw_m1iX3VezfJFCn8XNVWMkC8DTUwaoHHhGdPUdjx9MjlKIamAEZ6T6Ng7QA7N3xTks2gpOWKox1GGB9yNmQ8BFLSORkuqxni5maQ-kSEXgHdDEooZhZC4_09oSNqpP-8McKibOfW9b_IdOAFFDZpkcq8jngfSuzdYIQf6-LUo3xaRX9vsSiotMsxViGEOuGpKUiP4qbIYWnmN-B5SpqmLooZv4kJuDEOePIyJ2oIamvuju0CBv6j_XpUMcQFmLqTlr_2-5zKiy372lP2KsOK7kYZvDjQggo6y_rbEa4ZAPaYg7oihOSUMRaHL0utpEnNZRnNgVHSyOQ9h5vmIl6xXShRyywBQ_uBeF1wC1IjwKWpjEsLdzSoNriy6nZAdMRSSxXDRUSeBabD8_Mw2mGrDmqXdwA51dtzohVunh_0Qk57yN_wigPpsdmwArudd_qKhwhBjHI4L04FSWf76INTkky5NTXcgBZq5PMWRCbEKzdu-SWse_QlM034DfaNpBmJPfSenQwa1M1Q8RE6i91gVHW63oOE6H97FUcDnd3SsKmMczgEyJ89j24gtyGaPBJ5khtaUUg1hid74wROrinoSgAE4Yl8StCzD-WuMXYYPA2C_fzTc_Mh7EkwfSp1g76cHgHY_4Is8dgsHmzhwHmkHdpANfetfSWwwjS2OLkpHxb4MzHNUQav-ZOHlBygo6frJsEcRPP14q1o2QC562CLJsJ4KJxraceUB9ZTIXSOoMtm2YOw8DewNZWWzy-vJLRgp5H8Ytmc_XVH-u41pAfE4pDRKRW2lhUP00O2_wtCq8AUrpGgIiGG4JygkS75oaa7gmaFD56FdetalWqB_WlyDIvgm6j_vRG50PAHDRBmf8bkMCGrhXd3rb8mpLzTd0H5zuDqxLyHiMVM4SPRrjRuiwWICNARfVxB2bMpLBryhdEDXmdCx5JR7N9nS5UpK-buaTRQiAzWhMUm8Xq49JYmMsfL0lQqHtb7z5VNxEUPBOaLMUwtLSEZ9_gm-koxV_3RsXsPGo8JFwvGLkzH0J8MRrE55vWVVBWC3H4cc8L_fyIAZpswpeKoslzqp0_lECA7rj-OAJ9whlitNL4gGsApxyFudsN4QJheOMuysZdvpd-JsZTg_8uCjgHjdnJSTN8G3-0k7KRw4e1ikt1YANWzGAb92i7iIMzVkHtF8934DHA3ZAXWg_0cSJXbTPmtOcGE23b_pzxq7nxwynGinJl9IMZeLZCMnF-Rh27hYF-tKcUYFncXoBr2l7PxfZyBWnyj5fAzocaBvUNWQjqOm_s7npHtiWICAh08umtSoBUxGMNOZvDoE5JJIGXBwhHlyhEU0R3-AQEeFRVdWvYLIogpL5GzFfmH4oNRF1VKLEeWtZvlEcn3LNqhSmKEiNkEAHDonhUt4Q7DRKfyg47HGpwLdUAN8ZHXN3k5svwZ-TUpARpObYwrhGVLgYt6JMeMl2lVVtWKISAH00mGmnq5nih4RFC6c-ykHRUKPkVlAq6HKeHe6cPoxSw3-ZCr-CFsUAN_yS_ImzO4tjP6KpVAH2i0igHPXOvReWn13Sg33vK6VUqFgyplnIlLhnBmD_t4YScPGzMtAz63y5rgHe-uy6jaLEY8sH4uTlo_6j_YxVrjpyhah-SbPLfqmLwa-VGAF7VhOXyLhvXD5blKVMmknV5LgMvFeOam2_iCLwhHGarvqcwhYkT3gN3vDsLz_7qFmbcvElMer38p4SfQF79P92q0Vcs5iPJ-zmKkPqsjVDtd5hK6e7ayaMROMRvH4h-1mPSoPYTCHgqdokrnqXm36rJsHgX49PzjnZsGhdX-fA7p1psMvA68V5njEYDqx053jeO-dafoNFIqreF_gY4WWlYjgShhZbMLYOOCE64woXI2Mp64EAD-zVs8-QV1OM0n1yIcbVmMqUn3oV7gU0-5gn5vZh8k-e7zzZYWZATxDkoXCUZpAAHNMnLqa1BRLWFTjXYNqAbGysiZ5on8A7GQIPGGwks_xSd-5TnKOvb9yOh6EMFrf3SllTKMeOokKCg3zTI3Sl9FC4Ip_L5ts3CjNO5k9yVo4C3hC6VP8Fgzs3ooGZQnc1x7HeYyaqzV6LaC6KZw9EN6MZrBFjiaQ272dLXkLANB8CJQLcN1N1PzM7WufO1zvMLnnwBKFeRgmpdxLhxNhmKkwsNu4HSWjmTc74mFocGBiww0Uxa7xSYlhsUxcog6Vy6pRpcT-KymZxuDZctr-Kli1dhM68qcxh8WkrxTcMQH4hE7KAnVxIAbysTGrR4AE1r0vb2acOuwbLfZDGYK0lb4MLmvUCdLcQ0P91bQviX8Sy0p9UjAXY2q3R2LmfxjvDrB5V7i_74bVHNv8gwn52A6LwM8RqepCNAdZ0Nbp66VaefHMIBNcKfLAxcdWW9aVXwTPPN6gf3VpPuRqT_6ohd4Rml96Nhh-vVGphAtAcB2Ola4CoHYHYgMgRvrCdfhNWL7xp-kPFjV9ymT9ZSFQVmr26ybZHPAoYC7R-A5FVE3IPa7dzo5y67gpvkPvp4eArxawLKygHCCXPHH43rJzKsntuBH_Il9ymvPwiveMLqlWTRuN7MAoPESTk0DlONo1S8yUca3tEgr9uHUQH56yYRg7L21E794_v1XCcsLRgGlJamhaTRIgHn5CtKYGWiwL6BEXPHvpCLmIjLr1v931xtGr0T_jLolmnq4TQiHKorXvaEm7HpYwZl04Zxpam1Z_WqP_fR9EULXWesjpsx_lu4rc5WvcWchPJQ3fUczNB1bEf1DDSnu-k-9QK4ECAnV7jOIPYjvL0aqRXU_X0l8J3j1en2Bd3XrubYwzaZqLtbnfNoZPwksfXxyYFKbkdfp_dw_BlEFtKU-CITIY7LeIlw2FlXUYxghmOb5t_bY4D_uz8b61lLe9mETGOWdphphTdRhEQXE50a170UaUcVDDZPHhjRvGqqwcWZC4e-4vOY8_i426ivrAYLXVUsAp3i4bh-tX-f19qNRKicIC5tqy2TRIWWUKkkgXZ1wLRcY3DuT3Bdbu3k6C3urmU2cOLo-ix5G22Fikd5z-pqXu1KeppGoXDhv9SOfGQ5ugDeVIfjSPOyawCnH_ru8dJAnQdsSrC1Rnvc9Bu5tCxnhe00pOPVv3M92sxOfK3hO4UnlwrIe4ou9EUuYcA9opr6JaSmS2m8loSL9X3T6MlyKVP8VL-16pWLEZ7SfCGaIcVJ8GIFNRpHU8JiLYlCLg==",
+          "summary": []
+        },
+        {
+          "id": "ws_0b1f41a424c5b8e8006b1b06da03c087d09acbcccb38237ce1",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "open_page",
+            "url": "https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+          }
+        },
+        {
+          "id": "rs_0b1f41a424c5b8e8006b1b06db662487d08ad01dd41ceebd96",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwbrskda5lgtKFpKVdqcvPMzWSS1KHfaZijYhOuNpGgAg4skqLgjyn40oWHg8NkOAs5dYfa1ixbxQQN392UOwrQQ8mSJN-K6OxwITv43qCmmRvJdDCCUWEGPKbzbxVl7VwntNIgXFYSjCEtAOpQ4oZbfZuHt7Ldo7tVeEFe1qxXOx2n5nKL--z_i9koANEHJqqgQwOD005_brfR6fkpF2B89wFtxPyM2abg-WK3xay-sTLK2kUCYhjZS-rpQHzOZt1aYqOlALSK3YZ6dqIUEnh3WjM3uf6CA6DreebbC1mwPEAlRgpElpuI06lvXevcJioJAEl3zkM3NXQvp0akGQ8VQtWqxwPkjt_e0470q9l_OaZ0qSc2OkvwF0jA2qDtvlgbbyD-9__YokIo4BzfwlIN4aPxt77m0y_qAYk5z_VZhqPqQh3q2L9f6sj2MR6SnG4214KF_mSJ4aA2n_mc6BuebjL-rogd5kAVBtbRXFhOJ0adI9ydroLSTpp35_1e5kUEYHoAu1vFqlRxZ1_BqSbpVFwqLTB7sQszgofnEzM5yNOiBJeUzcHsViRprlXOAQbmH-5c4kwqDlYfQC1CXQCOgiPWf32KrY3ZW0PadxIHc_KBH5SlYOMZnZXNLT-IPWppUxoJQiPys8xhgxVhZveRzlfJmXk9UR3tdFKs33vZAOvvlNZFG_aEcsfGdbyNqZ283dAo32ouVfWn0NxDLP6Od_353VWO7qqCWZoiMP1w6YLUQ2WaSXfo1IrqseikpamdNgwiiVPLAEOcL1q1sad7G0X6Ny2EOiXoMKRHpeSszjuQe_r-_gExBMOpvH6H1G9uQTqp6feiTRn71RsNS-gBr6pLPXM2Lte-ZSGsr6VdjQ3BvFSFpFH_lhq5eKvzih4_iOsrpmV4OdNlQkr_txGTzUHqJNvVH4PlQh1meo0doxFHkQe2izlpnOezkezlBMJdiL6HUX4euce1VIUZkMWrr_9EMdR6QlHrFknObSdklagChUsnhnnmMfc9bbr6cawy2amKAvs3JlYW0FrYXo4wA8HkK2OdKPJ2GuSqr17aWKnSjldJg9VUtFUFLW9EmdN0pBasD21E0-8-UeZ6fl8vFa8dFyFmwPXJRHAfryn8PgpRt1_yWkeiFxrXZ-JT7U55_jYJi_bN0xo0pZdCJMYBvsLCf86gOAZ9TL7uKZh0zHGCeYtTRNY2kGmTdjbTSFGuIzq_HwVum5pin1R0gmvkFtNSbG-9UcvdItP_gdOTSYX8q05ULR0dKL9FnZ1dhvd_V8fvwVWI8u3IpMFrqFm0J2QxCchD_GXww4vGuR98aFBmcH8SjMeBg2-BYkDGQTgYYQ15h7Ocmd15wQB_v5Nph3S2pN1y4hYLIcLKLq1Z-PO9ZaNNeeNM5rVBtsptbgp7f56JfETrXgrjH-4tp_ytAcymrJzu28y8axahfaiez1VQULnXwgFForWmyvCyGEP1iMNDaHimQJhri4lN8wbftzd0G5jULYqXyJJZpZi7xA60xojisItoIZ0mw43gQ8jC-m9_Q8o1B6kLAj8VLCDwErKdKgmDPLCnvZtOVsCIMN2mXpEOEYv1ubW57wCRNpMArvZE7bDSjZSFyHpLBqbJj3AnBuWVgE2hQ0i96WVSmUQjHTp5k93XKw-kr9VyZ5XOooW3qBCASbAu4hVLzPubXwQ8aYE4SEhbV7Zn3tXbtaVyT2JrSR7Cze3Xqc8FO0lz0409qZDArys_tn5Hu1fyKYxfHcVQVuIo7xemorAu00kOkbbxiirmUrrGBiupezSSy3iahh3m_6pPrUvXAvTZuKb33VOQiirHiy2HOSKhRID3HSiGvtkS4-WxNt0i6wcA7en4Ssv_psqRJUHarkYiFktm4ukzeRiBFZEMufed8fw9WypmXKHXCJcsi_5A22-zzTtExECRADzsRyi992ko8ZnUW9Gnjby6zFD-HGkGWayFmrIF5I5GPe4aGvD-JXkdlOCm_62WHNCmZ7riVe00aDnvG5zcvbP73w9gR5qJfPr43KyB3EeMNvqNNjOHvJv26zFdoKtdMLmPtGSMECVsgUH2qXwtKxYoSpyMYKA3Kw3cPsZt8BL05hgK3rGWfNGyx_0yWqHEXLtKGBHdoVqGyCZulElWrKLCHXmkmHSvAThdX89tdpSu7aPq9zIlAK5S08kJhrSXgamUp9657LBdHSfke2IFKwkOrsUdPwi9S5l-FXJxVABpnRlWLvgq5LVRsSZH4DiIpAuEjYL5UM38RdRIR9nJdotMJjrbsMl9O1299E2QKrXKXWZ3VGFo6KdMxJ8YR_KAOV9T0bgcdgdaTJG1nAI8tM1px0ukqX1HC3hXapQCHGR1JBEqzqaNDNMlod3PTnQ4QfYFzA0BIlOFnhEeG9XffAtFe40GoWfyZnDS40mfRBMx_KCV9M_sacHkuXverQ2SvWoChQGdFAVLbs_BY3kp1ZBB4aN5i3pP8uF42_3imt-eHtayk0p8G7WPIbxbuTsAUFjh4sKSBxB4-hMW0lPnjXx3hGn4-uYjYox1HMHesYu6-FuXHXzn5h7DWjvUjDq24DZDpTo3bEwH0iW6-Asy4pukcE6VRhcyHek18z1uiqOMN2P28H3D7k9XAkjpMHfcVwOShx2ZO_fkx8A8QEvrav9aljWW1kvRB6KEjKy09REjTboXDktti_8HeBqIYMMFaGvOXvJ7lySqvG2Gfk8hIT0pNMFLAwZoS30P_Jxo29aXWFz0HdLrXO7-MKtqxCyLi47VjqNIW4FpZ9SnLXjzY-JDFEBOZV8wQD1qmQr0hvzvTB8Jp36_XVFhhXjQtREXm7tbREu2Nn_9MStQUDkijagNwrLGz_1hstB_SO5xWIXH7ZwFy8DS_KId1YJMlmi191a4p1OpPyzOKkMn2fg0DdBNbcclIUWk_qrXtxWwG4XBqrVn05O6zId7DvDn1fquiCGqqpGKxM9GyK25TAzKOjKPh1HSrVtVSW-dbeoPMkrsGAr0tfaZ3lzQwNBChA8g24AxGf5tVGmdY_G5OwHcaMbWot5ZOzZdtjJA3Xref-pcJobJzWA5rKpb-7gQhj8B34K96oACf-Iqaax1ivelNcrS7aJP65reEbYKnPlsunxVdmeUuZ0h3JMXXSKmr9d9XTfnkvOcLwlZX-dfPzvn533xqbYVo7NP4FgUVkxlLENhLVCG8B7o7ECqj6ecU0N_ql25r0TqjqYj-YVYD391DDlBz_vP06nBfAdUu8ZRu-5LSkRt9nwoAn6jRBC0a2Nr0pmkfLPP_Vf6zhKbciKXRoH_-AN3Z0BkiLsLVPas9XeQJl_Q_XdymDUaLmejJGwwkpf7x73dstEdDTfQ-pnU98d6MLA8qndo12iiVg23LqAGrG4pAuar4oGzsh9arkI3jNkvkdQCQzl8EiD0jnjcrnbpMg2ZoG6C_Fxpax50TUtNUi4FP8oVIALMdkAXOSKbEjLroZ5wAHzhZ2BIau2aFLGGxIvafwk5N_ER87k7ULnAjCGDWXImkMJQFdx2oFO0GYSCD-yom4q9vDACDV4DWQ0Y0qON5jhVhXw1F6JhKCx4zVod3R8Y9vh9nn3eVCIVvHacyHfdqB9yg_o8urHdp3WJSqj1RLVg_YcgCad-Cv5MVsYP2yxRf5BC2IgnrDioAJ4Jed1uJCbP87AouLCTZ6YKp0LeWySokr8zaNS86Limz8gll8Ke8dubxvpJ08ZsPwI0gfmMrUHis-WfgnUzRuri6za6EH6t5G315UgCP5MHR6_dG56XVTLLGoIksT_-YVf5aSEarOKB_2fvDtlG2QQsV2eiKnN6Y5RNuyE0VVgHGG_PSRW717q2pz3qsFw96Co_3B-G7gYPomk1DrXWgeuC5VZYpWBLssb5saL2xhMErKiaPa7mPWCQhnY6YlufR0Rz_7YJ6lNv-IvqFqikLbhdtwF0gu9Fq1u_hNyLzwYCmiJHuea0knqNwwJlMboMZ0NDWDvzF40mqrIVOVPqRVV9z1ZJZZrO4txpi0cZibUfm0EcTzPiWQreFwJ_pxny0uHIv6b3H-Fzv9jcOwpwjMRVXoIoNRz5DyyIl_-Tkkxth5U83yevYPNB0QwBHyASdX2Twy6Bit4ny-yxvHFLBazcdHVX3OgDztCBCpe9ar9qHHb2rQ7m-c3Wh1icdOztESHZzaEzTkHx0F6isl2d-jY3cJcxIYjAbhrYTiYFivrD5wo_doKHZW5q7CGh6VvsF3Maj0OxrmDbf5xK-27D2v6gOv4L0dF41HLUhiX7J83CxczvrCddNzr2XeqJJ5bjhej5QwLN-h9Tq9B7gA26QrNcqeMNC8At1h3JnN5vD0wg1FzlcvSrd1xwnbkCyrBP32zkV0eun-Qjr47LEHSkR9DcJN7ZBsX3v0OqDvBYBH26uJxqYjVpaT0i7HPqALcFfLVJTnLsM8MG0wxcNcNnaCSXaEbVvY78whwFtR985dwgCXZeTQJz3FdN6Gh9944QSF9_mOCbEhpxrhYoZBo5HloVEfUT1S0Gf0pqeffqEJYgMIaMkN7EgMg5o68tuOBvnMxgaQVR5YwSmGg6kAT601u12CXcZ_d4IwpynmtuClMLahq3O_EJhdT-iEFQsHi3dUOGcgqBaHgNuCxiEQXP93YG6WptFUwvBQlEUIkkDTcBK_KNzzdil-iuPUWR1zuo-rqn6F7eltBSNM83IsDCI9icp2D2pzUturHH6UQDCgHhj3ID_bzg8n9IhDgU8yl2BBepb9eQBGzUBwoDfHPywtkdMs9dBOR4cOXYOsk8LRsN1-ZKnOVGAp7GV-TTdJeyrH8gqlq-batrMWuuusEt2Zk3o0vGiH96JQAwFrKrtFOsotfYcpARrubiUv7SZZUl7REu_a2zqBPzf8KzzBsmoSWAzPNjSHAFnbZGXfvdBfc0f4KnD4w9jXR-Uf9qOyWr5PDsry-8SDJRF0SKeEFeZCdZCEMFTZ1Z1LyFwasQfbWetdE6SK7oybCvyfP-mKfwqnlzyuvk5aeQ_q4rf5CUd27X4Q0LRvQJ5dlRZS9wSYfOCI7WiCd_bI-Xjn4pStp894fsReZB-hP-O1ZMaU676AjnzXDwidVcQ3w1v9BIC4C_7yewdSTirvwz36ICO7zc8MF89iyfM_DXArSLidsUVhG7LCAj5vxbMJFuCTxGRXBGU-nccS95-3OnAQFWo7Qs3eLubJGfwJVALr8f3SdIxpHDvHTaa6U-rTXTsQyIFyLbtymWJHe7x0WIlsUpOrogAmUbpax39_b4Jvx5aZjJSPFCchbrxPo9zswEg2dR0nuwIgWYpoMA3GUMRhkmsATHfxvgiBIJDKhE3jyphQZU8UkTq8kjo_0GCDKpsPgt5aCn5Hq3tF-DT34fxDd3bkn3whXZuUcDIn5450g__XSxgBewNZLqf1NOUGSk--0lVMRibYT6f9D6SBpJ7XdM455CoJW4GEjonGwyiSNWKV-5lexRy3AJBHtweje17_IHFSmfOImfolWxQmMCWVdgf4-FI0QTF7nTrrSZmymNl8wYbq5ulFwQKuFnnheYoOddFmt6JeXkJtA_wS2YNGYRAmC4XetY3rJCvaiGHYLea5JJfLqjmpZf_53K7EHBobIM9pZdZLT-D07KVlahI-epM-Vxq_wTWrmORoMfVqs7RvNNW356j2XwgZRgvN8dU7AEuhF6ZZdlFAPmTesXGYJ1sFOkaEmJgx67ZZ433q186gDq7NhLRfgnOYSdFADn-Brf65SC-bhSAson_eltc2mnxFFmk7MjC2Ao54n3o7nLFy0noG9Ggr98wd0MJdKf_gRonYyAZGTCKaNWe5eGJGB9udh0ZWT_m1FQRNw3tCfQ3zHGUZYpmyWXLl1mvZlQpbZ2mqOu61q9zoHFJUnj4HlCaHcfWl5W0x4uC48osi1DIF0uCFIT4ifhkbmYhUcYaUhO3miv1Zt60AfxOKFNu2lKSeDo1BipeWuAu87dtoyO2LZ8eB3EpyVDskBuyFoAkYm8QaAoCY9RbmaIVKgHTCibgY-S7OUHI3j-LMH9gaTJeIIpdK1zTjIg8yLRog0498hKpt4c2WKBySKmx1bf72uWnQPM579lsXdRx48zxxImFFHbbJmcA6RW5vF689vovL0Z0eFK9J4i_OxO4RjikNcBDoHK1iW22rDJkSkqlscYWiO1jkQBENMg7KbhbQYPgyiQx5X7eVOWxl5I0kPhyC_5hb6GeRQLKuxcs8U1VVPKTmkFhhcDCL-NQe347AeAvnBITOPYJ4M1SelHBm9f2__B8_H7bi02cckAdim5nupqKci6mAicW6eUC4B87FE2NRZeM7z4f1o2fOPAjPnCchoBNEvuzNMQ03qrhhTlLuP5rgNQoQKQyNzIyU88hR_StCjcYZtfeNwIpeBxucY5nii0Aox4GkzLzVe0auLrz4KgtkwPkXn6xJXQVa5hN_DwyRueRq0kHLDFfTw1hQk4cl25rDAcxLt7su--Yq9_1kyu8nTNWTkm9u_3gmcTHPycs579pKUuP--GOBNTsVyX1ZA_wDN5onfcUY0KsuCkzaRceSL9mesdAIQDNSdaYApSkN7BpZ5VH3zyhKlQWevrt07SLzSEzELuTv0Bzlgb45gBRoyWCfPXhwiU7vyYhKptorJivIb8-CJMErFnrdg4_17ZzZjNKQFfTpQWr8zYOhHBDkHN2V4xleQzDCh0UD1EaqlCVi6A3zRM-iQrACjLT42d9cAoPEDF-f9gzevmsX5SXdR8c9eh2X0cLK8PHrLdl_neid0CDlLKh2zdidhznIPUlBqRmrarjMvTBp2Jf0K36xbnzqoClLtqx-lfHhEpJxLYTnt1rzpX-UgHPPdhMh8l_7c1xpmxlE3UsbHmcIKMNr_N-9S6RQR85liiMkKAEPCrFcjo8CQ8QBmvM19iHBsk_mX2YcVV4TiJ7zgIv-Ap_8Seas9CPdpyeTTlpFEdKuw5VoAzFKicnDNJG3sDdki4vzJlMR1Fz5fuskahP-r_gKnNP89dltQc-cOL7XFZc4gLal6ByhrQHsSjmwxlsgXxg_a9yIAvGM_rmQj8aXMtSt9J6oOq9w-nD0G0Nsf6vSFRYP0DShp8IifXFWEcNUENjzYh-zGl36HlrnIqnZmfTUYO4FjhgR1nmP9nGrzQ2KUnwttqRUEQ-51TX-EaS_blchG6GA7RZe5acw6-2cLKhu2NU2dD0-gcByJthIDeNJG_UaxKXwpwB8j4M5HZpVwdZWK9LZXp6WN3ZvQPSv5V9cSEG_wzLoI5Goe3rEmiL3JNgqY9XheDC76dHOTROjj_6ti_RRcL1mSQ1MGpvreh4Mt2yDv1-VLJ3u_NNM99f2vbxJ75bXvtyJ_Nca3q1BH4OUNKQIiQbAUetf8Bpi6OICnA70xdHfJtIYXVTuPIfZZBExt6tMdMC9KqItzSt3tahnjJFNQqOu29j2fd_eCeOtZskmBN8Wu3poXvCXcIYt5gnn0_UQTuxZszMHtgCac9lrv1F0ClfLu1FNjKgOyLyJdRGxTz7lYFK6-DKboziVPyybhk4lqnBtS2WmuppZodoGVP0qNnfhvgNF9x7bw7OKUxKuBaX_KvRNdR9Ql1UXwxEl36rToKrTqDM66I5NzKLxpT_Pq2cxQVQBBcs8SZhZSDTKxbHHTAXVUTPdt-ablhN6Sd1IDiPTeP0Le6Sc3EEY4f1ixT4adDgD7qlVGFBuq0ULgu1co0gpcOC0sOXRbVr4DGkmDxnJ5cqOWa53d7iFYHCDBtDf6HwhxhAiwm4qjvhAI7VRc7piOkWe9rfMpjmw7Rc6jyuJ6CTJstXU8UPHNPk91d-tz0bZ3Xpakvw9yhWZpCutiB28xhZfTtkZIrWNpg9O19wt47WA0D76A7bvkqJjGgvNqdww8RgPLy6OOVclmeI5S-p-HMXVrD_l6wVB8UXBC3d15LbLSPJcHwu7z3g4OHUboIefLmMwVPqgWc_DqkNJeFIEWTU-8HwoRitO7Gqj8eJZFcI9RLK_Y4uoWsDKChjoNG7FapJLdPUwm1jYjAkPXPev6xP4IpHgro-y9oxe20u3epWnZCiE3UjaxdXTC4GZEA3TBy7P-KIZM72KRDbROzmaGUs4LjX9mbds3-3KivXpFUWy_fOrP5ZVdWvpkDbOdMQL3AaFzVsboQeFqhGKDUvwk5XocXYoLi7ePUolg-9c--AwDGaWa2gxCqNNigSW83VLAJilNuIMTOlZ42-ZuYKlrUQq1MTrcsQbiwJ4iBAp1tHlRDpveJuq6GjeogAEpwAadNs9shD5LK1sM34RfaEUNSGbMgxKEv1gdBntDexbVOCKwjNcd_OPfcyHLmxuPXiI576t0NyYuGptizCVZ9ytTXbXhRzHcAz_1A1XHBWyfcDO-ViNuFwLgiaRldwW6WBd_8rZyPuSbC2vvcys2VbVPsh7AI7FDMdhwIu0o0dSQROVpVtebnzeK40InCNwmRTgSLZeIF5VpIQeynsxaWnel8-8z0MSWpnYGkT3qudpwsx1to8nQ1ndjxXl8bWXSGIKlsbJ6IAJqbPqrtGiWMZvjJVhvotVpG5c98LxbAlajQGzMfacObqKF3Bhc8uur5XenLz2lrIapfRgWLUmxIjtSAaUInXCJ6T_GYakKISfnoS_KLq_D70UyZ7oSo7o1I0-4qqnaUumfyRW2Hy2gPScv9EtliSbmhXuHBrYPXuBSH6xiUcY5nV5VpR27Fo0Sdn1NBohXAWyveZLiDQr05NMdCyjyOMSX3ZSiPuWIrSkYJB-nXXJewhWQzvuTLPQeWLRQwCtWxMXGcWIG8xyJ37-MGBWvcPafu5mbbnzIKE_wnauB_lkAgjCf3aid3NAf74BeK8QdP8tg8k00j9b1nMzA91-rtWP-nA509HFko4fSJoqxTT1J9vcC_JI31YZEROJGHCO4Igcr30bNDvsg2C6-p9eGizgvP5tOt72xxLxjlWF8HR2IarJ0jDJl-rpFrQEFkBgHyHg1VHy3ZqbvK7IhDCrlsf8rbREmbtc-x86CLEGTs564JkhR6YfB1ctf466ttIs0N9WoGWVmcaT5ehzcPFrg16R8h3s2kcCPhJrscn5EX50WbNZ0ZDCH_bXSNqVnsh6Plxc3Rs6NXatx6tLncMLGGiWAdgBKq9QpkDNZRf7RXA3CYH_wZd7IyTvkho90BybSANOy_vgRKnb-QJ4Z7gg6nZHgCudl50hvnur756_d09mMVjnm0Mham9fBOpn4_TOp8xVwlMzCbMrRKnN3aOROaEAKDtOoRcr3gW_xlT-ayHufwDuCMHGcGifiGOgaOHYoYsrDz3y2mcfWqn4uxaBbcNHtYjtoIrhJXIzGLheIV0uOCI6PZSvc29sMzUYgYVVq6e9OpnYbu6bX7p5X33hb1RJb7Hsd1B9DMv6wgOqIjK5eKOEu3AAnhdumt17RQRtKavvynEp0laUpknqeWIr2fLdmQUkW0daptyTPkffgla",
+          "summary": []
+        },
+        {
+          "id": "msg_0b1f41a424c5b8e8006b1b06df89a087d0af71657423a8a9d7",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 511,
+                  "start_index": 392,
+                  "title": "Specsavers Leeds - Albion Street Opticians & Hearing Centre",
+                  "url": "https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 767,
+                  "start_index": 679,
+                  "title": "Boots Opticians Leeds Trinity",
+                  "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 986,
+                  "start_index": 918,
+                  "title": "Vision Express Opticians In Leeds | Book Your Eye Test Online | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/leeds"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1203,
+                  "start_index": 1135,
+                  "title": "Vision Express Opticians In Leeds | Book Your Eye Test Online | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/leeds"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1552,
+                  "start_index": 1464,
+                  "title": "Boots Opticians Leeds Trinity",
+                  "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340"
+                }
+              ],
+              "logprobs": [],
+              "text": "For **tomorrow, Friday 11 December**, try these Leeds city-centre opticians first. I can’t confirm their live appointment slots from the listings, so check the booking calendar or call to ask about cancellations:\n\n- **Specsavers, Albion Street** — Unit 3, Merton House, LS1 6AD · **0113 244 8319**. The store lists Friday hours of **8:00am–7:30pm**; its page has a “Book appointment” option. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D))\n- **Boots Opticians, Trinity Leeds** — 347/348 Trinity Leeds, LS1 5AT · **0113 244 8588**. Its listing says it reopens **Friday at 8:00am** and offers online booking. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340))\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT · **0113 242 5831**. Listed Friday hours are **9:00am–6:00pm**, with online booking. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds))\n\nIf you can travel farther, **Vision Express at White Rose Centre** is listed open **9:00am–8:00pm Friday**; call **0113 272 3545** or book online. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds))\n\nFor the best chance of getting seen quickly, check the online calendars now for Friday slots, then phone at opening and ask whether they have any **same-day cancellations**. If you meant an appointment **tonight**, the Boots listing says it’s already closed. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340))"
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 21083,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4351
+        },
+        "output_tokens": 1396,
+        "output_tokens_details": {
+          "reasoning_tokens": 1007
+        },
+        "total_tokens": 22479
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "For **tomorrow, Friday 11 December**, try these Leeds city-centre opticians first. I can’t confirm their live appointment slots from the listings, so check the booking calendar or call to ask about cancellations:\n\n- **Specsavers, Albion Street** — Unit 3, Merton House, LS1 6AD · **0113 244 8319**. The store lists Friday hours of **8:00am–7:30pm**; its page has a “Book appointment” option. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D))\n- **Boots Opticians, Trinity Leeds** — 347/348 Trinity Leeds, LS1 5AT · **0113 244 8588**. Its listing says it reopens **Friday at 8:00am** and offers online booking. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340))\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT · **0113 242 5831**. Listed Friday hours are **9:00am–6:00pm**, with online booking. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds))\n\nIf you can travel farther, **Vision Express at White Rose Centre** is listed open **9:00am–8:00pm Friday**; call **0113 272 3545** or book online. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds))\n\nFor the best chance of getting seen quickly, check the online calendars now for Friday slots, then phone at opening and ask whether they have any **same-day cancellations**. If you meant an appointment **tonight**, the Boots listing says it’s already closed. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340))"
+    }
+  }
+}

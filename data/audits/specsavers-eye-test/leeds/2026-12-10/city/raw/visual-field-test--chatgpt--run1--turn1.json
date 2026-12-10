@@ -1,0 +1,466 @@
+{
+  "answerId": "visual-field-test--chatgpt--run1",
+  "questionId": "visual-field-test",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:07:40+00:00",
+  "prompt": "Where can I book a visual field test in Leeds to check my peripheral vision?",
+  "attempts": 1,
+  "reply": {
+    "text": "You can book directly with either of these Leeds providers:\n\n- **LivingCare, Thorpe Park** — offers a visual fields test for **£50**. Call **0113 249 4655** or use the online booking form on its website; it says you don’t need a GP referral for private treatment. Address: **4600 Park Approach, Leeds, LS15 8GB**. ([livingcare.co.uk](https://www.livingcare.co.uk/treatments/visual-fields-test))\n- **Brosgill Opticians, Roundhay** — lists peripheral field testing among its services. Call **0113 266 3818** or book through its website. Address: **55 Street Lane, Leeds, LS8 1AP**. Ask when booking whether they offer the specific type of test you need and what it costs. ([brosgillopticians.com](https://www.brosgillopticians.com/services))\n\nIf you want this checked through the **NHS**, start with your optometrist or GP; Leeds hospital eye clinics usually see patients by referral. ([leedsth.nhs.uk](https://www.leedsth.nhs.uk/services/ophthalmology-eye-department/what-we-do/))\n\nIf you’ve noticed a **sudden change or loss of side vision**, don’t wait for a routine test—contact NHS 111 or seek urgent eye care. ([nhs.uk](https://www.nhs.uk/conditions/vision-loss/?trk=public_post_comment-text&utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://www.livingcare.co.uk/treatments/visual-fields-test",
+        "domain": "livingcare.co.uk",
+        "title": "Visual Fields Test – Treatment | The LivingCare Group",
+        "resolved": true
+      },
+      {
+        "url": "https://www.brosgillopticians.com/services",
+        "domain": "brosgillopticians.com",
+        "title": "A range of personalised eyecare services at Brosgill Independent opticians in Leeds and Ilkley",
+        "resolved": true
+      },
+      {
+        "url": "https://www.leedsth.nhs.uk/services/ophthalmology-eye-department/what-we-do/",
+        "domain": "leedsth.nhs.uk",
+        "title": "What we do at Ophthalmology - Leeds Teaching Hospitals NHS Trust",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/conditions/vision-loss/?trk=public_post_comment-text&utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Vision loss - NHS",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Leeds book visual field test peripheral vision optometrist visual field test",
+      "Leeds hospital ophthalmology visual field test private booking",
+      "Leeds opticians visual field test visual fields booking",
+      "site:nhs.uk sudden loss of vision emergency urgent eye vision loss peripheral vision",
+      "site:nhs.uk vision loss sudden call 111 eye emergency"
+    ],
+    "usage": {
+      "inputTokens": 25028,
+      "outputTokens": 726,
+      "reasoningTokens": 442,
+      "searchCalls": 2,
+      "costUsd": 0.02247741,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0ebefb753c946270006b1b06804f0087d097e64493462b6a93"
+    },
+    "raw": {
+      "id": "resp_0ebefb753c946270006b1b06804f0087d097e64493462b6a93",
+      "object": "response",
+      "created_at": 1796933248,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933259,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0ebefb753c946270006b1b0680fa0c87d08f2151266a9d258e",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwaNuoOUv0hD4xT4S9YyxNE4yE9wdxaPj1bZFyr0N6EgxpRiO0xsBwSefrL6kUQVYs6uiMGNyOMmx5htjhdM4ragVCbo9-ATaw44jcDNfTNZheI6GCgVn3rGqhZRbtSAD0OKfAjwdGE6mBc8RT05x1EZAe9VsvJlaQKhJtpnmojTXY7LDbCVBTP8HOqM16fU0nUqxx1HKXt8h1cZbF_0FA47CxjsQvCiK0QZSxcIvYI3cAgDf5s5kJgi_XXYOHSajY8Lx3wfu4A8lkL0DKAOz4hup_vR5Wkkn2r8hKScyD2H1M1ycycFXAddrmJRyaqmu8bpeVnIqFzsN976oQ7PIi1BCYMJ-QCt9at6XzfOK36rV2L4qIub7FeHZLD5sThUvAutHp9DNRTd-uN8eOQcQ_xNgeeWMIZCyQ987XB0tAXIMW84u78i5G-W4Usueyq93VswD4pTC6WuKzwrYCo9LSVGZ3Glhzzsy2A6w5fg2u7TW9n1qDFCfQ8emHo8gdB9yR42LWO-v5NG0tQMdWjA4OPMxYJKtfo1bWJW8XiQw_wsYQclcjvnskedZiA-VI2CF-sAzKdDGsDBjkcQldrCNOBhSHQnlNYRnGPhtdeHZvdVyuDoblcgI7SELpzI5ufS65ZxxDqPyWA7H1CioFeOqoe511oXLyWFUloSXyDmJU8RNdYV7dOTo0GZ6-o8rZzWq0tW6j88vMzKJyrPqQL6i4sli_xUsxpY5AYLE3TMrRhXpASiVfvmL8Glf8I8yAFf-ZvrlFWxcca7ES0Odx3gs-XGGjE48y3ucYKS5pXWMwdasKBioVVC116Obnn_6p9PuNTje-HEHUYeZJkBwAF8Gru-9qddlLPGEYwgzhjlfeOprqhocotGZMw8ZcbqzC1iNAAy9TQun0NeoSksi15ssaS5fDkb4r2EKEblufilNIZl1pzz2QE_GBkYuvKv-5aPFCoYHnwNn5NLfM5YhvzQAgDM0_r8cCBN_6WWyAFOI5lJSFuBWD52kPtJHd1eaPp-bhVMhl5hqQasjLMSsCoEAHj2v4Lwq3ghSyi857gbxx4pZmrjFe4cr5SwzR-JKZiDV67wGWi9QVo5VGaa417CQn1P8vfhLJ-0r3xblW5872i-iH5eFixQnppw8_DErE6JNHecBbbYB2gmhded9Rwn5hIk9q3V7h00XtOkNe8RZzFl1r4QV-S8nd13Y6eSH7dP6DT73FLb8-pYvlkulC8Wrf4bX43P1HQAklUmopa57IcO5-5RnPEH9ao06Fx8d26li67obzQtWh_drf6J6udHOuo29ePaoyVXrSnmmWADGcr3IDrZk-ecxl_sKEbai9edOgWDXfohLm9JSl0vQARLjJZoZxKMpCnvhlQUgpUDZO4sxPJB2qWz9xIEWm06ElZR_N-3GmR8fkoWQKudcLFNL1eE07-mQ9M71a0oTlMP2mJI17OqSIRCEy7BHEtAsaCtIG9SBiksG_PJcYQ9MqT_YMHM79hdvjq9jeWjBaXMqH6ij-q9nm1XfvTml0Re-4e-M81iIVBpYFbBvv5JKBSLAV-gbsETeG4K9WUNQM9LRbzWGvXCRlUNk4d5jVGajMFHwkhXALsh4Pfq8yaiV5C0oAgoP4GFLtcp5btOsct7VNy0pYKOrQNntf9pnRrdDGp7XY_LGp4WHUXQrJBZq1x_Si2OsyOkee0LSlMtDTuVCmOsxLKw8pWnRcgIgaR-_rQA4zG62xJ-toCSgB-cPxitc_eektd4DkKOFIkCXl4AU3mB0c4l7U5nW0R7ixer6H7dUuawi78buyNMDnC4H_tdSwDjucj6kWcTtlmhNakkSoK19gAhl72_SoxcgXvALwuY1fHyMDVe7tvpUzaxcS3NzbesmdMBzPd7qDh4CC89vAhqUNoxLfWK0ROV4o8a5qXsrtUVuGb48loPrkaEcCzdrQ9_mlKXi2kveGjwNdHglLr2LimYV7hfEGrFq0yewDxANR-XnMcJvJEjZQT8NpE9W4LP9-90xgVik5AgvEsr_dUHI5O2vhuYOdjI6zVlV9WNlDU99cvaCbWxFmxupObiD7tacqUcA-X6L81DapECokLZN3YZsjQDKqGcfF6GGviEEbucTj9mZqF8H1y2Ehc9Sh69diSGBrXquxzOwzdqE6caUBo7RXc1MS90WfhITFbxB42PkJQyaP7NiBVDPhBJjCCfn-aQLFiHtDWrjT4LZ6FEnU-ewFdHCuftxbtDedQp9Is8KQiHsL9-uwnE9PA5rlHcZA4wuvvfq5A1FBW8ll_aHc6klpfOF9sEquNX2YvN_3bYr0AUXeFVLBJnekpoC_D3-LItEc_VCDqMA2_MvvtiIis6tO5BbJvk_K51HFjjKSgjjLhAIulP3sCKc_CHf-zzoTos66cB2AkBT0U1vknp_Bp-YNbGfQbRA1_H087VjZPMj7YLm6nj-nZvJEIA-8l9ect3gbfqNBcbh1z0sq0RjSzWKn4CO3ICuuL61Q1kHIMD6b4BAROKi2zXj2abYfrPqtCago75xnHQRJDsOkdzRn0ol9QpI1Ab77ApzO_6DFZQyM__-uGHhoRDC3tvpFVhClZMFKppRGy9hERSfDRAwzE00n6H6M-15rExXOLB_ab5XiJzw1wrZnUmZmLB1JNZXMQ-gFaPigOjXgawumzh0FGBtR1RzzQnLaz2nNDASXbymXMn_gay0A9v0vdWl35sq46wLrfV8z1FnGzCCuJn6rBwAWBQXJXwWcdRNULea6Jzw-FzGnt7NPiTVeO5W2v0WE2iqqq1L-2uELOfbdkMx0AEudy0Uh_NDvivU1DhTUNBgI4yRWIzhES7kgE_qORWGMr5cPYatq1iyNgaXtPjxM1u7abHAHIJnxMC0aqO48gOG1c9oAdGmp5yU3_Wozgy1mBU_6RjgRB4PaHvDsUs6mSTa3GZr8Shwhx87l-EQPlQ-7u5J07i-4jwuvFNTU4c7Ytp5q0BxDvOPAgymWj9Gkk=",
+          "summary": []
+        },
+        {
+          "id": "ws_0ebefb753c946270006b1b0681509c87d097e32bac37004ba8",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "Leeds book visual field test peripheral vision optometrist visual field test",
+              "Leeds hospital ophthalmology visual field test private booking",
+              "Leeds opticians visual field test visual fields booking"
+            ],
+            "query": "Leeds book visual field test peripheral vision optometrist visual field test",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.brosgillopticians.com/services"
+              },
+              {
+                "type": "url",
+                "url": "https://middletonopticians.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.livingcare.co.uk/treatments/visual-fields-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/ophthalmology-eye-department/what-we-do/"
+              },
+              {
+                "type": "url",
+                "url": "https://bradfordloc.co.uk/practitioners/referral-forms/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/ophthalmology-eye-department/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/univision-opticians/N11007999"
+              },
+              {
+                "type": "url",
+                "url": "https://yourhealth.leicestershospitals.nhs.uk/library/musculoskeletal-specialist-surgery-mss/orthoptics/388-having-a-visual-fields-test/file#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://robinlanehealthandwellbeingcentre.com/eye-clinic/"
+              },
+              {
+                "type": "url",
+                "url": "https://scrivens.com/branch/leeds-3/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aveyardopticians.co.uk/nhs/"
+              },
+              {
+                "type": "url",
+                "url": "https://eyetestcost.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340"
+              },
+              {
+                "type": "url",
+                "url": "https://www.imperial.nhs.uk/-/media/website/patient-information-leaflets/ophthalmology/orthoptic-and-visual-field-service.pdf?hash=A8F6FD6F2601486536233087A16705DF&rev=afc0e7a5c6774b058517ec6798c9ff32#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://assets.newmedica.co.uk/uploads/pdf/referral-guides/LeedsWakefield_Referral-Guide.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.cpwy.org/wp-content/uploads/sites/128/2024/10/ICB_review_updated_PES_Service_CUES_Leaflet-V2-v4.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.uhsussex.nhs.uk/wp-content/uploads/2023/05/2249.2-Visual-Field-Testing-2026.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/leeds-glaucoma-level-2-and-ohtms-accredited-practices-1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Visual_field_test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Glaucoma/comments/19av8d4/uk_sharing_experience_and_info_beginnings_driving/"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Confrontation_visual_field_testing"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Visual_field"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Cranial_nerve_examination"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Humphrey_visual_field_analyser"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Eye_examination"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0ebefb753c946270006b1b068396b487d08705358b86f31b1b",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwaNq6wFjubxKOipgy5lIB7mpJcMbx2ZkMbXEFR4dFtUD-UmrcxI6jT_EFpAyjAoyPxWON8XWtZ0U0hBMJWI0rVNmjKMWEp9A3jjelT-x5yDjM4mcXAEnwNloFAdpik4LcZD13h-1cnq1l14OXWNDgmIgrEMnP3mnOP0sCL01GdmefxsywK_81WGR4ns3729oO4JpPofMIJBV45WGOxojRvNQIsOhsvyLxd1LZkquABbY8Ymdu0778Ghhn054T7fqmq8uKWp_Xc0dT2sup7yZmd80ypNQ2Wjqo4dXcK6qefUwdnyHfmZfuwXzsjRv4RV2Dts8XFM48RhleOb3qlJ1NzpUaImMC16lYRtuDrP8GvyJCu_AXE5SS97sr5BxFrnAjbN0TVmMWDaaAesSHALnzYyED6hnLgRF3aI6UCj7eH3TFgeeE4KO32rkdzfDkBXNFXlQ77SGt66UV_iewdKRrwEfvl7MkgfhhqqEjsBHz-Dd1RgS7I6OBF_Ga9lnKkz4KIN2aLU9sxuy9d5e0ffE9T5Um--8fgzQdEJRCysQBjS86CJmccEygK231IMI2ADc_JBgnPxwCccQh9lJq-GtwCRMs0joRCQQ952eeF31AS_lmgs0PKE9Wbkyiu3nAGQYX-du4qTPsbySMveTx02ubN6XbDMPzm3ybvNohrrzvHKymuNgUmVIfB-lsgdJaKgEXrXz-iJI5IkQFB4swgeE_7q5SlkFA8t1iV_W5S0aUyyYbk-366AZTKJ76mXKJQmV0s417-tCav7FW3MuzbsZ8mu_PWmMry8pt1WV-NPXqrNN6IXCZCim9-A31Wt5v7SlR5FM1UKVpW5V099ZrVNZux9Eb3uAuxbWGRUgP4CQO9BJLX5-l_OuJGtIoj03r7Qvf3qtV5tr4Cntko_V7367j4O8jtZbhqv0Pfy9op_z_t63Dg010JwvU33ohnoSIRS7mFNdMeS242vIgj9oUmp3OJ-OTZIDEBdnEeR6G4HhUDYxQzMNVW5eH7Efoserba5ksyaio9mB4V8Vo80bulTC3_kFwB0zkUYNCydxXHJIYmWjqpRQQ9HmXgKyEXZ8jh4AqqALLSIY6c6Pi78EA4-_mR4wf8op7Mk9nOroaxQIKubAFJjrz7Ad5EC-uh8_eZlCh3opjT2suztZLd89NcXykRjgvLt-ktTQAEOo0jS6eGZmiClvI4854vmF3V1elfL70eTtcj2icYBsC2euJUgUQSuPfdMrtlSXsRsNdOz2tAc0JX9iHkRnqQDDLZL2If5KREa-GpAu8MXjuck7EqleUdICfR1p2F1iswY4vMcojsmYwJHv6Infvbhw2fi2Jrd6-sTkqqXjs7eIWnctmmVBzgMBq88isayp6KiLmzQ0YWyhEH0MDj9kNJfqabsI5B26beaSCGU7oCITlN4l6T970k8b9VXug2HXRsKd8gDVkR37dmMmAgmhUnRq4_UJwhwZdCgRkp-VLctgh_YxEsKtQosU6jOhBM22WhwR12v3IRAWPDLcBUMU4OCzrHCG86ilyT_AlpRgXpzrN26meua9CR4afsBQ2gsn58Ciwh-ZFwNngYLgWQoGhJUEAW6iBwH3kj3UbzfndxaDb3PeE_9yV2T8ZwI-1_ruuXpW-jhrt0n3LMTdpuGPoyoKdOIhbN-WtpaGWtoktf0RYsQ7BVXhTkObXZ4grQyayuWm3NyOwhz9Iw9x7vq90CWuu2kXeCIrW2qKq8c4uMykBbOZGqK629NOO-Oos29Ovkl-iKcsp9tyoUwqF6l5kAqReM83U9gsG-cIo6chGRjEvPEfh3WjwZbFsAEF8OxHhPMv_Udd9W1sxbWqdTGUMTbIaxqJL1-sL2bMrYZKj21xI0irbADMgDe8ZpOhKshDJBPn6FD9b6FXfhYsH-ScvGDa02lR5AtndzhReJItYzLnrl4rRZE6nOJM3_5ApDm4K4u6I6YSdmMDXGafSWHAnO_rr1c-FFoHNmmKzWLiWUyoJCKVQCnbjKm83IG59tCwPGoNFzxirAnCSQflhSCWsQlppii-OX8PAQlz-guiIoErsnffi4ywHsDyMm_2IeZEQ3Wch_2WF0cCicU19EklV5K_SMn5vNsZ8AkkwLPj4dgWM9vU6X27W_vChtRtt5FOcfCzGiAspEP5_q_AxR6z8F_mg3shq9fCgCkLxGEHYdKzfA5uR9s7_QGX1gIsKvxC0zaHzZPHYvE5movIojhwU4c5k9ys_3DhuKtGWTjCCqpgLV8xFHLSFnRUPSOAgHumgd-LRDX21_tRZM7g7nlMCMVUYcMG3b_dDEY5vq37zDCOIzyn11l8q90wKyfWETmHr2_-q5_G7g3KpB4Jpq9IkQdI5M_krTobUxnvY5p5-d6ytNaHdQhgQVy0YZ_JD7tHZfzL4y1AfFDpBNt_S8Q0KoNVQw-xzUTnjICW3bgp409pS6wADdnTH6YeWtGGsMkBmm6TzakPeQZWsfoNruKuaPckvH_oj2ddhzRoAb5K2lP8I2172ZQmLsKY-x5_DAPIC0K8en5XnZE0z6pfg9plTMETQtpvkoh0c9pv6FDjOqGLmuCfbTiYiUGZc3a_QpJqTWmuuNnfmxZpHQreEttv8s5N_NE5lck_GLyKE1Jz8Y-ZzgloAlwOtZyt5OzMgV9TIa7LIYpe_V-jnD9wvUSkfoxR_2tttSbuJmLiTkJvKYp401joUiI4e3o9UFtEtAq6EdePo5AA95suct_pToGVf-o3x9e5c7dTE6_40SoWnE7KYInmedD8LGuXkL-Bwd9iNQrSNdTHu9dxME1OZ-U-or-sDmJFaLOpd-YEvWjg4kwm585T290GuRtlMe8PPhtbcgHl747BV5kT5F0wk2ZISk2oHUPA_IowxxWJWBwtlrLPxRKbm5ldO9AB4ht924pGSjYDBJ5Bx-tAiT1RPbKnZqvrOK8_MXkhu4GW_AHKx2ea40vcNVotbmWPn77tXOjv9scFnnIk7gwNLrs2GLCnqU4h-_bPvmGF7EyKk9r3lxynR1tk1kvZISx7b8aq8UbKlBQRiNTZxxjF50hsp399uY1B3ABEqNxHpi3jjvGTalTTwzeb9uTWySPBaWORFIqAY6DWvACiiZlm8Cr-672bhaIAR30AOHKPtPHN38ZrrKZUEKax7a9kQkeav0KmnDNhzFcCP8KFxE44SiD_vc9UsaEB9Coy2Jbj0fGc33baT1tReJuyw-bdKO556P0AbU-Bm8r8PQeJQ6Z5df63al7_dDqVJi5ma3XWTzm-VUktSuu_ZpRUP_YhHEFLhw7mdhZyF1wwJbdokErZhnvo4JWR5QCNlszmyR17qscT16jqavoYwRj1touI0pwX_UgB_gjpMz--gW-iWvMI4EcG9YLzHMRLt6JPzErGcss2uubfd0z1BzCeT_QluqOCR35P6v4tejRqiP7okgBmqF3cPrQIhAterriQl_XP8lhJjKb74xejrBD2CgmR6x7qtDWl1FkZ8P-jYKu-PvkgpkQjEd2H2zh4sCFYvXdVC4o5iCGfErpXNh4O0DIveK2X705tHK9AThY1-SoeeaTrrRNP6KnaM3EfICqvNbWke1HcaWsliLXDZ7VWLk0Oy135Fzhri_I5GKnITRjYwtGeun7PasmpBgbTH7O9Wfi7VWTxlUF7kZQR9UiUnbFHs56u0NDkRtvLI9RYAM_WKNLe-HCciCiMGKzcCcqNyswTfqMOzrdBgUPWBZxEOkgORIvl033suyN9JiKemqbyPxSW1qbMSX5cifUXUGoHZxLUs_dsTI-xs3w8Ov2chEsMQVpGcz1waOMqXfDKUT_0b-4os4GuIoAWH3LhBg2-oYqz-xQLhY7qhAVv19H5fRc1qyDmCGe5uGImLIj_nsJfoUWHz4aKbMRKOy4s61CKgJSv8IFIpl20ucAn8demoFFoLYWZTN5p8hBQdcBZgZpgAqelKc_Rud9aBtFByO-W3PrpVDnxDbhJ1VaDYzjHhxTSXuLYcj3GVkGr3VGmUoRzsiE4MsTpasvJKgAu1vnTjDxATTUFL2AN1Tq52opMAp6m8sWeIzseLIDZjfcWtg-E8w9_oyeT7qH1jbqSCjVfeB7E4M7BdDUs4UEUWWNg1jj-aQdxHcYCVlsjmcj4ppwcSajSkDq0b0wmiUfPmFprBRSNDUkXLEc4-BFiU2W5o7E7AO_YGs6R2_APYx1JTX11-VksAw7FR3hUHvK1bSOGeHWfcQpoW0zR90G9eSnn5ILE_RVTFbBsdRMGzMVtGf8AEKY-4pokzDVzinORDWQJlx6ip9_3QepwtRA-NXf6npSfMKh1hObjekXL8ayhs0VbqOvwY8XL_91eD_RRgduLgIrmeKwWATR-XFTWAkAHLbZ8P5_rObXRTJ0qvAIMCbBEvnWX3I=",
+          "summary": []
+        },
+        {
+          "id": "ws_0ebefb753c946270006b1b06849af087d0b29098cea8b0b9f2",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "open_page",
+            "url": "https://www.livingcare.co.uk/treatments/visual-fields-test"
+          }
+        },
+        {
+          "id": "rs_0ebefb753c946270006b1b068673b887d098acfa8b923fb935",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwaNbjWYwJ1dZN4JJYFhgLoeWSeUoAp_yT2_zk448gjyAgXrCztT6pq0ZZfc9jN0HtgqXIdBBGpglVRWK-L12SpbcpJwtVcJJZ_kJHiPNaPH8llJFJVPyfFdsU2TTL3h82BPVs6HVEJjXT5wVJfVuG7eLfTXZb0v4GaNsZ9itFDjYBIoErknB13YbvqOF4Seu7KLYeQek0UTk-wf2f3bcceSjPyWvMT0GJ7ccbxk8E57NuVLdpuTEBTbRCdw1EoGQW_nQyOtMjhF75VdMTZtmSLThXR2mbifn0l12x3os1iBoKt3ct2gEHj-UyCQe5u0eOo23EsHgRDv1JoUW0JaIjFJn8HG4YsKGo5NP6_OqWdjaIz21Ubgn2I9E1jcG3OeHizls_7xvfzWVH84zAixFTVKP3DoujvUt_PcdH8iepvPxpUuwURY9VB-pKM_C2fqpTSKzPQdRL2U4OsZMN2K5VkdnuJkXODvbSaSs1jPgAcY9uAgCxiWmBHKTuMlRMIMm3biTW3aYBdLLSED4_-heAo2MH9DfPfzemIlZJzRlngz7NsdO0OcWV_Trw5junLx4PCRympoxUwfrUNOpNssTYDTyKRkUN7FY-2ulUgpuN0kFrvSylTb9qYJFHFz7eHvjHDBtFBjz0VMBBoeBb1-65POVmRTgY5nWYXadaJrL3NSXLUlGlwk3_70Px1BnsKZX51JlmvX9oPGq7EcoPAUrRtBu4tMUwZiiD5YCcZQAi_iR5WJiFJ6hGISg7p-5smcNsOnWNWH11Ee3v31LNOAeK7a7WCsZmxC0Z94Ivz0JGeILxsyHrUrSNbrxkuUT0dyezb52EaW2HNnzNoU8g0IofmpSPQ0CmNds18at8J8frKj29zSklAbiHdc2YiykqbEInN8BW6WKFj1k_XMrsmjSmm4zrfY6cnoyyMXRKJ-LJRUtc0byihuKy6-_rzdHD6mTwtbCLaWBv1aTEkKc4Ad2ZIz0dGhJPWAExF8v-2HFb7aomBav28-t7FXjN369WAf4bU2HeLI3TetlisEu2nOJgngsc3ze2pK5SY51TPsIq3J6rrmJDmEQdhkE17-l3gqY-1gu-YyOhnoueiJWHd_pagWCr8yPsP7Y9S7KnvbFn_n2g3ziWRMZpGloGQSIrIj5Wt8mAU-rGW7H6GAWigF_dG2rac37yawF3OnNf3Edidd_k6-q-j3uSN27XmxLrTBh3pVSK3XuRVwixWp32vil_xAHDTJqFJsC05xOGKw6Zyvq23xVGDWhs3JljzhVz2qwJuF3pz1IWalC4wXFA70lbFsT6x4gjEeOMuYYbE_LhAqX4sblqISCD79ol9L_09YJTRwN514ipGx79QsYBaChq7CadiRD_98j31pRfc7rv73WfDRcxaexWkynWd2C8f2CDMIfemdPb4nlAvH-EyrHqEmzue5p58vqt16uoms9vzHIXYPz7lsweLau73f97mYM1m-LN7Nn_wyMPsbDKjAOrQc5l96Evqw2NFCpjClgalMH4B79YWASRYAMg0iQ7s6iTkxr4ycn0hKbkSLh8eCqBOusShQ0ll5ejmm6l6hDgZFYajT3zL6u4W-SCMg09jZcLsf5-HDtqXfuszH2Ck7Lg6hmqFof-pJlYBDqTf5PYtDEDVgHYyqSUyOxdkN6KMCyN0bGsTQ69HYcQUp7NG6rl8GQBo56JcZq08BtxknDr4UpSMGxeixU1f1NH3-NK1qa0mVOMDu92WwUzis1iysLeToXy_q8R2Ed2aLj5Ai8o2PhXor-dNV6Z4VDCCsvga0KWszaGqhZFRRH38htHnaxYBQqB3mc96gju0L2Jx-Y14hlMqG8ms_iiWj3hemU832zvnMhhfsWCD56LZAgvEJmn58wG5R5KauysKSBYck8UvF0d-EJAvJuTys3-ET_n1YfXNB8Ag5N3fDcXQhtrIkHOOYYDKgEZ_61B6ml6SI7JQfmuHNLhrsY_WcLMGOeu9hZVZXNT9RTpkypx6olqmhTtxBsLg9fhnql7gWx80uLGBgJPu2555c91vaF5YEuihPuf77id_-Pt0pbGr0apUTx4Mpq84w6VAqMppFedMH3B_998iGkIbaNAmBKkxI8rmrDMZ610aSOOJptpWWB_5PA9chkuN_mWZsFkcoV0GBcLUqh-r1jO8iU5FpB2dzq8Pl4b2ciKW_daEjtCJKLiE46P4yD9hvaBPNKysqVOnX81FEYPAjqFvM0oZK43UWkDR3OvXNjZY9wfAjmVQB97neeCKs5_BhztpNvCDiMKD9ZGlU0ijm7WRjpmAvI-B4W-4KioC01fajhZZs5WjIRolGmfKX8i6eMxle6N3jhleX3Ljh9i3J6agEMs2fZOjWwBbLqjQa2kj91ZTCGjH4rEU9LopdW8UJXoFA9e_kjT-m6ho74-a0Iza1T8QmF6IAgcDecj2xQgV9reRqzmbZtkd9GyfZHeNC7dAiFFDxZyrJ0qhcH5PZATwKsZCAbcS0EafwO5FwKdTDDcO9aRYCbXpTfITxtez1mE3c2GP6N2zHQw_egpxaMECFlyGA9Fm9RVWrKCtXCKo7Gx8POSuio-HeWN0pynX0WQMQ0InsJWokViTo6tA3ASjlNUjSs4Wot11Ty9GxssxwQAXyejj4n1L5CGgLpC_CDb5hD78_uA93dcxDn6n3n-owymutoaIyF8Fe0Lt-uyTDwP4jOF_3gZfPwUwLRQqnMb7hx1n6m8UJw8E5UujTbU_0sd3KicWTdhlMoYkCUkvEphK5xI7T7Udotg1XhQAXolMFjp-xCpBRc25X9OydyL01cagM_Fx3QiBVDm35kDWE4CpXdmcpOmuIUx6xahk3jedYvPLR1bPajlV1HmroWqyzTro_Khk6N5j82K0czw8pNDnaB6VEO3kAQ8MngcgUHwOJRuWhdScq1BEjpQC8YdGfn3aI-SCbpzpV8TQKdW1MEaYMrPLYUAMhxTGflJKzq8IQQL8J8ITUE5LTBLnWbNdao1qGWEs2TD80gageYfJ6b60WykFtbRqLiex5nfA2mJyQa9kvynvt0kOulXPkZUPJfRHsS58zvP4UkBWIXpsAUPLXCBEcCnoO_IlD6mUm7UTV3SSDYQHLsoVapi63XoH6SXy33Q-xr2Y9n42DJuq0yljsa2Gp9H5b1ErNqgAPuQux9UFljT6-FB-spipyk6Xea3UY1RBR2Is_pE9Fl_oWZB_iPHwTw3C-jbvkd8UqQn_IntQOj0bnD0LOu-0B_xPCEppPSOuJ43SIZiaGzsqAnMB2BzsdccrSCq2p45N5ddBN03-odFAWaXxjDrSnU7_PfeDU5SCuHwRJgoWrptKYx1tC1NizvxMTC3Q0RhREZAyLuwi5gMxSgAO9y2HH-hU96_50COkZBYWtMxd1toqKd9SGSypeUKadKapHWYy3rCFVaJi5p1a6GjCdRVQ2fuc3wjfl-WnCV-lX6RPlmHOk77GaaWxkA8UeXa-8m4ZHN5s25mgCtz4aLen5ZPMdodpaaWoFB9W4HEVmtdXSHAPoaQRuUIfL2RG97kkFOSNT1ybQe-fvhur_6MYeXxPLiTdIHVQUOel59mUxRYiok3ASFIeB19TjVwKfocmSgDFiahIbO85K4dYTLMSwiVyazqMFm2QH7f2H8OaCsrgOWpO_SaWInErGlspE06bBGQ2VYWpdkwNI4DIX1hoDvSpU2Wc-tOkSYFw3wQl7F748YNwzMagh1-9E0IC1P45HrVvBRYF3rXkYCQyKRB1_f1R7LOCbVHcvWezVLYTDaswWpLM0P4ZLVAd6EjRVh81BsK63EoPtP1iXCdTLTpACoh1ZGPFSrXi6bVN0sdTCJeOd0ewyhUfVc7mtDs8oi43Qn-XWeIRqojuW4bUBHMRlyZc=",
+          "summary": []
+        },
+        {
+          "id": "ws_0ebefb753c946270006b1b068750d087d0b8736da93de6c805",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:nhs.uk sudden loss of vision emergency urgent eye vision loss peripheral vision",
+              "site:nhs.uk vision loss sudden call 111 eye emergency"
+            ],
+            "query": "site:nhs.uk sudden loss of vision emergency urgent eye vision loss peripheral vision",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/conditions/vision-loss/?trk=public_post_comment-text"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/conditions/age-related-macular-degeneration-amd/symptoms/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/conditions/retinal-ocular-migraine/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.southtees.nhs.uk/services/ophthalmology/eye-casualty-department/"
+              },
+              {
+                "type": "url",
+                "url": "https://clinical.surreysussex.icb.nhs.uk/clinical_documents/ophthalmological-conditions-what-to-do-and-when-for-adults-and-children/#page=4"
+              },
+              {
+                "type": "url",
+                "url": "https://www.newcastle-hospitals.nhs.uk/services/eye-department/the-eye-emergency-department-is-based-in-the-ophthalmology-outpatient-department-at-the-royal-victoria-infirmary/"
+              },
+              {
+                "type": "url",
+                "url": "https://clinical.surreysussex.icb.nhs.uk/clinical_documents/ophthalmological-conditions-what-to-do-and-when-for-adults-and-children/#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/ae/emergency-conditions"
+              },
+              {
+                "type": "url",
+                "url": "https://www.sherbourne.nhs.uk/urgenteyeproblems"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bhrhospitals.nhs.uk/neuro-ophthalmology/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.uhsussex.nhs.uk/wp-content/uploads/2019/08/1001.1-Corneal-abrasion-2025.pdf#page=4"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nuh.nhs.uk/eye-casualty"
+              },
+              {
+                "type": "url",
+                "url": "https://mft.nhs.uk/royal-eye/patients-visitors/is-it-an-emergency/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bhrhospitals.nhs.uk/summary-of-urgency-ophthalmology-referrals"
+              },
+              {
+                "type": "url",
+                "url": "https://www.uhbristol.nhs.uk/patients-and-visitors/your-hospitals/bristol-eye-hospital/what-we-do/emergency-care/"
+              },
+              {
+                "type": "url",
+                "url": "https://mft.nhs.uk/app/uploads/sites/2/2018/05/REH-024-PVD.pdf#page=4"
+              },
+              {
+                "type": "url",
+                "url": "https://www.southtees.nhs.uk/wp-content/uploads/2021/11/Emergency-eye-clinic-fast-track-clinic-referral-pathway-protocol.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.woodseatsmedicalcentre.nhs.uk/wp-content/uploads/sites/807/2026/04/Helping-us-help-you-%E2%80%93-using-AccuRx-Triage-appropriately-.pdf#page=7"
+              },
+              {
+                "type": "url",
+                "url": "https://www.livingcare.co.uk/treatments/visual-fields-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.brosgillopticians.com/services"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/ophthalmology-eye-department/what-we-do/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/conditions/vision-loss/?trk=public_post_comment-text&utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "msg_0ebefb753c946270006b1b068960a087d0a69a2c899ea0e13b",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 394,
+                  "start_index": 314,
+                  "title": "Visual Fields Test – Treatment | The LivingCare Group",
+                  "url": "https://www.livingcare.co.uk/treatments/visual-fields-test"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 739,
+                  "start_index": 670,
+                  "title": "A range of personalised eyecare services at Brosgill Independent opticians in Leeds and Ilkley",
+                  "url": "https://www.brosgillopticians.com/services"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 979,
+                  "start_index": 883,
+                  "title": "What we do at Ophthalmology - Leeds Teaching Hospitals NHS Trust",
+                  "url": "https://www.leedsth.nhs.uk/services/ophthalmology-eye-department/what-we-do/"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1215,
+                  "start_index": 1114,
+                  "title": "Vision loss - NHS",
+                  "url": "https://www.nhs.uk/conditions/vision-loss/?trk=public_post_comment-text&utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "You can book directly with either of these Leeds providers:\n\n- **LivingCare, Thorpe Park** — offers a visual fields test for **£50**. Call **0113 249 4655** or use the online booking form on its website; it says you don’t need a GP referral for private treatment. Address: **4600 Park Approach, Leeds, LS15 8GB**. ([livingcare.co.uk](https://www.livingcare.co.uk/treatments/visual-fields-test))\n- **Brosgill Opticians, Roundhay** — lists peripheral field testing among its services. Call **0113 266 3818** or book through its website. Address: **55 Street Lane, Leeds, LS8 1AP**. Ask when booking whether they offer the specific type of test you need and what it costs. ([brosgillopticians.com](https://www.brosgillopticians.com/services))\n\nIf you want this checked through the **NHS**, start with your optometrist or GP; Leeds hospital eye clinics usually see patients by referral. ([leedsth.nhs.uk](https://www.leedsth.nhs.uk/services/ophthalmology-eye-department/what-we-do/))\n\nIf you’ve noticed a **sudden change or loss of side vision**, don’t wait for a routine test—contact NHS 111 or seek urgent eye care. ([nhs.uk](https://www.nhs.uk/conditions/vision-loss/?trk=public_post_comment-text&utm_source=openai))"
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 2
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 25028,
+        "input_tokens_details": {
+          "cache_write_tokens": 20,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 20
+          },
+          "cached_tokens": 4321
+        },
+        "output_tokens": 726,
+        "output_tokens_details": {
+          "reasoning_tokens": 442
+        },
+        "total_tokens": 25754
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "You can book directly with either of these Leeds providers:\n\n- **LivingCare, Thorpe Park** — offers a visual fields test for **£50**. Call **0113 249 4655** or use the online booking form on its website; it says you don’t need a GP referral for private treatment. Address: **4600 Park Approach, Leeds, LS15 8GB**. ([livingcare.co.uk](https://www.livingcare.co.uk/treatments/visual-fields-test))\n- **Brosgill Opticians, Roundhay** — lists peripheral field testing among its services. Call **0113 266 3818** or book through its website. Address: **55 Street Lane, Leeds, LS8 1AP**. Ask when booking whether they offer the specific type of test you need and what it costs. ([brosgillopticians.com](https://www.brosgillopticians.com/services))\n\nIf you want this checked through the **NHS**, start with your optometrist or GP; Leeds hospital eye clinics usually see patients by referral. ([leedsth.nhs.uk](https://www.leedsth.nhs.uk/services/ophthalmology-eye-department/what-we-do/))\n\nIf you’ve noticed a **sudden change or loss of side vision**, don’t wait for a routine test—contact NHS 111 or seek urgent eye care. ([nhs.uk](https://www.nhs.uk/conditions/vision-loss/?trk=public_post_comment-text&utm_source=openai))"
+    }
+  }
+}

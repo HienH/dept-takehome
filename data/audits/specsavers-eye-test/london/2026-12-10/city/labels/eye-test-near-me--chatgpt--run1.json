@@ -1,0 +1,31 @@
+{
+  "answerId": "eye-test-near-me--chatgpt--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:40+00:00",
+  "usage": {
+    "inputTokens": 1066,
+    "outputTokens": 39,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.002522,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [],
+      "bookabilityFromUrls": 0,
+      "claims": []
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

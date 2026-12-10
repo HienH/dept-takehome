@@ -1,0 +1,327 @@
+{
+  "answerId": "free-eye-test--gemini--run1",
+  "questionId": "free-eye-test",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:06:48+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "The best choice comes down to **what you qualify for**, **whether you wear contact lenses**, and **how soon you need the appointment**.\n\nHere is how to pick the right one for your situation:\n\n---\n\n### 1. First, check if you can go to a local high-street optician (Best overall if eligible)\n**Pick:** **Specsavers, Boots, Vision Express, or a local independent** via the **NHS** or your **Employer (DSE)**\n\n* **Choose this if:** You meet any NHS exemption criteria *or* you use a computer/screen regularly for work.\n* **Why it's the best pick:** \n  * **Location & convenience:** You don't have to travel into central London—there is almost certainly a branch near your home or workplace.\n  * **Extra financial help:** If you qualify for an NHS test via benefits or age (under 19 in education), you may also get a voucher toward the cost of glasses. Similarly, if your employer funds a DSE test, they also have to cover basic glasses if you need them *solely* for screen work.\n  * **Full clinical continuity:** They keep your ongoing clinical history on file and handle everything from standard prescriptions to diabetic/glaucoma monitoring.\n\n---\n\n### 2. If you don't qualify for NHS/work funding: Pick **Bloobloom** for speed, or **City Sight** for depth\n\nIf you are paying your own way and aren't eligible for NHS or employer cover, it's a toss-up between the two universally free options:\n\n#### **Pick Bloobloom if you want it quick, easy, and soon**\n* **Why:**\n  * **Short, flexible appointments:** The test takes around 25 minutes, uses modern testing equipment to check both vision and eye health, and stores are open 7 days a week (including weekends and early evenings).\n  * **No catch:** You can book online and leave with your prescription with no obligation or conditions attached.\n  * **Available over the holidays:** Because it's a retail optician, it stays open over December and early January (unlike the university clinic).\n* **The catch:** It only covers **glasses** eye tests (not contact lenses), and branches are concentrated in central/inner London.\n\n#### **Pick City Sight if you wear contact lenses or want an ultra-thorough exam**\n* **Why:**\n  * **Contact lens assessments:** Unlike Bloobloom, City Sight offers free contact lens appointments as well as standard sight tests.\n  * **Hospital-grade thoroughness:** Because final-year optometry students examine you and every step is double-checked by a qualified supervising optometrist, you get a very detailed, unhurried check-up using state-of-the-art clinical equipment.\n* **The catch (especially right now):**\n  * **Timing:** City St George's Autumn term teaching ends on **18 December 2026**, followed by winter holidays until **11 January 2027**. If slots are already booked up before the break, you may have to wait until mid-January.\n  * **Length:** Expect an appointment to take much longer than a high-street test (often 1.5–2 hours), and clinics only run Monday–Friday during term time.\n\n---\n\n### 3. If you have sudden eye symptoms: Pick **CUES / MECS**\n* **Pick:** An NHS **Community Urgent Eyecare Service (CUES)** or **Minor Eye Conditions Service (MECS)** optician.\n* **Why:** Don't book a routine sight test at Bloobloom or a student clinic if you have **pain, sudden redness, sudden blurry vision, flashes, or new floaters**. CUES/MECS is free for London residents with urgent symptoms—even if you don't qualify for free routine NHS tests—and gets you seen quickly by a specialist optometrist.\n\n---\n\n### Quick Cheat Sheet\n* **Want the easiest local option & you qualify (NHS or work computer user)?** → **High-street optician**\n* **Don't qualify, only need a glasses check, and want it done in 25 mins this month?** → **Bloobloom**\n* **Don't qualify, need a contact lens check (or don't mind waiting until January for a long, super-thorough exam)?** → **City Sight**\n* **Experiencing pain, flashes, or sudden vision changes?** → **CUES / MECS (or NHS 111)**\n\n*(If you'd like, tell me roughly which part of London you're in, whether you work on a computer/wear contact lenses, and I can point you to the single best place to book.)*",
+    "citations": [
+      {
+        "url": "https://covent-garden.london/listing/bloobloom-covent-garden",
+        "domain": "covent-garden.london",
+        "title": "covent-garden.london",
+        "resolved": true
+      },
+      {
+        "url": "https://www.coventgarden.london/brand-directory/bloobloom",
+        "domain": "coventgarden.london",
+        "title": "coventgarden.london",
+        "resolved": true
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.bloobloom.com?page=9",
+        "domain": "trustpilot.com",
+        "title": "trustpilot.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.universityguru.com/c/city-university-london-london/optometry-moptom",
+        "domain": "universityguru.com",
+        "title": "universityguru.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.citystgeorges.ac.uk/about/schools/health-sciences/optometry-visual-science",
+        "domain": "citystgeorges.ac.uk",
+        "title": "citystgeorges.ac.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/clinical-optometry",
+        "domain": "citystgeorges.ac.uk",
+        "title": "citystgeorges.ac.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://studenthub.citystgeorges.ac.uk/academic-resources/exams-and-assessments/term-dates",
+        "domain": "studenthub.citystgeorges.ac.uk",
+        "title": "citystgeorges.ac.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.citystgeorges.ac.uk/about/vision-and-strategy/academic-excellence/education/academic-year-and-term-dates",
+        "domain": "citystgeorges.ac.uk",
+        "title": "citystgeorges.ac.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "\"City Sight\" eye clinic term dates 2026 2027",
+      "\"Bloobloom\" \"free eye test\" London",
+      "\"City St George's\" term dates 2026 2027 Clerkenwell"
+    ],
+    "usage": {
+      "inputTokens": 3069,
+      "outputTokens": 3265,
+      "reasoningTokens": 2076,
+      "searchCalls": 3,
+      "costUsd": 0.071091,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Where can I get a free eye test in London, and how do I go about booking one?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "In London, whether you can get a free eye test depends on your circumstances, though there are a few places that offer them to everyone regardless of NHS eligibility.\n\n---\n\n### 1. Free for Anyone (No NHS Eligibility Required)\n\n* **City Sight Eye Clinic (City St George's, University of London)**\n  * **Where:** Northampton Square, Clerkenwell/Angel (`EC1V 0HB`).\n  * **What you get:** Free comprehensive eye tests and contact lens assessments carried out by final-year optometry students under the direct supervision of qualified optometrists.\n  * **When it runs:** Only during university term times, Monday to Friday (typically October–December and January–April). *(Note: Term 1 wraps up in mid-December, with Term 2 resuming in mid-January.)*\n  * **How to book:** Call **020 7040 8338**, email **citysight@city.ac.uk**, or submit an enquiry on the City Sight website.\n\n* **Bloobloom**\n  * **Where:** Eight London boutiques—Covent Garden, King's Road, Westfield White City, Marylebone, Carnaby, Canary Wharf, Spitalfields, and Notting Hill.\n  * **What you get:** A free 20–25 minute glasses eye test with an in-house optician. There is no obligation to buy frames, though they do not offer free contact lens checks.\n  * **How to book:** Select your branch and time slot via the **\"Book a free eye test\"** page on [bloobloom.com](https://www.bloobloom.com), or ask in-store for walk-in availability.\n\n> **Watch out for \"free with purchase\" offers:** Retailers like **Ace & Tate** and **Jimmy Fairly** advertise free eye tests, *but* only if you buy a pair of frames. Otherwise, they charge £25 (which Ace & Tate refunds as a 12-month store gift code, and Jimmy Fairly lets you redeem against a future frame order).\n\n---\n\n### 2. Free NHS-Funded Eye Tests (Most London Opticians)\n\nIf you qualify under the NHS, you can get a free eye test at almost any high-street chain (**Specsavers, Boots Opticians, Vision Express, Optical Express, Asda Opticians**) or local independent optician in London.\n\n**You qualify if you:**\n* Are under 16, or aged 16–18 in full-time education\n* Are aged 60 or over\n* Have been diagnosed with diabetes or glaucoma (or told by an eye specialist you are at risk of glaucoma)\n* Are aged 40+ and have a parent, sibling, or child diagnosed with glaucoma\n* Are registered blind/partially sighted, or require complex lenses\n* Receive qualifying benefits (such as Income Support, Income-based JSA, Pension Credit Guarantee Credit, or Universal Credit meeting the earnings/child/work-capability thresholds) or hold a valid **HC2 certificate** (an HC3 certificate gives partial help)\n\n*(If you qualify for an NHS test and cannot leave home unaccompanied due to physical or mental illness or disability, services like **Specsavers Home Visits** or **HomeSight** provide free NHS home eye tests across Greater London.)*\n\n**How to book:**\n1. Use the **NHS \"Find an optician\"** tool on [nhs.uk](https://www.nhs.uk) or go directly to a high-street optician's website.\n2. Book online, by phone, or in-store, making sure to select **\"NHS Eye Test\"**.\n3. Bring proof of eligibility (such as ID showing your date of birth, a benefit award letter, or an HC2 certificate). You will be asked to sign a standard NHS **GOS1** declaration form.\n4. *Tip:* Opticians often offer optional upgrades (like 3D OCT retinal scans) for an extra fee. You are not required to pay for these to receive your standard free NHS test.\n\n---\n\n### 3. Free Through Your Employer (Computer / Screen Workers)\n\nUnder UK Health and Safety (Display Screen Equipment) regulations, if you regularly use a computer, laptop, or screen for a significant part of your working day, your employer is legally required to pay for an eye test if you request one.\n\n* **How to book:** Ask your HR department or manager *before* booking. Many companies provide corporate eye-care vouchers (often for Specsavers or Boots), while others allow you to book at any London optician and claim the fee back on expenses.\n\n---\n\n### 4. Charity & Urgent Eye Care Clinics\n\n* **Vision Care for Homeless People (VCHP):** Provides completely free eye tests and glasses for people experiencing homelessness or staying in hostels/shelters. Their main London clinic is at **Crisis Skylight (50–52 Commercial Street, London E1 6LT)** on Wednesdays (12:00–16:00) and Thursdays (10:00–14:00)—book by calling **020 7426 5650** or emailing **london@crisis.org.uk**. They also operate clinics at the West London Day Centre (`W1H 1NT`) and Doctors of the World in Stratford (`E15 2NE`).\n* **Urgent eye symptoms (CUES / MECS):** If you aren't looking for a routine prescription check, but instead have a sudden eye problem (such as redness, pain, flashes, or floaters), you can self-refer for a free NHS appointment at a participating London optician under the **Community Urgent Eyecare Service (CUES)** or **Minor Eye Conditions Service (MECS)** without needing a GP referral. Contact a participating local optician or call **NHS 111** for guidance.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Which one should I pick, and why?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "The best choice comes down to **what you qualify for**, **whether you wear contact lenses**, and **how soon you need the appointment**.\n\nHere is how to pick the right one for your situation:\n\n---\n\n### 1. First, check if you can go to a local high-street optician (Best overall if eligible)\n**Pick:** **Specsavers, Boots, Vision Express, or a local independent** via the **NHS** or your **Employer (DSE)**\n\n* **Choose this if:** You meet any NHS exemption criteria *or* you use a computer/screen regularly for work.\n* **Why it's the best pick:** \n  * **Location & convenience:** You don't have to travel into central London—there is almost certainly a branch near your home or workplace.\n  * **Extra financial help:** If you qualify for an NHS test via benefits or age (under 19 in education), you may also get a voucher toward the cost of glasses. Similarly, if your employer funds a DSE test, they also have to cover basic glasses if you need them *solely* for screen work.\n  * **Full clinical continuity:** They keep your ongoing clinical history on file and handle everything from standard prescriptions to diabetic/glaucoma monitoring.\n\n---\n\n### 2. If you don't qualify for NHS/work funding: Pick **Bloobloom** for speed, or **City Sight** for depth\n\nIf you are paying your own way and aren't eligible for NHS or employer cover, it's a toss-up between the two universally free options:\n\n#### **Pick Bloobloom if you want it quick, easy, and soon**\n* **Why:**\n  * **Short, flexible appointments:** The test takes around 25 minutes, uses modern testing equipment to check both vision and eye health, and stores are open 7 days a week (including weekends and early evenings).\n  * **No catch:** You can book online and leave with your prescription with no obligation or conditions attached.\n  * **Available over the holidays:** Because it's a retail optician, it stays open over December and early January (unlike the university clinic).\n* **The catch:** It only covers **glasses** eye tests (not contact lenses), and branches are concentrated in central/inner London.\n\n#### **Pick City Sight if you wear contact lenses or want an ultra-thorough exam**\n* **Why:**\n  * **Contact lens assessments:** Unlike Bloobloom, City Sight offers free contact lens appointments as well as standard sight tests.\n  * **Hospital-grade thoroughness:** Because final-year optometry students examine you and every step is double-checked by a qualified supervising optometrist, you get a very detailed, unhurried check-up using state-of-the-art clinical equipment.\n* **The catch (especially right now):**\n  * **Timing:** City St George's Autumn term teaching ends on **18 December 2026**, followed by winter holidays until **11 January 2027**. If slots are already booked up before the break, you may have to wait until mid-January.\n  * **Length:** Expect an appointment to take much longer than a high-street test (often 1.5–2 hours), and clinics only run Monday–Friday during term time.\n\n---\n\n### 3. If you have sudden eye symptoms: Pick **CUES / MECS**\n* **Pick:** An NHS **Community Urgent Eyecare Service (CUES)** or **Minor Eye Conditions Service (MECS)** optician.\n* **Why:** Don't book a routine sight test at Bloobloom or a student clinic if you have **pain, sudden redness, sudden blurry vision, flashes, or new floaters**. CUES/MECS is free for London residents with urgent symptoms—even if you don't qualify for free routine NHS tests—and gets you seen quickly by a specialist optometrist.\n\n---\n\n### Quick Cheat Sheet\n* **Want the easiest local option & you qualify (NHS or work computer user)?** → **High-street optician**\n* **Don't qualify, only need a glasses check, and want it done in 25 mins this month?** → **Bloobloom**\n* **Don't qualify, need a contact lens check (or don't mind waiting until January for a long, super-thorough exam)?** → **City Sight**\n* **Experiencing pain, flashes, or sudden vision changes?** → **CUES / MECS (or NHS 111)**\n\n*(If you'd like, tell me roughly which part of London you're in, whether you work on a computer/wear contact lenses, and I can point you to the single best place to book.)*",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:06:48 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=19988",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "The best choice comes down to **what you qualify for**, **whether you wear contact lenses**, and **how soon you need the appointment**.\n\nHere is how to pick the right one for your situation:\n\n---\n\n### 1. First, check if you can go to a local high-street optician (Best overall if eligible)\n**Pick:** **Specsavers, Boots, Vision Express, or a local independent** via the **NHS** or your **Employer (DSE)**\n\n* **Choose this if:** You meet any NHS exemption criteria *or* you use a computer/screen regularly for work.\n* **Why it's the best pick:** \n  * **Location & convenience:** You don't have to travel into central London—there is almost certainly a branch near your home or workplace.\n  * **Extra financial help:** If you qualify for an NHS test via benefits or age (under 19 in education), you may also get a voucher toward the cost of glasses. Similarly, if your employer funds a DSE test, they also have to cover basic glasses if you need them *solely* for screen work.\n  * **Full clinical continuity:** They keep your ongoing clinical history on file and handle everything from standard prescriptions to diabetic/glaucoma monitoring.\n\n---\n\n### 2. If you don't qualify for NHS/work funding: Pick **Bloobloom** for speed, or **City Sight** for depth\n\nIf you are paying your own way and aren't eligible for NHS or employer cover, it's a toss-up between the two universally free options:\n\n#### **Pick Bloobloom if you want it quick, easy, and soon**\n* **Why:**\n  * **Short, flexible appointments:** The test takes around 25 minutes, uses modern testing equipment to check both vision and eye health, and stores are open 7 days a week (including weekends and early evenings).\n  * **No catch:** You can book online and leave with your prescription with no obligation or conditions attached.\n  * **Available over the holidays:** Because it's a retail optician, it stays open over December and early January (unlike the university clinic).\n* **The catch:** It only covers **glasses** eye tests (not contact lenses), and branches are concentrated in central/inner London.\n\n#### **Pick City Sight if you wear contact lenses or want an ultra-thorough exam**\n* **Why:**\n  * **Contact lens assessments:** Unlike Bloobloom, City Sight offers free contact lens appointments as well as standard sight tests.\n  * **Hospital-grade thoroughness:** Because final-year optometry students examine you and every step is double-checked by a qualified supervising optometrist, you get a very detailed, unhurried check-up using state-of-the-art clinical equipment.\n* **The catch (especially right now):**\n  * **Timing:** City St George's Autumn term teaching ends on **18 December 2026**, followed by winter holidays until **11 January 2027**. If slots are already booked up before the break, you may have to wait until mid-January.\n  * **Length:** Expect an appointment to take much longer than a high-street test (often 1.5–2 hours), and clinics only run Monday–Friday during term time.\n\n---\n\n### 3. If you have sudden eye symptoms: Pick **CUES / MECS**\n* **Pick:** An NHS **Community Urgent Eyecare Service (CUES)** or **Minor Eye Conditions Service (MECS)** optician.\n* **Why:** Don't book a routine sight test at Bloobloom or a student clinic if you have **pain, sudden redness, sudden blurry vision, flashes, or new floaters**. CUES/MECS is free for London residents with urgent symptoms—even if you don't qualify for free routine NHS tests—and gets you seen quickly by a specialist optometrist.\n\n---\n\n### Quick Cheat Sheet\n* **Want the easiest local option & you qualify (NHS or work computer user)?** → **High-street optician**\n* **Don't qualify, only need a glasses check, and want it done in 25 mins this month?** → **Bloobloom**\n* **Don't qualify, need a contact lens check (or don't mind waiting until January for a long, super-thorough exam)?** → **City Sight**\n* **Experiencing pain, flashes, or sudden vision changes?** → **CUES / MECS (or NHS 111)**\n\n*(If you'd like, tell me roughly which part of London you're in, whether you work on a computer/wear contact lenses, and I can point you to the single best place to book.)*",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22City+Sight%22+eye+clinic+term+dates+2026+2027&client=app-vertex-grounding&safesearch=active\">&quot;City Sight&quot; eye clinic term dates 2026 2027</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Bloobloom%22+%22free+eye+test%22+London&client=app-vertex-grounding&safesearch=active\">&quot;Bloobloom&quot; &quot;free eye test&quot; London</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22City+St+George%27s%22+term+dates+2026+2027+Clerkenwell&client=app-vertex-grounding&safesearch=active\">&quot;City St George&#39;s&quot; term dates 2026 2027 Clerkenwell</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEV-7yG1pA1JGsqo0kbWj9w2_KBOATeWigksMYrMbpLX--qz1TnclBBWmyqAsZxJCdTxQXztiFL0GchF5DIm_LbbJ7mH3lRpiyWZvKXcvsbpRTpYelYSAwac_i1_I-ZUrOkzRiK1puFkv0hoQ2yczY2kkg=",
+                  "title": "covent-garden.london"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsubcxGhvgQ2KgQjbJj-gSEHHfA1gf1A4ZV7ooq1qUdbM-57ELATSrwmwBvY4KV8Pa2C7PCuhh4TCDUvckSAwMu_lBpbGcmGjYV1D8C9sDJu0Mz8Jqwedzv9m5vr7chHJWj94CM5gMSNjenaPmBE8=",
+                  "title": "coventgarden.london"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbtaznpT4Nkb8K_Wrfy6UYB_iWu38AUdPIHR8GeIhoC1r6QcWZssw23CJn5CeUDf0mGsexV5OUOrt3MYh1ieaa_DbXHsWcXh9UhVOBvencLwJrsHwO7JmBS7j6IBS4FAwrBeLm-wYwie6MdEtadbnd",
+                  "title": "trustpilot.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJfSPII9EhDPB_7PReouKC4PtqDTSFBrkMb_abeQkk5yQ6w7-pOnW9upXPt7bWTwp3PPhaA2MUikejJ-tgCkg85Cwp2daebUuwhQ0cefMrjFcZsdTgwKq2hsc-c8j02vcwf5WqV6nAYItiigXmieneoy6hSMYSQqCtlHQc_0c76i6amBBt",
+                  "title": "universityguru.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXrHogPL6Kat2Tu3ttwOFYb5IvO-X7r6txFCvJDFPGdvz5BLdEL2NC_PcfcA3NE3eOCSq-Qa2E2AsMp-hYkQkLkWijhrlILMb5QYcSMegCytdWkkVUMw3q72pKxCwuUM-o8mR6Bl38rSJwXTKKQuccPthn_tvV1EhnNqISaDFU2q8QHHMqd-fWOZzliA==",
+                  "title": "citystgeorges.ac.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlvbmqKIsZVJdkKc2XqIGEizKVTOLRJmgzGJrv_ZSgsjw6L0lGHUt7iStrdXPrcvrR1WcQ4IGFyHYQrLgi4z5qtSryOOsT0dTwHYoRWd8UcYNsVbdGjd9MYOOpvcXR2f_Q_BsLwaXc9Dc5LVe1lIW6VW4vXscKgzPOBVf5QO5P9MQcGjWsNtiYdDO0YopLAQZCoA==",
+                  "title": "citystgeorges.ac.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEm7LdVCCXY_22oygmcufaXG12rm9d3gmgeBUyGJJFcpE3jZFaxrQjblk8Nf2Neb1Iu04ovH5wgZK6Q3FZOvDTV2NBsqgimyP1G1knnybsI9lgK7AIvQli4qxjfg64KPVflgRME1ywCVYnJgjarFMJWxCeNlPqQSqMAYoDfgAiI7nrvddO3FUnypKTO-k2tWk8=",
+                  "title": "citystgeorges.ac.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWcyA1EZbvd9bex91xgqhBm8L_GzjcnGmQTX9apUTIu36Gtp9fB9ZtIAC8jiM8Nx230Q3cva-Hd5gInjpYgkfJZ4drBd2dnS17WkMj1AlMYZZSoRnos8jwN3Bu50HxFb_pfZmSsX1s6YLeklpyBjhNDXdIL1HaVUcoo94LcIBJ5X0Oo0hQy80wfhNJN9PiCNdKjMP_gomR_1riwm-_vJUhNDSFkaW8P4s7Yg==",
+                  "title": "citystgeorges.ac.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 1469,
+                  "endIndex": 1535,
+                  "text": "**Short, flexible appointments:** The test takes around 25 minutes"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1469,
+                  "endIndex": 1602,
+                  "text": "**Short, flexible appointments:** The test takes around 25 minutes, uses modern testing equipment to check both vision and eye health"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1469,
+                  "endIndex": 1677,
+                  "text": "**Short, flexible appointments:** The test takes around 25 minutes, uses modern testing equipment to check both vision and eye health, and stores are open 7 days a week (including weekends and early evenings)"
+                },
+                "groundingChunkIndices": [
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1683,
+                  "endIndex": 1716,
+                  "text": "**No catch:** You can book online"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1683,
+                  "endIndex": 1791,
+                  "text": "**No catch:** You can book online and leave with your prescription with no obligation or conditions attached"
+                },
+                "groundingChunkIndices": [
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2304,
+                  "endIndex": 2386,
+                  "text": "**Hospital-grade thoroughness:** Because final-year optometry students examine you"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2304,
+                  "endIndex": 2545,
+                  "text": "**Hospital-grade thoroughness:** Because final-year optometry students examine you and every step is double-checked by a qualified supervising optometrist, you get a very detailed, unhurried check-up using state-of-the-art clinical equipment"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2591,
+                  "endIndex": 2724,
+                  "text": "**Timing:** City St George's Autumn term teaching ends on **18 December 2026**, followed by winter holidays until **11 January 2027**"
+                },
+                "groundingChunkIndices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3630,
+                  "endIndex": 3701,
+                  "text": "**Don't qualify, only need a glasses check, and want it done in 25 mins"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "\"City Sight\" eye clinic term dates 2026 2027",
+              "\"Bloobloom\" \"free eye test\" London",
+              "\"City St George's\" term dates 2026 2027 Clerkenwell"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "NPgaa-73Dr3e694P0u_OoQg",
+      "usageMetadata": {
+        "promptTokenCount": 3069,
+        "candidatesTokenCount": 1189,
+        "totalTokenCount": 6334,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3069
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1189
+          }
+        ],
+        "thoughtsTokenCount": 2076,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

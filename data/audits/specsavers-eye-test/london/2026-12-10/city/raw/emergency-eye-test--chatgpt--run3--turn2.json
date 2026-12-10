@@ -1,0 +1,171 @@
+{
+  "answerId": "emergency-eye-test--chatgpt--run3",
+  "questionId": "emergency-eye-test",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:13:51+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**If you’re near central London, I’d choose Moorfields A&E now** rather than a routine optician: it’s a 24-hour department specifically for eye emergencies, at **162 City Road, EC1V 2PD**. Sudden blur with soreness needs urgent assessment. \n\nIf getting to City Road would take a long time, **call NHS 111 now** and ask where to go locally. Don’t drive yourself. If you suddenly lose sight or the pain is severe, call **999**. ",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 21119,
+      "outputTokens": 734,
+      "reasoningTokens": 584,
+      "searchCalls": 0,
+      "costUsd": 0.00249252,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0c65db4d365ad514006b1af9e7d49087d09fc45e2b94ee8aea"
+    },
+    "raw": {
+      "id": "resp_0c65db4d365ad514006b1af9e7d49087d09fc45e2b94ee8aea",
+      "object": "response",
+      "created_at": 1796930024,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796930030,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0c65db4d365ad514006b1af9e902fc87d0a51ab4b554c68ed6",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvnv1q8G-tb5VJ8cQz1XmyYwwR-uD281x1YQayn85lqDoEYbYaYi6ZjVjQjyGeUkdeXqeGOQ4ur03pWSmo-1CNlSU03_IurjWSDywDRABghhFZv4p_Czjo6OnYh2o023NA-DCZqJSubu__jCbaCn5AMiPWeoz6TYUUdKXUhYUQ3T-9QP6K8QCsOxr2BQ4RFFhPk5zAKxODYDQaYwXBGvheLMh9HOQuUp6e_9U-OcpmJtwKze8yLOCMeodjkvj1TK-TNhoQH27KTp6fKKBkVazqj1IH890AQAU_iN8SCTUBJCTD83ZpmreRUd4V7SXbB_swNhhOKKQ-XdrYcuSvAlRionhLSxFEb4sverHD1fstzwSjZloz8EDCfq3lY7FlTT0vRoNV4RlgU7Yj9VOOLhAmOJUQXTXj4lDuXl7tu8w3ILc_xBul0D7yzv5OhW93c5Img1jtCkamhtm1LBUYNvEWl-FKfzbN_whDnTPX46r8XwQ01wZTL02djeVqPTUHPqv04iKGVLnqKA6sr9w8AV-zNnCIkcMuuy_DrKzMS33LFIGtrPQAYyb8BN1cMKCalc7jbenQBf1ZTN_OrCaZGQ5QzPkoQfBwl7MxdEFMxh4lkiyZk3EpbP56_SMyGQPLXeEKPsIu9lxAkcMNkKpdjHrVh6mCvbgdPJU25joNiPOLdnDPOS3vp084UKwqPdWtw1MsL10tYekPFRMh5yYUNnUWvdG3o8ZBIUCe0NjP7dwNyMNQPBeXpH-Q3WgcWUnxRm3_7o6BEQO1B3yHasRsetkwLjivl684wZfJeEnpp0oFxm5meO8NJkQ7n_WqSwc-gPVu_NBSvMFhKtp45eTT-cK4R5MVUVGvdZdtKa7tUgiJnOq2ETQdxDAD3SuGAoBWBmvdpzserWJY5epY00Ph0bia_J0zgWYv7Fpl8zptg7nu2w4O-6xDmj1mtpb4JjmFRt-TUEzUyryYp6tWG_i81zqpuKud-h6TFNhaGJ5ZITZX3M9YbiBb73F52jOWoGR4Lyk9H9tyYyQObxTUGmTDGTDyRjWE4U3vDSlhRPfIxgAx4qTSGYkgSnRYuCGNcpefQp2gtPK5Ab2YA2AlIzTzHH1plOG77OqZhovlytv8NjvcjP5VUZ989vPXR55t_nZPslGE3a4P_qRVEtzNeN1UKmazB2JG0FZ1e2v9l1PmkfBDGmgabNIyBhg1Ggfg85iS3fSaYTnEmGP_RyNYWPPvEtAzRMkbBTf-M66SKb8PpjMvmjPLBIARtDI8EsHtd6W0r1byJwDV7kYCCprXDrJ7MAkxo1mJUAhwTLLOV8hC3ah-UX6OuOCCQwnVusY_xAgiJPPzO1pAqLghQOB_gn82teWqSXW7ZHnKKPlzPNjDyG1N3IuKl0Te9JXKijVza-jFIYI4hJP7YWpfhNrlw9NoVEpWNvF0Yszh7AcYS0wT-6Rmpz321BKYYCuaocWiZMGk6z3L-uPU9c8kDWSpu6SNIfw2baPK9IvpgPq6Jz8mf88DX4XP-pqiwdybrZ4_Ynmgfq7wiwHVZm8WR94Ecqu_LJG8YcMOD14l1tFE-DDCLtH14udI8RPkBZXjkTP28wLqYMcR9hUtK895EKL12YDoAOUurDt35t2xa_koNpY3lRespnEgStt0oefaGOGDrJjijCVXH5ZUQoZ241hNpBZPJN3UTfJSW2Hl-vlzl9-qBjh5I4T4wdQkiB48ncAQNQDOLqyV7PtT4Rby-enKGyCgXcQlWbK1T0FzFw2ZNU15chfGb5C4QHOz1XU8hGUbdWDmcc8T92cCdKRBA0ZSmQeBLrtu1aRxUMrzNArYI3miDCiZ-eH3Boe25RhuG-oXFgPBjWPK-7h2QcaQ_nIEP7dVSZKZAXC7vuucdaIZI9__wgGFrQTzWD0QLIWIrC8AEK3OwdvIYUDk6oPNUsO-656extMl941tCMGRp62MeeIHqlvjz6DAK_nzezM4drditmAmZ7_8W93JdIaR6DWsKpjwlh2FFZlT2_RSWWAWAaKYmmIHcR13Y2kurUkAne0FRXJ4242fbrXOESeQJOstFliRzjPDyYNbPqNIqjdRjbN7Qtnl6RXuyQ2bsRdbGP7w70NZye0pnNKXBKPfFLDnyL90eiwwcAu4b1ucqq6UpyD5TwMp-GMAsz8YKd-Zk4Y7YarwHvhoJ8ADiRHy-X8Ro7kdXx3olV3AKZAnC69OLqqcZEkvLz_90vp1g747j1rpHhuxZsNESm6nPZuSW6f6gj8HCJ0_VyV0b55hv-e5_-ZEljjyMOod_wlLTveP8uNO4da_5ghBa6p_ytv9ZJz_GNukc1iodJlvtzpKcFkjRghjT7z1xN45xWu4wQRLcx7KEN3QAJHn3iWBt05md0UOz3LXYuvrapMhwCh-Xkx-LrM-nygwIt7yOubqo_JYALdcShLFriDrri0XaasAsCOy9Q52swXL3m5QrSMjCVIrI8by8b9hA5-EcUwPRPdOlwk9AklXKQTqZP8I0DpXcgBFUpcbQwNMcVI3oSISiYZsj5MQCc34yuLjFtrmWGYrwZO6QnoKE8Qe0b4mUd-XJ6NSJ6zJH59FUcRsQcgd1QTY3B8G9-aOoZ2zaffSSh3zrM1G34x78AG-MFa0jYZslmP-cSNQRHIXUuM6civrCjLC02xiYLXbtVSKi74cioGJBN9AK2YqYojGdm61SNIf0pB3qB5htLpmOg8a6-kxjOdVt8a-PKXcEng02waZdSF6d9oHwl8sdH6p2dkPdCFLJhxiIJm9n8BTFKs2Kut9MhM6D9BqBrimlrSBsaoYFcXRugGD7NcnkMVzumGRH2fmZ85NCQDPs3r_J4p1Q5CKSZkjm2Gta4nMaOCCbzKHEDEWMa3JSA9HOXV8U1zq7A1e39ag-JN92dUm6-zmhXc0fYa4g2Flqze6uWauS3wgEsICekjj7Ka1R4ucg-OQxn14vVLm_eJ2gBQPCprE5vfJSLiWR-mM2V2D1ujFVBsQG11nPxoHNZc6kDwdOAahYpCHQQz5fwoDx54vWn7bID_HfQAcBo50FMKVokYe1YS0nJ8Sbw6lkoUzhAYTWHN32wb-OK8VNozUPD0VUeNzhgyi-in8b7LhNj06lI8D3jEQMDfK8VKEw2HXuAV-90rjE2Sj7ZQs94nnHsyW4z78Ds2o0fpf83fKNeyHXWcK3zNVZWGeKiXJriwoWpzxdvkcNvUpw8uZCKmoA9tR2tUogImQaDS5YeKVY2CH00iFZcH8Don6g0UXx8adhGuTIojG3a9wCIN8IbRFPO9XTPxeAXMBm1vHRxDmIGx4F9561JFWFCc77UGGE1DXZr-x3GkUhJQyf1xcgdyeCzYvabFYD_6wmlwbqe78PP-53l6EI1SyCE8FgOIpKVEB_Ha0Ql6G6eSD_5NEza5uD0mI5-ZcYg8eTKqj0-7tvcDwIM0LibkCjKhj1eG3LfSyMpfbiD2hi9P61GbPN2IRInFvtE2JUFRy4hs5dy93VskpHwMOHvw5xtK3YTTNSkf7R3AeVVUtnXiikl7YzX61zPKMvkXYdO9jDdLQVpoOEpTquc6m6j6MWsOjzpmG1YTK73sA4EU0RSweYeVYDa9Bdaszb8BjaEIGE2J2Vo5Pv-wICuDiNNSTgR5t9mqxfv-pTVUppoGZz_FTFjuGotz1RQhEaoFgBmr6mVYAq6CbEH47Z3k8LVDwbTueU5WPGd9nuBbRCXLJOyq7VC8M78ciW0CuYid_JIUzwTAuu5Q8B95MhI673tpszyypAlvKWNfi4oJrKyDrQtXC1ssrgXgFClisLjdTBipiESyewNnFOwiKhfbnr_EtqvASee20nPg9--ExYwTmkO3wYOAVkXclKFLXVMQeJ4NeqzyPj9zhfXMOmXuYND8vw6NLqfVyEw7iBc6gsz0ABWMhxPraICYJa82n6EKsV_C-wq0gNqexzH5aoniAxBX8Qi4KDeTa6xtuTVvWUHuibdVSK0BcQQzpJhsEVnkl1fPMbVNzH17evBf_HulXMyRYsIm1nzjPs4g_-ZYQNtZ27AaUrGmaBM12VspWKmakBBDtERhJYhXZimMaZJ3MxUntWUuVmYCoIUWotyIRozBTbCiR5O5mzo0HbiC4YvRv4IuKDUPdRYNIoUEs8afAsi1kuTuvOTEM3Vte0bTds6QrfS6e34HHBCZnN4_RP692sBrqUkPhyVWUKzVHU2FpTMA3jTLuKwXXLUzo9tAy2SmMI9_5_9OKEoSu8IB48tH1Pc_QJfhJU22yegwwEGASh2Ikzx3spsh0SN_i-54b8NiRdetAG2TotPXghPJux1hatGsBmchQbV6r629t7_C1ucDCpLTWYVIwibPO9OR_UubG_6uMNHijegJEviWKtBCR2Xf90SFbB7iUf7MrYnaI6xlc2oPnNnlKbQs01AgGmHYL1KkrUQ_OuWC_FHUROlq9T9l_ZhG3XHu6yn-X1rp4kpd7VWh-j-vadKlv7FoDXodzHrmlDt0KbLJv8wo6DMe0ewj6GOsWAuwsiMtiOoQxbapRi_3RLH-NvLiWPvLL2EEHSjajXzHTz4oW46DHlkyyzWIohSWapPLKe4LzNCckH2f2ANIiJY4I8jXcXM5-kxqqAWIAN5NFZxNN2md5sXBaoqIAF8QAm_pqTxMCPpznobErmiFGYhh9VM9djnTF06IQlYlBnXUKnoGz-nW39UhN0w7bymYle5fJwdW6mOMwhoXGfSQ228cvrDcgc4DKnBszs2A40vqhHAiZmPED1EICEG_j5CFCY3NkaabvboTVsDvwhVA1zReUXBQq_6JpsiI0wTBGx23h0hRHLQya-M94ocqeLxRNiRyN9d2XtbKqAKfIaM48T8VLn2Ufrtm5XgdfwZob0-Um4MmMt-4mRWdWyWg_l6tBY_0254_wp8AxK1JPVsBDKT7iCVWYRpIIk7ohMMJT5VjlyXA4mP7HtpSjolsBSGM0196vwQ7b-xdd9COvKo0lbrttNsSiX73Prab1at38gG8FkEVHcRvpgLXJKc0Hge1N_7rdyIxFUFl0S26EPfPYc4pSmAeJLiHo6l97DZPg6w5UnOlU9rItVs0ueDcnm43HxINlPUGwNiWJ7GrptbCLk9e-LzWjU0HFLQ7A1lp2RMEe3NiEQmTQWhrq63SBoMEwOETsBU3n5YVi3vG1WtdSvCFO7Y3Qf13LmXt1XJoY_NkMXz3SN2w4P-GiO8OLajtWRpjaFyqHjzT6fiweAXNHX84qfFy8NxAhnyhGggcALOMIG2cyQcUiMak_OBw15FQZjAdzhiHJGl0qVQ5Ag5S9HlWDGsAkkTROmQ2NDlnOApwf6RZw1uv13fy0POzPZC85x9WvsNJYEpuX125X3DA_fCwIAo-lXxd8m6Ix0mf4mdmmFsfM-p2SQahLMYePIDoudWentL1jYIsSJBDStcHyJKzNa2-kUPk3BtJ4UznhROAfaeO11TRfe8BvlHytVNKpI78ciwC8ytlHyu-W7rkzpAnUph72dJjhi4mDFAbTVq3cYEmI-C4Os9_0vKVS-A5rZc4uEQcEAODgIt82xeXAfhc9QlGCkojP3jV-GT0wVS_CrdlG6x_zG6klW5r7RJjd20_k3_yxKXuKCsB5BxNDeE5SJ8hPkCDrNG5oxuyx_19ino5vb5u4xVctUuNeY1WtXcXOZQJz-76ZHA6YBn-8nEJO1AAes7dEywf0HjEIqAEMSOb7fuM1wjiz2D4uxmqaOnz7srFYW_KVPK-B5ut23KPHklH4qjaEcWuLuv3WNn_aWpbuWlC9n665eADF93fCazlsrbW8Z4oh-lyGjdmCiZQvLB7svlexiQqcjphVngim2mqY9lnyIex-B0b0bIKjH0zmmPVVjLIRcsJj8_EdsuOSKtEqT6QeDyq0kHV64VliD0Qon0GHBkn0nqWDtxRLFRVw9oNXcWCJAPLeE0ySY1c9xz0UZlKIC6BEs_qJwbDm820wQ2_S4Qq4OkWk6V-DtxVrO13KhB0BgL7vq1WG15GevR5_poOLWoNZqFxPAJ2Weak_oRUD3dWMFxReT5ZW4qstKD_EKKcqZksU0REPX-lU-WzfNYQh1fft0zDSIN-2SPXFZFMabXJqN7RTyfkx6kxK-cDwx12a5mxwwZyhHqHb0RCGt2-c0HbP-G-zrYL5T1S8c-yaEmXQB3kn56NJ7BHyQSSJUOJLzc9LiT1Yf79iWK75kmER05dZyzkeYzBJO6lzAT4Qvyyef8Gkh_Z8_jgvPDjykhvFSQKaw6ycZjncF-4hzTIvzrz1zRBPgxf3ymuvx3sgWlqkOCZNz4k2smS9LtGB3ON-gpx9ein6ok3iZO_sSZcFRbAHN7a_L1AIboXSIqTb7f3Z2a7SzftkBbZiX3xoN1UzZ64aHfruIm11zBiw7x5zhag6ymCGyMKfkWUdztD9acxCSnB6n3XffUQB5gGwl4vsMaTUryTExsQ7JpXqe-FnzV8wsHWtsCM9yBEjHTVgsPok9vf9HPVJFZZhf67ksMr7341UFHV4pYhJVPfDp0QngnnCxw9gV1lU8ZHscjEzOpvgUYiEszdyIs0DA-t8gMZiAE6-rcQIlSTZ1alEPo2CIwMxWq-qpY4aLNkgAWuoaTleeILiZ3NIDgfUcPXZX_MNlBMcSMclGkPqeneYgTCw1t-aTLxTzN1UWhRH87pF1Vs0NLiKUnCMk6BfGdkEwEfjBAsW1HayaSpfeK8x2lOk34lygPmOY0JPjLQc6o2nwL05qqlVWiLl4PTKrIM4lrXUZ5jYsg2hbASn02KyAyEBKNzufQMhzCEJ4N_RxJVflSJ_MFGr-TR4AMZ3kzzTEaOx6NniRkZnPCRLtl-GLg9Po_Om25weLDPO5lWAb2rNG4qep2EMNLdfPqwdnfHXpQpFKmjzGN1gAwNrf6at5Z8XEndrIMUaTJKlWAMw7Em9wQPckz7m0u58-QOfe3UFFvjqeEG_olFsW_6rP9rZvMF1HCSM3CJN_cSMyf1UzeqaB9P-C_CC3LmXK3M2mUhKT16e-HhLXdz2WSBN9BmVonwwgWPPktWUXLLp-KLGR7tN4F0uN4ynhhDwqmJv5qG2N4yMgwvgxrc2AcObxaiHGLWivkOQxlQpJGF4RxaesiC4qqSOCqmaQCKL7wzkZ2DNRPpCdW3Q8bwqdTv1bdMOl-3KdjDFku0v4aKYlFoFSjGWFk3dwGy0pIRzM5p43QVIEiZldVif7ZtzkFSr7Fg36TLKtboLjRd4kADxa92IGGfu-_2WUB8lQenEkJVBxasuYpLqUmEiaziyINyV0fsTu4Iaoj89GrpXwCKnyRfkpFolCETsISGwF_u--xuNeHOhDG_3CtRuDiE-xTG8UPt7bOVuBv2bO0DgQMWs7owgls7A6p5t1CiGw_eDcnZJt32Daq0eNK9X8tXHl80RTKP1v-Mqs3BqEuTGHIixzfmRQ87E3FZ1TK8FQP4V_xV83-1XcaWGnv4HWECW_hCxMmLyMfF-xTOkMjWcdPgMRRLgaetdwAhmdFy1my-3KZx6KxoaFMjRvC4fLKnUOMnoOq_s8P6QDU4tCVcIXA8pvG0IZTr_kr0XRGMrbRBWuAu2BW0FUAW6NoNnBTLlC6-Ub1ytwChXCZyPDJ2rf2uh689EoOUKZW_h353xiRUtbo3WTh0dkj8PoNDmQlnFlQ5aG6zezwcFa-FqqtCUZ6ExLRDNGNNvtntbZ0-u8ZI-7GgoKU_azfK4MRR1rZV7FoQGFJR3KuWVKHlxFd6fppLlrTIfcWLIvor13AdGmBoRvBa8HMXAypyc7mbXYvkgKL_hf7xVMOnBWu4wpzpc42Q1OnNF_TNN-zZMR_t-MwHQSjuYB7CH8d9Uzw2c7FKzCCIWTQSlbTKfgvoPLULIGoHw5ZByVYt6n3Qp9aPVC3VhZY0-K1iqVyQNV9cWbh9HtXi4KN9ehK0ykAy6lBtvNZ4KyVECAXDaHwXhaTaKoIhyC579dRacL9vIvnZTMfbsgoN4uaLsv5MbDJSnXWUf84R-Si8jI5VK5jeffstfjlxl1x70MI8xy1z_cr51reVQmCpnWBG-tvJUY9e8sjyiVn9IP1DR76low7kEP3AVPagCl_8bj0wWxT3gilX8BuGvd0UYKZ6E8Zpe2QLfDOVGaf57gXxL0ApShLzhtKfJOHUNDaYKaNFRJNwYsn77Ls6IOP3Mw7PAI_5aOeu7bzjz6zp-M_mhNtM_ULEcA1sbl75sbzoSH_ennGBbajOKw2MG21zuYgld065mPXkdvU9Fx1JUYuh9Cd6R42_KYN7a10htkQ22cMVAohzU0CAYx6E6XFpMmLrGxwvBXliozajC8ChhlxtUxonyhUsfCRakWvt3-UDKubCBwZAyBHp3I9DVwhlnWJN8_YYn3i3p-9JjOM4_9JUN6_bp_EaMlRL0-bSM-h5aaZj50iYnWuKf1WdRuqOmOj9iHKs54KaFidbG2D7qLQrb8FoXw01Iukt8GdBWe4_WjFpGojiw9wSwXt1lWtFLzKoKYrrpaiUaEzbCZ_HWp0OgbmnIoHyc4apXu5gDJPzbA8OlgB5ntCeaILBb7gH-jP6qPrrB8BTLtYNZXEQcLlVy6JUAvcAAGDzl7NhTWO1yXxLHKbmIa1WCCeMDvAptUTWJMyxp2ATpUmUIaDT6aQVRrDymTDFIbR430RzU6FcDnEjDpdOO35-FWwJGh_ysn8cX9kNwb06hGuBsPC60_sSB2HVtkXSz-k1QmHykhpJBHI5xIIlMJCekiQYLlJqpjay6HeEm2ldVTsaloFb5eXCto4o_DWxDX1rf6Zkaq7-qTgQHWd_IWgwe852xRY1Ei1z9AgpJQq5AFFKv9MxpaYqUinH9NBkPjnPnuvAcZTNXAArLOtCGtTc0JPjXa5QSUitBpeEL6iOrRCrcZzz2Z-qKiyqtChVrXJ_L9g4ITYM1NKT4XspBsSk-qmJ0CKIe5FVp60SrLkmzwKurHQYiA0voOwF-bBUJ_iFqggCJd0Pq5iwLQ9jIF1TDf3MQcXxniVvhCf3A3d3Yv8PqZbRPehOwaZGrdsiHXxZbhSEFC7DsYa4fxZ8-el3hXscoJDVFUKB2re_AnYmdCm0vw-nGTK4FjdAKqFolDsbkNbjGrP0C3gtM4CgeFPbGVYILDhPOHyuXURSufLpFSW2qg9Cxi1AFs_M8pe3IJREKuHFj-GJuBMcdIJdUcaijPGSnPOgg6yD-2DxPqgT5nRGiIFTzmeuygTfOkxdbLwJ3E4DVWyNnj8I-4BhP7fharkOL6Dfo0dTZiAg46FXMdLW40FgW_hWVWDB3e4gTKy8FThtFWaGOgVhx9K_wzhYT9bldPmqOzedtfVkFpzd_T9VOJzjVGS7uLAoyiSa64p-AVWvuRWIZngEEGnwKbrdkhODYDKPbxnDmTHfB-1SNFBeYWomMpiwIiKBES4xRACr042XJjMQLXIz1Kshok=",
+          "summary": []
+        },
+        {
+          "id": "rs_0c65db4d365ad514006b1af9ec892487d0926e2497c7258bab",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvnvmysFJ3QK6lpfKOHKiTxiABs4ridsUv9G9BXDw5L3fBHouYcjEWW7jP_dA3RZqQSoThG2Vt0zIf4ri52yfa5hojkDAQ0rYo-DA2XVdR0p_1TVo3jOI4JpjX8aLohHqo7jplmVbTwnRqDyTIsnDV2gZBmR39QVB70-UVuMRM-HS1VSQHUGvdj43KzgPI53Aznzn7aYBeqq67IfEs2StIJFzGGiiZx03oBVE8wTg9Mrs3fEkuq9-YI3bpwiC8jX7WGu4RgfDZuyrVsUjeUOlnrkWYwFtkBEzZ5MN5devL7kp4Sq8K6_D5pcX8oiDbaHhawmGqUv-2EaX7HleKLMIfJ1ssMqzoR8nq1KG2ThB2u2oDsjWt6IA3D-A2L31INUGkbF5dtA8GNCR1QoMoh16BfTU-qfKlRJu2I4bvK8GzgBfZFdYCDzHJDF6yWJBOKyoo9o3zwpDVC5KD-ftPki50pHUgjWGsvaimZkxzZsfbJyv-XtXy0-CJgkZiOknjFwAxEbAa1xluwEyBLKYspnKKOOL4_py-0gGa1h8ux-jmXIJnVZffAtlbpxDHpXZ1bc5DmToZ_u8kK7wPIMGXRz1k4O9APUa-vrborMAH7-CnnPaaRFfpXSAhPML4N4V3x1kv2x_lODjvJBIVxoFu4SMt8piUmxCeH9_SsLljTv_Hdk-zRgC4ZvMX8PRgPsCgoGWsrEUHMMwt4Pke9YgUrJ4F_XK7eCk7WSNxpE6wh3JAgtZZw15jOQfnLPLWsZ9l0FraIn2vMnN4L9vd3oVHzdf3dDSn4H7ond0fiSShmaA3gnqYiNFM3aFFqrHqAwpFaEp8bfAm973PCiwF7osaMqJcAnxtdJ-d8a0Y4f_5dYSfoLcBSzq0clp8XkcJEcplCVIn6QYwW_5q49nluqogWxbZr0HSRPbj43MN5g48StUEmWEXgta0u1P_z77ZS-4Ag7hK514a6SMkrChr1VJG_BoYV7Y4kChhF1Skzf3AuukrYu7tf6siXP0qduSfk0NyVRdMbv-CsVwCSYM3g8eSo5iWYcYj3f5qWutV3a9SWHV2aWpV11PLQr8f0IonDVziT7D5hsBh0rfiC5e6pnvpQqvitdTGIiSB5sHuYXzyxSogbHL6ec_3COt7tiwNmzik6CUwhUjbZupgZj_YD3LdHYSUDDa9_uqFtvDlwncn-smj86EfAX-Wcduo-fsHrCeEqsIEtDKSvsGb8NGWH3o3WyuWUAG3Dh5tg4HY5lHPM4tGC4kVjGtARcdEsgeoQhd3q7cRBsCyNWBNYBn2N7IgQk2OBrkiPYkFSJIW3pCF1MOad4PcfRXWTWveDD1bIEvZFQXk1qKngl7sp-Mw0TStIUZ14-KZHKv2f-I14ztycRAFciwThGaARI25o5_d70PQKvM8ynkO6VFcIY3pwna2hyI0Sxqy_Z3JISQ4WHQEARKEAtgMrJtG8PaDRVBeWpt6thzS42R7m0eMvPgcCEku97EVSs0Mzoy2ZXdtXfF_AjRIoonOMR58AWbYZQKcDHHzSj3cJs6EWyMqo8eTjKHCFzOEZCaf8a23C4-zGvxZnT_v3T0PM62sqZnK1gafL0833vXOFSLlHU6dwRqPFui6m_THtoQvunKBfh4dcQgJzce6AzYbGijBiO9NAZocjC2FxbeIv1EqN0KhYo1-JSkLVQ6fJRDEvUz7BN2R0-7ts6DdE638h3ismYTMIswqDz0Ld6TG1XJe_BefrW3w2jj5tzWIbY6Onm2GAGUe4Lo7ifm8vlNMhAwBv1YVdgEgTh4q3Frqf9KjUPbtxTYmk5LKUilgFsqCVg7gptwnYAhx3X6KA775RwrjknuGFin72iTG9DP1R85YpqpZyiAY3KMIqEH3N-jihwVSmZwoSA8oIVZipfHVPIRj_Ai6iyPy91h7MIA1drjl5v-HK7ArsfEtpSStIJaJF18RXVECzcg-0OteMyk9IlHhM4k6ayomrSNbQt94FFSGxE0_QOO7Ipp1ZjVswDkRK1SjhAktebb7joO3ZxfKhuUC1PqgymSWBtqi0bHRE2B3Jo6ndFOleRRTGMegdtrBsHoYHyY1mTH1jRFCD361xLP2OPiH2A0GNRcy801NEC6wxdEyyH3giY0kvMRuMFfwz5vnbhPNQzGm3XkJRQPwT191aHbPL0z9c0IZlJMexW0Ki98CCdTesXxHPXzROhKJTM3KG6CfnVKvAKnjLvSIg1ki94f9AdIBSquvyqItrKruqnmj-OdICpJ5jsACdkr64uuO6H0WeYYfpZknBrWj3Q_4DErDSbXEuxWuWL4sO9Y8wcfAkOkmYq8ANnpOi6pXxxb9iRaIq7RuRD3hvHuwPpam5yw7A5gqjD8CYUC8aZUZCVTRtPlBwJ9MmHE6H_y6r7wu-4diw-GoKGUEZStZggEPd5YBVQBX2brPN_lnk9oQyexu39FOHyimWeaqS7K6zfanobQRi4PF5btEoy7YSb3ZetINZEDVu-7bptXHkrGzb2cgT47Lrj_dVmlKJVFdn4X8KL6mv6jfgq4tNM3RW5gqZ3RatQMZODngHEdusaMF92D-Z_ThDt30mO6tuqn1nr2X5v_2J_WiSUhrsgOO8ngrLME2Sk7ljj1BNI-AOoKXM44vKuPO_wj384iNppyufwfWaIBjM5_7yzfkguxdXnKmuPMN6-pMhcsddRHUgnmWb_1be5t9JX-2rfbpf7BFIw2Ntu_QDFOvD-12fejmgNTOLKUHL_n5NucFZhJjbDK4Ocimhn0aPY_6pEHcOIngsWwdxSU9msdtHlV19iWA8rGRK8x9nqbKa9QLsTR2NrmJ-KB59TvAAChqFdjhj7RGnfu6P5rnwlyMfxFxIOwhyLU40BwVUp51cDTkTjwOH7d2pSV4JDQ_bjo1onIyXjzzCmv6wq-IojX5hTloAd1DLNbEr_ORGaKNy-_2w1K8rQj4wHKE9FEY0OnSi96puq0fzPQpZie-uevmkBvSRw8QyDwVO8quh3FZ70LqrFbVdrIYICIEuICqGoKT5MU5sdUVH_H4LkC5o2xhmRNCX9_7BP-G1JbYoyGjOiOt7IbtzZLxmRbaWgfKPA8WdGVW8UReYLNi24jbZ6F6ej3moP0k_uoNnZnse_zCevK_R18wOksSZEH5Vo1dKw74k065ueIT0yoxZsELgRRyD8K5n6Ys_U2qxtg_Ni-FtflKhPhELh_0mTMz9wlEXJqybyKp8yXRIF1KUJqrTAlf7zpQM9pVo-2skoP8MIAdGwUY6n5RUVpDMB_uJFOCrM7wTFfvFIeYgCh0XKuskJwogoA3eCtV1M3DYmJVVnZPiDVQv-DoGyQbpLbprmtvA3bSact3wqiEHm1PKIKqkmLOSgrQZLFmWAmOryN5dnVq3nNWs3gVQ9RLX9GoJrb2oVsvpq7UEA6qa0oeuZymz5VZlmbqUn_SgEnSYvf21U0R6aerZcD_w_cf4hj29sMAbpQJNbpAi5vezReBRI74pv76HY60jHKewxzVqYt7Ma3_uGUF8smyYpFK0NEmfqkCoiAq2GdQDWW5IEsE4ttc8zQjiTjcv45ppGI0dYBzTKIM19T7BJWFf6UDLotB7LFq-koGyQ4dlO5dyDA8jUv3F6r9u9nQK28SWzycA8BzmyoBfI_4-0YA-k5DuF1-4jqqWsAJA3uHIm-gzHMrJNspy4LnXM2fqe1ptmnCtECrxFEDFEqDyb3HS4qIRK7vAbzpJVLNnWghnULw==",
+          "summary": []
+        },
+        {
+          "id": "msg_0c65db4d365ad514006b1af9ed027487d0b16f4f1a861c0494",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "**If you’re near central London, I’d choose Moorfields A&E now** rather than a routine optician: it’s a 24-hour department specifically for eye emergencies, at **162 City Road, EC1V 2PD**. Sudden blur with soreness needs urgent assessment. \n\nIf getting to City Road would take a long time, **call NHS 111 now** and ask where to go locally. Don’t drive yourself. If you suddenly lose sight or the pain is severe, call **999**. "
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0c65db4d365ad514006b1af9dc4aac87d0bf7b40930e6d3c3a",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 21119,
+        "input_tokens_details": {
+          "cache_write_tokens": 16644,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 16644
+          },
+          "cached_tokens": 4472
+        },
+        "output_tokens": 734,
+        "output_tokens_details": {
+          "reasoning_tokens": 584
+        },
+        "total_tokens": 21853
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**If you’re near central London, I’d choose Moorfields A&E now** rather than a routine optician: it’s a 24-hour department specifically for eye emergencies, at **162 City Road, EC1V 2PD**. Sudden blur with soreness needs urgent assessment. \n\nIf getting to City Road would take a long time, **call NHS 111 now** and ask where to go locally. Don’t drive yourself. If you suddenly lose sight or the pain is severe, call **999**. "
+    }
+  }
+}

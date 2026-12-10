@@ -1,0 +1,411 @@
+{
+  "answerId": "opticians-near-me--chatgpt--run2",
+  "questionId": "opticians-near-me",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:11:01+00:00",
+  "prompt": "What are some good opticians in London where I can book an appointment?",
+  "attempts": 1,
+  "reply": {
+    "text": "Here are a few options, depending on what you’re after:\n\n- **Drury Porter Eyecare — Russell Square (WC1N):** Independent practice with routine eye tests, advanced diagnostic testing and contact-lens care. You can [book an eye test online](https://druryportereyecare.mysight.uk/) or call **020 7837 3276**. ([druryportereyecare.co.uk](https://druryportereyecare.co.uk/))\n- **Roger Pope & Partners — Marylebone (W1G):** Independent opticians focused on personal service and carefully fitted frames. Appointments are required; use their [exam-booking page](https://rogerpope.com/) or contact the practice. ([rogerpope.com](https://rogerpope.com/))\n- **Kensington Eye Centre — Kensington (W8):** Independent, with eye examinations, OCT retinal scans and an on-site lab. Request an appointment through their [booking page](https://kensingtoneyecentre.co.uk/) or call **020 7937 8282**. ([kensingtoneyecentre.co.uk](https://kensingtoneyecentre.co.uk/))\n- **Leightons — Leadenhall Street (EC3):** Handy for the City; offers standard and enhanced eye tests, plus contact-lens and dry-eye services. You can check appointments via its [branch page](https://www.leightons.co.uk/pages/leadenhall-street-opticians-audiologists). ([leightons.co.uk](https://www.leightons.co.uk/pages/leadenhall-street-opticians-audiologists))\n- **Specsavers or Vision Express:** Useful if you want to compare nearby branches and appointment times. Browse London locations and book through the [Specsavers store finder](https://www.specsavers.co.uk/opticians-in-london) or [Vision Express London page](https://www.visionexpress.com/opticians/london). ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-london))\n\nCheck the appointment type and any fee when booking. If you tell me your **postcode or nearest Tube station**, I can narrow this down to nearby choices.",
+    "citations": [
+      {
+        "url": "https://druryportereyecare.co.uk/",
+        "domain": "druryportereyecare.co.uk",
+        "title": "Drury Porter Eyecare | Russell Square Independent Opticians",
+        "resolved": true
+      },
+      {
+        "url": "https://rogerpope.com/",
+        "domain": "rogerpope.com",
+        "title": "Independent Opticians London W1 | Roger Pope & Partners",
+        "resolved": true
+      },
+      {
+        "url": "https://kensingtoneyecentre.co.uk/",
+        "domain": "kensingtoneyecentre.co.uk",
+        "title": "Kensington Eye Centre | Independent Opticians, Kensington W8",
+        "resolved": true
+      },
+      {
+        "url": "https://www.leightons.co.uk/pages/leadenhall-street-opticians-audiologists",
+        "domain": "leightons.co.uk",
+        "title": "Opticians Leadenhall Street | Eye Test, Hearing Test & Ear Wax Removal – Leightons",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/opticians-in-london",
+        "domain": "specsavers.co.uk",
+        "title": "Find an opticians in London | Specsavers UK",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "best opticians London book eye test appointment official optician London",
+      "London independent opticians book appointment official eye test",
+      "opticians London branches book eye test official Specsavers Boots Opticians"
+    ],
+    "usage": {
+      "inputTokens": 21264,
+      "outputTokens": 790,
+      "reasoningTokens": 336,
+      "searchCalls": 1,
+      "costUsd": 0.0121308,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0d12ea6ddcd68228006b1af9395b6887d0b32203b5dad7f83e"
+    },
+    "raw": {
+      "id": "resp_0d12ea6ddcd68228006b1af9395b6887d0b32203b5dad7f83e",
+      "object": "response",
+      "created_at": 1796929849,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929859,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "ws_0d12ea6ddcd68228006b1af93a7c5887d0973b02c4339f7c6b",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "best opticians London book eye test appointment official optician London",
+              "London independent opticians book appointment official eye test",
+              "opticians London branches book eye test official Specsavers Boots Opticians"
+            ],
+            "query": "best opticians London book eye test appointment official optician London",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.wallpaper.com/fashion-beauty/cutler-gross-store-design-london-regent-street"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-london"
+              },
+              {
+                "type": "url",
+                "url": "https://rogerpope.com/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.monclondon.com/pages/eyecare"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london"
+              },
+              {
+                "type": "url",
+                "url": "https://kensingtoneyecentre.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://druryportereyecare.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://brahamopticians.co.uk/faqs"
+              },
+              {
+                "type": "url",
+                "url": "https://brahamopticians.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.uniaopticians.co.uk/book-an-appointment/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leightons.co.uk/pages/leadenhall-street-opticians-audiologists"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionoptiquelondon.co.uk/book-appointment"
+              },
+              {
+                "type": "url",
+                "url": "https://www.virtuespecsoptician.com/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/nelondon-loc/wp-content/uploads/sites/17/2024/08/PRJ2014-ITT-Document-2_Service-Specification.pdf#page=27"
+              },
+              {
+                "type": "url",
+                "url": "https://www.egfl.org.uk/sites/default/files/NHS%20letter%20to%20parents%20about%20looking%20after%20childrens%20eyesight.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://optical.org/static/69548a4e-0867-4f52-aefc14e53b1cd207/Monthly-Amendments-October-2026.pdf#page=18"
+              },
+              {
+                "type": "url",
+                "url": "https://secure.toolkitfiles.co.uk/clients/18296/sitedata/files/WF-MECS.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://moorfields.nhs.uk/mediaLocal/jgdfskgv/about-our-children-s-vision-screening-service-moorfields-at-st-george-s.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://optical.org/static/b63b2566-b451-49b0-aead80e8a95a35cb/Monthly-amendments-to-the-register-May-2026.pdf#page=3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/channel/UCfdSwjKToBojSLOWO318hkw"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=uLGNfzvWmkY"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1rwyrc4/anyone_know_of_optometrists_that_are/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskAnOptician/comments/1sglzxo/best_uk_high_street_optician_for_testing/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_edouardarchipel/comments/1x5m9sx/wheres_a_good_place_to_get_an_eye_test_in_london/"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/TD_Tom_Davies"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1dkp3m3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1cpbn02/spesaver_vs_boots_optician_which_one_is_better/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1nnw18z/what_opticians_do_you_use/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1un8oq7/where_is_the_best_place_these_days_to_buy/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/HENRYUKLifestyle/comments/1gx4st5"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1ggd898"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/MovingToTheUK/comments/1y7sfhf/how_do_you_buy_contact_lenses/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/oxford/comments/197zevf"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/u5khj7"
+              },
+              {
+                "type": "url",
+                "url": "https://www.wallpaper.com/design-interiors/cubitts-manchester-store-opening-youth-studio"
+              },
+              {
+                "type": "url",
+                "url": "https://www.wallpaper.com/architecture/cubitts-london-uk"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0d12ea6ddcd68228006b1af93d984887d08f2162b59d7f887e",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvlFvI1Ig5L2WzwyDTLFBTanFiuwzlVQZojmvl-peou-YCf36GSr_faFlR1998Ojm5kDzufGXa8PZY-BC0Eg40nnHUr9g4UfnCprvdHo3bA8p7QPpcwZqhJCHyJonkoLuudl-pKI3ikglRv1C2FPcDSG_vb_KBkPTgb8le7Y9O_ven3d3owb-3FMrEj9-GO4rfkH3xTQXidpXnS5iXdeHbmdsveMQu9oXyEuOQW6T-dxuJOEKKyVUSCZuAQxHSA0kl7uhv6LMPDHB55YjPZ0rdmZQjRnXea98WW2xwcLAZhA8o_tQhcVQllRi2vLJSCl0utah6USuxPo2Lj0BeqgZnYm1uZh6d1o2XjXb_n8TI-1-mRML-E8-kyVmJetXUH3wSIMqjJB9upUJFhG8wWKR34lVmNvgAh_EhI6ag_naoM24CSo5rSpVbOyPYSzCq1Cft2H_4DZnZtvrZDTS4Y9dAPqct8B9K0OkecLiomfim8Ggj2U1KppGLh8uhCSJ7G1shSsDBBHXRfINJcXypocgabm4QLnkjIVWS01Cc-bqNLpPs4WHsXVqVTXhzvI39-WqkzA9Jk0_N-scVWXmmepISRDW_--zE8b-OSBI9o31Zut3Czm5i39j73sfCGwtmVEhu17GAXj2LwG_4PyUDQS_MgOzS55ADI0OruYKp9IKY0mDW6qOfZ1gJkSDOADmQbQLCxW1pEnTCdjhMP_mCJO0v_bf-5qhANCNKjvSdbqVBjx0JO7_45IjPsijiGduhKIBXn8kb8b9Ae3zm3oPD4mwo9M6-Bi-yexLdstRYphV61xKzN7YZkT3Frb46CiYvysCnfDSvPEoJ3OUi8Wid786JmyG4-qMl3xui6Zk16QTRSRhI8XH3UybcrLxd12IKIVFkQKngcz5hnl7DkGrMQGT29rvBcQVLH4Z1hTSIFsS_Gv--tmqRsz99gu__F1121wIp0xTD5AGnbW5CdHt3aHmNmgI_xFRugIQNbqUriYSnYmAslGcC6FSkWYwM6jBll2BiZlwa5XzUnMo2EaNkX-Jyts3jcq_6zDIk6C6lvLJoRyMx0irWiqzksbaIXVnD7h1Cz1IXYoAj__SzcQsZbyFAumWISTZvNCimxLjtBe4thqHT7me9OjtQijgFyBtvAYLia7FPggzJv4o9sgd_fsl7Lpu15Wc0Ct6l3b8b46StwFnOvdHTp8JvZRvwb57BJI2dMZIoju85LcnJCxtL2N3h0Lsk3BOyp6OuBPiuF5KgcKvhSgpnAEtUMGOIZqb4aVCED4c0DmJmD_HA86och2gbHgDuxIv7pyF_3E0E_-zyKRiNbk5iC5qB1Dnse3gfMt7kRwY40yOQcsg3OwB0_EgVerQhBMD-q28Emc4-Zq3_cTJoOaZIn4-4rzwqYAGlqoY7sPl4gSDWaYnJZSIw0THVhjwMR0bUcuwsyx4JteGXMnb4uh4w9wURpbDUZWND85Mh-cUj40Nj6gqWFgh1YhvQCBfBfIyCbFm87gPS5IUPc3_ZVZ8dTPXRoy4U3yFxdxPdsyRgKaP4Hpu6EaoqRRnRkLXA-1e80hxZm8lOukZa11ciTVW93hXOMEAoWCiZ_lKfY1JIvItVNQjytU8VHtoDmh6_Rdk3sLnrlibhNH_m5zuCnWQ6Q91cPTZ-gtIvPNGb8MhUJHpTNIiw4yxntOYVqPhIYeNNZYb-D0l87r9vHY9A2_vq7yk8f53KTiyiU0RmLLbLOZ_OPvdOC6q5FfxXCxC_t3-B65jl2iabHWn8Yf3hEgSGvW13PQgaFtoklmZ0YmolJUU7HO-d8pxzYVJ05BMxZIkhBkYm8ihTQO_foROJ795SrvIg3-iKzQR84vHeSZI1qli8NMdVpCqegwFipqaqXnNLIhAOTpAZ4wEeassM_urle1HiGssOvmVADcFHaVYfMUbYIc6bl9FXxLdpkKxly7M9VaOd2SDr7aExJyhM1lQmBXzmQH3OaadX1sC8pwSjF-OibrFsCFIQk2Fl8XqBg2QMspufb6QHkSk7SWmpnwrMgozaNeoNY6HwRFiVvvLs44HbuNJ6U3MmmLPqIj5pecd8fV0E1NAJuhfkWcEBR_omKynesbzaNhoIHQ5WlEquK3ZbeyhQBdEIwqGDYWJyr5brA63HhXw77qVSCq_b8nXn40VPKSM-FqdMYWg8pIRXdPUQbSN9zou359nFxpOFQNzVrC1CLxvMCoXh0muOEPchF3kEN8R9CaAZNawsFlKueN5_y5ijULcHcpSjhRSDPSU4UXDA4Wcmw_YaOAjkjsJ71Ya2Vub0HHc7ViA3CCyXsmM0gW6EbE-eKPKwpjg_M-GlcDq1Xao_ZjKS_uMW53qS0ccKIoZ4jwrLmuZGfjK1HyNiTLFh4AMwdJLY1iL8fc9Dc4jPw6ZcwiIVFxVQc2HB--FMpT1gTNyQWG_zmnK-If86P8WlObnsZ3B3aTMAPGhjEnCui6NaxqHJC3PNy0hPZ4ohuUo4xahx5npBzSzzNruwkG5KsmR6KTuNFXf1WVG_aoqCHudgv0gopfTpBm6zvhtvmDiRJbjKLbj6p6qkBLIYRuMKHPKujbluNK0DY70cEjbt-ktIYhN6_7xaqHECtq92RZVW7IHARId8mI5Zcg4jnPYtJ1714gTTqxi8oMkGkRKDNv0QuFEk-n8NR12JGTJ2x5_52Voc5HUjXnO270Qu5cRJhT5ZIeMOnLLAGXkKM-RL-YpsBLk0SJafDua32P-X1481Y-NWkAPMx46VQH6NS1a5HgEWmYQcGEHrfze3IzsOQO43M-wBvEWjzAolQJ_thiW5ny3M-3TlT6zTJM6P03JF_zOCPGflNpjLTOj0ZEq8HQMOAtnHQNhHCt5kowIMApzEOG1fmHQs5qy6RDnWh7yFnDQS6aIB11CgLBXTtAvnC3WS6IZUHvNuAFyP_T2s91Q_rC-91RcEyhKMXqC8QSIdRA0iNfyU_KsVFS-sdtaGcRGh10aD6OMR3RmvE_iTKDJEnq9TqFwJZvm2H8oDBH-KwXxI3S85_eZWXViSobuXqGcf2kFohZJZeQp5oZ9chihmpPNN8R0SpEsFbp4IVj5VmecTkLGBtvPE8bqsIYD1p2SXY_GAUP9MSSkM-jTZBsx5-JaOhn-t-FemZ5XTd4eZIRhETccflgB6AVDdDInVeUwRjn-wAiy57oInrXbMQV8BGNoUgd9KxC6tDr4ZPYzxElkBzktO6w5u_H_RRYVYkuZD_JZZ-wCkITPyrT86iffxxFbNFsxxTqAzeLSzCEqqDezzesaP_hsZ2U4LC116LxCBr475LMRCPo1xVW2IVNgfPwPvrb2rQ63kXpr6dviLcBHNl0M45gRbDE8Gttcu_E_lFwUH6xFzEwkDWQO7NtA6nOgSR5V6CahtBFdd7ANvTRiwGSHHw8gtuFa5OgYnj3W0_bpbLOc3gUjGfeqiI9z1Gf3CsG2yM59m_CX_tPVsNlO_1SULQ7nThbDyLxZpdAFY4OCpeuhFcO6a8dOnZbEsIDTRy_Kl12",
+          "summary": []
+        },
+        {
+          "id": "ws_0d12ea6ddcd68228006b1af93dde3087d0998bac1b820e9b93",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "open_page",
+            "url": "https://rogerpope.com/"
+          }
+        },
+        {
+          "id": "rs_0d12ea6ddcd68228006b1af93f692487d0a594f229a20228d0",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvlFkGaA0l6S3wLFkzbbelQ4uHmLvGBIhxOAvi2BTAi-6LofpScIWFtDrAd7CSM7H3qaLWH5gaLsuA8RJGTMxDdxc-Zpz9BWgGvExbndbeCVyJkfjz4Sv-P2sCivuLpqpyE_ae8cBkmSJu27jVSlToN8Ti31yt7Iqo09RzJ_MIwC8BV7VjCiA4Ur8pWnVO52-XgSVTkW5tphpZVcU2jSb3Tbx22Hn0o6qNyrq22FFoUuYf7D2Qgnk8kk8IPRFlYsVhG5F7Set2ZF8Qlmq5x2_S0Ifbxj1rRn5J5SOnbQHY9-eMJy0Cxll5m9gFN6Ut-_TTgLp3xpJ74YpnjzkP9I1Mu_koSz383kJ2xIGPEYYhVH8IMxiYSjkii-AWvImHaDgOUKfYuUOpx9x1VpWyD2q5SCbeqtkgRxlxb4bNc5F7B4MQ-CMiYD3LIuNmww_276nirbge0KmV1NY-PTrL08hOlwsiQB89MntMfIUBZ_Vbp8XqKYKy8ryrlxG73RVSip5cGZJL_q1X2CeOGlpu_7l_BqbCFhj-BhFbgWoq7DU2X9UT8K0Vl7PHg46xexD2tzjTkk9xhf-KXvxfhpLB7UeMuxzJINipbpiBvG5mBSskocDkOOUkW7lxx4oc4R8YRJchlkmceQMK10AyapKa_AXnEk9kb3X6_EH-AUmZWKYgOIzzQx1IedMtjues-jUyZD5BlHlypIbwHo6bYEX5JrxfqUkhzxGSNH8-YKwGBM4lTpZ1KXza1OXBuKq0q_-E2eSwIfe0kuXvIlyZ5ObAIuimWmzyRfNyqf393MhPknlOQ0cayiGP8BAQj6DmaZodmEBZLGHMFLmXNC_zf3aPWPAqJCnw53YoFV2P6m-cHydjQQr4ldtwP_QH8QJyxpSjsWf73UdHjgJOrVojqnc0aXVDDVjoMLxEP9CnbwRMIv9DOrMK3-Mf0Qo1LEn-Ju5Hm7c8VMWAr6f-Vpq2gNuGP6RP3w1Pf9nhQEpD4gswENKS7xDaj-QxbxiUwH0lKGSzwqVUryh31uvl4rTDWi4nXH-I2V6Wk74QbFId6T2-bsmec6Wq3aEYbxz9f7fFZxD6EO_837KzpxyfNXz0jmwRrorphwwj0WTinhjtISSVF-8CXal2IJmumQ4qs2I1nPOhmy06MMjR_mvKEXL9MpTu9jN0RE4gyA5FzdQfoj9u1NDsFn1MWYD2b53AxKF4Wq7tgLasQetXUWtIzMdeK18So1mIwYEtHhuouctMk4jhlhKfPXqKMlMFJ42LcN4NTNcBVzS8VLeh0DD6XwX1AK_i3kOO4Y0h7wqubX6INHqccJinqc1CBjJwVXRc1o9b-gtVdd02Zyx-EfZlgY8Adqz4XEzwOhXH2nX99NswF50wmnKtid-KRXiRAxIqEFoHLzbrVqoNhAf787nM-1bV-9vM6FoJaHm07yCBsTlAFAd0T1tPWenNEFeMki1S7_d0-my5IatjrruLkzdTYT4LADiIuHkJWsDLoLGg2lM_eQNHaec2ev-S50XJpElcdFPTdxhSngXf4LNRTh5TXF7fT_nMyU_fGWw6r8ZRswsvd1UML7k0Jitz8_Oymfkgopj6PHLnxViGSTjWx9RdF1Ygi362UMcPIlxbgSgbCKAcCZfVRsFSr3K1HZxH-C6JI2Y_4N0f239Yp3kg6TE3v5d-8fC2-b4XRo6pD25vSWaoI1XFlj8S7EiSPoOxGcw-b4XFZSJdqXLEor8wgmnWLNczNAFDmCcTqaxuYXbXdWk6BJtlGr_GarW0YZc1MjlPqLB7eZP4WlKQhLcuiCJ8waYezcoqpbaaAfT4GcUTDm5duo3W7e9OPaSp_8uonjKPGilchwd3GVM-7yN0-45mr_Qcm0npKtbsZy-JqJln92I2GmEWPaNDDvGeF_A8l0bsxE5fRb6Fpz-ckQCa3c2dIOgsLK0WrUe8DWrtbVCDr47nqwWIYFC-5pTVZWeGUmgpNQrKPaDv3HN-9Bifzjq6qLMgtsycfIJTxK9tbFOx-KMmqN7XhArDo-e8qheby_upxo0v2CCH4RFqpd9kTrmYndcWH7zJQf-MhtYONTGWqPF5hKiWwKtF84ef3Y1vnxB2wBawGSTy9nlHm7h-6i3Vkp7KeNTmyg95In2yjB_xD99qMzLpzeoNq1yfCRbQvwSkQyeEgN_GdZqp0zPnnAX8BNLycMK51UKjVuoTx1oYdRESQncYgTlmFxn4BWzlkPGyW5xbpplWkEqo87OVcUi6HbBID7PnK2kw7-FvOz1wPja0QkxBVJbrpnDhJ19Z_aFWFRlLS0RAE4OC9UokvgbG32Eh9YoAISawoLGBnrETqYZLExAJssX1QltZiTcgvgfmoCPWv4D0BB9rVKNKfnr3knbbH9qfJ9ZzgHaUKVAWavmRUoQUJwLerZA5Hlll0D9Hqmuz8DSh5wzy2dxeC-yyRPPeCZ0rK_-MxEGt5TsukKUmTrydYlaoo_M2S2LlPh9gMDjUNpneYIMqL4J3lyHo7o550MYEsMa34ngEew6vqwy0XYzE_ZePFhJCeGL_oybHIEnC-6dAeoKckiw8vUSKi5ET7R3Od5xzfkhbVPdSMZq83Z5coFOan2F58y8GKSN4x0xt5O1Q7-PCi2-huYhBI_SD5y8cAld3U2O93DwFD_p-D_X_vOR04-ttkgoPgtRXbLju_XtwFfMHhM9FyCx79MfJh5Mb5mdyH-B2vox_saI5I6sa48M7jHmAn2YfhivqdQ8sI3ryZRSa700acdXlYLBlyXYSsUAmWPSm2guOQ6KMiobNjNj505-djZlVNt4OU5lZYXA5ZZGFpTu4NByFOo-9TkAGFA5phGck8vGAdp40qFJXn_ue27jn5rhDb8BQniPdSYkIlh4zjRD3zz01aeHgXFkJTchjfcwX1J89uQ5s0tXRLLk5MwW2o7I8c1PmtJpqxPknbRDtA2uZ4u2IeaCAMdJ29UwbLa2om9dvyxZVx3e7e1W950u10-xWJq-83if7XAnKUBwG-Bi6fX50r2JM38QozPriNBjxtJXxZCWJ1J8nUIZdCsui_1VgM27GQoNY9o9LLSV9IsuJ2RAX9s_Wd8lpqhjlg0SKJ2B_YB7VIAXKJfbq1OiFX7iOv3JpHPXVPnKvi8Odup1RaoiySoP5p04fnmiXSapNxW3Zn8OR_09v-yf6KcxZDYDk84ub_t7__zm_yIRIEY8tMd26LRBTdj6wpaV7oighk5IkRYg2nmG4PFCDIZP5okRmqSgungCWs4Y8aWfmPEchgXY2zEN9GRKc5_FbxKsT1tB6eTwlr0jC-k50-FCnh4vGa4GPN0FIHjkJ_cVH5xCpsyL5u912pOBt-i3ItLayy3S91bnx3TIOVZ1-K6LpzXz60Oo57hXCZ1cq_Cx7SnbEGbmZMFx9H-JN8uTjj2uGBCPPSKk6xSKraLUNskLLag1wR1FKBz7I-ZdYvVu3q-OjTdBgYmDluVb1j4Y3POaBE1EO5dtAac5t2nWD-48IanSGIqYQVPOvvaxNffz-4boTNrJeIojZKUMlMnyOXIXtY_jzkt8A_6iG3M_qWLcxJ0AXlobggy-oc3HoXi81oVOJWNw1cT-dGGGV-UWBz-YQfGb2C9fWMmuhKFg2pI28e-is4WfCQ_gIkM8HLE7bFKIoSO7nQgpzqoJXtwJaPieqA9rSsrcX_5cHHCZCwCnvVRLjbfSyGo-VYOAPhywyLLOV-jz1VtfBnosuRl2KKFohI0xd3p_GYS78DOx6M-kLhtmi3iHaDO1laSu6HVrOSJb6AbadhCJSieLiHIsCt949blQ1fr5ehfGtavnxHKAcZzDmY-vbCRsjoAaIeVsXzUgi5qID4oxZSA31igvVxWdyGuhXVmlGFF-E57oZq-1ivCFIPic_7Na7R9Mg2LpuIBi6inLDHEC3kiedYX5OvdbUU8msUK7PbsmpR5hT4re5AbspsBU1GQqCXxYauWwrlHnI82DJYT2I9VwuRjC4lCXxlzdbbpPdbOMHRImvICmtGHZsAWUFNwxlliaUhFewCsEkrowyB0q88WM0uqcbmFYJRbZp8DkmI7eEZekRHx2sw-6GKxSCmBidm6FN2V6M8oWN7rTZyd8BQXM0k_Z4R-jj1fyakEyVbue_agW7xJMP7pGd9T1zr0RENd5PCgtTFAw1dQE2WIDMqA-3YslsLd_E3pueiP0f4vP2OJ_vC2CY2ib7fKzewgD3j33xA7JY99oni136oRaqB7cu0rmS7T4DaBvOryhWYikeA2njde9j3N2CCJelTkZH92hLsMFJq6",
+          "summary": []
+        },
+        {
+          "id": "msg_0d12ea6ddcd68228006b1af9403ab487d0b8e34e04b51f703c",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 369,
+                  "start_index": 306,
+                  "title": "Drury Porter Eyecare | Russell Square Independent Opticians",
+                  "url": "https://druryportereyecare.co.uk/"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 644,
+                  "start_index": 603,
+                  "title": "Independent Opticians London W1 | Roger Pope & Partners",
+                  "url": "https://rogerpope.com/"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 946,
+                  "start_index": 881,
+                  "title": "Kensington Eye Centre | Independent Opticians, Kensington W8",
+                  "url": "https://kensingtoneyecentre.co.uk/"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1311,
+                  "start_index": 1216,
+                  "title": "Opticians Leadenhall Street | Eye Test, Hearing Test & Ear Wax Removal – Leightons",
+                  "url": "https://www.leightons.co.uk/pages/leadenhall-street-opticians-audiologists"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1689,
+                  "start_index": 1619,
+                  "title": "Find an opticians in London | Specsavers UK",
+                  "url": "https://www.specsavers.co.uk/opticians-in-london"
+                }
+              ],
+              "logprobs": [],
+              "text": "Here are a few options, depending on what you’re after:\n\n- **Drury Porter Eyecare — Russell Square (WC1N):** Independent practice with routine eye tests, advanced diagnostic testing and contact-lens care. You can [book an eye test online](https://druryportereyecare.mysight.uk/) or call **020 7837 3276**. ([druryportereyecare.co.uk](https://druryportereyecare.co.uk/))\n- **Roger Pope & Partners — Marylebone (W1G):** Independent opticians focused on personal service and carefully fitted frames. Appointments are required; use their [exam-booking page](https://rogerpope.com/) or contact the practice. ([rogerpope.com](https://rogerpope.com/))\n- **Kensington Eye Centre — Kensington (W8):** Independent, with eye examinations, OCT retinal scans and an on-site lab. Request an appointment through their [booking page](https://kensingtoneyecentre.co.uk/) or call **020 7937 8282**. ([kensingtoneyecentre.co.uk](https://kensingtoneyecentre.co.uk/))\n- **Leightons — Leadenhall Street (EC3):** Handy for the City; offers standard and enhanced eye tests, plus contact-lens and dry-eye services. You can check appointments via its [branch page](https://www.leightons.co.uk/pages/leadenhall-street-opticians-audiologists). ([leightons.co.uk](https://www.leightons.co.uk/pages/leadenhall-street-opticians-audiologists))\n- **Specsavers or Vision Express:** Useful if you want to compare nearby branches and appointment times. Browse London locations and book through the [Specsavers store finder](https://www.specsavers.co.uk/opticians-in-london) or [Vision Express London page](https://www.visionexpress.com/opticians/london). ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-london))\n\nCheck the appointment type and any fee when booking. If you tell me your **postcode or nearest Tube station**, I can narrow this down to nearby choices."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 21264,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4340
+        },
+        "output_tokens": 790,
+        "output_tokens_details": {
+          "reasoning_tokens": 336
+        },
+        "total_tokens": 22054
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "Here are a few options, depending on what you’re after:\n\n- **Drury Porter Eyecare — Russell Square (WC1N):** Independent practice with routine eye tests, advanced diagnostic testing and contact-lens care. You can [book an eye test online](https://druryportereyecare.mysight.uk/) or call **020 7837 3276**. ([druryportereyecare.co.uk](https://druryportereyecare.co.uk/))\n- **Roger Pope & Partners — Marylebone (W1G):** Independent opticians focused on personal service and carefully fitted frames. Appointments are required; use their [exam-booking page](https://rogerpope.com/) or contact the practice. ([rogerpope.com](https://rogerpope.com/))\n- **Kensington Eye Centre — Kensington (W8):** Independent, with eye examinations, OCT retinal scans and an on-site lab. Request an appointment through their [booking page](https://kensingtoneyecentre.co.uk/) or call **020 7937 8282**. ([kensingtoneyecentre.co.uk](https://kensingtoneyecentre.co.uk/))\n- **Leightons — Leadenhall Street (EC3):** Handy for the City; offers standard and enhanced eye tests, plus contact-lens and dry-eye services. You can check appointments via its [branch page](https://www.leightons.co.uk/pages/leadenhall-street-opticians-audiologists). ([leightons.co.uk](https://www.leightons.co.uk/pages/leadenhall-street-opticians-audiologists))\n- **Specsavers or Vision Express:** Useful if you want to compare nearby branches and appointment times. Browse London locations and book through the [Specsavers store finder](https://www.specsavers.co.uk/opticians-in-london) or [Vision Express London page](https://www.visionexpress.com/opticians/london). ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-london))\n\nCheck the appointment type and any fee when booking. If you tell me your **postcode or nearest Tube station**, I can narrow this down to nearby choices."
+    }
+  }
+}

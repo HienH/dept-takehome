@@ -1,0 +1,147 @@
+{
+  "answerId": "opticians-near-me--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:45+00:00",
+  "usage": {
+    "inputTokens": 3366,
+    "outputTokens": 2998,
+    "reasoningTokens": 1803,
+    "searchCalls": 0,
+    "costUsd": 0.036712,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Whitby & Co. Optician",
+        "Safarian & Simon Opticians",
+        "Unia Opticians",
+        "Hodd Barnes & Dickins",
+        "OPTIX Opticians",
+        "Auerbach & Steele",
+        "Cubitts",
+        "Ace & Tate",
+        "David Clulow Opticians",
+        "Boots Opticians",
+        "Vision Express",
+        "Specsavers"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "Almost all of the options below allow you to book appointments directly online.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "They offer comprehensive exams with 3D OCT retinal scans, dry eye clinics, emergency appointments, and curated frames (like Moscot, Lindberg, and Tom Ford).",
+          "kind": "service",
+          "business": "Whitby & Co. Optician",
+          "aboutBrand": false
+        },
+        {
+          "text": "You can book specific optometrists or styling sessions online.",
+          "kind": "service",
+          "business": "Whitby & Co. Optician",
+          "aboutBrand": false
+        },
+        {
+          "text": "They offer advanced imaging (Optomap and OCT scans), specialized dry eye treatments, complex contact lens fittings, and both private and NHS sight tests.",
+          "kind": "service",
+          "business": "Safarian & Simon Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "quality independent European eyewear brands like Orgreen and Etnia Barcelona",
+          "kind": "service",
+          "business": "Unia Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Both feature modern retinal scanning equipment, designer frames, and quick/same-day lens services.",
+          "kind": "service",
+          "business": "Hodd Barnes & Dickins",
+          "aboutBrand": false
+        },
+        {
+          "text": "Both feature modern retinal scanning equipment, designer frames, and quick/same-day lens services.",
+          "kind": "service",
+          "business": "OPTIX Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "a fashion-forward selection of frames",
+          "kind": "service",
+          "business": "Auerbach & Steele",
+          "aboutBrand": false
+        },
+        {
+          "text": "Cubitts offers routine and OCT eye exams paired with Zeiss lenses and their own handmade, classically styled frames (with multiple size/fit options and bespoke services).",
+          "kind": "service",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "trendy, affordable frames (starting around £145 including prescription lenses)",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "They offer straightforward online booking for eye tests across their London stores.",
+          "kind": "service",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "a wide range of designer frames (Oliver Peoples, Chanel, Lindberg)",
+          "kind": "service",
+          "business": "David Clulow Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Their concessions inside John Lewis stores offer a £45 \"Premium Eye Test\" that includes 3D OCT imaging (or free if you qualify for NHS funding).",
+          "kind": "price",
+          "business": "David Clulow Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "All three have quick online booking portals.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Many independent practices and chains (like Cubitts, David Clulow, and Specsavers) offer an Optical Coherence Tomography (OCT) scan—either included or for an extra £10–£20.",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "make sure to check that the independent clinic you choose accepts NHS patients before booking—chains and clinics like Safarian & Simon do.",
+          "kind": "service",
+          "business": "Safarian & Simon Opticians",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Cubitts",
+      "pickIsBrand": false,
+      "reasons": [
+        "unhurried exams (40 minutes routine, 60 minutes with 3D OCT)",
+        "zero hard sell",
+        "saves prescription and PD to online account",
+        "better-quality eyewear for the money",
+        "convenient branches across London and open on weekends"
+      ]
+    }
+  }
+}

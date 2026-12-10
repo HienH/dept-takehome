@@ -1,0 +1,613 @@
+{
+  "answerId": "drivers-eye-test--gemini--run3",
+  "questionId": "drivers-eye-test",
+  "engine": "gemini",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:15:44+00:00",
+  "prompt": "Where can I get an eye test in Leeds to check my vision meets the standard for driving?",
+  "attempts": 1,
+  "reply": {
+    "text": "Where you should go in Leeds depends on whether you want a **general check for peace of mind**, an **official DVLA-referred test**, or an **HGV/bus (Group 2) medical**.\n\n### 1. For a routine check (car or motorcycle drivers)\nAny registered optician in Leeds can test your visual acuity and peripheral vision during a standard eye examination and confirm whether you meet the UK driving standard. Just mention when booking or at the start of your appointment that you want to check your vision for driving.\n\n**Leeds City Centre options:**\n* **Specsavers** – Unit 3, Merton House, 80 Albion Street, LS1 6AD (with another branch nearby at Crown Point Retail Park, plus suburban branches across Leeds).\n* **Boots Opticians** – 87–91 Albion Street, LS1 6AG.\n* **Vision Express** – Trinity Leeds Shopping Centre (2nd floor, 312 Albion Street).\n* **Independent opticians** – **Yorkshire Eye Clinic** (79 Albion Street) and **David H Myers Opticians** (72–74 Albion Street, LS1 6AD).\n\n**Outside the city centre:**\n* **Bayfields Opticians** has branches in **Headingley** (14 Otley Road, LS6 2AD), **Yeadon** (93 High Street, LS19 7TA), and **Garforth**.\n* **Supermarket opticians** (such as Asda Opticians and Tesco/Vision Express in larger Leeds stores) also provide standard sight tests.\n\n*Cost:* Standard private eye tests typically cost around £24–£25 at high-street chains (or free if you qualify for an NHS-funded test, such as being aged 60 or over).\n\n---\n\n### 2. If the DVLA has asked you to take an official eyesight test\nIf you declared a medical condition affecting your vision and received a letter from the DVLA asking you to be tested:\n* **Specsavers** is the DVLA’s sole contracted partner for official DVLA visual acuity and visual field tests.\n* You **cannot** book this at just any Specsavers branch, as only stores equipped with DVLA-approved visual field machines can perform it. Your DVLA letter will contain an **M reference number** and tell you which participating Leeds branches to book with.\n* The DVLA covers the cost of this test. (If you pay to take an assessment at a different optician, it must include an *Esterman visual field test*, and the DVLA does not guarantee it will accept outside results.)\n\n---\n\n### 3. If you are applying for or renewing an HGV, LGV, or bus licence (Group 2 / D4)\nLorry and bus drivers face stricter eyesight standards and require a **D4 medical form** signed by a doctor.\n* Many driver-medical clinics include the Snellen eye check within the medical appointment—for example, **Just Health** (Gelderd Lane, Holbeck, LS12 6AL) offers D4 medicals including the vision check.\n* Alternatively, if you have already booked a D4 medical that doesn't include the eye section (or you wear glasses/have prescription queries), any local optician can complete the vision section of your D4 form before your doctor's appointment.\n\n---\n\n### Quick check: What is the UK driving standard?\nFor cars and motorcycles, you must:\n1. Be able to read a post-2001 car number plate from **20 metres** in good daylight (wearing glasses or contact lenses if you need them).\n2. Have a visual acuity of at least **0.5 (6/12)** on the Snellen chart using both eyes together.\n3. Have an adequate field of peripheral vision.\n\nIf you wear glasses or contact lenses, bring them (along with your current prescription, if you have it) to your appointment.",
+    "citations": [
+      {
+        "url": "https://www.gov.uk/driving-eyesight-rules",
+        "domain": "gov.uk",
+        "title": "www.gov.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://winstanleyandson.co.uk/guides/driving-eyesight-rules/",
+        "domain": "winstanleyandson.co.uk",
+        "title": "winstanleyandson.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/stores/leedscrownpoint",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://eyetestcost.com/opticians/leeds/specsavers-leeds-tp6q6",
+        "domain": "eyetestcost.com",
+        "title": "eyetestcost.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://yorkshireeyeclinic.co.uk/",
+        "domain": "yorkshireeyeclinic.co.uk",
+        "title": "yorkshireeyeclinic.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://davidhmyers.com/branch/leeds/",
+        "domain": "davidhmyers.com",
+        "title": "davidhmyers.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bayfieldsopticians.com/practices/headingley/",
+        "domain": "bayfieldsopticians.com",
+        "title": "bayfieldsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/services/service-directory/bayfields-opticians/N11003216",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.bayfieldsopticians.com/location/yeadon",
+        "domain": "trustpilot.com",
+        "title": "trustpilot.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bayfieldsopticians.com/practices/garforth/",
+        "domain": "bayfieldsopticians.com",
+        "title": "bayfieldsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/locations/leeds",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/eye-test/what-happens-in-a-dvla-eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://mydrivermedical.co.uk/faq",
+        "domain": "mydrivermedical.co.uk",
+        "title": "mydrivermedical.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://just-health.co.uk/lgv-psv-d4-hgv-medical-leeds/",
+        "domain": "just-health.co.uk",
+        "title": "just-health.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://just-health.co.uk/driver-medical-eye-test/",
+        "domain": "just-health.co.uk",
+        "title": "just-health.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://d4drivers.uk/2024/10/03/driving-and-vision/",
+        "domain": "d4drivers.uk",
+        "title": "d4drivers.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.theeyedr.co.uk/blog/driving-eyesight-standards-uk/",
+        "domain": "theeyedr.co.uk",
+        "title": "theeyedr.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.leightons.co.uk/pages/dvla-eye-test",
+        "domain": "leightons.co.uk",
+        "title": "leightons.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://lambdamedical.co.uk/our_courses/dvla-d4-driver-medical/",
+        "domain": "lambdamedical.co.uk",
+        "title": "lambdamedical.co.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Bayfields Opticians Leeds",
+      "UK driving eyesight test optician",
+      "eye test for driving Leeds",
+      "Specsavers Leeds DVLA eye test",
+      "D4 driver medical Leeds eye test",
+      "opticians Leeds city centre eye test"
+    ],
+    "usage": {
+      "inputTokens": 238,
+      "outputTokens": 2600,
+      "reasoningTokens": 1450,
+      "searchCalls": 6,
+      "costUsd": 0.103857,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Where can I get an eye test in Leeds to check my vision meets the standard for driving?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "Where you should go in Leeds depends on whether you want a **general check for peace of mind**, an **official DVLA-referred test**, or an **HGV/bus (Group 2) medical**.\n\n### 1. For a routine check (car or motorcycle drivers)\nAny registered optician in Leeds can test your visual acuity and peripheral vision during a standard eye examination and confirm whether you meet the UK driving standard. Just mention when booking or at the start of your appointment that you want to check your vision for driving.\n\n**Leeds City Centre options:**\n* **Specsavers** – Unit 3, Merton House, 80 Albion Street, LS1 6AD (with another branch nearby at Crown Point Retail Park, plus suburban branches across Leeds).\n* **Boots Opticians** – 87–91 Albion Street, LS1 6AG.\n* **Vision Express** – Trinity Leeds Shopping Centre (2nd floor, 312 Albion Street).\n* **Independent opticians** – **Yorkshire Eye Clinic** (79 Albion Street) and **David H Myers Opticians** (72–74 Albion Street, LS1 6AD).\n\n**Outside the city centre:**\n* **Bayfields Opticians** has branches in **Headingley** (14 Otley Road, LS6 2AD), **Yeadon** (93 High Street, LS19 7TA), and **Garforth**.\n* **Supermarket opticians** (such as Asda Opticians and Tesco/Vision Express in larger Leeds stores) also provide standard sight tests.\n\n*Cost:* Standard private eye tests typically cost around £24–£25 at high-street chains (or free if you qualify for an NHS-funded test, such as being aged 60 or over).\n\n---\n\n### 2. If the DVLA has asked you to take an official eyesight test\nIf you declared a medical condition affecting your vision and received a letter from the DVLA asking you to be tested:\n* **Specsavers** is the DVLA’s sole contracted partner for official DVLA visual acuity and visual field tests.\n* You **cannot** book this at just any Specsavers branch, as only stores equipped with DVLA-approved visual field machines can perform it. Your DVLA letter will contain an **M reference number** and tell you which participating Leeds branches to book with.\n* The DVLA covers the cost of this test. (If you pay to take an assessment at a different optician, it must include an *Esterman visual field test*, and the DVLA does not guarantee it will accept outside results.)\n\n---\n\n### 3. If you are applying for or renewing an HGV, LGV, or bus licence (Group 2 / D4)\nLorry and bus drivers face stricter eyesight standards and require a **D4 medical form** signed by a doctor.\n* Many driver-medical clinics include the Snellen eye check within the medical appointment—for example, **Just Health** (Gelderd Lane, Holbeck, LS12 6AL) offers D4 medicals including the vision check.\n* Alternatively, if you have already booked a D4 medical that doesn't include the eye section (or you wear glasses/have prescription queries), any local optician can complete the vision section of your D4 form before your doctor's appointment.\n\n---\n\n### Quick check: What is the UK driving standard?\nFor cars and motorcycles, you must:\n1. Be able to read a post-2001 car number plate from **20 metres** in good daylight (wearing glasses or contact lenses if you need them).\n2. Have a visual acuity of at least **0.5 (6/12)** on the Snellen chart using both eyes together.\n3. Have an adequate field of peripheral vision.\n\nIf you wear glasses or contact lenses, bring them (along with your current prescription, if you have it) to your appointment.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 20:15:44 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=16436",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "Where you should go in Leeds depends on whether you want a **general check for peace of mind**, an **official DVLA-referred test**, or an **HGV/bus (Group 2) medical**.\n\n### 1. For a routine check (car or motorcycle drivers)\nAny registered optician in Leeds can test your visual acuity and peripheral vision during a standard eye examination and confirm whether you meet the UK driving standard. Just mention when booking or at the start of your appointment that you want to check your vision for driving.\n\n**Leeds City Centre options:**\n* **Specsavers** – Unit 3, Merton House, 80 Albion Street, LS1 6AD (with another branch nearby at Crown Point Retail Park, plus suburban branches across Leeds).\n* **Boots Opticians** – 87–91 Albion Street, LS1 6AG.\n* **Vision Express** – Trinity Leeds Shopping Centre (2nd floor, 312 Albion Street).\n* **Independent opticians** – **Yorkshire Eye Clinic** (79 Albion Street) and **David H Myers Opticians** (72–74 Albion Street, LS1 6AD).\n\n**Outside the city centre:**\n* **Bayfields Opticians** has branches in **Headingley** (14 Otley Road, LS6 2AD), **Yeadon** (93 High Street, LS19 7TA), and **Garforth**.\n* **Supermarket opticians** (such as Asda Opticians and Tesco/Vision Express in larger Leeds stores) also provide standard sight tests.\n\n*Cost:* Standard private eye tests typically cost around £24–£25 at high-street chains (or free if you qualify for an NHS-funded test, such as being aged 60 or over).\n\n---\n\n### 2. If the DVLA has asked you to take an official eyesight test\nIf you declared a medical condition affecting your vision and received a letter from the DVLA asking you to be tested:\n* **Specsavers** is the DVLA’s sole contracted partner for official DVLA visual acuity and visual field tests.\n* You **cannot** book this at just any Specsavers branch, as only stores equipped with DVLA-approved visual field machines can perform it. Your DVLA letter will contain an **M reference number** and tell you which participating Leeds branches to book with.\n* The DVLA covers the cost of this test. (If you pay to take an assessment at a different optician, it must include an *Esterman visual field test*, and the DVLA does not guarantee it will accept outside results.)\n\n---\n\n### 3. If you are applying for or renewing an HGV, LGV, or bus licence (Group 2 / D4)\nLorry and bus drivers face stricter eyesight standards and require a **D4 medical form** signed by a doctor.\n* Many driver-medical clinics include the Snellen eye check within the medical appointment—for example, **Just Health** (Gelderd Lane, Holbeck, LS12 6AL) offers D4 medicals including the vision check.\n* Alternatively, if you have already booked a D4 medical that doesn't include the eye section (or you wear glasses/have prescription queries), any local optician can complete the vision section of your D4 form before your doctor's appointment.\n\n---\n\n### Quick check: What is the UK driving standard?\nFor cars and motorcycles, you must:\n1. Be able to read a post-2001 car number plate from **20 metres** in good daylight (wearing glasses or contact lenses if you need them).\n2. Have a visual acuity of at least **0.5 (6/12)** on the Snellen chart using both eyes together.\n3. Have an adequate field of peripheral vision.\n\nIf you wear glasses or contact lenses, bring them (along with your current prescription, if you have it) to your appointment.",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Bayfields+Opticians+Leeds&client=app-vertex-grounding&safesearch=active\">Bayfields Opticians Leeds</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=UK+driving+eyesight+test+optician&client=app-vertex-grounding&safesearch=active\">UK driving eyesight test optician</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=eye+test+for+driving+Leeds&client=app-vertex-grounding&safesearch=active\">eye test for driving Leeds</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Specsavers+Leeds+DVLA+eye+test&client=app-vertex-grounding&safesearch=active\">Specsavers Leeds DVLA eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=D4+driver+medical+Leeds+eye+test&client=app-vertex-grounding&safesearch=active\">D4 driver medical Leeds eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=opticians+Leeds+city+centre+eye+test&client=app-vertex-grounding&safesearch=active\">opticians Leeds city centre eye test</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEl9HueLbM0nXfJ3yywoLhornAD6JcTz1iSk15qTmHigYgCNHjRilKOxQrOM0T6x2zkmfWf6M_Ql9b2E_1GXlPoSIplRu2UQx2UCuByhjmi-lmFtvbvYWJTSIpGvRhd",
+                  "title": "www.gov.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEkMc2oOl_WYVGA_JntiLXfb-HzUia0t6Zr8DZfyYgp_rwQ8QvqWo8la68x_QogOoXDxkBEwkTDimf4-gUNvPvfuDEjrP-8ulNpD6gz5SKAdSPPj4nKo2YKapfAII7e6sDPYY5mYLFkqalCPbKGLO-h8A=",
+                  "title": "winstanleyandson.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuPwAzydV62vdQRz9aFvPqMp05fM_hJ_K5dHeP46w505VfAlddBuxKFwUwfxUQsgwPPSurx8F3WX3_Ua-LxVjtAk3cvsIzSx_pWU_JpJSG_S9KFcJc4UK-3WqSB-ivrn6SRUjYIVYeJAM=",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoQ5nMfZUJ49YiF4-wCPfyPNy_xsD_xB2TTDwH84rTtkswtC9a7SNVX8PkE_Y5aB7ZZv52mjHeG-eMFepQSEwKoF0cUXVztctGznvakRG2uSQU3MPdJ-7u22RCyxu8JozdF73i23WX8CJGSknBVvHhf-lRvQ==",
+                  "title": "eyetestcost.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL96JE-LpC6MlxpTSkwb9PfpGnlW680Aw2xB7Q69dDuqe6CZQXoXyaXsQLmyoJMNFgcIW_Zq0WTycY13TJGD4Ma4Jm3QZsz1r2LFSiF2lVnE-IA6laJKVJvXcTk4GNCtp3GkDTeVpgpS_DM-zGuhkDiU6ttTY22UprnB8=",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhR4flWJkeHQypgRqlQhg0M6lkgqI2F8hoL2eoLYrubDlnm96mil5Y0QtOHdnMbUzPLHJv2HylNJyaz9X5eVrU9cTLChTVGafqBGBVHTCxazZYur93LQktjawY4wG-Q0qR-s7YLRFe9uoq4kj2lXej",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV-AjCAEnby0FOPiZiy1o0j1-I4f6ccz8XhXcudNVMRYUa3W7ExeSRGG_AZo2B4MWNxfaNFnBQ1otM8zeQVcLYtZGAbXDCA4MLB5ZrVsV-LEUZlwZRSg==",
+                  "title": "yorkshireeyeclinic.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIfmcsi8MzxAOrjasiw5MBTmmhJIM5Ga9j2YiW0fBrYJBzhRwCZw_VzpZ_jwZnADlDZAYo7nkHoOOx1JDAG16bIIznC27st73PJI8vrgYcfu_dcAHUiUigx_s=",
+                  "title": "davidhmyers.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfE88ixFW45AbNQwp5d-J9C9_7G2ftu0K3y6ggtB0MvV7ZgippR7NSeithgRRFrvq087SiAW_jC5Cp7Wy_o7xUysW6uLHeHVC3sxkIR_swev-dQ-1bA5FhhrhTD1jd3MN_Cv3n1IEP8MYdXIMAYw==",
+                  "title": "bayfieldsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLXYNhCwDYnLmSrNPbRllz8XHMDP4ID8NdC0Gww_nWJbRl_4GjcdnQ6FxLJxKxw5G1ytOUNP9xDW9tDzowXKg3qONCL8YA_3HGqUFXDH51UI6LCIbvtZY9BBzkWG_zwbweIfdoXWlIWb882bMRgdP8hxUTVpMF4GQwuNLR-dPlzKs=",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6trzvBzq34WP7mWmDCvMyIzDGupCFuAWJWbiX75N2jooxpeGXItMUEkXq23tCrIsF5pjrmkullM8o7P9V19dHus2-p_3qGG3h5kNszS4T16tzlS4P30L3kmJF4HnSZBSIuYd8bQwdBKvEI8YVtevCs4pSyfVl5XomMPAzG7nNcCHT",
+                  "title": "trustpilot.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5c5vwiPnRyFjCkvY-6BucOTExFf8aFil9hWlkDS-iOPnYMXGgo_fiBfNXq0E2yuC7R7JhLrqht4Aa0yQYD9kr5oW-5dZDGsXt0C5Hdh2gGjHlGAUTe-WyA1u9Pbv08XUWWXOpR7kK5d1v9gQ=",
+                  "title": "bayfieldsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOfUYaWdNciLaJnMf3QEdhWsPaqG0iGADUba3LW3JG38auICEMUwpdPiZkG49kv9z6XHe55NSMMlDGJY9JhRneifbTfDWVsLYg4TKpxTZSkHh6bDGIIBhE3B4WPMLJ",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhwSE-SZyohznQLKRER55M8nlzOMqasSgmQGTBUank3eSi0eEN2T9gMCMfvnsBZO1w0rEgJ915VYtAxxLjUzx7iZHzbwPFM5ISPeeN3J2pqFFg2_NG_eYLy1KFynRkt3PxUW7YCFtMspZcTGgrXeaYkkmZ6OxS3gNZbg==",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVVpRk4TOC9Joc1kOcBMohtL2Jwjyo30abyOiYL7pMNEpRdcvNP6Q6u6zLQf8shmFYnjXYyuk5vL8MkWL699dJSgZigr9lcEsczmoIeheIEHwFwFUefDE=",
+                  "title": "mydrivermedical.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9PN3b6-dZlI84PpB8kOJHW-u1FjSZ14gwIot_v8JiV8Fv0D9VzuRaktpXFrjhrTUv8AspDN27vmmu5L8Gns_uYbLmNFYmFu2z657aE_Vwmn6zI7ZboSRH4gn_XjhWl3yLT8E7vrQ90k85zxK4",
+                  "title": "just-health.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHglsgN8yLly-JdvxN9EH8KbpWBIkxgICzDhQBUHvwGbaP4SuRxNwOk_5CA6kl148kH5hHAFqgNehcOM6gWlhFkf2lYRA41h0EoMKCyZ0VfFk8XKZg4SKoZRH2RKbqxUO9XjlEBKS9aMA==",
+                  "title": "just-health.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJE287ZcGXmUDY1EVpaziR2BMeB-Ck7HV0GnFrsBitPqFz7htNU-_cvj1sZf2biv8-5iQcF4AeiuLjMnSxUhCHt82hIpjTIkSIDeN2-OPFAZINFppakslbk0bG09V7PyaAGSPxX8iSAvM=",
+                  "title": "d4drivers.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgyZIMGIfDmDUQHnJIYEgeckwaIXtyqDVz-AA5wA7FHrYNeOiUgwYrhiUub6cBJehTdVMl_6Hwdp_FwyBXdknpH1YjYtYz5oIAIxmJDUhQMdQs-Yv8JAJbEJtDd5FNhR_VH0e5zmQoCM5J7Gv9V5eTQvEm",
+                  "title": "theeyedr.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRSNmk2tvd8I0zlUIZQm5ujoP4sD1i5sR9ArTu_m1OmCiFsLyJ4YGxjTtb7A6c1ClqRlAvyiu2FoLsI8vzFZlmbuEOd5QUdSn1h_IXXDJ9G0A7A-PVCIT6-uMs_Ofoq-I-sV26",
+                  "title": "leightons.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaH83fpsQuGwY91R0yilh-VWoLukPTMXlkTJJNGlecvk9huGmJ7MNMso8tpC-Ge3BMppzRky1GPFf0GPfbsxzCvro2XfxtUrxxcUwESLRQVgZvK4MuZRbvz1wF_-uT_6TPWRwYxoZRjV6MxivjCBz3VSLkgQc=",
+                  "title": "lambdamedical.co.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 225,
+                  "endIndex": 394,
+                  "text": "Any registered optician in Leeds can test your visual acuity and peripheral vision during a standard eye examination and confirm whether you meet the UK driving standard"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 540,
+                  "endIndex": 699,
+                  "text": "**Specsavers** – Unit 3, Merton House, 80 Albion Street, LS1 6AD (with another branch nearby at Crown Point Retail Park, plus suburban branches across Leeds)"
+                },
+                "groundingChunkIndices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 703,
+                  "endIndex": 757,
+                  "text": "**Boots Opticians** – 87–91 Albion Street, LS1 6AG"
+                },
+                "groundingChunkIndices": [
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 761,
+                  "endIndex": 844,
+                  "text": "**Vision Express** – Trinity Leeds Shopping Centre (2nd floor, 312 Albion Street)"
+                },
+                "groundingChunkIndices": [
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 848,
+                  "endIndex": 921,
+                  "text": "**Independent opticians** – **Yorkshire Eye Clinic** (79 Albion Street)"
+                },
+                "groundingChunkIndices": [
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 848,
+                  "endIndex": 986,
+                  "text": "**Independent opticians** – **Yorkshire Eye Clinic** (79 Albion Street) and **David H Myers Opticians** (72–74 Albion Street, LS1 6AD)"
+                },
+                "groundingChunkIndices": [
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1020,
+                  "endIndex": 1156,
+                  "text": "**Bayfields Opticians** has branches in **Headingley** (14 Otley Road, LS6 2AD), **Yeadon** (93 High Street, LS19 7TA), and **Garforth**"
+                },
+                "groundingChunkIndices": [
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1160,
+                  "endIndex": 1292,
+                  "text": "**Supermarket opticians** (such as Asda Opticians and Tesco/Vision Express in larger Leeds stores) also provide standard sight tests"
+                },
+                "groundingChunkIndices": [
+                  5,
+                  12
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1295,
+                  "endIndex": 1464,
+                  "text": "*Cost:* Standard private eye tests typically cost around £24–£25 at high-street chains (or free if you qualify for an NHS-funded test, such as being aged 60 or over)"
+                },
+                "groundingChunkIndices": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1660,
+                  "endIndex": 1769,
+                  "text": "**Specsavers** is the DVLA’s sole contracted partner for official DVLA visual acuity and visual field tests"
+                },
+                "groundingChunkIndices": [
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1773,
+                  "endIndex": 1908,
+                  "text": "You **cannot** book this at just any Specsavers branch, as only stores equipped with DVLA-approved visual field machines can perform it"
+                },
+                "groundingChunkIndices": [
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1910,
+                  "endIndex": 2026,
+                  "text": "Your DVLA letter will contain an **M reference number** and tell you which participating Leeds branches to book with"
+                },
+                "groundingChunkIndices": [
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2030,
+                  "endIndex": 2067,
+                  "text": "The DVLA covers the cost of this test"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2069,
+                  "endIndex": 2239,
+                  "text": "(If you pay to take an assessment at a different optician, it must include an *Esterman visual field test*, and the DVLA does not guarantee it will accept outside results"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2334,
+                  "endIndex": 2441,
+                  "text": "Lorry and bus drivers face stricter eyesight standards and require a **D4 medical form** signed by a doctor"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  14
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2445,
+                  "endIndex": 2644,
+                  "text": "Many driver-medical clinics include the Snellen eye check within the medical appointment—for example, **Just Health** (Gelderd Lane, Holbeck, LS12 6AL) offers D4 medicals including the vision check"
+                },
+                "groundingChunkIndices": [
+                  15,
+                  16
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2648,
+                  "endIndex": 2888,
+                  "text": "Alternatively, if you have already booked a D4 medical that doesn't include the eye section (or you wear glasses/have prescription queries), any local optician can complete the vision section of your D4 form before your doctor's appointment"
+                },
+                "groundingChunkIndices": [
+                  17
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2946,
+                  "endIndex": 2980,
+                  "text": "For cars and motorcycles, you must"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  18
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2985,
+                  "endIndex": 3118,
+                  "text": "Be able to read a post-2001 car number plate from **20 metres** in good daylight (wearing glasses or contact lenses if you need them)"
+                },
+                "groundingChunkIndices": [
+                  18,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3123,
+                  "endIndex": 3216,
+                  "text": "Have a visual acuity of at least **0.5 (6/12)** on the Snellen chart using both eyes together"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3221,
+                  "endIndex": 3264,
+                  "text": "Have an adequate field of peripheral vision"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  19
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3267,
+                  "endIndex": 3391,
+                  "text": "If you wear glasses or contact lenses, bring them (along with your current prescription, if you have it) to your appointment"
+                },
+                "groundingChunkIndices": [
+                  17,
+                  20
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "Bayfields Opticians Leeds",
+              "UK driving eyesight test optician",
+              "eye test for driving Leeds",
+              "Specsavers Leeds DVLA eye test",
+              "D4 driver medical Leeds eye test",
+              "opticians Leeds city centre eye test"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "Xwgba-7pPPHJ4t4PupSMwAo",
+      "usageMetadata": {
+        "promptTokenCount": 238,
+        "candidatesTokenCount": 1150,
+        "totalTokenCount": 2838,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 238
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1150
+          }
+        ],
+        "thoughtsTokenCount": 1450,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

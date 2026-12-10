@@ -1,0 +1,59 @@
+{
+  "answerId": "drivers-eye-test--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:16:51+00:00",
+  "usage": {
+    "inputTokens": 1875,
+    "outputTokens": 880,
+    "reasoningTokens": 612,
+    "searchCalls": 0,
+    "costUsd": 0.01255,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers, Albion Street",
+        "Boots Opticians, Trinity Leeds"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "You can book a routine eye test at either of these central Leeds opticians",
+          "kind": "service",
+          "business": "Specsavers, Albion Street",
+          "aboutBrand": true
+        },
+        {
+          "text": "You can book a routine eye test at either of these central Leeds opticians",
+          "kind": "service",
+          "business": "Boots Opticians, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "An optometrist can check your visual acuity and advise on your field of vision.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers on Albion Street",
+      "pickIsBrand": true,
+      "reasons": [
+        "offers adult eye tests",
+        "long weekday hours",
+        "weekend appointments",
+        "50% eye-test offer through 31 December 2026",
+        "convenience and value"
+      ]
+    }
+  }
+}

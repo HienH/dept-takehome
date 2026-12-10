@@ -1,0 +1,440 @@
+{
+  "answerId": "contact-lens-exam--chatgpt--run3",
+  "questionId": "contact-lens-exam",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:13:42+00:00",
+  "prompt": "Where can I book a contact lens exam in Leeds that includes a fitting and check-up?",
+  "attempts": 1,
+  "reply": {
+    "text": "For a **first fitting plus a follow-up/check-up**, these are good Leeds options:\n\n- **Yorkshire Eye Clinic** — 79 Albion Street, LS1 5AP · **0113 511 0786**. Its booking menu has a **Contact Lens Check** for new wearers wanting to trial lenses *or* existing wearers needing a check-up. You can book through the clinic’s website. ([yorkshireeyeclinic.co.uk](https://www.yorkshireeyeclinic.co.uk/?utm_source=openai))\n- **Specsavers** — several Leeds branches, including **Albion Street** (Unit 3, Merton House, LS1 6AD · **0113 244 8319**). Book a **contact lens consultation and trial** if you’re new to lenses or changing type; existing wearers can book a **contact lens health check**. ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai))\n- **Vision Express** — branches at **Trinity**, White Rose Centre and Seacroft. You can book a contact-lens appointment online or call a branch; they offer in-store fittings and check-ups. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds?utm_source=openai))\n\nWhen booking, say you want a **new contact lens fitting with a trial and follow-up check**, and ask whether the follow-up is included or charged separately. At Specsavers, for example, fitting/consultation and routine health check are listed as different appointment types. ([specsavers.co.uk](https://www.specsavers.co.uk/booking/193?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://www.yorkshireeyeclinic.co.uk/?utm_source=openai",
+        "domain": "yorkshireeyeclinic.co.uk",
+        "title": "Book an Appointment - Yorkshire Eye Clinic",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Your local opticians in Leeds | Specsavers UK",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Vision Express Opticians In Leeds | Book Your Eye Test Online | Vision Express",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/booking/193?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Book an appointment | Specsavers UK – Appointment type",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Leeds contact lens examination fitting check-up book optician",
+      "Leeds contact lens fitting appointment Boots Opticians",
+      "Leeds contact lens check and fitting Specsavers",
+      "site:specsavers.co.uk contact lens fitting aftercare contact lens check appointment Leeds",
+      "site:visionexpress.com contact lens appointment fitting aftercare check UK",
+      "site:yorkshireeyeclinic.co.uk contact lens fitting check-up Leeds"
+    ],
+    "usage": {
+      "inputTokens": 20779,
+      "outputTokens": 698,
+      "reasoningTokens": 342,
+      "searchCalls": 2,
+      "costUsd": 0.02203603,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_07fe93efee4a9160006b1b07eb3b8887d0abf5772a7e0a70f4"
+    },
+    "raw": {
+      "id": "resp_07fe93efee4a9160006b1b07eb3b8887d0abf5772a7e0a70f4",
+      "object": "response",
+      "created_at": 1796933611,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933620,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "ws_07fe93efee4a9160006b1b07ebedbc87d0bd7fe39d1faa0950",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "Leeds contact lens examination fitting check-up book optician",
+              "Leeds contact lens fitting appointment Boots Opticians",
+              "Leeds contact lens check and fitting Specsavers"
+            ],
+            "query": "Leeds contact lens examination fitting check-up book optician",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/optometry/what-we-do/contact-lens-services/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.trinityleeds.com/en/shop-listing/boots-opticians"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340"
+              },
+              {
+                "type": "url",
+                "url": "https://locations.coopervision.co.uk/leeds/leeds/gb-dss4840-200/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.paulkhoo.co.uk/contact"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yorkshireeyeclinic.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.paulkhoo.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/help/contact-us/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/leeds-glaucoma-level-2-and-ohtms-accredited-practices-1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://labourtoday.uk/images/The_Post_119.pdf#page=8"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aces-eyeclinic.co.uk/wp-content/uploads/2025/04/ACES_One_Pager_Leeds.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.jonathanwalkerassociates.com/_files/ugd/68afe0_a1f2ede7ce3e9f11d92405218fcfa184.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/wakefield-loc/wp-content/uploads/sites/63/2023/05/MECS-Leaflet-2023.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://airedaleopticians.co.uk/wp-content/uploads/2022/06/Airedale-Opticians-FEES-June-2022.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=c6QYvOWhfh0"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=7Arn42iRACQ"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1m2ldwx/local_optician_asking_for_40_for_my_prescription/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1uv4f1r/optician_recommendations_for_someone_with_a/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/MovingToTheUK/comments/1y7sfhf/how_do_you_buy_contact_lenses/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1jwysbn/can_specsavers_refuse_to_give_me_my_contact_lens/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1q694mj/can_i_get_my_contact_lens_trial_elsewhere_if_i/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_07fe93efee4a9160006b1b07ee365c87d08675dd75b4508974",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwf2HURUG7amVLfz06kd9wzv6oCJGc7vE_0s5pKjKUekKGizqD815XcuYjzoPTjrnaP26tg7qOrqaP2cLyrg1szjQloWVdwD7eNnc1HPgzDVFRCKnfU7ylvCPr72OFyApuyhQGU3Pi6h0IPWmKha72R8N5dhP7u2J4UiKLz2Oc9fugR26Y6anbZZO8fxIjJgGFIwC5tJKb2rTi-aAOq7ujGtlW3nnikxTg-tYN6H_kv0ieaujUqWSud3Kz80V6Ock2iRuc4nYOnrLoxt-yCEoakA8Bb-8ZUuzxeI5E-ux4vFXbk38YOnoAIQirxsgYi3pGLX0UQOfKECFwSf-0tZaldPvNx0-DX0ydhspwa2DeU3TqY0nJLz3F0aNJe2MDJwd-bWI0bHzSrtwLNXllB4mhq7aiwa_v_bJmn0xbStuf5-vcX3VL5MAgYQ0DIY03dsY5DpVlkZ6BcFJa3qasPp9rJj9UhDXwnLKB-jNzExr5xPy_O6s5DnNoY_MOUPgDiV1wryVWeHDRGV40dhw6cdM-JdpOWXK3tu_yux8A3lFtuaAeXP__eHXD37MsBRIrZNOzedcHahUs5oP49rBBkidq3wqc1Jq2ApvNN95PzXhVWQS1uo3QBqvCa5sfFQcPh34G4X3l2dPTbsRuNnh_zCJRl0V_LIXA-gejv0gwoCGU_emAwuiRKEItVN4E4I471oH80vouu5OewrhwgXsM1BkhDPNnMAhbThXqfxyzSo4WeGduEBUzFbsSOykMDrevqRIjsGgt_B3z2bVVkKsxg-HsjWh6B00itGKUdtmBATwB6D_8o2P3nYeiNtoc201jQHY6dBQmYBcB68nYPwTc7mvfExtyGaA_onWnagPLeo-K50omG8ui4pq1-oQpOr7RTfCYyOR-6hLCn73c1t6ac5dREm_yrYVfYb3gxrA6zvJdSkz652R_53YsMF-kDwd8sqlCO-xaatS2x1WnmF15a84qhCustiGWLI3mxWZVTemVITUULVHr6yMfFavGWIZhNvLtPg4KfZBdirgZnA2QeVwje6WaT_KYeq6sJ353bHnLFxVZ-520MCkP5V39N2tKeuJINhK-TAhFP92fzMudNlQ8ou1A8KXFPDZQ00yeGMLaKAfSsNaw9BKQZb7sXEe0dHjBVGHAIKwvlPXSbmqfg4Rk73Z0EZtYtRhSghCrF8DJYxPBThzRIA9vqHASHOo6-_w7XruYefABea4hLOfU4LoJ1ubHMprotIskFFUZM8U1a5xts8cNHcuhCTqPXhVILLPNcM9FSMllBmsIuqZ00p4Ba9z33QVyj-uy2Tb4_7loP2Sz1tDvoB9k9TL7-3Zr_lg4QbNp-4VVhtB9iwwzszyjl9QJZtn0OCXFHr9Oa9m7ZeEGVgT5nzaoLOr6OWXXhU7kDjDLJeK6S5Bqc2kdDwk8ULzp-QHRD8won7T4oofYIOdF25-zoamvuejZhEn5ug0lZGXO5Ta9XkVafPkjS38kjsXRxu2kqkmamgFQZb9aD8tgD20jGLGR4d9G8jmK97wSvC0OUM-ATvc67hKH589qYWS9m_CjtWSPDyn7BhsG9TbYOSb0zIYLiFiFL2ZWbE1rl4-zh1JcbqOb7b5pNieO-QJxTICCZj_J149zHsYGYD3PWmrB3dfE0sMYMysFprMxdbwMhO1Vad4VkyTPZlQpstnB6skQ8to9z7wLDktba0I7CePSHLXrEA6sbSvdj_m3oFrm9Zj4zExLhGEChQuRV7fco5Ce_HCD7hl0xVB9r1N_AWov95xyEBp1Arb8rX3PaZqgDd4yzhArLPpVnBwLIulaLGxxn3bZAUaUTJ5IQRksQ3qQ2sTkuSysyk-Bv6OMy5u4WxYu6QuKszvzlZgiEHH_NAZVYwBqOaCnTs6wYHeYAaiOSg1MC4WMQxfKJdd-w53m1gsDTS_dGQg-vk5DixDVavsmOJqqgqOvp_87GsYU_yqkOqPfeSMVlfe1GUrm8RveHoCI_7fHtGREu2VcGYi0keo9kF_hWjhBD73i8deqSDk5wzNO6YQ7ikcoanvF9a-rBgRXoEdn1LkuHWhfX6oUQI786IzWjt6_wLZd-xzh42_KedPhAtsCSxlt8QAf_gnnvtvJZXYAlJ-Cm5vPEfXAFRA6bOZ-iJPwGx0z8Oni7_EVoY4BEnpg2o70TE72IAikdbdXTT7qRzHhBWB3twZj8HMHcvdQxEMo_b3V49ckRN3Om0RxQQpRYG9KojE77LDMpx44N7S4IMhLqhAglv1BpyzK148b39nInf6OOahf20eD4LKJBRcGpxqDDmmyDFqIX0EJ-Ww7RKOC0aT0XPDpeEvdnHzjMFFCuC-FzgBvuovg1TqJW-JINQSWsYhpz-waCnTmmsMyzLUMzQFpih68cTmgXmX0uPG5dqcRusXbpSUsuJOtm6FKVPZP8vYzItYLfLa-7rSwbSVOxC4EwE-uITBfxhSDqoJ5AauFUK_gT4qtgadccO2-30YGK-S1Hlw3gVwNrwFMNxHemYdFTkqJzwA5j5fDuuC4fAnyeR05mmnNqM_nuYGD-m8M9VFsDO_pskzq6IfA3_L6uIj-aO1AaBgGjCd9cLHJ2-YphjcACBXtMYLwM1LjtT-eXhJ9gks3mXZ6ZAQRAthzpgJAjHSXJtqetVjZWBlm5kQzFJfjj00737-ZkwkB5R3EtXy-nLSEsLGoo9Iqpu9W9IE8ENVFAQoskdq5HcBnTfE-xlKh3gl5-qUySmn4ti2hsV9N7fYxAk-sZbX2BVJuCVcuenOKRtvy2HSW2aqmMJ27y5wSjsOBHzJrzxqAhW0oHrbnCyruXHlaeZhX22ojvE7jEATos6cUXI4jeEXakCQZVkRh4hJwUGFO-xH2scH-YXasuug0Cd9NnUSWxja-JmefQ3AaeXlIQipKJY-ZYZFxo5_78jHD3snYLy87nyBlgFDvgJF4nR5MCWxP9QPZRolBUGVXIWdoSCXIy41i1gViQxVhKhqXUkP3LEVVI538kc6EnPGGVB2E0TSE4PcnLaDoG9vGhEqS3ujb-LWuKhJxC6cvS0OJPOD5r_BcKsNL9U_oUmMS1PcDKUftXcC4vE46YNvs_QZRt-90Rtxqd8-s19ffNCGqW_BYa061LpX0WLyT4OgKM9e0h7W805FHDKdq5m6jBcuVaFKgSZSrAWKNQDtVo=",
+          "summary": []
+        },
+        {
+          "id": "ws_07fe93efee4a9160006b1b07eeee0887d09e5855df71a33ffe",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:specsavers.co.uk contact lens fitting aftercare contact lens check appointment Leeds",
+              "site:visionexpress.com contact lens appointment fitting aftercare check UK",
+              "site:yorkshireeyeclinic.co.uk contact lens fitting check-up Leeds"
+            ],
+            "query": "site:specsavers.co.uk contact lens fitting aftercare contact lens check appointment Leeds",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.yorkshireeyeclinic.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/contact-lenses/check-up"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/booking/193"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/contact-lenses"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/customer-services/contact-lenses-frequently-asked-questions"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC02MzgtbG9jYXRpb24uZmVhdHVyZWRfbWVzc2FnZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/contact-lenses/in-store/faqs"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/crossgates?y_source=1_MzgwNzAxMS03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?ut%E2%80%A6="
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/soft-contact-lenses.pdf?srsltid=AfmBOopDwneCvSKTs6Akq5X8-XjifXMLrPLRcxewK7a46Xd0RXwKS-Hx#page=9"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/soft-contact-lenses.pdf#page=10"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/soft-contact-lenses.pdf#page=11"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yorkshireeyeclinic.co.uk/?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/booking/193?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_07fe93efee4a9160006b1b07f14aa087d0853d91c76e198ecb",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwf2TBIi6h23uCQ_iGdyfLjS0RZa_4NrJ1l3Iff3iUMqVCqqUt-lSEZNcU4o92_Ig1YWIgzONCKfm88supQ1KTeCMXnTwXQO8uo1z0IKE0p9jU8oRBh7tBkq-RJQp2iCrJowBRaQkfUIUhkXSsB035ohKlScq3_7VFN4oAzqcIc7g5TldYCU4igyzsw9CKtzcy8tteDa3OgjDloIKiCs9ZPiktHPni2UWhu6LQ8GEZKlC4ETdFYvharadw94ePh1BWT5FaBcW3ZFJu_jVFuMuG4oDp6okwJOzIkKMiZnXEv2sl4-NrlRv31Nv-o3J2sABlPjXoN79WK-7ipP1S73lEeiuwpheLjOrZwUGxCmuh0biSHFax5OyqbhKH44ZFXKhZBvCNgXLs9eLIOWvDmNxWPR2xX4GxRRqa8eaj9TSYDKIgmSGe7CHDhrEuhUnwdl5P723UVhqvdxw4rLyAsN_GCCJDx6cbXFEIBgILS-qFeW8hQYftixG1-gD7s7J-9Upjam03M93wyyJqU7nOAyMaxQG_4XFG54JW_e1LxFy4ylrjr56Ydavdi9g6p3vFqDe5Al5ryOeXU7rmxK50XpeO4RkY9xozPX26ooGK63wOx1ZfXLvYp99vfFbP6cZMO1v6WqaIbre5aLLYIFy5z49D8zZMQ0FW8eotZwqHP4_86jCqxPTG1NzsNmyk_Fh8WV8XKTsMt1NjqCTMi5k3R2OsoX-Kidf_NZC286VqYns3MIlKOz-5HY2A1_o0LMbp43h2QP0vqh9yxjC-v6QEqzSIXtS5GrqH8VOUf9ZEN05qQBaeb9NYJUKzw1FfJYfWWyodvE7KfZE4EU9i0iOz-Idy_QbnQ4nk72Gvv0ndBhdyVgwEB2OScUX2F8NRA6Xvq7mTsF5e7yCRD5EmJfGkpdxuZMB23ddk36kjm1Y8MTlkpcGc_Z4OP3bEobiE1XZgmh4xq7UAFyus6CGZzl40kauurZC7qbkGLEOiIImiMG8WoSmpVLw6VhRGajq3ihPIRX42Ny9yR01dyXFTqDDlNPwE6t0M_ybu1SzrwBoppEqVmDVX1bOkbkQzY5oxpDvXZzfPl3j8cA3LSfO7gmC7oIeCCXL_0ZXH77hEsOxChEwmTUlPs2kn8lsKqeb8RfSdZUHcWwxmEneGFhquGmNKM0Pk3w0RRhoE7i8knu4hGzVPcRYBOTshR6xKuzlUBaYw5K9sanToaaHWsKFQ9Q1jrSzcKbX1O8UkpsOGzL-ai5FMdeerJHH6sFRPoBY8vexn32Vv0IFyp0b9c9-autThKNUQ-wb_39ly0J8KfCv5UbLOAaQY6jrvCwGKrkkDA87BR2igRONF6aNdyZNUkhSSQ-tkbHYlMwlePUF3SoyjiNVLAeWp_ckomjme1P9Xgq6jtlkzK99RjoqJyCuilphx-NvRwZnliF_Q6oqNEL5GT9tSK4Qh7tEjjRX6sl3lGg7AuMKjnImTPXRC3zpQ1s2xfic6QKn0GDbwBugOhokjzZ3hc41qtx7TDSWkYAywcIxrDHC3iUUGkUtpwPD5t-sJKHa3Ate-qwRd8WN-Mv3mI-zdpar6eKtKeaYijPUvuJ9uq4UyE1XDJ-wLSpfU9moVjyEju2Xk_rGnQ5mSQzSCiYE197Kk5iqYegzVtkDcuNyDqmSvADm7Hj0D8I10z6b7BwndcZduV7GjTxK-vjQTsX6FLRm0xAYOHeGPx_IBouOlY__-aMkO-CWUbajy4L7yZFVx_7PVFTvCITAFZ9jeegAAwmc8d-wAt69V3yD0ZVujto_bnUIt-IDbfSXkvo1BgqBRmwUyBF2s0R-xk96BoNVPdP-WbPof_tmx6nuqU1V6qFvlfs57ldQqYIkagx95ZOFnvAMehVlfGK384EPIRgN53UJ3Obd2uv4-4Ss9XjXE-iCqWq0DBW1wk2kDJfaOmy4opUcS8sGEy0sC6fZ4BhW8e-KbIvUICgNmdd6hDY7ddecmlYtN8zsprZWMtIF0RiBe-y0BN5-SdDC6YWt_WI3HetF7cO1O1Xeqsliytupbavk51sBWcqX303aSvXvcw379-oYbxghnYcKj-3sIaPchQQlb0ztB9Im7gbxbSWdNywmbUH9Xi2Zz6TQbGS0xKvhT6QD_AntLgDV0BEA9eaEo0iAfg22fyIddjPb4XThulnmfHmo9j6bp3Rbt8vUmHzDvdx1c4YQELcx4bc-c4wmp4Xme3tf74I4culwwu2wH2yZHeJcJAY1M5TuZWlX-6KCxamSDpGx7qt7VTmg5ni4_T8R9xstNvQzRSYq3LVS7psP3BmZDyIFMlp2n51HKGOLJEtNZxRNs6XzTR2PvtlqLNlzBUDPS1xN4TC-q-QZhDJp1hWL6tj70bImiIJ-csvyIuMTKFePZwiTcRfPRnXgzWkCeUTlXXwOjiop3qZTWtNlnDJc6Ot_QpkkkIN9muWMiG2MFkXJ1_vykPMzMBCtXOG_0AL5iVGFbBadUh2BCWqonnn6dacojrUppQ2KUwVPOOC4QUnxdWcz9BDfxi_nVIHY5MYKnM5uwPuLBuhhIxqttpdQbGhHEslVBFKInAdyrPPNd_y4AR6jGK61adF_6MqKe_MikL3ypJRHIHO4qc1U4ieAsN2hw-Nh4T7e4Cvq7qZf8mRuPdEUiTA-3pSWf2_hm08HkEq--SeCdZioe8I-ZgJp2HwpL-PlbL5CqlBhGil_-1llUPj8DOr3iSl7NVQ1T4w5C-0f22Ip-HC57VfYtfNT5Y5MzXGm8UdxUsJlDisSJw8yw_ugaFTLi-_Gc-08R9h-LjryimB7wGwgKI6zMQ8oNvS_1t5G1wt-cJT8zFOW3Cek6yeAX8qDXLxjUGs6zjJS8_-B1qq-poV8ORepW2Y5bdf2Mg26gVECovAqnRQnijFuVsB3VKtrnc7LNQRHolB9Pow3UT9V9d6o4LvcjsEhJccm1EFKPy0wt7X62DyMhq8A7HCzerBsvzgjL5gKj88L00NcjSd3YHyqhHQsk-7OYcraUZIo0Ln4ecENioDguaACCWs-FWvOVYBPG6UfP4b_2PavZaWS_cs4idX4De6P76Vuew8a8AlApjWYM01vSvOzb3k2rCWFcNBeQoWu68Wv8-MjjsQFEwVmjsrC8xWG0EqMuTl4JFgnBOv-3GbiglrGMpuhjiMso7lRcVByoqCy0zWihJVVJdgzLbzWNhfxwONeOuIyExSFERGp-0VUc1UvncaD32uZXVkoOqogjN9X7DobqDQ29ffilJowbL_gQCtsqhcymW-sKtHV41-8Sxr62oUfZgJBY9va5rN5icBhmQGzDAeRseeSOQ7VckxD3ZabbNktvWYX1pPAyKrPjJkEBQUh3xGpkC0UDEG1C1kkpyGjfYnXFX_8eFsFtuDgYlA7VcwweijzI-osfZHMciZRNknkkp-UgfLhYKUFId4o6yKzRLtCjd82xtcVkUSMMm73FJkE01zU6Avp6h6MI77t_GYT6kpIQx09XgMUgTR3tghla_tlU3cKm5ZB37QBVHC4U4cgsVG2fI9z39imQles6f1A0Uk7o0GhEBBta9KHvf2poT7hnm8wOmUeSL2icW8wJf8V_zmRks2PogG8ld1yHsimkfsaAJXTXCdwZGVUdRPRnh9ZNctgdeS0WUTGdqFE2zoRd3xWPbrIDnzk0Xtbpkh3RkjvBcF5L4pToKFKtWma7gWsQvALvHAhO_naw9_Bdbchu9Y0Q-2VgHi8yKHHl4Xg8UuweOI7FfKV29YGEkx_sasUHDfDnS5NxFgui1c7O5qzwu4izeD4EDG8Vdae7VpgVeN2SFGECYaVJ6RZcR0RBH_kSk8nmiMm8iHuVhdD_SD_8A7OBSbhnoW7K-0HgfOYbs_OjFPyS57uFWS-ERQ2h85zVKbzwVGlubu9Gw-B7ifSmm5drzULtiR00YCQ6A2RUHiAKb9lUaahs57mFWEUVUN81C2A0pCnMZegGKnH_vK-6N-_eNspRzdTYBPIBRsUCm2y4TffLkR5nbZqqFsRb1MCmBeDOFX1OLfPEc3Vc4bvz3cz3YC-QDtdtDppQV-saXKbbDO4yDADIvZ1tkb9DuMTp2v_Y-UZ9eykJelDTmCpVj35aPUwDnif1yeg8OtBEUiJsR4qT_nmEuVgpQhXEBSbdX3SltFtkCaUvZStXAfQGxCADRUkPHwmtc_ntoIQjy67Dh3WQgA2RS34S7kLrIMdTC1o7pzvKrqjBribJbTMRWeskUmMv3ot-qvydfKHw_GRa8k48lLCIXmti5r2IIQhPA1Aq4_BAWgWBilj-yGH9oiAMTDEmqzsQzcDrLww4_hItVVDmTwAtW5AbHmKRGN6d3mOPotlfoQ-_gBqglbaMR9Dm5F0QgjM_kTJJErwrfGMwNVTr9LAxv-3ev7SgyomuksyYV4OQwYdEbH29kGBiPGSOeWoo8mNpuXwJK-gAFU9bixuZ1xC-JjW5_-Zssc6bTk4aitl_ig07ngXBaw-Bx0clw8Aitj_VADYMrIp3yo7xHEOiPMaf-pxVxEkp78arBoRms-vK-yZoge5gaiYtOpx3aqu9LEDdFblUIPJkYLVPUkjKf0gQBOI1WWi-T77JJtFOiFm1o6vIE0v7Vlh_SrhGKUPpfqaGzupsV9y3YWkCrqy7T54GAf_O4DOq2P_EiB-Y4uflAMixZAS8Re8jwTOA6e7C0HmGVbrT9c-fjtPgcpPMZ1VtpgUD1SjS08MeZfIXiwdpEq4JV7ELzQqtV_1mV5lHhe0TjEplmDSur-tH97LUTZG29GFAWhdJyaQ6M67VQpCSo_rUYg1GtvlqJsz02worfz6wqZDwv1WBsgW_GPl5ec9ZqMEoIDRCXzYhAgI9UvLK5auTQw2oE00cElWRXW29PIKw==",
+          "summary": []
+        },
+        {
+          "id": "msg_07fe93efee4a9160006b1b07f26dd887d08afae8437dc766df",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 414,
+                  "start_index": 329,
+                  "title": "Book an Appointment - Yorkshire Eye Clinic",
+                  "url": "https://www.yorkshireeyeclinic.co.uk/?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 774,
+                  "start_index": 687,
+                  "title": "Your local opticians in Leeds | Specsavers UK",
+                  "url": "https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1050,
+                  "start_index": 964,
+                  "title": "Vision Express Opticians In Leeds | Book Your Eye Test Online | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/leeds?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1406,
+                  "start_index": 1326,
+                  "title": "Book an appointment | Specsavers UK – Appointment type",
+                  "url": "https://www.specsavers.co.uk/booking/193?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "For a **first fitting plus a follow-up/check-up**, these are good Leeds options:\n\n- **Yorkshire Eye Clinic** — 79 Albion Street, LS1 5AP · **0113 511 0786**. Its booking menu has a **Contact Lens Check** for new wearers wanting to trial lenses *or* existing wearers needing a check-up. You can book through the clinic’s website. ([yorkshireeyeclinic.co.uk](https://www.yorkshireeyeclinic.co.uk/?utm_source=openai))\n- **Specsavers** — several Leeds branches, including **Albion Street** (Unit 3, Merton House, LS1 6AD · **0113 244 8319**). Book a **contact lens consultation and trial** if you’re new to lenses or changing type; existing wearers can book a **contact lens health check**. ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai))\n- **Vision Express** — branches at **Trinity**, White Rose Centre and Seacroft. You can book a contact-lens appointment online or call a branch; they offer in-store fittings and check-ups. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds?utm_source=openai))\n\nWhen booking, say you want a **new contact lens fitting with a trial and follow-up check**, and ask whether the follow-up is included or charged separately. At Specsavers, for example, fitting/consultation and routine health check are listed as different appointment types. ([specsavers.co.uk](https://www.specsavers.co.uk/booking/193?utm_source=openai))"
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 2
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 20779,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4343
+        },
+        "output_tokens": 698,
+        "output_tokens_details": {
+          "reasoning_tokens": 342
+        },
+        "total_tokens": 21477
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "For a **first fitting plus a follow-up/check-up**, these are good Leeds options:\n\n- **Yorkshire Eye Clinic** — 79 Albion Street, LS1 5AP · **0113 511 0786**. Its booking menu has a **Contact Lens Check** for new wearers wanting to trial lenses *or* existing wearers needing a check-up. You can book through the clinic’s website. ([yorkshireeyeclinic.co.uk](https://www.yorkshireeyeclinic.co.uk/?utm_source=openai))\n- **Specsavers** — several Leeds branches, including **Albion Street** (Unit 3, Merton House, LS1 6AD · **0113 244 8319**). Book a **contact lens consultation and trial** if you’re new to lenses or changing type; existing wearers can book a **contact lens health check**. ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai))\n- **Vision Express** — branches at **Trinity**, White Rose Centre and Seacroft. You can book a contact-lens appointment online or call a branch; they offer in-store fittings and check-ups. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds?utm_source=openai))\n\nWhen booking, say you want a **new contact lens fitting with a trial and follow-up check**, and ask whether the follow-up is included or charged separately. At Specsavers, for example, fitting/consultation and routine health check are listed as different appointment types. ([specsavers.co.uk](https://www.specsavers.co.uk/booking/193?utm_source=openai))"
+    }
+  }
+}

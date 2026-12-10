@@ -1,0 +1,128 @@
+{
+  "answerId": "eye-exam-and-glasses--gemini--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:14+00:00",
+  "usage": {
+    "inputTokens": 3753,
+    "outputTokens": 2224,
+    "reasoningTokens": 1283,
+    "searchCalls": 0,
+    "costUsd": 0.029746,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "David Clulow Opticians",
+        "Ace & Tate",
+        "Jimmy Fairly",
+        "Cubitts",
+        "David H Myers Opticians",
+        "Eye Room",
+        "Bayfields Opticians",
+        "Daniel Hayton Opticians",
+        "Asda Opticians"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "virtually all opticians allow you to book an eye test and order glasses—including prescription reading glasses (single-vision, bifocals, or varifocals)—in the same visit",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "These offer both NHS-funded (if eligible) and private eye tests, a wide range of budget-to-designer frames, and prescription reading glasses",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Boots stores stock affordable off-the-shelf \"ready reader\" glasses (typically +1.0 to +3.5 magnification)",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers NHS and private eye tests alongside higher-end designer frames",
+          "kind": "service",
+          "business": "David Clulow Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers eye tests (free with a glasses purchase, otherwise £25)",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "a same-day/24-hour service on selected prescriptions",
+          "kind": "service",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers 30-minute eye tests and stylish frames",
+          "kind": "service",
+          "business": "Jimmy Fairly",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers private eye exams (ages 16+, no NHS tests) and bespoke/handmade frames",
+          "kind": "service",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "Family-run city centre practice with an on-site laboratory, meaning they can sometimes make and glaze glasses within an hour",
+          "kind": "service",
+          "business": "David H Myers Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Supermarket Opticians (Free Parking & Extended Hours)",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "They offer NHS and private eye tests (~£24)",
+          "kind": "price",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "fixed-price prescription glasses, and off-the-shelf reading glasses in the main store",
+          "kind": "service",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "usually ready in a few days to a week (or same-day/1-hour at places with on-site glazing like David H Myers or Ace & Tate)",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Boots Opticians",
+      "pickIsBrand": false,
+      "reasons": [
+        "handles both custom prescription reading glasses and off-the-shelf ready readers in one building",
+        "you won't know which type of reading glasses you need until after the eye test",
+        "wide frame range on site for more complex prescriptions",
+        "central location at Trinity Leeds or Albion Street"
+      ]
+    }
+  }
+}

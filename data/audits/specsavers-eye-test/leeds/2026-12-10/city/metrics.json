@@ -1,0 +1,1336 @@
+{
+  "headline": {
+    "named": {
+      "plain": {
+        "count": 24,
+        "total": 30,
+        "share": 0.8
+      },
+      "weighted": {
+        "share": 0.6056430446194226,
+        "totalVolume": 2540,
+        "largestQuestionId": "eye-test-near-me",
+        "largestWeightShare": 0.4645669291338583
+      }
+    },
+    "picked": {
+      "plain": {
+        "count": 16,
+        "total": 30,
+        "share": 0.5333333333333333
+      },
+      "weighted": {
+        "share": 0.29461942257217844,
+        "totalVolume": 2540,
+        "largestQuestionId": "eye-test-near-me",
+        "largestWeightShare": 0.4645669291338583
+      }
+    }
+  },
+  "perEngine": [
+    {
+      "engine": "chatgpt",
+      "named": {
+        "plain": {
+          "count": 11,
+          "total": 15,
+          "share": 0.7333333333333333
+        },
+        "weighted": {
+          "share": 0.520997375328084,
+          "totalVolume": 2540,
+          "largestQuestionId": "eye-test-near-me",
+          "largestWeightShare": 0.4645669291338583
+        }
+      },
+      "picked": {
+        "plain": {
+          "count": 10,
+          "total": 15,
+          "share": 0.6666666666666666
+        },
+        "weighted": {
+          "share": 0.5065616797900263,
+          "totalVolume": 2540,
+          "largestQuestionId": "eye-test-near-me",
+          "largestWeightShare": 0.4645669291338583
+        }
+      }
+    },
+    {
+      "engine": "gemini",
+      "named": {
+        "plain": {
+          "count": 13,
+          "total": 15,
+          "share": 0.8666666666666667
+        },
+        "weighted": {
+          "share": 0.6902887139107611,
+          "totalVolume": 2540,
+          "largestQuestionId": "eye-test-near-me",
+          "largestWeightShare": 0.4645669291338583
+        }
+      },
+      "picked": {
+        "plain": {
+          "count": 6,
+          "total": 15,
+          "share": 0.4
+        },
+        "weighted": {
+          "share": 0.0826771653543307,
+          "totalVolume": 2540,
+          "largestQuestionId": "eye-test-near-me",
+          "largestWeightShare": 0.4645669291338583
+        }
+      }
+    }
+  ],
+  "perQuestion": [
+    {
+      "questionId": "eye-test-near-me",
+      "role": "weighted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 0,
+            "total": 3,
+            "share": 0
+          },
+          "stability": "never"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 1,
+            "total": 3,
+            "share": 0.3333333333333333
+          },
+          "stability": "unstable"
+        }
+      ]
+    },
+    {
+      "questionId": "eye-test",
+      "role": "weighted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "eye-test-appointment",
+      "role": "weighted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "cheap-eye-test",
+      "role": "weighted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "contact-lens-exam",
+      "role": "weighted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 2,
+            "total": 3,
+            "share": 0.6666666666666666
+          },
+          "stability": "unstable"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "eye-exam-and-glasses",
+      "role": "separate",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "oct-scan",
+      "role": "separate",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 2,
+            "total": 3,
+            "share": 0.6666666666666666
+          },
+          "stability": "unstable"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "glaucoma-test",
+      "role": "separate",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 2,
+            "total": 3,
+            "share": 0.6666666666666666
+          },
+          "stability": "unstable"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "visual-field-test",
+      "role": "separate",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 0,
+            "total": 3,
+            "share": 0
+          },
+          "stability": "never"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "drivers-eye-test",
+      "role": "separate",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    }
+  ],
+  "baseline": {
+    "picked": 16,
+    "total": 30,
+    "winners": [
+      {
+        "name": "Vision Express",
+        "count": 5
+      },
+      {
+        "name": "Eye Room",
+        "count": 4
+      },
+      {
+        "name": "Boots",
+        "count": 1
+      },
+      {
+        "name": "David H Myers Opticians",
+        "count": 1
+      }
+    ]
+  },
+  "namedInstead": [
+    {
+      "name": "Vision Express",
+      "count": 22
+    },
+    {
+      "name": "Boots",
+      "count": 19
+    },
+    {
+      "name": "Eye Room",
+      "count": 18
+    },
+    {
+      "name": "Asda",
+      "count": 12
+    },
+    {
+      "name": "Yorkshire Eye Clinic",
+      "count": 11
+    },
+    {
+      "name": "Ace & Tate",
+      "count": 10
+    },
+    {
+      "name": "Daniel Hayton",
+      "count": 9
+    },
+    {
+      "name": "David H Myers Opticians",
+      "count": 8
+    },
+    {
+      "name": "Simon Falk Eyecare",
+      "count": 7
+    },
+    {
+      "name": "Bayfields Opticians",
+      "count": 5
+    },
+    {
+      "name": "Cubitts",
+      "count": 5
+    },
+    {
+      "name": "David Clulow",
+      "count": 5
+    },
+    {
+      "name": "Goldwyn Opticians",
+      "count": 5
+    },
+    {
+      "name": "Jimmy Fairly",
+      "count": 5
+    },
+    {
+      "name": "Optical Express",
+      "count": 4
+    },
+    {
+      "name": "Scrivens",
+      "count": 4
+    },
+    {
+      "name": "Brosgill Opticians",
+      "count": 3
+    },
+    {
+      "name": "Costco",
+      "count": 3
+    },
+    {
+      "name": "M&S Opticians",
+      "count": 3
+    },
+    {
+      "name": "University of Bradford Eye Clinic",
+      "count": 3
+    },
+    {
+      "name": "Middleton Opticians",
+      "count": 2
+    },
+    {
+      "name": "Paul Khoo Opticians",
+      "count": 2
+    },
+    {
+      "name": "4 Sight Opticians",
+      "count": 1
+    },
+    {
+      "name": "Eyesite Opticians",
+      "count": 1
+    },
+    {
+      "name": "Leeds CUES",
+      "count": 1
+    },
+    {
+      "name": "Leeds Teaching Hospitals",
+      "count": 1
+    },
+    {
+      "name": "Sainsbury's",
+      "count": 1
+    },
+    {
+      "name": "Tesco",
+      "count": 1
+    }
+  ],
+  "trustedSites": [
+    {
+      "domain": "nhs.uk",
+      "count": 10
+    },
+    {
+      "domain": "davidhmyers.com",
+      "count": 8
+    },
+    {
+      "domain": "eyetest.co.uk",
+      "count": 8
+    },
+    {
+      "domain": "aceandtate.com",
+      "count": 7
+    },
+    {
+      "domain": "yorkshire.com",
+      "count": 7
+    },
+    {
+      "domain": "opticiansup.co.uk",
+      "count": 6
+    },
+    {
+      "domain": "reddit.com",
+      "count": 6
+    },
+    {
+      "domain": "ratingsplus.co.uk",
+      "count": 5
+    },
+    {
+      "domain": "victorialeeds.co.uk",
+      "count": 5
+    },
+    {
+      "domain": "yell.com",
+      "count": 5
+    },
+    {
+      "domain": "allhealthandcare.co.uk",
+      "count": 4
+    },
+    {
+      "domain": "falkleeds.co.uk",
+      "count": 4
+    },
+    {
+      "domain": "theguardian.com",
+      "count": 4
+    },
+    {
+      "domain": "treatcompare.com",
+      "count": 4
+    },
+    {
+      "domain": "trustpilot.com",
+      "count": 4
+    },
+    {
+      "domain": "opticianuk.co.uk",
+      "count": 3
+    },
+    {
+      "domain": "threebestrated.co.uk",
+      "count": 3
+    },
+    {
+      "domain": "towncentre.app",
+      "count": 3
+    },
+    {
+      "domain": "dhopticians.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "doctify.com",
+      "count": 2
+    },
+    {
+      "domain": "favrspecs.com",
+      "count": 2
+    },
+    {
+      "domain": "loc-online.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "locations.coopervision.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "northleeds.mumbler.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "odycy.com",
+      "count": 2
+    },
+    {
+      "domain": "paulkhoo.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "recommendedcompany.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "spex4less.com",
+      "count": 2
+    },
+    {
+      "domain": "thcp.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "yoluko.com",
+      "count": 2
+    },
+    {
+      "domain": "bellalense.com",
+      "count": 1
+    },
+    {
+      "domain": "cityviewmedicalpractice.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "college-optometrists.org",
+      "count": 1
+    },
+    {
+      "domain": "collinghamsurgery.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "companiesup.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "contactlenses.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "cqc.org.uk",
+      "count": 1
+    },
+    {
+      "domain": "doctors101.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "doctosan.com",
+      "count": 1
+    },
+    {
+      "domain": "europes.run",
+      "count": 1
+    },
+    {
+      "domain": "eyesiteleeds.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "findopticians.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "forums.digitalspy.com",
+      "count": 1
+    },
+    {
+      "domain": "glassesstore.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "google.com",
+      "count": 1
+    },
+    {
+      "domain": "headingley.cylex-uk.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "homesightonline.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "leeds.cylex-uk.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "leedsandskyrack.lionsclub.co",
+      "count": 1
+    },
+    {
+      "domain": "leedsth.nhs.uk",
+      "count": 1
+    },
+    {
+      "domain": "magonlinelibrary.com",
+      "count": 1
+    },
+    {
+      "domain": "mandsopticians.com",
+      "count": 1
+    },
+    {
+      "domain": "opticalcomplaints.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "opticalrevolution.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "outsideclinic.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "patientaccess.com",
+      "count": 1
+    },
+    {
+      "domain": "pocketguides.animaldiversity.org",
+      "count": 1
+    },
+    {
+      "domain": "primaryeyecare.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "retailtimes.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "st-enoch.com",
+      "count": 1
+    },
+    {
+      "domain": "sydneygoldwyn.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "thehaveringdaily.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "theopticiansuk.com",
+      "count": 1
+    },
+    {
+      "domain": "trinityleeds.com",
+      "count": 1
+    },
+    {
+      "domain": "ukcostguide.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "visiondirect.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "wikiopeninghours.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "yably.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "yorkshireeveningpost.co.uk",
+      "count": 1
+    }
+  ],
+  "reasonThemes": [
+    {
+      "name": "NHS and private access",
+      "count": 5,
+      "reasons": [
+        "listed by the NHS for NHS sight tests",
+        "offers NHS and private eye tests, including OCT scanning",
+        "offers NHS sight tests",
+        "free NHS eye tests if eligible",
+        "takes NHS patients if eligible"
+      ],
+      "winners": [
+        {
+          "name": "Eye Room",
+          "count": 3
+        },
+        {
+          "name": "Boots",
+          "count": 1
+        },
+        {
+          "name": "David H Myers Opticians",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Central location",
+      "count": 4,
+      "reasons": [
+        "city-centre location near the station",
+        "easiest location near the train station",
+        "right next to Leeds train station",
+        "central location at 312 Albion Street near Leeds station"
+      ],
+      "winners": [
+        {
+          "name": "Eye Room",
+          "count": 3
+        },
+        {
+          "name": "Vision Express",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "OCT and advanced scans",
+      "count": 4,
+      "reasons": [
+        "lists advanced eye exams and OCT scans among its services",
+        "£30 Advanced Eye Test bundles in a 3D OCT scan plus dry-eye and UV assessments",
+        "cheaper OCT upgrade than Specsavers (£35 total) or Boots (£54.95 with OCT)",
+        "only £6 to add the 3D scan even with a free NHS test",
+        "£30 Advanced Eye Test includes a sight test plus 3D OCT scan",
+        "also includes dry eye assessment and UV protection check",
+        "other chains charge extra for OCT scans",
+        "OCT scan add-on is just £6 for NHS-eligible customers",
+        "bundles 3D OCT retinal scan, dry-eye assessment and UV check"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 3
+        },
+        {
+          "name": "David H Myers Opticians",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Best fit for a routine eye test",
+      "count": 3,
+      "reasons": [
+        "independent practice offering eye examinations",
+        "clearest fit with what you asked for",
+        "simplest all-round option",
+        "clearest match for what you asked for"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 2
+        },
+        {
+          "name": "Eye Room",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Cheapest and best value",
+      "count": 3,
+      "reasons": [
+        "best mix of cost and care",
+        "best balance of price, clinical technology and convenience",
+        "best clinical value"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 2
+        },
+        {
+          "name": "Eye Room",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Quality of care and no sales pressure",
+      "count": 3,
+      "reasons": [
+        "unrushed, zero-pressure appointments",
+        "clear explanation of prescription and eye health",
+        "zero sales pressure",
+        "thorough, relaxed eye test"
+      ],
+      "winners": [
+        {
+          "name": "Eye Room",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "Reviews and ratings",
+      "count": 3,
+      "reasons": [
+        "strong review score of 5.0/5 from 116 reviews",
+        "4.9/5 on Google reported on its store page",
+        "review score and booking details are easier to verify",
+        "rating almost identical to Eye Room's",
+        "roughly twice as many reviews (206 vs 100), a larger pool of feedback"
+      ],
+      "winners": [
+        {
+          "name": "Boots",
+          "count": 1
+        },
+        {
+          "name": "David H Myers Opticians",
+          "count": 1
+        },
+        {
+          "name": "Eye Room",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Standard test price",
+      "count": 3,
+      "reasons": [
+        "independent care at high-street prices (£30 online)",
+        "fair price, £30 if pre-paid online",
+        "£30 private test"
+      ],
+      "winners": [
+        {
+          "name": "Eye Room",
+          "count": 2
+        },
+        {
+          "name": "Vision Express",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Contact lens appointments",
+      "count": 2,
+      "reasons": [
+        "50-minute appointment combines eye test with contact-lens assessment/trial or review",
+        "booking system explicitly offers a 50-minute appointment covering new-wearer assessment with free trial or existing-wearer review"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Opening hours",
+      "count": 2,
+      "reasons": [
+        "longer opening hours than David H Myers, including evenings and Sundays",
+        "White Rose branch open until 8:00 PM on Fridays"
+      ],
+      "winners": [
+        {
+          "name": "Boots",
+          "count": 1
+        },
+        {
+          "name": "Vision Express",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Appointment availability and booking",
+      "count": 1,
+      "reasons": [
+        "easy to pop in and book online at Trinity Leeds"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Branches and parking",
+      "count": 1,
+      "reasons": [
+        "free parking at White Rose"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Glasses, frames and reading glasses",
+      "count": 1,
+      "reasons": [
+        "curated independent and Scandinavian frames if you want them"
+      ],
+      "winners": [
+        {
+          "name": "Eye Room",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "whoWonInstead": [
+    {
+      "name": "Vision Express",
+      "count": 5,
+      "reasons": [
+        "best balance of price, clinical technology and convenience",
+        "£30 Advanced Eye Test bundles in a 3D OCT scan plus dry-eye and UV assessments",
+        "cheaper OCT upgrade than Specsavers (£35 total) or Boots (£54.95 with OCT)",
+        "only £6 to add the 3D scan even with a free NHS test",
+        "easy to pop in and book online at Trinity Leeds",
+        "best clinical value",
+        "£30 Advanced Eye Test includes a sight test plus 3D OCT scan",
+        "also includes dry eye assessment and UV protection check",
+        "other chains charge extra for OCT scans",
+        "OCT scan add-on is just £6 for NHS-eligible customers",
+        "£30 private test",
+        "bundles 3D OCT retinal scan, dry-eye assessment and UV check",
+        "White Rose branch open until 8:00 PM on Fridays",
+        "free parking at White Rose",
+        "clearest fit with what you asked for",
+        "50-minute appointment combines eye test with contact-lens assessment/trial or review",
+        "central location at 312 Albion Street near Leeds station",
+        "simplest all-round option",
+        "booking system explicitly offers a 50-minute appointment covering new-wearer assessment with free trial or existing-wearer review",
+        "clearest match for what you asked for"
+      ],
+      "domains": [
+        "aceandtate.com",
+        "allhealthandcare.co.uk",
+        "bayfieldsopticians.com",
+        "boots.com",
+        "bootsopticians.com",
+        "cityviewmedicalpractice.co.uk",
+        "college-optometrists.org",
+        "collinghamsurgery.co.uk",
+        "companiesup.co.uk",
+        "cubitts.com",
+        "davidclulow.com",
+        "davidhmyers.com",
+        "doctify.com",
+        "eye-room.wheree.com",
+        "eyeroom.co.uk",
+        "eyesiteleeds.co.uk",
+        "eyetest.co.uk",
+        "eyetestcost.com",
+        "falkleeds.co.uk",
+        "favrspecs.com",
+        "glassesstore.co.uk",
+        "google.com",
+        "homesightonline.co.uk",
+        "jimmyfairly.com",
+        "leedsandskyrack.lionsclub.co",
+        "loc-online.co.uk",
+        "locations.coopervision.co.uk",
+        "mandsopticians.com",
+        "nhs.uk",
+        "odycy.com",
+        "opticalcomplaints.co.uk",
+        "opticalrevolution.co.uk",
+        "opticians.asda.com",
+        "opticiansup.co.uk",
+        "outsideclinic.co.uk",
+        "paulkhoo.co.uk",
+        "primaryeyecare.co.uk",
+        "ratingsplus.co.uk",
+        "reddit.com",
+        "specsavers-opticians-and-audiologists-leeds.wheree.com",
+        "specsavers.co.uk",
+        "spex4less.com",
+        "storelocator.asda.com",
+        "theguardian.com",
+        "theopticiansuk.com",
+        "threebestrated.co.uk",
+        "towncentre.app",
+        "treatcompare.com",
+        "trinityleeds.com",
+        "trustpilot.com",
+        "ukcostguide.co.uk",
+        "victorialeeds.co.uk",
+        "visionexpress.com",
+        "wikiopeninghours.co.uk",
+        "yell.com",
+        "yorkshire.com",
+        "yorkshireeyeclinic.co.uk"
+      ]
+    },
+    {
+      "name": "Eye Room",
+      "count": 4,
+      "reasons": [
+        "strong review score of 5.0/5 from 116 reviews",
+        "independent practice offering eye examinations",
+        "listed by the NHS for NHS sight tests",
+        "city-centre location near the station",
+        "independent care at high-street prices (£30 online)",
+        "free NHS eye tests if eligible",
+        "unrushed, zero-pressure appointments",
+        "clear explanation of prescription and eye health",
+        "curated independent and Scandinavian frames if you want them",
+        "best mix of cost and care",
+        "zero sales pressure",
+        "easiest location near the train station",
+        "thorough, relaxed eye test",
+        "fair price, £30 if pre-paid online",
+        "takes NHS patients if eligible",
+        "right next to Leeds train station"
+      ],
+      "domains": [
+        "aceandtate.com",
+        "allhealthandcare.co.uk",
+        "boots-opticians-249.wheree.com",
+        "boots.com",
+        "cubitts.com",
+        "davidclulow.com",
+        "davidhmyers.com",
+        "dhopticians.co.uk",
+        "doctors101.co.uk",
+        "doctosan.com",
+        "europes.run",
+        "eye-room.wheree.com",
+        "eyeroom.co.uk",
+        "eyetest.co.uk",
+        "eyetestcost.com",
+        "falkleeds.co.uk",
+        "findopticians.co.uk",
+        "goldwynopticians.co.uk",
+        "headingley.cylex-uk.co.uk",
+        "leeds.cylex-uk.co.uk",
+        "magonlinelibrary.com",
+        "nhs.uk",
+        "opticiansup.co.uk",
+        "opticianuk.co.uk",
+        "ratingsplus.co.uk",
+        "recommendedcompany.co.uk",
+        "reddit.com",
+        "thcp.co.uk",
+        "theguardian.com",
+        "thehaveringdaily.co.uk",
+        "threebestrated.co.uk",
+        "trustpilot.com",
+        "victorialeeds.co.uk",
+        "visionexpress.com",
+        "yably.co.uk",
+        "yell.com",
+        "yoluko.com",
+        "yorkshire.com",
+        "yorkshireeveningpost.co.uk"
+      ]
+    },
+    {
+      "name": "Boots",
+      "count": 1,
+      "reasons": [
+        "4.9/5 on Google reported on its store page",
+        "offers NHS and private eye tests, including OCT scanning",
+        "longer opening hours than David H Myers, including evenings and Sundays",
+        "review score and booking details are easier to verify"
+      ],
+      "domains": [
+        "bootsopticians.com",
+        "davidhmyers.com"
+      ]
+    },
+    {
+      "name": "David H Myers Opticians",
+      "count": 1,
+      "reasons": [
+        "rating almost identical to Eye Room's",
+        "roughly twice as many reviews (206 vs 100), a larger pool of feedback",
+        "offers NHS sight tests",
+        "lists advanced eye exams and OCT scans among its services"
+      ],
+      "domains": [
+        "davidhmyers.com",
+        "nhs.uk"
+      ]
+    }
+  ],
+  "bookability": {
+    "noLink": 1,
+    "brandSite": 22,
+    "bookingPage": 1,
+    "notNamed": 6
+  },
+  "demandAtRisk": {
+    "perQuestion": [
+      {
+        "questionId": "eye-test-near-me",
+        "volume": 1180,
+        "leftOut": {
+          "count": 5,
+          "total": 6,
+          "share": 0.8333333333333334
+        },
+        "searchesAtRisk": 983.3333333333334,
+        "cpcGbp": 6.74,
+        "gbpAtRisk": 6627.666666666667
+      },
+      {
+        "questionId": "eye-test",
+        "volume": 1050,
+        "leftOut": {
+          "count": 0,
+          "total": 6,
+          "share": 0
+        },
+        "searchesAtRisk": 0,
+        "cpcGbp": 4.47,
+        "gbpAtRisk": 0
+      },
+      {
+        "questionId": "eye-test-appointment",
+        "volume": 80,
+        "leftOut": {
+          "count": 0,
+          "total": 6,
+          "share": 0
+        },
+        "searchesAtRisk": 0,
+        "cpcGbp": 7.64,
+        "gbpAtRisk": 0
+      },
+      {
+        "questionId": "cheap-eye-test",
+        "volume": 120,
+        "leftOut": {
+          "count": 0,
+          "total": 6,
+          "share": 0
+        },
+        "searchesAtRisk": 0,
+        "cpcGbp": 4.62,
+        "gbpAtRisk": 0
+      },
+      {
+        "questionId": "contact-lens-exam",
+        "volume": 110,
+        "leftOut": {
+          "count": 1,
+          "total": 6,
+          "share": 0.16666666666666666
+        },
+        "searchesAtRisk": 18.333333333333332,
+        "cpcGbp": 4.84,
+        "gbpAtRisk": 88.73333333333332
+      }
+    ],
+    "total": {
+      "searchesAtRisk": 1001.6666666666667,
+      "gbpAtRisk": 6716.400000000001,
+      "questionsWithoutCpc": 0
+    }
+  },
+  "widerDemand": [
+    {
+      "questionId": "eye-exam-and-glasses",
+      "volume": 80,
+      "leftOut": {
+        "count": 0,
+        "total": 6,
+        "share": 0
+      },
+      "searchesAtRisk": 0,
+      "cpcGbp": null,
+      "gbpAtRisk": null
+    },
+    {
+      "questionId": "oct-scan",
+      "volume": 310,
+      "leftOut": {
+        "count": 1,
+        "total": 6,
+        "share": 0.16666666666666666
+      },
+      "searchesAtRisk": 51.666666666666664,
+      "cpcGbp": 2.02,
+      "gbpAtRisk": 104.36666666666666
+    },
+    {
+      "questionId": "glaucoma-test",
+      "volume": 50,
+      "leftOut": {
+        "count": 1,
+        "total": 6,
+        "share": 0.16666666666666666
+      },
+      "searchesAtRisk": 8.333333333333332,
+      "cpcGbp": 13.93,
+      "gbpAtRisk": 116.08333333333331
+    },
+    {
+      "questionId": "visual-field-test",
+      "volume": 270,
+      "leftOut": {
+        "count": 3,
+        "total": 6,
+        "share": 0.5
+      },
+      "searchesAtRisk": 135,
+      "cpcGbp": 3.39,
+      "gbpAtRisk": 457.65000000000003
+    },
+    {
+      "questionId": "drivers-eye-test",
+      "volume": 40,
+      "leftOut": {
+        "count": 0,
+        "total": 6,
+        "share": 0
+      },
+      "searchesAtRisk": 0,
+      "cpcGbp": 1.74,
+      "gbpAtRisk": 0
+    }
+  ],
+  "mustWinMisses": [
+    "eye-test-near-me--chatgpt--run1",
+    "eye-test-near-me--chatgpt--run2",
+    "eye-test-near-me--chatgpt--run3",
+    "eye-test-near-me--gemini--run1",
+    "eye-test-near-me--gemini--run2"
+  ],
+  "collected": {
+    "expectedRuns": 60,
+    "collectedRuns": 60
+  },
+  "excluded": {
+    "separate": 30,
+    "noSearch": 0,
+    "failed": 0,
+    "notCollected": 0,
+    "labelFailed": 0,
+    "awaitingHandCheck": 0
+  },
+  "labelAgreement": {
+    "count": 60,
+    "total": 60,
+    "share": 1
+  },
+  "evalScore": null,
+  "cost": {
+    "testedUsd": 8.858157545,
+    "helperUsd": 1.3330419999999996,
+    "calls": {
+      "tested": 125,
+      "helper": 62
+    }
+  }
+}

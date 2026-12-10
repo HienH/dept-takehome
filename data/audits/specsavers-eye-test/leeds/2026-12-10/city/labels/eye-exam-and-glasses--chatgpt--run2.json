@@ -1,0 +1,70 @@
+{
+  "answerId": "eye-exam-and-glasses--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:04+00:00",
+  "usage": {
+    "inputTokens": 1850,
+    "outputTokens": 399,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.00769,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers, Merton House",
+        "Boots Opticians, Albion Street",
+        "Vision Express, Trinity Leeds",
+        "Specsavers"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "They offer eye tests and prescription glasses.",
+          "kind": "service",
+          "business": "Specsavers, Merton House",
+          "aboutBrand": true
+        },
+        {
+          "text": "They offer eye tests and glasses; Boots also sells ready-made reading glasses.",
+          "kind": "service",
+          "business": "Boots Opticians, Albion Street",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers eye tests and a range of glasses.",
+          "kind": "service",
+          "business": "Vision Express, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "Specsavers also has Leeds branches at Crown Point, Headingley, Kirkstall, White Rose and Crossgates.",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Ready-made readers are different; Boots stocks those too.",
+          "kind": "service",
+          "business": "Boots Opticians, Albion Street",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Boots Opticians on Albion Street",
+      "pickIsBrand": false,
+      "reasons": [
+        "offers eye tests and prescription glasses",
+        "Boots also stocks ready-made reading glasses so you can buy a pair straight away"
+      ]
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "answerId": "eye-test-sunday--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:49+00:00",
+  "usage": {
+    "inputTokens": 1524,
+    "outputTokens": 553,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.008578,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Camden Opticians",
+        "Vision Express, Oxford Street East",
+        "Vision Express, Canary Wharf"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "Camden Opticians, Camden — Sundays 10am–4pm",
+          "kind": "hours",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Call 020 7383 3838 to arrange an appointment",
+          "kind": "service",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Vision Express, Oxford Street East, W1D 2JT — Sundays 11am–6pm",
+          "kind": "hours",
+          "business": "Vision Express, Oxford Street East",
+          "aboutBrand": false
+        },
+        {
+          "text": "book online or call 020 7292 8420",
+          "kind": "service",
+          "business": "Vision Express, Oxford Street East",
+          "aboutBrand": false
+        },
+        {
+          "text": "Vision Express, Canary Wharf, E14 5AH — Sundays 12pm–6pm",
+          "kind": "hours",
+          "business": "Vision Express, Canary Wharf",
+          "aboutBrand": false
+        },
+        {
+          "text": "online booking is available",
+          "kind": "service",
+          "business": "Vision Express, Canary Wharf",
+          "aboutBrand": false
+        },
+        {
+          "text": "Camden Opticians ... offer eye tests",
+          "kind": "service",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Vision Express, Oxford Street East ... offer eye tests",
+          "kind": "service",
+          "business": "Vision Express, Oxford Street East",
+          "aboutBrand": false
+        },
+        {
+          "text": "Vision Express, Canary Wharf ... offer eye tests",
+          "kind": "service",
+          "business": "Vision Express, Canary Wharf",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express on Oxford Street East",
+      "pickIsBrand": false,
+      "reasons": [
+        "central",
+        "open later on Sundays (11am–6pm)",
+        "online appointment booking",
+        "convenience"
+      ]
+    }
+  }
+}

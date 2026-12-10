@@ -1,0 +1,25 @@
+{
+  "audit": {
+    "brand": "Specsavers",
+    "service": "eye test",
+    "city": "London"
+  },
+  "sample": false,
+  "runsPerQuestion": 3,
+  "engines": [
+    {
+      "engine": "chatgpt",
+      "modelId": "gpt-6-luna"
+    },
+    {
+      "engine": "gemini",
+      "modelId": "gemini-4-hydrogen"
+    }
+  ],
+  "startedAt": "2026-12-10T19:05:26+00:00",
+  "questionSet": {
+    "id": "2026-12-10",
+    "name": "Questions approved 10 Dec 2026",
+    "fingerprint": "ebf6f38e9ab1c4a8a4f1d24ab35b7facb183557cbe102f07b899dd402475cc52"
+  }
+}

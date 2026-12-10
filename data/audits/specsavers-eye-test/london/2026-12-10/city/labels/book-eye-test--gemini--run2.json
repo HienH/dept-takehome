@@ -1,0 +1,94 @@
+{
+  "answerId": "book-eye-test--gemini--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:14:43+00:00",
+  "usage": {
+    "inputTokens": 3362,
+    "outputTokens": 1570,
+    "reasoningTokens": 893,
+    "searchCalls": 0,
+    "costUsd": 0.022424,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Vision Express",
+        "Boots Opticians",
+        "David Clulow / John Lewis Opticians",
+        "Ace & Tate",
+        "Bloobloom",
+        "Cubitts"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Standard eye tests cost £25 (or free if you qualify for an NHS test)",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "you can add an OCT 3D eye scan for a small extra fee",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Their £30 Advanced Eye Test includes an OCT 3D scan and dry eye assessment (or from £6 to upgrade if you are eligible for a free NHS test)",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Essential Eye Tests generally start at £29.95 (varying slightly by branch), with enhanced scan options available",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "They offer a £45 Premium Eye Test that includes OCT 3D imaging (free with NHS entitlement)",
+          "kind": "price",
+          "business": "David Clulow / John Lewis Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Appointments take about 20–25 minutes and are £25 (refunded/free if you purchase glasses; NHS tests are also available if eligible)",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "They offer free eye tests for glasses (note: they do not offer contact lens tests)",
+          "kind": "service",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "offering thorough eye exams alongside handmade frames (also glasses-only, no contact lens fittings)",
+          "kind": "service",
+          "business": "Cubitts",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express",
+      "pickIsBrand": false,
+      "reasons": [
+        "best balance of clinical quality, price and convenience across London",
+        "£30 Advanced Eye Test includes OCT 3D scan, dry-eye assessment and UV check",
+        "cheaper than Specsavers or Boots once an OCT scan is added",
+        "covers both glasses and contact lenses",
+        "branches all over London"
+      ]
+    }
+  }
+}

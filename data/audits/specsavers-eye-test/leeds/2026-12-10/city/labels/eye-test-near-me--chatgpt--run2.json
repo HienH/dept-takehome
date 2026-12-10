@@ -1,0 +1,45 @@
+{
+  "answerId": "eye-test-near-me--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:59+00:00",
+  "usage": {
+    "inputTokens": 1517,
+    "outputTokens": 176,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.004794,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "David H Myers Opticians"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "their Leeds practice offers eye examinations",
+          "kind": "service",
+          "business": "David H Myers Opticians",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Boots Opticians at Trinity Leeds",
+      "pickIsBrand": false,
+      "reasons": [
+        "4.9/5 on Google reported on its store page",
+        "offers NHS and private eye tests, including OCT scanning",
+        "longer opening hours than David H Myers, including evenings and Sundays",
+        "review score and booking details are easier to verify"
+      ]
+    }
+  }
+}

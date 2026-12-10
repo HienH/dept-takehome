@@ -1,0 +1,252 @@
+{
+  "answerId": "drivers-eye-test--chatgpt--run1",
+  "questionId": "drivers-eye-test",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:08:08+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "I’d pick **Specsavers on Albion Street** if you’re in or near central Leeds. It’s a straightforward choice: it offers regular eye tests, is central, and has longer opening hours than the nearby Trinity branches on weekdays. \n\nWhen booking, say: **“I want to check whether my vision meets the eyesight standard for driving.”** Bring your usual driving glasses or contact lenses. There’s no special reason to choose one of these chains over the others for this check; convenience and appointment availability are the main differences.",
+    "citations": [],
+    "searchRan": true,
+    "searchQueries": [
+      "site:specsavers.co.uk/stores/leeds Specsavers Leeds Albion Street eye test opening hours book appointment 2026",
+      "site:visionexpress.com/opticians/leeds/leeds-trinity Leeds Trinity eye test opening hours 2026",
+      "site:boots.com Leeds Trinity Opticians eye test"
+    ],
+    "usage": {
+      "inputTokens": 27819,
+      "outputTokens": 522,
+      "reasoningTokens": 398,
+      "searchCalls": 1,
+      "costUsd": 0.01306717,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_00e07f83fd523196006b1b06a0930087d08cdecfb88795b73c"
+    },
+    "raw": {
+      "id": "resp_00e07f83fd523196006b1b06a0930087d08cdecfb88795b73c",
+      "object": "response",
+      "created_at": 1796933280,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933287,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_00e07f83fd523196006b1b06a1830c87d09f37c61cf40bae9a",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwaoJHOP_5KZQ8H2taZID7gjt7kZVKK0pdt49hfqDCqgFkPv8xUYsQhZTcOYQHliq3LJHYkrQ7qB7A1mIL6LnMgPLuV9Uc0tJ5rRKppqfSE0MI02kml-lInQXewSrwIyz1p8Q-YPtbuNQWqa9l0MvOxEOIvy9EI6o5QgUCLaQ8XFG0l11WrEKWwBJX2LjqZoXTvCXVbji-Q0ZSvxgM1Oc8La64r8KbTRIzvqrPkZVp-lXIzWzLZXKgqYj7xJLoXYHJYufb9EGwlpBEbHvA8yHJny2A0fvFwxA3jWUHAn9buYshx0vjp_HPZWabGZVI5WjfTUJJHqnhk-UEYNX44sUU12u1f021lQQIH8O3LSlGYNN4kGvSK3j5zgpL1Y1SNvq0gMvUm6NBGV_HBa6vumUVyVW4X1nm4FRS92kTeoLPhynKW5La8lAP6YGYjrjsjqLHrzTgZTG9-PS8r5Kzlw4AZeaPtoIqerpO8b2UnpRYr9g68-Xfk8YVUlU5irOFHp66llmkyiXYWlQ19eLPE5Ti8Pxrd502GBwNHaMVVG3z2wfBK72QUTCAE2e3DT67alAkIB1xhiMyzfbfjsvPLqniws8zI2sSsuhW4pQD-u4P-3UM5_Kno3T2fB3NG5FOSOxuLybIgTkP_8qginRjRNFyW5km_qITTOpRj6qZXthHHBIGPpS2UhEL2w3CGYRifDRDdYi2fTbQPn1aJFVPvvFFRYuNK-3rpgtMOriFGHiVG5lk7XKgIUQimYtKgP1nKYBXDDIBZllSLqTqLtSY0SqvIdOlVsO5X43VYTYQzO27NzHoorzwtvNxS_8JlHb7MFbYlENpqXi4tdnyACJdAafg0rZyjVtZjrTpEWBcx9EPWfYUCdPNs9Hg1BB2j2XY2t7HQ65SZ0FPLJV_Aj2bKViwZnNsSm1ud3u8QgEKObxf2Q2hlN9eGFFT444p6ptYS3W5M_-b6vaN6AHpX-sASZm59_KyVluGaCxPEfjIxjx3ZSQ2GoGaObnroYpz3WOBVoDqfCfYh-PXxlgs2RB9NnE48dqL2t3OU-OuxmLrZd-t71eF3033w8NGT53Ihl-gTLk0YUKzlDmpIsSmPh8ZTCpBtXsKUk57gUromCu_NJ1lgq385WUSY80hfwrj62W4Hh-fnV7OcSwNd41Iigr49VO9WL2tWwTxvPE6AoWqG28x5XPmK0twqz1SRuKw8ElXQ0DXQWZe5Y42sVrXwDx47FgDutx0vme7NFORLak1s06XcBaCh5JRnWu0Q-_FJdx2FLVsBT91Wtk4AIBNGQ0wPLEFMjvDmCdS4fEkbI-9YqUamx1XfnL5tcGUmB-lnIcyE_TgLwkdlAw9yhQBUJeJ0SbUHc0yZxoNsWwV19oUK0W9CB-7hOwuzV9gHJC1k4lE4OROJAJNEDU8mAbY9HmFrVulv5XaMuJHg2VRT6qJTgXJrk3Aj0KBPb_Sl34oUqz61387GTlIpX_qr3oI9ZX4uUNEDAZ4jNvsnIstQQVsjAbnIgAgd14GHJ8iWJYoZvVr82TM9S7LJLIi-ITbUSClB8RC2DgfsuYbi2p4A0N9ezj6TvZin-XF-Xeg3WAM255hvGzQs698qutzV4eYARoX-ajdhChnW0QNwjapcRAlBaVXqSJWjcmXU5Cl-eHyr3f5oj3OIO1ePTD2WoILYlwunlfrqOchKYC--rLuZZjNQmHCHb6TDmm9KaPL6wHwoK8g_w0zboqEFhMxALE4C7PlHNJq6vSt0UquX2jBUTEFJDaHC4i4owOFWzAhH5EaDQ_R8pvUvv9zUMo5n0v9Z9PM9iUoeDXdlh2wATMb00wtbHRYID5WNwYKTooGPJiO-A5L3UScpDIci-U6kbQqiQEQNRsC3iB-JAJIKeQVwxmriZ5fZUapkwijPYHBzw7IXeflVP0zG-4ZWrTIGMGW-4nA1jejE7ymIEzdyiIiYLIiGVoQDCqdcTcF7BZsQfO4TuDt7IgbLBN4_Yk1XO-n65N8ZhX_cj-8S6VuKkm3HsXNnkx047W5m5gKTSmgHjKQ-NL7iCq9z5Z0cKd_d6nfdxw0A2uuZ8VE2GbRRMSYwFoyPFe-G3a_mwIvg0iiYJ9RIGONF4lvBrf0aECsjlp0B-ZmPSoQ_IT6tPNyPv1nYQ0V8_H7uc3uYTRkHZgfv-axqNOVL-XCliORrzs7Wzz25P-kmHuq293V8Mcw9HmHEx0BK_fU6LO-arXrDEkIBowzm7wP2PcD6-2i_GHXj69WGmIWtd1t27fmWu8YC2LmXdnxyR3bOcfu8FjIEYRKZxBWZm_ZTqHqnXKJtV2tjYv-Nx83L7xsktnKpQTznXuWepv8XUZ1JvROiGbU7SMJoKWFXlkorHIxJKjQB0QPM8KUOlgDaZR890cSPHcjFGnUtlOoYLFWsjBmi0niDCmGre4Yvdduza66J0Cx24lvARpVF26WM8i2dH2h9TRE1KVVt8yonKVU1FaPWMz-IsycOJpFSl0s8RkuPSUU3mlPF9AQ9KZcGMIa0oE3i6RG0ZKZJkZbiiv9ZXLqmuaUKeLy9kGvLByTp7GR3nXZFpkHxiinbJx6Bj1scC-LLc09GZKHP2OCQ1bw4G7aoaVlyAkhsb86TYkmIuN6FAHwHZeGx1denuqRDbUgvetH_g5HjShAuOIlE-MgL7h__tGl2xVT3UNk6Y9LZJQg1KfFZd9OHNCjhVtc48DPeTIxKeeBs4e-WZyYadF_uZlGA0QKjEClAnSTB8HH4IhMWRZQPB9IwI9W5EiPuYeE8vmjOzxH2xGgausvcjmDOXCi-grumGWDI75hI0dj6l0vGsrGMQQrFsSjGAayDrMLTKgJU2IxgqF6S8ZkgWKmDjTXmcruj8i6goO8YIRKeG0ksP4mVaf8AyT9ddu_2uDdkMq60Pb38OwW9X1rrmpaTqs18pyxmEOFmT8EOEm4y0tm7_FXD62u6AGE1Xaqi_DrJYgjMb8uEUlsBnsxTk4nPOtQZk9Pl9P1jpxQA_MDElefGjh863pKDqxGsLb2mUdpYNDdTSlT9OQdaIW-8Rr3vDOR_rOq7PJuQRivRwkz9J2-JzCxtJz24SjrBiAebOGK0BWPexSrwNOeFUBHrZAAFwF9nezgB6vvRf4KPBbztNsfOnTnFtjr0VsgDWBSGIyY3rqy58ji4RdSB6AM5poY0l0bM5wEUWVv97wpb8N5S3KqjjTaqAAt0EKLcR4_CaBd2Imfuzmld9dHzNGs34RIp5-C-pJCgWEeaDgtmxxR1gG7KFPx6Ak4OE_2H7sveCxnzYrv_yLhI0lt5PFf7UM5eeUXDruHA3i6_WnVbapvXt39LqS1SHPaxumJkOIXw7J_aeafWi16spBIWLgHE_n6jKvefGT9VtmO5hHEmzeDcgbaBeCH2yesXrg8Ml1c9I3bE7bgLkk2QwwmZmMkqg-XabNXVGv-xneGY6wmOQ75W2ynkguCYUj1knZdhSBfTrgC0n2bmB_f1WP0w0fwiruLS1cUvrJ0V_Lb46qNincdjS4CnVm1ItKoj81AdvCDMucOqAL3pSuWZ0ca2GZGW5Nl1RaVNG9A_QPny0jFbBwv7ss0ig4-Veyoyosmie-_ag0wjFDtB7BxYF5QkVhWHhE-T2LqPwGh0ToexcgrDVzckXPjRgKyJ_DiUc27RaOIrDpg3-vjIbYWLRDPDy32fYnF4fYL_PV8tcFZFopFiTZ_-0UNdV2qBmd6C72Jy2XsdUMzqf9UlvJA0U_8Aj-VYx3IJIZAYAYeDzAEwIm1IV0RxXH3w17or3EtkMbY5qR3y7RTNIG8A77Sc9dn-j_9J4lcz8k54ylRqu03d_iVE_knlCf_PxMJ2bML0XPyV09oXjaVL2F2QmzeNGqBf2rGYuJ0zaCsbdUAt5pkjn9thRmXjCKHacJjjeoJijLlCI8JqxSo9bsCq82xC-HO8OynT-Vmp516A__lS2DJLuWF961TAdyTQOjks2zOQrcGLrj0dPrV5KM80asSYwU0fFsvDb-g3SP9fU0NeKodM31hSe0PTaYttZclpteGlWIfqXgU1FWD9XQJ6I3r0tKPhai2iAcKDi4Qi7Nov3wLWUvzTJBm2EY_3NfMa9KAoNEETY92SgKUaJyXD-KJKb7d02BWjHrLAgDvroVg3-eXQKctElpaYtk9cLMqO2Qq6lD9YL6VT3YgLyikdZPl9oOcUzWbRMP7Vn_4t7mpR08atT9fqMsCZPRJyjFwvfgFkTo59zNBu9fHuw0tzXvRntcw0gjA4zOHjHyb5DjXvP21JST2VQd3ixOK9KukLqSRh_QnuL1wS_XaMMHhvi9XO6NQIWtsD38ZT3ncMJfpIznVEA6gqejUi3tBT57JRoMSD49y3zeD0Wq9DrIXd_jjeBKV3AX5H0OMVVxqfTzq-DcyE6gF2gPhiKYukAyePGKJuK_VfnKkUkAbdTSJdCZjqWIy5TYsZQk7mv7WXSjs_ycM_uHbVAG-v4rKFXLtPBNP_tendVFVHgTE8DJ9bqO4xkfRVOpx-EcE--myqAHgD5IGYKeceuSCupBYIM3b3norJc7xm0RLls1SoFrcN4Ns11wJYS3OpOCPMPGBvCASb13BmAwifLqt7fjZYRzEcss8J6Pm6uphaUwUtYXv8OHZBkjYaEXnMICmEFemqZAD_07Om14pxg7ETUCg05D3Aw7C6HKxAZoQgR2sJ-2z12yWzRQnEqG8vAoGC-eVWNev38Ej6YjvwcFM3nrIoHB6phdedUCjyA2nplIF4ZKwCAxgHsACuav8lBJulKQ2GFzcCzjK8uyZK6SxLses5_-qPtc7mbcCInbTFkMuzlBI8t47g_U_H3GuniMhkhdQMPGD3swSuDKzMlGUn89PiSrNRkh3xnk-hB4cKkQjOvY_RjSMdAaxdGbHZ8sUyxqut6sa9ZKABLfLkdScs-luUl8zyPmcFzlT_QpGEWEKcwJ-u2ySGtPxDEIrXyfpJAO4SsGjyxDF5BKpuufVkny9Lb5MKdRyYEN_b-KOla-nE-4tVj1hDioMW3tUH-417PasNOPtp-YSy4Yoop2EnRpKsP0Rh3ozHoJOnU9r8oF8U8iB1ZLZr10Bg4a9X50XxZ7FfDeAYG3Vr-AUowz0CSqmUVZNLQH0kSlvHpe0CfVJ6NwOU_UknyW1nSHcLMnBOy6LrFZkWvNZgZK94bZ511Fv851D02Z8xKQrARx6GlHKHXkc9aqh16-uY3Jsk2tDIb228kOWWYJTTXpYIQSzSmdBHe_XFQxKv-fxa40yhHyJ46ECMXLcAEkKfhsUN9h_SOz8VszMtXrNwfpTOfzekvKOLzkMiyMb8_0SfXcgfSYdY_wugDOrM6r5Rtc9R9ixPj4rizbtnq5_weRD4-WV99RP1hGKB4TWAx6J39Yklt2BobhC4puofAJ5Tv7NghCFgU6XjgZpMzQ9GKvcYp5-rX-XTAkJy2LpU8QVlxfSo7DLU7mxoGn6AnIVEqv_AxtFuXfZzLfz0m7CM567jlikvaKyXyzxu3sZsaYit3v7urm8SFuVACTfh9lVvN_a9DHcutqwtB5HYWDfTupopX-oFzoZ6pU77plNCs_AFVTVt-pyufeoA-oAcu6QXaTvu-x0otxgd3AjBlPZG_qePeonSDKnR0Nsl-5yHkSz3FHP3WrBJo57vRPaOiK-smWqweKIly47lvK_YmOfUTuWY5tpkOlDvYZ18G3zNM8xIYqBNXhs2bwqGjS9UfRwAIsgh7fgRgJdQy2pJy7VuMQgyqekheLW8KQU1kVTgfGB_nV9LW8cB27XHu1edK58e1K21PhohpV_5NGa91uH-S1qRn593Rkk7hFI8OunffFwjlGSXVDjivfIHPqUtnpdfMcW3vqwHqoO22Z2b7dPgLVgIAAhVijnpc4ysVSkg0m60L-0fokJ9tK7r8NPZPsLRngVTI2s8jb9qZrdJpkg-ksv5X0Vrehxx7joZkflaq0nNm98qtqgZKKxxPFJGVXgoeNivIqig22qIXYZl2URgFckfpC9MjNGggre9XOqEPe32dU7AeMI3eipxicRqoAof89Sizq8GNZvpPRo8GribeFALq9mCV0ZEaPCEf7ffxxr_EdNlr1qY1TvkaRbhn0L1NbBVOcjsepm9zP7CBKHKIAktWiYslpXrv7bCEH8jQMi3-GEDyLekxgMwVnhYFO9iXy77XIw3MG7hHThS6FCNcNDPoR5eXgk6kwIP0mr0405v6LVRLGMXtWmwOLg2ZzM2WwWU4lWesAI1tdH0gQhr9QOQDag9RA95aWQZjysgfhJQP_HvX8izNUf00FOYRglmxv-U_NMCmsDIotUNcizfyRIquDp43vwh0axOOvLYeemNtcZr3JSe59Xn1ZtbSm5heDhT1fPHOfcPdCm2b_DG9-Rc8IJ2ewYv_sbg0saSAXGKNMueR-7nVAM1Ixv_Xe0acoGLYYJNr-617MQNLt77q5-fLCWbi7C12ZgXJg5HU2xHq5H-z9oDyCe-2WIh-mgR1AdVFwdaLXGugQLjbodJTprEzS3Pe2wiLHgx-oxHnJPmfcINVNSlplIPTXVmn_Q6yykH6uN7QfEltkZg_KXvoO7iEQKHrlz-v-avtMTac_QP4DXUb7R7jTBcA8Ifur4a8_TgoJT5ArEasFY2Xwyrh_FnST1rw8uIu7YbJdRM1njG2VEBxJTGceKFKx1OqUsqW55HAZWhEooIXsaF-fC9K7lWdRyuKBF3S27LQSOfZLfXOuQr5_3pwBhDRs0vxP0xV4FcLU7N-zn55GNsTcWgezpYwa29cbzbG2L3z8TNLn9oFT07dquE5yahQ3OyyzO0GzykeCPYSKJWWft00siuNy51vtwwKcXB4f6U488VP-dPS9lNyBqVa9pmfCwSG9sbE2NdS0oWguK-RC-HkW8Z3y6BUYlM8upKyddkoirWpcxGqoepVte6hmCqadtYDz80Dz2gjT2EtJuRBtiqqUdIHDkmR-BbQovT4YeYtN7ygIYAxH5R3g30p2LXEUnhgWHai86OrJ6sUhlQO63cCjZn8vjDnAe2hW2O7Q9z7Y1oXzsQOqtlfWQFzQi1x4dJciNlRfMjyKjRV9TFv0WSXIZUHobNuJIZ_PUOwnl-RFzHPN2bNo0vOYRg6mu0G_Lc8gJ0N_Z5oGkL7f_z9jMSPZTi-g5DVUrMHlj6OQLkqfsfcspxjJ7qo_AnCWuIqAkt2WmJAA7ycba_-IDu_hph0V3VgLuMotWHclRnA_hgRladdLfL4EbJxN_b9AC2lMU9PdkQOunhPyaMQ_No=",
+          "summary": []
+        },
+        {
+          "id": "ws_00e07f83fd523196006b1b06a3d71c87d0a05b2d8d0bc13970",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:specsavers.co.uk/stores/leeds Specsavers Leeds Albion Street eye test opening hours book appointment 2026",
+              "site:visionexpress.com/opticians/leeds/leeds-trinity Leeds Trinity eye test opening hours 2026",
+              "site:boots.com Leeds Trinity Opticians eye test"
+            ],
+            "query": "site:specsavers.co.uk/stores/leeds Specsavers Leeds Albion Street eye test opening hours book appointment 2026",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3340&storeType=boots-store&urlRequestType=Base"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/book-appointment/what?storeId=165"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test?wb48617274=A556F0A7"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/stores/500-leeds-trinity-ls1-5ey"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/crossgates?y_source=1_MzgwNzAxMS02MDAtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3126&storeType=boots-store&urlRequestType=Base"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/23908p_healthcall_care_brochure.pdf?srsltid=AfmBOoqTgQx5z2wPjuiTeDuNzo1OdIxINelW-sEaN_9Z30kk3Zn96fFI#page=12"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/23908p_healthcall_care_brochure.pdf?srsltid=AfmBOoqFQH_2NHnweWW-wdP_cBOhQjKcJ5PaObXzd8mK9rnAKlOYCD3Y#page=12"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/23908p_healthcall_care_brochure.pdf#page=12"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/Understanding-Eyecare.pdf#page=7"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/wcsstore/cmsassets/Boots/Library/Assets/PDF/Boots%20Opticians/PPCtenPoundEyeTest.pdf/PPCtenPoundEyeTest_NEW.pdf#page=1"
+              }
+            ]
+          }
+        },
+        {
+          "id": "msg_00e07f83fd523196006b1b06a6767c87d0ab3ad80140dcc06f",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "I’d pick **Specsavers on Albion Street** if you’re in or near central Leeds. It’s a straightforward choice: it offers regular eye tests, is central, and has longer opening hours than the nearby Trinity branches on weekdays. \n\nWhen booking, say: **“I want to check whether my vision meets the eyesight standard for driving.”** Bring your usual driving glasses or contact lenses. There’s no special reason to choose one of these chains over the others for this check; convenience and appointment availability are the main differences."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_00e07f83fd523196006b1b0695339487d0ae6612e781262e97",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 27819,
+        "input_tokens_details": {
+          "cache_write_tokens": 17052,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 17052
+          },
+          "cached_tokens": 4467
+        },
+        "output_tokens": 522,
+        "output_tokens_details": {
+          "reasoning_tokens": 398
+        },
+        "total_tokens": 28341
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "I’d pick **Specsavers on Albion Street** if you’re in or near central Leeds. It’s a straightforward choice: it offers regular eye tests, is central, and has longer opening hours than the nearby Trinity branches on weekdays. \n\nWhen booking, say: **“I want to check whether my vision meets the eyesight standard for driving.”** Bring your usual driving glasses or contact lenses. There’s no special reason to choose one of these chains over the others for this check; convenience and appointment availability are the main differences."
+    }
+  }
+}

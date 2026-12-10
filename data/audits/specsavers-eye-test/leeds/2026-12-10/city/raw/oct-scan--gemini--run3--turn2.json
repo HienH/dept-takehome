@@ -1,0 +1,728 @@
+{
+  "answerId": "oct-scan--gemini--run3",
+  "questionId": "oct-scan",
+  "engine": "gemini",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:15:18+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "The best choice depends on whether your priority is **price**, **clinical thoroughness**, or **convenience**—but if you want one clear starting recommendation, **Vision Express** is the best all-rounder for value, while **David H Myers** or **M&S Opticians** are the strongest upgrades if you want a more unhurried exam.\n\n### 1. Best Overall Value (and Best for NHS Upgrades): **Vision Express** *(Trinity Leeds or White Rose)*\n* **Why pick it:** Among the high-street chains, Vision Express offers the lowest total price for a test that includes an OCT scan. Their **Advanced Eye Test is £30** total—which already includes the 3D OCT scan alongside dry eye and UV assessments. If you qualify for a free NHS eye test, upgrading to include the OCT scan starts from just **£6**.\n* **The trade-off:** Appointments typically last around **25 minutes**, so it is efficient rather than leisurely. Choose this if your eyes are generally straightforward and you just want a reliable check-up with an OCT baseline at a fair price.\n\n### 2. Best High-Street \"Sweet Spot\" for Quality: **M&S Opticians** *(White Rose or Pudsey)*\n* **Why pick it:** Named a **Which? Recommended Opticians provider for 2026**, M&S Opticians scores particularly well for the quality and thoroughness of its testing. Their **£40 private eye test** includes an OCT scan and visual fields check as standard in a ~30-minute appointment, and it generally feels less rushed and less sales-focused than budget chains.\n* **The trade-off:** You will need to head out to White Rose (or Pudsey) rather than the city centre.\n\n### 3. Best for Complex Prescriptions, Eye Concerns, or Unrushed Care: **An Independent**\nIf you have a tricky prescription (such as strong astigmatism or varifocals), a family history of glaucoma or macular degeneration, or simply want the optometrist to take time walking you through your scans, go independent:\n* **City Centre — David H Myers *(Albion Street)*:** Consistently top-rated locally (4.9/5 across 200+ reviews) and frequently recommended for getting complex prescriptions and varifocals right the first time. They also have an on-site glazing lab for fast turnarounds and repairs, though both exams and designer frames sit at the premium end of the market.\n* **North Leeds — Bayfields *(Headingley)* or Brosgill *(Roundhay)*:** Both run **40-minute+ appointments** as standard (roughly double a standard 20-minute chain slot). Bayfields charges **£64** for its Advanced Eye Test with OCT, while Brosgill's Advanced tier combines both an **OCT scan and an *optomap* wide-field retinal scan** for the most comprehensive imaging available. Both are also specialists in things like Ortho-K contact lenses.\n\n### Why *not* Specsavers or Boots?\n* **Specsavers** (£25 test + up to £10 for OCT = £35) actually works out slightly *more* expensive than Vision Express for an OCT exam and uses shorter ~20-minute slots. It mainly makes sense if a local branch (like Headingley) is right on your doorstep or you specifically want their budget 2-for-1 frame deals.\n* **Boots Opticians** (Advanced test with OCT from £54.95, or from £25 extra) is significantly pricier than Vision Express and M&S for the same scan, so it is usually only worth picking if you want their *Ultimate* tier (which adds an *optomap* scan) or have a strong preference for their glasses range/vouchers.\n\n---\n\n### Quick Summary\n* **Want the cheapest/easiest city-centre option?** → **Vision Express (Trinity Leeds)** (£30 private / £6 NHS upgrade).\n* **Want a thorough high-street experience without paying boutique prices?** → **M&S Opticians (White Rose)** (£40, OCT included).\n* **Want a 40-minute deep dive, have eye health risks, or have a complex prescription?** → **David H Myers (City Centre)**, **Bayfields (Headingley)**, or **Brosgill (Roundhay)**.",
+    "citations": [
+      {
+        "url": "https://www.visionexpress.com/eye-test/appointment-types",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/eye-test/advanced-eye-test",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/eye-test/eye-test-explained",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/opticians/mands-opticians",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/opticians/mands-opticians/york",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://mandsopticians.com/stores/leeds-white-rose",
+        "domain": "mandsopticians.com",
+        "title": "mandsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://mandsopticians.com/stores/pudsey",
+        "domain": "mandsopticians.com",
+        "title": "mandsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/opticians/mands-opticians/leeds",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.reddit.com/r/Leeds/comments/1akhrbc/good_opticians_in_leeds/",
+        "domain": "reddit.com",
+        "title": "reddit.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.reddit.com/r/Leeds/comments/1uv4f1r/optician_recommendations_for_someone_with_a/",
+        "domain": "reddit.com",
+        "title": "reddit.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.brosgillopticians.com/eye-tests",
+        "domain": "brosgillopticians.com",
+        "title": "brosgillopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://ukcostguide.co.uk/eye-test-cost-uk-2026-guide/",
+        "domain": "ukcostguide.co.uk",
+        "title": "ukcostguide.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://davidhmyers.com/testimonials/",
+        "domain": "davidhmyers.com",
+        "title": "davidhmyers.com",
+        "resolved": true
+      },
+      {
+        "url": "https://davidhmyers.com/branch/leeds/",
+        "domain": "davidhmyers.com",
+        "title": "davidhmyers.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.bayfieldsopticians.com/location/headingley",
+        "domain": "trustpilot.com",
+        "title": "trustpilot.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bayfieldsopticians.com/practices/headingley/",
+        "domain": "bayfieldsopticians.com",
+        "title": "bayfieldsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.brosgillopticians.com/",
+        "domain": "brosgillopticians.com",
+        "title": "brosgillopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/help-and-faqs/how-much-is-an-eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/find/oct-scan-cost",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://eyetestcost.com/",
+        "domain": "eyetestcost.com",
+        "title": "eyetestcost.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bookaneyetest.co.uk/make-an-appointment",
+        "domain": "bookaneyetest.co.uk",
+        "title": "bookaneyetest.co.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Specsavers OCT scan price UK",
+      "M&S Opticians eye test price OCT UK",
+      "Vision Express advanced eye test price OCT UK",
+      "\"M&S Opticians\" Leeds \"White Rose\" OR Pudsey",
+      "\"David H Myers\" eye test price OCT Leeds",
+      "\"Brosgill Opticians\" eye test price OCT Leeds",
+      "Bayfields Opticians Headingley Brosgill David H Myers reviews Leeds",
+      "\"Bayfields\" Leeds University OR Headingley eye test price OCT"
+    ],
+    "usage": {
+      "inputTokens": 2703,
+      "outputTokens": 3490,
+      "reasoningTokens": 2134,
+      "searchCalls": 8,
+      "costUsd": 0.1422295,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Where can I book an eye exam in Leeds that includes an OCT retinal scan?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "Several opticians across Leeds city centre and the surrounding suburbs offer eye examinations that include an Optical Coherence Tomography (OCT) retinal scan. Depending on the practice, the scan is either built into an enhanced private test price or offered as a paid add-on.\n\n### High-Street Chains (City Centre & Shopping Centres)\n* **Vision Express**\n  * **Locations:** Trinity Leeds (312 Albion Street, LS1 5AT) and White Rose Shopping Centre (LS11 8LU).\n  * **Details:** Their **Advanced Eye Test** (around £30) includes a 3D OCT scan as standard.\n* **Boots Opticians**\n  * **Location:** Trinity Leeds (347–348 Albion Arcade, LS1 5AT).\n  * **Details:** Offers an **Advanced Eye Test** (from £54.95, or from £25 extra on top of a standard/NHS test) which includes an OCT scan. They also offer an **Ultimate Eye Test** (from £79.95) combining both an OCT scan and an *optomap* wide-field retinal scan.\n* **Specsavers**\n  * **Locations:** Multiple branches including Leeds Albion Street, Headingley, and White Rose Sainsbury's.\n  * **Details:** OCT 3D scanning is available as an optional add-on (typically up to £10 extra on top of a standard £25 eye test or a free NHS test). Note that you should request the OCT scan when booking or at reception.\n* **M&S Opticians**\n  * **Locations:** White Rose Shopping Centre (Dewsbury Road, LS11 8LX) and M&S Pudsey.\n  * **Details:** Their standard private eye test (£40) includes an OCT scan at no extra charge.\n* **Optical Express**\n  * **Location:** Leeds King Street (City Centre).\n  * **Details:** Offers OCT scanning as part of their enhanced eye examinations.\n\n### Independent & Regional Opticians\n* **David H Myers Opticians** *(City Centre)*\n  * **Location:** 72–74 Albion Street, LS1 6AD.\n  * **Details:** An independent practice offering advanced eye examinations with OCT scanning.\n* **Bayfields Opticians & Audiologists** *(Headingley & Yeadon)*\n  * **Locations:** 14 Otley Road, Headingley (LS6 2AD) and 93 High Street, Yeadon (LS19 7TA).\n  * **Details:** Known for longer 45-minute appointments. Their **Advanced Eye Test** includes an OCT scan (£64), and their **Ultimate Eye Test** adds an *optomap* scan (£77); NHS patients can also pay to upgrade.\n* **Brosgill Opticians** *(Roundhay)*\n  * **Location:** 55 Street Lane, LS8 1AP.\n  * **Details:** Independent practice offering both OCT eye tests and *optomap* retinal scans.\n* **Premier Vision Opticians** *(Kirkstall)*\n  * **Location:** Unit 5, 1 Savins Mill Way, LS5 3RP (just outside Kirkstall Morrisons).\n  * **Details:** OCT scanning is included in the price of their private eye exams, or available as a £20 upgrade if you qualify for a free NHS eye test.\n* **Middleton Opticians** *(Middleton)*\n  * **Location:** 4 Middleton Park Circus, LS10 4LU.\n  * **Details:** Offers 3D OCT retinal scans alongside comprehensive eye examinations.\n\n### Booking Tips\n* **NHS Eye Tests:** If you qualify for a free NHS sight test, a routine OCT scan is generally not covered by NHS funding, so most opticians will charge an upgrade fee (typically £10–£25 depending on the practice) unless your optometrist advises otherwise.\n* **Confirm Availability:** Most of the providers above allow online booking through their websites, though if you are choosing a smaller suburban branch, it is worth selecting the specific \"OCT / Advanced\" appointment type or calling ahead to confirm the scanner is available on the day.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Which one should I pick, and why?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "The best choice depends on whether your priority is **price**, **clinical thoroughness**, or **convenience**—but if you want one clear starting recommendation, **Vision Express** is the best all-rounder for value, while **David H Myers** or **M&S Opticians** are the strongest upgrades if you want a more unhurried exam.\n\n### 1. Best Overall Value (and Best for NHS Upgrades): **Vision Express** *(Trinity Leeds or White Rose)*\n* **Why pick it:** Among the high-street chains, Vision Express offers the lowest total price for a test that includes an OCT scan. Their **Advanced Eye Test is £30** total—which already includes the 3D OCT scan alongside dry eye and UV assessments. If you qualify for a free NHS eye test, upgrading to include the OCT scan starts from just **£6**.\n* **The trade-off:** Appointments typically last around **25 minutes**, so it is efficient rather than leisurely. Choose this if your eyes are generally straightforward and you just want a reliable check-up with an OCT baseline at a fair price.\n\n### 2. Best High-Street \"Sweet Spot\" for Quality: **M&S Opticians** *(White Rose or Pudsey)*\n* **Why pick it:** Named a **Which? Recommended Opticians provider for 2026**, M&S Opticians scores particularly well for the quality and thoroughness of its testing. Their **£40 private eye test** includes an OCT scan and visual fields check as standard in a ~30-minute appointment, and it generally feels less rushed and less sales-focused than budget chains.\n* **The trade-off:** You will need to head out to White Rose (or Pudsey) rather than the city centre.\n\n### 3. Best for Complex Prescriptions, Eye Concerns, or Unrushed Care: **An Independent**\nIf you have a tricky prescription (such as strong astigmatism or varifocals), a family history of glaucoma or macular degeneration, or simply want the optometrist to take time walking you through your scans, go independent:\n* **City Centre — David H Myers *(Albion Street)*:** Consistently top-rated locally (4.9/5 across 200+ reviews) and frequently recommended for getting complex prescriptions and varifocals right the first time. They also have an on-site glazing lab for fast turnarounds and repairs, though both exams and designer frames sit at the premium end of the market.\n* **North Leeds — Bayfields *(Headingley)* or Brosgill *(Roundhay)*:** Both run **40-minute+ appointments** as standard (roughly double a standard 20-minute chain slot). Bayfields charges **£64** for its Advanced Eye Test with OCT, while Brosgill's Advanced tier combines both an **OCT scan and an *optomap* wide-field retinal scan** for the most comprehensive imaging available. Both are also specialists in things like Ortho-K contact lenses.\n\n### Why *not* Specsavers or Boots?\n* **Specsavers** (£25 test + up to £10 for OCT = £35) actually works out slightly *more* expensive than Vision Express for an OCT exam and uses shorter ~20-minute slots. It mainly makes sense if a local branch (like Headingley) is right on your doorstep or you specifically want their budget 2-for-1 frame deals.\n* **Boots Opticians** (Advanced test with OCT from £54.95, or from £25 extra) is significantly pricier than Vision Express and M&S for the same scan, so it is usually only worth picking if you want their *Ultimate* tier (which adds an *optomap* scan) or have a strong preference for their glasses range/vouchers.\n\n---\n\n### Quick Summary\n* **Want the cheapest/easiest city-centre option?** → **Vision Express (Trinity Leeds)** (£30 private / £6 NHS upgrade).\n* **Want a thorough high-street experience without paying boutique prices?** → **M&S Opticians (White Rose)** (£40, OCT included).\n* **Want a 40-minute deep dive, have eye health risks, or have a complex prescription?** → **David H Myers (City Centre)**, **Bayfields (Headingley)**, or **Brosgill (Roundhay)**.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 20:15:18 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=20288",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "The best choice depends on whether your priority is **price**, **clinical thoroughness**, or **convenience**—but if you want one clear starting recommendation, **Vision Express** is the best all-rounder for value, while **David H Myers** or **M&S Opticians** are the strongest upgrades if you want a more unhurried exam.\n\n### 1. Best Overall Value (and Best for NHS Upgrades): **Vision Express** *(Trinity Leeds or White Rose)*\n* **Why pick it:** Among the high-street chains, Vision Express offers the lowest total price for a test that includes an OCT scan. Their **Advanced Eye Test is £30** total—which already includes the 3D OCT scan alongside dry eye and UV assessments. If you qualify for a free NHS eye test, upgrading to include the OCT scan starts from just **£6**.\n* **The trade-off:** Appointments typically last around **25 minutes**, so it is efficient rather than leisurely. Choose this if your eyes are generally straightforward and you just want a reliable check-up with an OCT baseline at a fair price.\n\n### 2. Best High-Street \"Sweet Spot\" for Quality: **M&S Opticians** *(White Rose or Pudsey)*\n* **Why pick it:** Named a **Which? Recommended Opticians provider for 2026**, M&S Opticians scores particularly well for the quality and thoroughness of its testing. Their **£40 private eye test** includes an OCT scan and visual fields check as standard in a ~30-minute appointment, and it generally feels less rushed and less sales-focused than budget chains.\n* **The trade-off:** You will need to head out to White Rose (or Pudsey) rather than the city centre.\n\n### 3. Best for Complex Prescriptions, Eye Concerns, or Unrushed Care: **An Independent**\nIf you have a tricky prescription (such as strong astigmatism or varifocals), a family history of glaucoma or macular degeneration, or simply want the optometrist to take time walking you through your scans, go independent:\n* **City Centre — David H Myers *(Albion Street)*:** Consistently top-rated locally (4.9/5 across 200+ reviews) and frequently recommended for getting complex prescriptions and varifocals right the first time. They also have an on-site glazing lab for fast turnarounds and repairs, though both exams and designer frames sit at the premium end of the market.\n* **North Leeds — Bayfields *(Headingley)* or Brosgill *(Roundhay)*:** Both run **40-minute+ appointments** as standard (roughly double a standard 20-minute chain slot). Bayfields charges **£64** for its Advanced Eye Test with OCT, while Brosgill's Advanced tier combines both an **OCT scan and an *optomap* wide-field retinal scan** for the most comprehensive imaging available. Both are also specialists in things like Ortho-K contact lenses.\n\n### Why *not* Specsavers or Boots?\n* **Specsavers** (£25 test + up to £10 for OCT = £35) actually works out slightly *more* expensive than Vision Express for an OCT exam and uses shorter ~20-minute slots. It mainly makes sense if a local branch (like Headingley) is right on your doorstep or you specifically want their budget 2-for-1 frame deals.\n* **Boots Opticians** (Advanced test with OCT from £54.95, or from £25 extra) is significantly pricier than Vision Express and M&S for the same scan, so it is usually only worth picking if you want their *Ultimate* tier (which adds an *optomap* scan) or have a strong preference for their glasses range/vouchers.\n\n---\n\n### Quick Summary\n* **Want the cheapest/easiest city-centre option?** → **Vision Express (Trinity Leeds)** (£30 private / £6 NHS upgrade).\n* **Want a thorough high-street experience without paying boutique prices?** → **M&S Opticians (White Rose)** (£40, OCT included).\n* **Want a 40-minute deep dive, have eye health risks, or have a complex prescription?** → **David H Myers (City Centre)**, **Bayfields (Headingley)**, or **Brosgill (Roundhay)**.",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Specsavers+OCT+scan+price+UK&client=app-vertex-grounding&safesearch=active\">Specsavers OCT scan price UK</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=M%26S+Opticians+eye+test+price+OCT+UK&client=app-vertex-grounding&safesearch=active\">M&amp;S Opticians eye test price OCT UK</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Vision+Express+advanced+eye+test+price+OCT+UK&client=app-vertex-grounding&safesearch=active\">Vision Express advanced eye test price OCT UK</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22M%26S+Opticians%22+Leeds+%22White+Rose%22+OR+Pudsey&client=app-vertex-grounding&safesearch=active\">&quot;M&amp;S Opticians&quot; Leeds &quot;White Rose&quot; OR Pudsey</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22David+H+Myers%22+eye+test+price+OCT+Leeds&client=app-vertex-grounding&safesearch=active\">&quot;David H Myers&quot; eye test price OCT Leeds</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Brosgill+Opticians%22+eye+test+price+OCT+Leeds&client=app-vertex-grounding&safesearch=active\">&quot;Brosgill Opticians&quot; eye test price OCT Leeds</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Bayfields+Opticians+Headingley+Brosgill+David+H+Myers+reviews+Leeds&client=app-vertex-grounding&safesearch=active\">Bayfields Opticians Headingley Brosgill David H Myers reviews Leeds</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Bayfields%22+Leeds+University+OR+Headingley+eye+test+price+OCT&client=app-vertex-grounding&safesearch=active\">&quot;Bayfields&quot; Leeds University OR Headingley eye test price OCT</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKZRhQ_6SqNKEla0XbmSG8xj5TEgbzrRIu0u9bmFRE-WXpBE_eDDIu4YR7HC6yRz94BMUdQVjOQVEGFme7_xpwvzx2NE2QuPo9zswhP8mMZ_PZmPLBdkbDJmgML6vqJvxP-3Cnh_fi5wES-SW7Cg==",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGRYOG_ZfkHYuZea1hj2zCYiH08JU3s43Tft8Ryc1FKeG3HWX1beniZlhHl5cr6txUpyA8iaSrZ9RQR51mKWTOGg7mJa8OC1T1ZRondFB3HhLDwop2teoCYLPp96F0EvXiW10apuOKM6-M3PKzQg==",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9i7MBUKQgjgv12HBtnlzLag4dxCU1XXEOY3v_UbfX8iisCOQWUdnxBKz5O5D49D6AMI8PJvv3u5EWVSCRha8HuU9W6jpDSOkwqhX74yWS4kQwAxpdPbCXcYc2TaiqIVwI1jBHP2WZE15rfw2PbY4=",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsfPJ_i7LeVBVas5StdXDjjXiJhw_A3jUKpbJHBsmIxqZ69ZfQDZp3uon1zXqJCybIvXQ3-R2DERX8KqTSIdDf4OKzSEmFC2nhcqH2GCfYnWhBS3vzSp4NRr9_MkBIZz1Ne9YVBZB9SKs=",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp4O7phnZ6xe4Tm38S75SWT2ZDL0cf29MJvwDtShpHwJ1SY7eq7-gf6CQ8xorcb72hWKaPaSzm9SjaC5e4l9CGB8TlB3B7O5sjNYayrx5WjHJ3uyBGh6G-sW3IHMcQYkfHiI4l_UX1GPGE-d5YPw==",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG23V62doPQMvdLPhI_CyKV9g33cjSHp6Fr0Ww6Wa-yq2YvuhqYCCBlkuITUA1-C4e65hYYak0h7CvjtYdwdY3274KdyQWmU0ekifqDnNXXlSXn8NM1U0-a5hUgkt54T_vt0OiX8Mr9UA==",
+                  "title": "mandsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlQ5_MAN4zbnJlp3e4GsLW4nkd-KXMTfWn9JXBQVCR7dOGhCcRKztjTXneo-tQcQwPROjQ_VjOcEXb03LDLFILB1jo_rqGZxYVrqJzQ8PNFPNxZojgfhury8N8e9ui",
+                  "title": "mandsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFehGdu4FLfmFbEN8lXfrPYj7kLyQAvzBntr_MmPoD2GDt71aixUiFsGsg_lp25BB5jlJCO-HO5NsfM_iCKoBsZzsaeyWLeUQAvHPUS974esQ8C1DOqYcPp5bzBbdQBN5SjN7Zhg8GCbSexenJzq-8=",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsPrn_PRVFiUdV1cihXjeC8rvYYMGxJSZxfJufSDH-cP7k6EhT-HGdJeN5SjBLn9sc-koHiTZIWkQano_HNlH2_rDMwX96h9c6vFAO1HP-vC8DN1fJWmRs9FzVZiCjMN8GwRWaL1RO7VHKBA5wLAbBukl5V1ppTy4df2PPdjQ=",
+                  "title": "reddit.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF77vMAf3Smuk6Uo3xXeNvuIQsvXZ_15bAyeIRfu_SZGmbBB76VwkuxAqZQatDqfLz3uuAujVtvf8bd6VEL_6TUl_bQPTFia3yK0a9jC5-kOOGFcc8WWhezEyhflazdZaZdrBlRwNLw7N52d0GoOprenEQKp7FPM_NL6NAj_IIa-dzCqa0FPbAMEl3ELSWUAS7SZg==",
+                  "title": "reddit.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG20mWJuEW9rL4X54x0wEiu-RMV-9BxhxRIowS_s6nlR6B1t0e27ps0jVhacWB8MUozRoeQYkMzJ3Ic7aW9GzWUljTNEw5EOs7WZWrjfHQYfg2Xq8TL77d8c8v",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFW2C_Nz3a0dNIyYhZTSq0MXVrA7doWTOPTMpCGlmPMhYDTaKu-fjUNRx3JQ798JDmrHNQG_TDQZuPbRZeeeTugJy_cqM2rc8tQPU6ZpeZjzOl_BHRKn2goWCgj7o3FCcs7",
+                  "title": "brosgillopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqIozZzazefUBLdl-Pm4bmx6oKN3NlxhgqkPL91SlKwMwesZyFhUr4IBq9FsZxa6w1YZFVERXuQN3DebwPEG7BvbBoBioDVcs91vXDSYeuoymIP5KVCks0SGPNG7VxGOVtBcIsFRVQ0-C4n5s=",
+                  "title": "ukcostguide.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhglu-j-RxX_UDXZKBZ5v30nalD1_E89KWSz5SWRN3iHmrJqEM-UMT8DS9--ZD_kGCz3YdfmOv6aN39VyTudLWyZl1MSaOeH1q4_d3iytEiP0Zlz_Vx2OMzISS",
+                  "title": "davidhmyers.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS8x03_WmXhOkq24T2HWdlvcAVJOeI3d7FuJTPxofbeeMOVhWd6tDkOLU48gp1qfC9klSAWcUYS01pZKV4MiqiCZ7yR7vFqztS75UBgTTznn7X4fZd-2rBPbIJ",
+                  "title": "davidhmyers.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5SY8PZPbjoZBHceZ8Vi1tgp6fYu1K_jGnnCexT1KUoZILKRd82XtDIWGzeP6yElfIQvgvGvW75QLz0GgyG2bhrhwQG4WzgJuQyG1AoZq-fJ31decwaLXCXS4rrXFFQqSiM7qoX3j4pVbcMZH0BXAF3WXGx0_hDQn4huKUtJSAR1X7rwDC2g==",
+                  "title": "trustpilot.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBMynb2yah9cKRpAyWk_ltYC2P7m05knya4njd_zClOW-9oReCdQSqdABIV5BNuQpZ2VigHabUyN8YltrNfpv5fLXATgmcgp4Kb2RdmcBLqLs2jxVk5X-V-poXVrfOs0UlQWPvngYLT3MAzCRKsA==",
+                  "title": "bayfieldsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHeWjfFduDN74i99A3UXWR3SEQacN_IKDtbWAWuN7510jt47cc8XOIjoOGsgqqQN-1qNVcTGi925VhcbWR70er2vE5EXB0eHkPi6SU6sAWhEHUsXOYeg5E",
+                  "title": "brosgillopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8evLUwlII8_vaz3KC7wA4QhS1EkaTg3PthWrBr-mrUHbVEVlIlaUd3ZHf3HaOam5bsBbQR8o75Oy32f7FYRJ-T7S1ZVhUalITdft9nQjihqrCys23UVYy2D9hwp39KzaJIEQozzGs0rsYUj4NURuqbXv61BEPV8c=",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEedLqAjlVimWCMD5rTEud3uRMYB5Lv-pXgomaoT_xHvVOiIyJ4z0CwNSvDQtwCuPm0AJsOMViyfrXvR9kT_uAno2AhDKKaeNvN9gwRaKwBK6ZNqMgru5nUD1J0ubR8X1n9zw==",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiY62fnDmYeozd4s3cspJzSBgcjbuKGeD0j0oNsWjPK2oCzkamFVda2YYKjIQfQeR7z-CqV1hR8oRHgNwM3Xr6HLlZo2ukj8ZxncuoMco=",
+                  "title": "eyetestcost.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBfgXB0WeMHJLLyITYB7S_ASvYHHhKyKP1MPIISbb8dGhUfCeZQrFo3ZLcdQf74omHTMDESAHWIsl9-GrpVynzYlrLyYCtzXwK7DmC6VoZzhKEsY9HI56OScJrLGLDsJNl8HoqEPhv1SI=",
+                  "title": "bookaneyetest.co.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 562,
+                  "endIndex": 681,
+                  "text": "Their **Advanced Eye Test is £30** total—which already includes the 3D OCT scan alongside dry eye and UV assessments"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 683,
+                  "endIndex": 781,
+                  "text": "If you qualify for a free NHS eye test, upgrading to include the OCT scan starts from just **£6**"
+                },
+                "groundingChunkIndices": [
+                  1,
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 785,
+                  "endIndex": 853,
+                  "text": "**The trade-off:** Appointments typically last around **25 minutes**"
+                },
+                "groundingChunkIndices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1158,
+                  "endIndex": 1287,
+                  "text": "Recommended Opticians provider for 2026**, M&S Opticians scores particularly well for the quality and thoroughness of its testing"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1289,
+                  "endIndex": 1405,
+                  "text": "Their **£40 private eye test** includes an OCT scan and visual fields check as standard in a ~30-minute appointment"
+                },
+                "groundingChunkIndices": [
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1487,
+                  "endIndex": 1585,
+                  "text": "**The trade-off:** You will need to head out to White Rose (or Pudsey) rather than the city centre"
+                },
+                "groundingChunkIndices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1678,
+                  "endIndex": 1754,
+                  "text": "If you have a tricky prescription (such as strong astigmatism or varifocals)"
+                },
+                "groundingChunkIndices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1678,
+                  "endIndex": 1808,
+                  "text": "If you have a tricky prescription (such as strong astigmatism or varifocals), a family history of glaucoma or macular degeneration"
+                },
+                "groundingChunkIndices": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1678,
+                  "endIndex": 1900,
+                  "text": "If you have a tricky prescription (such as strong astigmatism or varifocals), a family history of glaucoma or macular degeneration, or simply want the optometrist to take time walking you through your scans, go independent"
+                },
+                "groundingChunkIndices": [
+                  12
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1904,
+                  "endIndex": 2015,
+                  "text": "**City Centre — David H Myers *(Albion Street)*:** Consistently top-rated locally (4.9/5 across 200+ reviews)"
+                },
+                "groundingChunkIndices": [
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1904,
+                  "endIndex": 2112,
+                  "text": "**City Centre — David H Myers *(Albion Street)*:** Consistently top-rated locally (4.9/5 across 200+ reviews) and frequently recommended for getting complex prescriptions and varifocals right the first time"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2114,
+                  "endIndex": 2184,
+                  "text": "They also have an on-site glazing lab for fast turnarounds and repairs"
+                },
+                "groundingChunkIndices": [
+                  14
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2114,
+                  "endIndex": 2260,
+                  "text": "They also have an on-site glazing lab for fast turnarounds and repairs, though both exams and designer frames sit at the premium end of the market"
+                },
+                "groundingChunkIndices": [
+                  14,
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2264,
+                  "endIndex": 2383,
+                  "text": "**North Leeds — Bayfields *(Headingley)* or Brosgill *(Roundhay)*:** Both run **40-minute+ appointments** as standard"
+                },
+                "groundingChunkIndices": [
+                  11,
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2264,
+                  "endIndex": 2432,
+                  "text": "**North Leeds — Bayfields *(Headingley)* or Brosgill *(Roundhay)*:** Both run **40-minute+ appointments** as standard (roughly double a standard 20-minute chain slot)"
+                },
+                "groundingChunkIndices": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2434,
+                  "endIndex": 2495,
+                  "text": "Bayfields charges **£64** for its Advanced Eye Test with OCT"
+                },
+                "groundingChunkIndices": [
+                  16
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2434,
+                  "endIndex": 2643,
+                  "text": "Bayfields charges **£64** for its Advanced Eye Test with OCT, while Brosgill's Advanced tier combines both an **OCT scan and an *optomap* wide-field retinal scan** for the most comprehensive imaging available"
+                },
+                "groundingChunkIndices": [
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2645,
+                  "endIndex": 2708,
+                  "text": "Both are also specialists in things like Ortho-K contact lenses"
+                },
+                "groundingChunkIndices": [
+                  17,
+                  16
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2748,
+                  "endIndex": 2802,
+                  "text": "**Specsavers** (£25 test + up to £10 for OCT = £35)"
+                },
+                "groundingChunkIndices": [
+                  18
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2748,
+                  "endIndex": 2883,
+                  "text": "**Specsavers** (£25 test + up to £10 for OCT = £35) actually works out slightly *more* expensive than Vision Express for an OCT exam"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2748,
+                  "endIndex": 2917,
+                  "text": "**Specsavers** (£25 test + up to £10 for OCT = £35) actually works out slightly *more* expensive than Vision Express for an OCT exam and uses shorter ~20-minute slots"
+                },
+                "groundingChunkIndices": [
+                  10
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2919,
+                  "endIndex": 3060,
+                  "text": "It mainly makes sense if a local branch (like Headingley) is right on your doorstep or you specifically want their budget 2-for-1 frame deals"
+                },
+                "groundingChunkIndices": [
+                  10
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3064,
+                  "endIndex": 3141,
+                  "text": "**Boots Opticians** (Advanced test with OCT from £54.95, or from £25 extra)"
+                },
+                "groundingChunkIndices": [
+                  19,
+                  20
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3064,
+                  "endIndex": 3212,
+                  "text": "**Boots Opticians** (Advanced test with OCT from £54.95, or from £25 extra) is significantly pricier than Vision Express and M&S for the same scan"
+                },
+                "groundingChunkIndices": [
+                  19
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3064,
+                  "endIndex": 3314,
+                  "text": "**Boots Opticians** (Advanced test with OCT from £54.95, or from £25 extra) is significantly pricier than Vision Express and M&S for the same scan, so it is usually only worth picking if you want their *Ultimate* tier (which adds an *optomap* scan)"
+                },
+                "groundingChunkIndices": [
+                  19
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3453,
+                  "endIndex": 3524,
+                  "text": "→ **Vision Express (Trinity Leeds)** (£30 private / £6 NHS upgrade)"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3603,
+                  "endIndex": 3658,
+                  "text": "→ **M&S Opticians (White Rose)** (£40, OCT included)"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3749,
+                  "endIndex": 3784,
+                  "text": "→ **David H Myers (City Centre)**"
+                },
+                "groundingChunkIndices": [
+                  14,
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3749,
+                  "endIndex": 3812,
+                  "text": "→ **David H Myers (City Centre)**, **Bayfields (Headingley)**"
+                },
+                "groundingChunkIndices": [
+                  16,
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3749,
+                  "endIndex": 3840,
+                  "text": "→ **David H Myers (City Centre)**, **Bayfields (Headingley)**, or **Brosgill (Roundhay)**"
+                },
+                "groundingChunkIndices": [
+                  11,
+                  21
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "Specsavers OCT scan price UK",
+              "M&S Opticians eye test price OCT UK",
+              "Vision Express advanced eye test price OCT UK",
+              "\"M&S Opticians\" Leeds \"White Rose\" OR Pudsey",
+              "\"David H Myers\" eye test price OCT Leeds",
+              "\"Brosgill Opticians\" eye test price OCT Leeds",
+              "Bayfields Opticians Headingley Brosgill David H Myers reviews Leeds",
+              "\"Bayfields\" Leeds University OR Headingley eye test price OCT"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "Qggba_KDGfnv0PoP6orgkAI",
+      "usageMetadata": {
+        "promptTokenCount": 2703,
+        "candidatesTokenCount": 1356,
+        "totalTokenCount": 6193,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2703
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1356
+          }
+        ],
+        "thoughtsTokenCount": 2134,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

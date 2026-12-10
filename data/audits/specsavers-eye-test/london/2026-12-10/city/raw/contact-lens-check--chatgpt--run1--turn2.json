@@ -1,0 +1,164 @@
+{
+  "answerId": "contact-lens-check--chatgpt--run1",
+  "questionId": "contact-lens-check",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:06:42+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**My default pick would be Specsavers** if you don’t already have an optician you use: they offer aftercare even if you bought your lenses elsewhere, and list the fee as **up to £30 depending on the store**. \n\nA couple of reasons to choose differently:\n\n- **Already get lenses through Boots or Vision Express?** Check with them first—your check may be included in your contact lens plan. Vision Express lists £35 for a check-up if you’re not covered by its plan. \n- **Also due an eye test?** Book a combined appointment rather than a lens check alone; Boots and Vision Express offer that option. \n\nSo: **Specsavers for a straightforward standalone check; your current lens provider if you’re on their plan or they already hold your records.** Check the chosen branch’s price and appointment type before confirming.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 13343,
+      "outputTokens": 567,
+      "reasoningTokens": 325,
+      "searchCalls": 0,
+      "costUsd": 0.001437365,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0905c15b8dc6d836006b1af83c0a7c87d08ddc4c54e1be8b33"
+    },
+    "raw": {
+      "id": "resp_0905c15b8dc6d836006b1af83c0a7c87d08ddc4c54e1be8b33",
+      "object": "response",
+      "created_at": 1796929596,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929601,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0905c15b8dc6d836006b1af83dc99087d08d394003529082d1",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvhCpShj-_vX13QX7VfxFMWCAhYcNaKcp0ED2VknCKZ-fydnedANRV6w6DQjiQZzINaaBSq0zk1Rex4vjaO11o4C09EB6yzDRjTK0F2v8OpUrKobP3YwfnKawpwjbEwBwXkDPkAqPTjGlrxDUxzhFyBoQwjFaa6YGOzqm2Yxxb0DSW9i7fJBxxsA-U43kwxEvEtL3NDLqPeyYoGtgC6bBw02w4Vym_XgSUNccOeGJQ3ZcnrMmTPEskP4Ar4lKlVKW_6ktPfbOY7FBFpFrii73UTw0ZhjMLAoN8QbVJ1dnMKxB6SdQDB2v32L4l-RCIPZUQpujy-M__UtjQa2p88zwjAwCKqTIUNbZYFvq5BLhLDHITqKrEo6DUzIWWum2DJoxXTrvKEHZTV1Fsj_nFiTckqWX4Oas_Ve0UTEQQmlrB7cdb6g0vyJJblVhQ-wZ8StXq15ANUVPXO0U6xI6pHGSoDIaBbxj-46aHP0MF_ff3D8UEE7CJrk8GGvfTNlmqvqCDGy6Im3wlEaljZwXydmE655ypQXNFnTkLyCao1mFujccX1l5oV_I9cxPHjcMzHQtlhCGyV6uW9978EgfW5ZQOPdGExueRtvRQlI-M9IO7CPI-g1y27UfA_-t9C9pIGhGVYozSv-r_xO7A3TpqT8Dn4JJ41rbPqhRoZH6DXKfZvU17bgYlT4Ce5cUDpkV16TX-lMd3fA-VySbebJXR_hDIgiFAOqEZfOHVXH-zHfP7VpLfajxN1WhRJZQibRyGUdXEZPmlP6WwYfY2ysabD5TQ8a7jWSPghDEpYmNb1dUaeNqu2HGT0_35wfYnrqFKekuljaQxLbgjBDLgU-1NZ2byPgGcS206BDS5Iohx7zYqVrPEa26b6RXGKE0mbJoRPaJSCr9W3564RLd1XODSx3J4ObrQ7N19-j4kGqAefAR5nMgLPPu6LHp99zhi6mgMuUQrylLkWypaior4xEHDumTU4aii7t8U8WuRjARiXqmdS550eZWivPaFtM9RvFljUCK8VOO_gi0ObW16Wjv_6a-UtGdK0P3S6XIqY3NmrqwL65KHYSH-A__X9VQgpQ9S8WS2O_UoCnc10bKte9ycx21kvzrIcpyx980L03qUlRMcrGpedme8ngcBh6z5XqG7Wpr_aWqKAxm-jy-O06vT1JG0Xig-adrHKfECj5jVl0nwCZlnx80i6CJ1FipnFysvinq-T9iLH2dRKF1vVBWQAhybyTAYLLwweFnNSvkGwu-0pk2FadNsHI9Qee33GrBuC7m1gNgI-iR9LounhS8-4oeAakzNLj1AVmbUQDnZ4lHQsPn6gqaudE4SFZO2vIxg4QDRlaUpkDYOhcV3lVs7zcR7vGIAC6UqC76dLxyWJNHx9bMxCjwW19txMkpErV0l11iKfDGKfaVtcT_YWXg3CmlGrRLl3eKWzqL7e4xDQydZ0vuuZO1S2Pxn-0rOakGV9qC8MygLBHxmOcBtgtryIVUcYRO9dT4LL1rCF7xsSmBjt3avb-mZDssGSzOeuFNkXbxq82zVu_r4YlvgMqG-Kic3OQYrPpY8sMnPqBzvts-GaBYfq_D7pUC9ZUnDuKETOUQAkMZdb9BFS4JMraDmy5CFQSSQbRRt7bJeii6D1tErhbyUSql1r6sB_YffFJTd06wB-nUmnSSMZBEquWRhqtZvungmdnj5a71p_4MmvkQ-hkczNHSRrgZ7brzCK2dHw2C6MqUjdJvCKJjcQJaFKLVgMsOuoFqgSAlt1n6ZKHipvON6VVIUdEqdDMUBXqykabAu6iDvdtIA-zzIYMKHNwyIlyIDl4mMQ_7lJm7Xsnb_7QhXnpD70xgPNrvIuPU-tnOJ7fsb5RISwFiuH_-bUNGHvgmsCsbaABUYI1UzVi5l4rRveVT_yeWel69izm1EODPgxI3n9OaZTfwInCHgVyEN8dS7Mr6oNGjFv_Ipm1Ynzh9s6hYS5DNvDt4aLHWYrTD7aqS50lvJscVZZsMPWNHFj95SH2qYacOOdD4f1AuoxoKaE5nULnyMOKtt9_vu-uiErdbl9AM0z-Vwp6Xts_uy-3RVtrQNNdW4DcdLLy7iV1n1VOITW7RjCs3QIqgYZXpyGRT1_gGkuq0tArnlnIHWh4yyurYeq0yACEgdbKWO6VjlMA8_vPTBgU-WLy5exfQpGq8SxtcF4qNmtNg7A7GiQrKuG9-mYPQBHZyzvvLfR4ldJRnVArq_cXYVIJOJdLhlK4mg-1YGBjqQ8FJYgUeCzrBGnu7-rO2GsgtY1NTM57-69--5hXNrWz_7HEHNA9cFL3jvKvUP7jAVbivgWHaYVv-CnCWR86hS5G2Sa2bvrm16PuDOE6EcCkOXSdtFnpFMVAYOAUOs-b3f6hMMh13ffZ6z52T3N0JnYkJxekwM_DrUk7aO6lM2WncFgdpvuORed9_CBYYj0AacSuxuma2D59-35_fgDJLpd_JUAERezOCdwkvVZr_-3sTFX_lVP-keri_SXxSC-2pDMxD15AWL1mJnggGob7_XS_CGSzMvrkOM1HrWbPtC6NUnkZ36UzKgjJwCRk9FDQufIboeUGwfv7uMaE4e17QNfQpmMnVDQFKaiVwYTmrzAQFNvMeqwxbsCViIxavfaXNaZxu7AiNR0qg2mxOk6vwMh3Q0xAP9JxHH68AVJxHxY51Xv3CcpFm1_oRUAcNbqSQQmWWP9qoKKZZwUc-8Z_tWvrCHUm9kHOF57f7CLVlkmkaq8l6cAfJ76ImVI1JWweG4z3fn4EKg19XMp7EW1MfPVxZvnm3rOi1rmMK70o2dhxVeRdAb8dmPaBRNhSEEH4kqiJ0KncUd1v8pj91g5drT0EM60r9QDQVN0_wCp3_pQ-SqdGY9ALOLYcJIXmvbYMGX6xNKJwMu7psEzx1aXb4sO7ATOrpLHhuF-AxiYgpWHz7SDeixK1VbMcvstYzFaXUygaVtHoiM2XaITVECn6tA8y8dDPYFBOIvJgZiJzZSspQhzHZKy-6wWwdvtHdISxJU9-eYNx1piQavm_6X0pC6JadpmgZQMLcGRkIzKA7WQ5GjJ8sWAbtb-Hd0Bdl1av_6x5nIoMVeljgtgEN2_NZrqjHhV0r3uAOdN0dfLWnbWoEqAs95VFOxARWQvoYg0UQYgmPuopleKGujupITS564ANpgvD56M0IWFzRDyFmEXPTc1G9-VRpydVlpH2bGGoqgj-Llpm0WKh6Jk5ogH7t96inOLLGtGDMx2q0TZnhZwM_ETqaF2dnqxRbtXkCf6sBlyKtOwxpsAGsUVm24zzgAffG_cETmQHb7gDT9btW8LF-Bt50Hd1s64Z9RAQHjcGmdkchD5dYmNxdfawA8lvuXw4z13GhVknSGPKrfeINtwMpNQ_2UJpBr1p_2qDijp_mIG2wr90sY4YNvXLqBvfAZbPnjqgIUqueSUJxM7Q3008c6PGLpTz5d9BychnrjIdEsFW976MIBZCIImVRyVgbStvgQxl1JUt9M6yZ_uFZbo6NG5wW3xOmhklCv3cNP_bao1-sPfKkEkletqmDiveRSwL8H5X5qsYBpCu40F-JA7eOTV0xPQgWtsAJHYc4rWAdtk10QvC7Z_4XhZL7jZvUSTEqNXOr8gc9okBKX9GZwAqkwYLwfsWswjOplmElHv94ZzSYtxmILyRmoPh14UIuP_yrAqpz1xzOJLztE2m2fxdgPOpfP8ch-3_08DCEHVb7lRAldZPJ80PlQy-oVtCnTwlIAaT3b0EXNKClvvV7o65SSdH2loejwaoG-KvJ7tcwGGfmrDPrPJrsjEzIlDjKAGZOiBtEVa67kiQQ_axbE-t5LWmQZHQ5IT7c6TMQHF60VUtT7IAir9vV1Jr-rbCDVKf-EV_iow12zLURTB1eixdwXNsa8QZVgN875ajFUHK4gA-ouHChIO_pl1-aZyD_5vH9g9xljTRQ04IC0NSLdhHgZnzsBHo1DfXTGr4vXwZni8I_2hql3aYlt8oL5H48pwVheq9l7LJt8_eGB3vC5yWc_g7x651H-u_9c072y9NACFVCPMjwPi0HoTs4LYb5JRv8Oh1-cQKhOdU3DS1e_uaUyGKLXW96RiK-VBTST773L-pHpH76pr3jmJUPnnYWdPDrB4O52-iEmKQNsDYfBu-CsKQScaFzEsYTdxVUXHwu9IDyIAAeeliMpUQfmpZH9a7_k-OS-Ub-2DyJ2MU1O6bhgi7E3jWsuNxpOc32uubyFNtFcJL4S0PiEXrkt40eehndj_5fcgMz5dV7qtC_6mVphmo7tLtqdQj1X-b-kU3CdUeQnLMvWevo9rZDCH5E30wzBt92S7NGU-fHSLMXuxN60FU7lRhax_BPefKrpRHCCQBoq4S92LadJS3UNH-r33xOOnrKciCTUQByvPWcbVWgty-nBwidMASYISGAYGr7swbRSL3GPw8AOYtCNJWpkawGJ8xqcBVwxYBBVmlLqxgaXMjyi7SlKE6TAxZyM8hUPQt6QM_0h8zW2kX4vxj5ZYM1aWntX1fpktL-nt1xo-uso2fasCwvZQOllhscWW8RgILfam9RZEMox1GE9ma_qpzt_KSff4hENXyqeM_qc_jQnHY4esdd6HalSJNQr6l7XFA9hn8ufsL88ZJxRN6mdoRJtna172-Uy8qbbSQ53jhONNmgcNEShTEB-qvOTSwNn88Ne9_HB5-p3AXdlmzZSJAAOCDKvxDIziyUqXwDZfVnayjNdPtWzxh-xZxHdsV2yqiHr17LjuPcHom5AjXEwt2oUSi3WmdF_utNlzk6BIsHwAHtMy_nlaLXJYhOAdMYgw6sgcJ7P_3_vcxN-WPak8mrB7p3I-8UBGXGpcifQiRoJT_JSBI3Pqei4EBZGSaOOQYfLIAEwTzkHHt165K1a_k2tJqRLXj6IpfJWsEmzwwsAcXotDfL5R-BkzmSiK7CvLqMW5XGEU71rfozTjvotNUX3zKnqLczCHqT5BdrhG5X_FYlrM_zjSskhvoNU1mraODyeS5flT3qMzDzYMD24h1-l1n1_1s_uqQXgT_v2kkxT0Ntu8nlzbGwlzGW2Di4zeMIlOqA_Jfil6R8MXEGGfsxxalihRZG7wKjJAyJS3Y5AyUWjqGMBAPbMuAYRDX4G_xSbLkVR-dxfHFF_DjuVdrtPCh_TW7PqUQRbpyg-PzLjn2W-kk2diEcBclvA2CwKP7iIGkaVlDkg1jmqB663DphNh-tTWBf4w6mN3q1xU4_lDemdxSA4jyFR7vCtz7x1D77v1RRfyV8Gf4KHtHiuMbX7_NRUTyICQj-Dv5k51DjOXgCbNNB-xw8OkncCnt0WADPkSa_xBOweIMmCdUPhBN_jCle-DSWgK70as3I6tQE2LpBfyQRijekf0F_jg-ulcErOtu-h7rqceO1QLZqSRHLLjCMeclfjv3nLRvZtwQeDG4JFed8_Cu_94YuFS9yATwWwzFHGh-dEI87DSTwFB6JN8xkPLMUQUjFHHGyiM2G4e6D-CZdhZVP5_NMRDgqdy8JIYoc7SBauE3aQt7ucUt4wnItALUWatEnYDysl_3qwQfG0wSSpCS2jn0jXC0mhOs_JwH588QNeFwqdMs_2WLsWZV8XQHfmEwsj8BkvTrtRbG9G2L8cJsJbf352IUoqfnEcL3dCfqWlsEqm7AgNzCBUypbG7RUDf3AvtyficNrjecNqfyOllurj5CSKDOFa_7kO4IG3KS-GyW8XFLojrNTAP2os1mDYLQZ1NJtuKlRzd69qFJ2j0uUPO6CIdDl6RHag188j9gi0_v-DAW1X41Uj16lLPHLeRrvlbhx-C_tNQKhx_P31NXJw5u45lVz7kZXK1YLspxnrEX-7LFBCC0TtFu6Oeex4IdAwGUFq1HsJbHyDmFJMdTCrpZRcA_3nRVRpAAJJyoapquVE_hudvIZCGNe32JrxLTPSPb_mOJkvsPqjyCgkKC45krUvuuR5EI0K2EHILKIAbupOJrDaGvypHhC3R54wDBdCLZWAeANvxsgmhqX1Ib63qfelBQDabRkqUp4VmXN2sFhUx0Gzo1DneOjyIlSWHudTArfEaDWC7AQHybd85ov4ODt3NY7IOTB1nGb7dCDJw4aspWc80uBJXelS5cvQvD2zxOoBgcnKFQ7xXNDmxxWZItBRSqcyMsoDxoGYv317qmx7yRTy6Vy8u1HTWjIvFmiiCdyMxVYQly_9V1inlvQdh5loQ9hGIVg3jZfFdAPmsFLlQdhWeCDch94av55yGKFoWhs3C2Dp8WDgtVBT3QMkSyIykt8OB9bBYNi2_s3gtF3y3JOC1yNP63q4Tk4w8bh6um4p_7yKgxHCQpWmZ3ZWrCAbQbZzeB8B7QaANXRcXuGtsVG25AZtziwRwoDp1_iuvwwqpV15rHssMuTDFnfIMIP31jiAwRYnBt47TsjozYSWVXEAonE5kZIHKIxgU66jddbpNeSrRBAD7618Zq5V-LQeJdnMK7q_yGGt1RD3JkoVaEgheyxLjGM8R0jgzS_8HmTao5Re7KgQEU5LnMD8mZlGq4b0JSbTkwEOHb7CRndIf4ANbet_010K2VQLlHI0lneoavEorwpx8d1cWFOU2WeCDq05N8YLjyZPbUwp2RUDz3qdrd1ETEHYRhyQId3AMORU1nW-ycgNSQRnk4ykTph_h3ybQfhVPKk1YXWnf97ihQ12nRqFGiRqhRCRGOvoNGLBXac5mnvIkx7nthNHTF2RfJnWsYnBRbWxs3UQB2jNa3CsW3rVJkAo_CwZtszMVWkRJUZ3Jzk85kRDeZm4X54oFkbPyTo3EQXYIpeEAA0BHKKptOC71j1-Np0q01vTEK5-2km7-6YphA3V5wS6o0KlUC2zDP9mmV4kjzyHENM1lgS5ggGr8XF-YKZU-Ozjmqaq6CmrklyxtviE6J4Pkc6BoiYeDueGaOoO95D96YqU58EaPEKMt9Q7Lzg5qPdhHubDwoSTx-Rqodreaesd-GQH1HghlfKPWlzjYDuvRd-swkf8IkSJyXhNCAJlKHVkYDE7UuhqVluNBzI6pQwgaOvEPPAUVjT-SJa5Tf5osJzV4nFVLXqnG6FImqd3fbXm8w8Pqyi0w_xgKHF64_sZntlAJwVSeDvCZNjzx-N1CPopBw5IuOByB6PcZFeqtlGh_Qt9UVzu7NfBLB5Ki4-xnMAfybaxO4NCItHkXVDjaQCNFgqKApHyZ9YEPYLzH699N6GnR80Y4j2xKTZ7eAZbhnzxpXQEKUaw8dVikIpA==",
+          "summary": []
+        },
+        {
+          "id": "msg_0905c15b8dc6d836006b1af83fe57087d08d3d4746f463e927",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "**My default pick would be Specsavers** if you don’t already have an optician you use: they offer aftercare even if you bought your lenses elsewhere, and list the fee as **up to £30 depending on the store**. \n\nA couple of reasons to choose differently:\n\n- **Already get lenses through Boots or Vision Express?** Check with them first—your check may be included in your contact lens plan. Vision Express lists £35 for a check-up if you’re not covered by its plan. \n- **Also due an eye test?** Book a combined appointment rather than a lens check alone; Boots and Vision Express offer that option. \n\nSo: **Specsavers for a straightforward standalone check; your current lens provider if you’re on their plan or they already hold your records.** Check the chosen branch’s price and appointment type before confirming."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0905c15b8dc6d836006b1af8347b1887d0bc5997d60afebe89",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 13343,
+        "input_tokens_details": {
+          "cache_write_tokens": 8871,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8871
+          },
+          "cached_tokens": 4469
+        },
+        "output_tokens": 567,
+        "output_tokens_details": {
+          "reasoning_tokens": 325
+        },
+        "total_tokens": 13910
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**My default pick would be Specsavers** if you don’t already have an optician you use: they offer aftercare even if you bought your lenses elsewhere, and list the fee as **up to £30 depending on the store**. \n\nA couple of reasons to choose differently:\n\n- **Already get lenses through Boots or Vision Express?** Check with them first—your check may be included in your contact lens plan. Vision Express lists £35 for a check-up if you’re not covered by its plan. \n- **Also due an eye test?** Book a combined appointment rather than a lens check alone; Boots and Vision Express offer that option. \n\nSo: **Specsavers for a straightforward standalone check; your current lens provider if you’re on their plan or they already hold your records.** Check the chosen branch’s price and appointment type before confirming."
+    }
+  }
+}

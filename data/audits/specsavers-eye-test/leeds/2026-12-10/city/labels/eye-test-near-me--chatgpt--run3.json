@@ -1,0 +1,46 @@
+{
+  "answerId": "eye-test-near-me--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:18:01+00:00",
+  "usage": {
+    "inputTokens": 1463,
+    "outputTokens": 164,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.004566,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Eye Room",
+        "David H Myers Opticians"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "They offer eye examinations",
+          "kind": "service",
+          "business": "Eye Room",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "David H Myers Opticians",
+      "pickIsBrand": false,
+      "reasons": [
+        "rating almost identical to Eye Room's",
+        "roughly twice as many reviews (206 vs 100), a larger pool of feedback",
+        "offers NHS sight tests",
+        "lists advanced eye exams and OCT scans among its services"
+      ]
+    }
+  }
+}

@@ -1,0 +1,788 @@
+{
+  "answerId": "eye-test--gemini--run1",
+  "questionId": "eye-test",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:05:23+00:00",
+  "prompt": "Where can I get a full eye exam with a glasses prescription in Leeds?",
+  "attempts": 1,
+  "reply": {
+    "text": "You can get a full eye examination—which checks both your eye health and your vision—at any registered high-street, supermarket, or independent optician in Leeds. By UK law, the optometrist must give you a written copy of your glasses prescription immediately after the test, and you are under no obligation to buy glasses from them.\n\n### 1. Leeds City Centre (High-Street Chains)\nThese branches are centrally located, easy to book online, and typically offer weekend appointments:\n* **Specsavers** – *Unit 3, Merton House, 80 Albion Street (LS1 6AD)* (with suburban branches in Headingley, Crossgates, and White Rose Shopping Centre). Standard private eye tests are typically £25.\n* **Boots Opticians** – *87–91 Albion Street (LS1 6AG)* and *Trinity Leeds / Bond Street (LS1 5EY)*. Essential private eye tests start from around £29.95, with advanced OCT scan options available.\n* **Vision Express** – *Trinity Leeds Shopping Centre (2nd floor)*, plus branches at White Rose Centre and inside Tesco Seacroft Green. Their £30 Advanced Eye Test includes a 3D OCT scan.\n* **David Clulow Opticians (inside John Lewis)** – *Victoria Gate, Harewood Street (LS2 7AR)*. Offers NHS and private exams alongside designer eyewear.\n* **Ace & Tate** – *7 King Edward Street (LS1 6AX)*. Offers eye exams (free if you purchase glasses, or free Monday–Thursday for students with valid ID).\n\n### 2. Independent Opticians (City Centre & Suburbs)\nIndependents often provide longer appointment slots, continuity of care with the same optometrist, and thorough health screening:\n* **Eye Room** *(City Centre)* – *9 Mill Hill (LS1 5DQ)*, a short walk from Leeds train station.\n* **Yorkshire Eye Clinic** *(City Centre)* – *79 Albion Street*, open 7 days a week.\n* **Bayfields Opticians & Audiologists** – Branches in *Headingley (14 Otley Road, LS6 2AD)*, *Horsforth (123 New Road Side, LS18 4QD)*, *Yeadon (93 High Street, LS19 7TA)*, and *Garforth (LS25 1EZ)*.\n* **Simon Falk Eyecare** *(Oakwood)* – *456 Roundhay Road (LS8 2HU)*.\n* **Brosgill Opticians** *(Roundhay)* – *55 Street Lane (LS8 1AP)*.\n* **Daniel Hayton Opticians** – Branches in *Headingley (10 North Lane, LS6 3HE)* and *Horsforth (31 Town Street, LS18 5LJ)*.\n\n### 3. Budget / Supermarket Options\n* **Asda Opticians** – Located in larger Asda superstores around Leeds (including *Killingbeck*, *Holt Park/LS16*, *Morley*, and *Owlcotes/Pudsey*). Private eye tests are among the most affordable at £24.\n\n---\n\n### Helpful Things to Know Before Booking\n* **Free NHS Sight Tests:** Almost all of the opticians listed above (both chains and independents) offer free NHS-funded eye exams if you qualify—for example, if you are aged 60 or over, under 16 (or 16–18 in full-time education), receive certain benefits, have diabetes or glaucoma, or are over 40 with a close family history of glaucoma.\n* **Extra Scans (OCT):** Many opticians will offer an **OCT (Optical Coherence Tomography)** 3D retinal scan alongside a standard eye test. It is great for spotting early signs of eye conditions, though it is optional and often costs an extra £5–£15+ unless bundled into a higher-tier test.\n* **Buying Glasses Elsewhere:** If you plan to take your prescription to buy glasses online, remember that **Pupillary Distance (PD)** is not always included on a standard prescription automatically. You can ask the optician if they will provide it, or measure it yourself afterward.",
+    "citations": [
+      {
+        "url": "https://www.eyetest.co.uk/locations/leeds",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/nhs-services/opticians/visiting-an-optician/",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://glassesstore.co.uk/can-i-use-my-nhs-glasses-prescription-online/",
+        "domain": "glassesstore.co.uk",
+        "title": "glassesstore.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://eyetestcost.com/opticians/leeds/specsavers-leeds-tp6q6",
+        "domain": "eyetestcost.com",
+        "title": "eyetestcost.com",
+        "resolved": true
+      },
+      {
+        "url": "https://leedsandskyrack.lionsclub.co/recycling-spectacles-leeds-drop-off-locations-and-what-happens-to-them-next/",
+        "domain": "leedsandskyrack.lionsclub.co",
+        "title": "lionsclub.co",
+        "resolved": true
+      },
+      {
+        "url": "https://www.odycy.com/providers/specsavers-leeds-white-rose-sainsburys",
+        "domain": "odycy.com",
+        "title": "odycy.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/stores/leeds",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://locations.coopervision.co.uk/leeds/leeds/",
+        "domain": "locations.coopervision.co.uk",
+        "title": "coopervision.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.spex4less.com/blog/cheap-eye-tests",
+        "domain": "spex4less.com",
+        "title": "spex4less.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.davidclulow.com/stores/johnlewis",
+        "domain": "davidclulow.com",
+        "title": "davidclulow.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.davidclulow.com/stores/leeds/leeds-david-clulow-at-john-lewis",
+        "domain": "davidclulow.com",
+        "title": "davidclulow.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.yell.com/s/ophthalmic+opticians-leeds-west+yorkshire.html",
+        "domain": "yell.com",
+        "title": "yell.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.aceandtate.com/dk/book-appointment/leeds-king-edward-street",
+        "domain": "aceandtate.com",
+        "title": "aceandtate.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.reddit.com/r/Leeds/comments/17fjia1/can_anybody_recommend_a_good_independent_optician/",
+        "domain": "reddit.com",
+        "title": "reddit.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyeroom.co.uk/pages/eye-test-leeds-city-centre",
+        "domain": "eyeroom.co.uk",
+        "title": "eyeroom.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://towncentre.app/leeds/eye-room",
+        "domain": "towncentre.app",
+        "title": "towncentre.app",
+        "resolved": true
+      },
+      {
+        "url": "https://yorkshireeyeclinic.co.uk/",
+        "domain": "yorkshireeyeclinic.co.uk",
+        "title": "yorkshireeyeclinic.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.bayfieldsopticians.com/location/headingley",
+        "domain": "trustpilot.com",
+        "title": "trustpilot.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.favrspecs.com/en/opticians/in/leeds/255/",
+        "domain": "favrspecs.com",
+        "title": "favrspecs.com",
+        "resolved": true
+      },
+      {
+        "url": "https://allhealthandcare.co.uk/providers/LS25-1EZ/bayfields-opticians-garforth-leeds-K3I7W",
+        "domain": "allhealthandcare.co.uk",
+        "title": "allhealthandcare.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/services/service-directory/simon-falk-eyecare/N11006940",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/services/service-directory/brosgill-opticians/N11003878",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://allhealthandcare.co.uk/providers/LS1-5DQ/eye-room-TP766",
+        "domain": "allhealthandcare.co.uk",
+        "title": "allhealthandcare.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.outsideclinic.co.uk/advice/nhs-home-eye-test",
+        "domain": "outsideclinic.co.uk",
+        "title": "outsideclinic.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/opticians-near-me",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.theguardian.com/money/2025/aug/30/need-a-new-pair-of-glasses-heres-how-to-save-money-on-eye-tests-and-specs",
+        "domain": "theguardian.com",
+        "title": "theguardian.com",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "\"Eye Room\" Leeds address optician",
+      "\"Specsavers\" Leeds branches",
+      "opticians Leeds city centre eye test",
+      "NHS eye test written prescription right to take anywhere UK",
+      "Boots Opticians Vision Express eye test price UK 2026",
+      "\"John Lewis\" opticians Leeds",
+      "\"Brosgill Opticians\" Roundhay Leeds address",
+      "\"Bayfields Opticians\" Leeds",
+      "best independent opticians Leeds eye exam",
+      "\"Simon Falk Eyecare\" Leeds address",
+      "\"Ace & Tate\" Leeds eye test"
+    ],
+    "usage": {
+      "inputTokens": 234,
+      "outputTokens": 4006,
+      "reasoningTokens": 2636,
+      "searchCalls": 11,
+      "costUsd": 0.184396,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Where can I get a full eye exam with a glasses prescription in Leeds?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "You can get a full eye examination—which checks both your eye health and your vision—at any registered high-street, supermarket, or independent optician in Leeds. By UK law, the optometrist must give you a written copy of your glasses prescription immediately after the test, and you are under no obligation to buy glasses from them.\n\n### 1. Leeds City Centre (High-Street Chains)\nThese branches are centrally located, easy to book online, and typically offer weekend appointments:\n* **Specsavers** – *Unit 3, Merton House, 80 Albion Street (LS1 6AD)* (with suburban branches in Headingley, Crossgates, and White Rose Shopping Centre). Standard private eye tests are typically £25.\n* **Boots Opticians** – *87–91 Albion Street (LS1 6AG)* and *Trinity Leeds / Bond Street (LS1 5EY)*. Essential private eye tests start from around £29.95, with advanced OCT scan options available.\n* **Vision Express** – *Trinity Leeds Shopping Centre (2nd floor)*, plus branches at White Rose Centre and inside Tesco Seacroft Green. Their £30 Advanced Eye Test includes a 3D OCT scan.\n* **David Clulow Opticians (inside John Lewis)** – *Victoria Gate, Harewood Street (LS2 7AR)*. Offers NHS and private exams alongside designer eyewear.\n* **Ace & Tate** – *7 King Edward Street (LS1 6AX)*. Offers eye exams (free if you purchase glasses, or free Monday–Thursday for students with valid ID).\n\n### 2. Independent Opticians (City Centre & Suburbs)\nIndependents often provide longer appointment slots, continuity of care with the same optometrist, and thorough health screening:\n* **Eye Room** *(City Centre)* – *9 Mill Hill (LS1 5DQ)*, a short walk from Leeds train station.\n* **Yorkshire Eye Clinic** *(City Centre)* – *79 Albion Street*, open 7 days a week.\n* **Bayfields Opticians & Audiologists** – Branches in *Headingley (14 Otley Road, LS6 2AD)*, *Horsforth (123 New Road Side, LS18 4QD)*, *Yeadon (93 High Street, LS19 7TA)*, and *Garforth (LS25 1EZ)*.\n* **Simon Falk Eyecare** *(Oakwood)* – *456 Roundhay Road (LS8 2HU)*.\n* **Brosgill Opticians** *(Roundhay)* – *55 Street Lane (LS8 1AP)*.\n* **Daniel Hayton Opticians** – Branches in *Headingley (10 North Lane, LS6 3HE)* and *Horsforth (31 Town Street, LS18 5LJ)*.\n\n### 3. Budget / Supermarket Options\n* **Asda Opticians** – Located in larger Asda superstores around Leeds (including *Killingbeck*, *Holt Park/LS16*, *Morley*, and *Owlcotes/Pudsey*). Private eye tests are among the most affordable at £24.\n\n---\n\n### Helpful Things to Know Before Booking\n* **Free NHS Sight Tests:** Almost all of the opticians listed above (both chains and independents) offer free NHS-funded eye exams if you qualify—for example, if you are aged 60 or over, under 16 (or 16–18 in full-time education), receive certain benefits, have diabetes or glaucoma, or are over 40 with a close family history of glaucoma.\n* **Extra Scans (OCT):** Many opticians will offer an **OCT (Optical Coherence Tomography)** 3D retinal scan alongside a standard eye test. It is great for spotting early signs of eye conditions, though it is optional and often costs an extra £5–£15+ unless bundled into a higher-tier test.\n* **Buying Glasses Elsewhere:** If you plan to take your prescription to buy glasses online, remember that **Pupillary Distance (PD)** is not always included on a standard prescription automatically. You can ask the optician if they will provide it, or measure it yourself afterward.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 20:05:22 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=23210",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "You can get a full eye examination—which checks both your eye health and your vision—at any registered high-street, supermarket, or independent optician in Leeds. By UK law, the optometrist must give you a written copy of your glasses prescription immediately after the test, and you are under no obligation to buy glasses from them.\n\n### 1. Leeds City Centre (High-Street Chains)\nThese branches are centrally located, easy to book online, and typically offer weekend appointments:\n* **Specsavers** – *Unit 3, Merton House, 80 Albion Street (LS1 6AD)* (with suburban branches in Headingley, Crossgates, and White Rose Shopping Centre). Standard private eye tests are typically £25.\n* **Boots Opticians** – *87–91 Albion Street (LS1 6AG)* and *Trinity Leeds / Bond Street (LS1 5EY)*. Essential private eye tests start from around £29.95, with advanced OCT scan options available.\n* **Vision Express** – *Trinity Leeds Shopping Centre (2nd floor)*, plus branches at White Rose Centre and inside Tesco Seacroft Green. Their £30 Advanced Eye Test includes a 3D OCT scan.\n* **David Clulow Opticians (inside John Lewis)** – *Victoria Gate, Harewood Street (LS2 7AR)*. Offers NHS and private exams alongside designer eyewear.\n* **Ace & Tate** – *7 King Edward Street (LS1 6AX)*. Offers eye exams (free if you purchase glasses, or free Monday–Thursday for students with valid ID).\n\n### 2. Independent Opticians (City Centre & Suburbs)\nIndependents often provide longer appointment slots, continuity of care with the same optometrist, and thorough health screening:\n* **Eye Room** *(City Centre)* – *9 Mill Hill (LS1 5DQ)*, a short walk from Leeds train station.\n* **Yorkshire Eye Clinic** *(City Centre)* – *79 Albion Street*, open 7 days a week.\n* **Bayfields Opticians & Audiologists** – Branches in *Headingley (14 Otley Road, LS6 2AD)*, *Horsforth (123 New Road Side, LS18 4QD)*, *Yeadon (93 High Street, LS19 7TA)*, and *Garforth (LS25 1EZ)*.\n* **Simon Falk Eyecare** *(Oakwood)* – *456 Roundhay Road (LS8 2HU)*.\n* **Brosgill Opticians** *(Roundhay)* – *55 Street Lane (LS8 1AP)*.\n* **Daniel Hayton Opticians** – Branches in *Headingley (10 North Lane, LS6 3HE)* and *Horsforth (31 Town Street, LS18 5LJ)*.\n\n### 3. Budget / Supermarket Options\n* **Asda Opticians** – Located in larger Asda superstores around Leeds (including *Killingbeck*, *Holt Park/LS16*, *Morley*, and *Owlcotes/Pudsey*). Private eye tests are among the most affordable at £24.\n\n---\n\n### Helpful Things to Know Before Booking\n* **Free NHS Sight Tests:** Almost all of the opticians listed above (both chains and independents) offer free NHS-funded eye exams if you qualify—for example, if you are aged 60 or over, under 16 (or 16–18 in full-time education), receive certain benefits, have diabetes or glaucoma, or are over 40 with a close family history of glaucoma.\n* **Extra Scans (OCT):** Many opticians will offer an **OCT (Optical Coherence Tomography)** 3D retinal scan alongside a standard eye test. It is great for spotting early signs of eye conditions, though it is optional and often costs an extra £5–£15+ unless bundled into a higher-tier test.\n* **Buying Glasses Elsewhere:** If you plan to take your prescription to buy glasses online, remember that **Pupillary Distance (PD)** is not always included on a standard prescription automatically. You can ask the optician if they will provide it, or measure it yourself afterward.",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Eye+Room%22+Leeds+address+optician&client=app-vertex-grounding&safesearch=active\">&quot;Eye Room&quot; Leeds address optician</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Specsavers%22+Leeds+branches&client=app-vertex-grounding&safesearch=active\">&quot;Specsavers&quot; Leeds branches</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=opticians+Leeds+city+centre+eye+test&client=app-vertex-grounding&safesearch=active\">opticians Leeds city centre eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=NHS+eye+test+written+prescription+right+to+take+anywhere+UK&client=app-vertex-grounding&safesearch=active\">NHS eye test written prescription right to take anywhere UK</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Boots+Opticians+Vision+Express+eye+test+price+UK+2026&client=app-vertex-grounding&safesearch=active\">Boots Opticians Vision Express eye test price UK 2026</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22John+Lewis%22+opticians+Leeds&client=app-vertex-grounding&safesearch=active\">&quot;John Lewis&quot; opticians Leeds</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Brosgill+Opticians%22+Roundhay+Leeds+address&client=app-vertex-grounding&safesearch=active\">&quot;Brosgill Opticians&quot; Roundhay Leeds address</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Bayfields+Opticians%22+Leeds&client=app-vertex-grounding&safesearch=active\">&quot;Bayfields Opticians&quot; Leeds</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=best+independent+opticians+Leeds+eye+exam&client=app-vertex-grounding&safesearch=active\">best independent opticians Leeds eye exam</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Simon+Falk+Eyecare%22+Leeds+address&client=app-vertex-grounding&safesearch=active\">&quot;Simon Falk Eyecare&quot; Leeds address</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Ace+%26+Tate%22+Leeds+eye+test&client=app-vertex-grounding&safesearch=active\">&quot;Ace &amp; Tate&quot; Leeds eye test</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqUnYJVbLlf84B3Q-LW0sjcEEADDXmX1xnrWpZPPfRQM9yLcSgy0f7w6x9sQseoIJUSSbcoziV0eybCNoVMGtwsOKq0iRwLfOJ-nrPrsAdF0emwt1-P9Kzf78YBJ2Y7A==",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw_gDJAvT20k8N8-TmqusxIVzX55gWZP2-78GguG_HLVpj4v6mi6BqxHZ2pcAwLPApS9ewwweNbhfBmXzbAx7ci1FONDY2xdYoaY-ktNkg8QIaZTkCI3040RBBQ0u59nWqTwEifTdTZ8CgPYAcRaCjHaepGw==",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmIV2virWpwSukVqtFCAmWk17SDQtqkNx7JpwI7vfXhSlIgHFUoPzsbFi6jjPNgK76zWCJVlxEktY2qEagAz_8YRNYaZxZ7C9gIkNZwo4KHVBhmgCIbPtzLtvW_zxPnWSVgSvNpAD8TymDFD32pLEU75HPejxatD-4PWSQ1A==",
+                  "title": "glassesstore.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk-gPcd0Jx9tK-AzIQI_feeq1eWNSfLSPJTDdUU28VjopP99Tdu-QTwnm8HRQOzvQoggsgQuf7378wuRDLEIfdPqotWOyXveAqSr4L9e42P65EEYgnyovxgatxW3SduhWMfThSbk0cCyQkcwABUn3S3f3h7Q==",
+                  "title": "eyetestcost.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgiT8DB2xFagvkHRxHqiq0GQXZPH4unzC4OQy7rH0-CbEXFwgVP9vNg0axjzPIfoW8-xGofZuyepsvKAxinzgGHe_IHH1SZbrso5B4-a_1zCiJAXq6XQo5a-9OX687JRs-FvVc8GjpcYWk1m8I_jTG1AKjaU1cV9cLsBlXlenG-YxurJfql0ATCJWUSLnNs6tQ0E2xE68KeASSG0d1m3oG3k4PDZ_bkA==",
+                  "title": "lionsclub.co"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwO9jEdMQLGPo4iO3tw4yOU6ZSLfan-gYj6MWg5lGlPtSFJ-k4FDCyIyzcTeD5H795Lsfu4OBdmKlZiDsNX_-R3f5n-nN6GECWGteulz72PPqVL5rVKquJs4I98xnghIMc4m3WBKAjokWugbFrCjXPR9vSPhsUQlyCQiHo",
+                  "title": "odycy.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtuRBoa7iJV3v0pkV2DONsOaEnKwP57urq6ohH9Mh_ptp2o-k5aPd4SBsvvt9D2pCsU68J9_fwyjQ2w0a4gZHc5oRBE6IR5an37BmY6x23rBl-tPZxDVHi7pMoPuBXUA==",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH352dg6ag33U0AM-DEhkVVksIjf3KWNMrcoabehdCjEBuhVf3zabLHx9GRyOgibnqIo9-7BlXO2FWq7GdqW9pA6BrD8-yAGb8iqvVUJVh8EzHWjy37ng5IWnXDxTG-ZuI2zlgwLz5xCFl58uPxrsb2J1JiyD-pIgTcEJj0",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-e2MPYk0q9r7zJx94ZYdTMiaYoOZruivJRX0i7-tOkZBJUft-rP7Lv0xfMia6shWzaxD2gtJVagPaZRsidj2vA5Nf9qVoc-ycQ6SBG7G_J59t-Y5cOV-XwGxlHqJDn0rRXR_fkjjb",
+                  "title": "coopervision.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEseOJJRT1IWiMKXPgRVmQ57Pw8BmoUomHvsavtUoLxpV1tCGNz1AvEu_vcOCoBN7xmoULLlQibAv6cJDNiX6hMXM2L65I32WzCQj18gY7aQEz-9J5w-g8W5O1T9CYT0KuTLOk=",
+                  "title": "spex4less.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYSYGO6eV4vZ8dGV0AhQYnqDFytbvvS4mQaos08DcnVNn2HI2OcSYn5E0DMmagFT57F9eR8G8QBwVT6sh6MdgI4_rGmDLgmSWJSAruXK6fTIJ8x4Qv5BgcmyiU1RYm3Il73L0lsjGwQvh6GaMSK1OQOg==",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY11qqsMSe7mSigv1ZqOeH0w-tS7g1EKmVlW8WxMEBU2KbPkIUUb7vhw1wdECw_Arai0UEF9al4s47MQXaiRyIPYPBvu_usB-dKIrOjycAiBKpCY64LBUJcVy77HtYpMgzmg==",
+                  "title": "davidclulow.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4iCZUltJ9pDg-pOchYRFlJpx1UnGT2IuVuBRPHdSN3IChjnhRAs9C-q09UiIVdJFfc0-zlvBcDGEQVAbO3tr_IdWx7qRYsmRs_7HqIwBCkcLlRcLjDjZWLMBOlcn8C1Eqd4eG29vlLfBxiQuKYKckrs_rv_JbI3Rq0m5Cm68e",
+                  "title": "davidclulow.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy3VJeJqwxRjqUbKJdSfSELOmWpvwGvDGKvsDkwrVBSJgT7ESbFxZeWVnvjhCZb71nynJs90eRiL1uBfP6OpFZAHMPwQgG84KG2IwaRSz5_nryPznNeqCAvrlesjNGKIXBKM5ONYGmawAY9mwVNncjxEELCcsxFY1DK4w=",
+                  "title": "yell.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH04RRZAjw3BFV81jSK5sfT6jfyWFRTNiZMDCFcdcJCL7E9zbMC3kbdoxq2OYXi9MX8GaUPvXmRQ6NRhycRjGU_-IXB2IsbSEnvYTibOWAAqG_NBws41a4JMGAlztnPRBXxvO_M-7KPYkM0_-O9UoMR_HvojmFPfA-6Eiu59Q==",
+                  "title": "aceandtate.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQPm73jUwLyXJidCv5j3Iw0IQfv_QRMAWrEWER66QE8bVNwp7NY_4nCd6a1zpSybxgEJdGrifgK-cCgz78bIw6erooFP3Q3q2iTlX26bbLz_uiIVlEKCiFnEQwZXK8hsrPAMm6sLBF2kantnayEa4COAY62Vw0-NkaGjHODH7O9sr-24mDfnTp9jyLu7X-tKRjHmceu5-auw==",
+                  "title": "reddit.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfLfNMaq3T8_9Bd-bkhoMmHivrstoVDDv5lJWSV1q34igVuqe-Z-zkwZcmSV4WRORIxsSV6QafdWc-7-DxUUACvzqywkBgH-hFS7ooZMmm1qgVh0twfzJjh5BodtpVCy_pmCSQkBEsdChmlss2l9cp",
+                  "title": "eyeroom.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFidRUyJZ3Ef5u311sq5AxLfo9uvF7NxMGu7AQTkBnMos3BWHKFVwb5-JV4VonNXXhJNutojnfDo27A-Av3fKReHS6Tr3VjzHoOpVDqMhxwUcQBWJQt9aJUgMAM",
+                  "title": "towncentre.app"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHemxzbpUlqACKJq1gAk09oIg8bz9WhejebpUb_yysRVsjzFH6lnbU0LkrRcQHIOrmlsuFZw5HIN6LhVgUcCE653xpc43U42Kjz1AAICZhn4XK5qKZXjgg=",
+                  "title": "yorkshireeyeclinic.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHsr9vcx3_Xej2W5YJS3ThmL7cf4mLuMS66U3htAPGtLmX9QwgMbBOLt61FOr_AnUapsArJ-pd8bR-Ick58Ten8ciWN6InyEp8rpGU7bKAocfCg_JLLLDl-pIx76Q52O_xr4s1E1xwRO852Odx5-GAe37dK56i4nCy5V1pfDVRklEbeqr3Kw==",
+                  "title": "trustpilot.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGt9vvTq0ImmKxMnO7le7X3qHY2Axig4yXYQs14c9uuDIatPnDiiUITd7sTtlej6pKJX2XnuW-_jhUFPKsXT3XAnUjgwO7mzSzoPAbNcIB2VRJ7qeQ6BdACBT3lbjdTfwiQm-65KO2G5_8u",
+                  "title": "favrspecs.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG-y6Y12xbWuZ7co8ihga9jSmd_dMv0IPwXt9NUQ0_Wx7aTjAasK7zsUTfk_fWG16pAvz8HQm98ZD2fNUySK-55UQi8bqVgob4jyHMdiEWbS5ret6zwpkMDdDyWxFsCOFAs-UWuArTXXbjdpiSEDnL33GAu6K_y7gLG1mGHCU_miqS-AXgUxp8UUzes3b7Jbw=",
+                  "title": "allhealthandcare.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIjYxPnuAtY2PowlCZvPjJ7bdH3ZFEnuKFvykioDBEod3FrpOye_fnFBSJLGwNB_wQKnXh9bZO9KPwkpLSIVcKO3xYVvJdtwJ8k4mvEeoNd2UOi8-OEseiEfAIypmqB6YBHKIrK1n0lLl45ZUKmEn9WUnrepYeGGSkXEz1XO_lSg==",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ9z3LBMQJ2ZxJDsB4SxhDRjErl25IoLCwSRjmBsr6iOxphV7WVTmYcpFOP7ZI5Ugoa8G8z27-g4eUeD4oCYH2HQe4U5GXXnJbCKuJf7dQRLLx-Ns_W1c9n93ozRlVoU-CNr5De1bkkpyzJHpTYmGrrhfMTmzeH83mWfFyzMGWKw==",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnCI0l5OJzseQZhRMtXNPDZH4X0lK0uYj-YH5CFRyXPmpjznHnniar-d_OyFCHiEVekidP7vzqfJwfXVbJXcme9_Byy7HMONL0cZEmrxcbsV519jX9imU1Q-mIU9y44pUWPpif2MEawhQINTGK-IRIWzDVP40=",
+                  "title": "allhealthandcare.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZFKkvzgIJRS_psjtLKtUW_o3N5K70r4gre3u741q9KKZ_X_lN0y5vKgd1BhIEtfGQ1QBEME_fHruNNz6orm7dUeRXSPbKQAEa-m04-zKlRSBXNs_LWk9XwTsnp6XlZX-bREmQHWJ8vzzl2CO-",
+                  "title": "outsideclinic.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMIK4SgkC4SzxbWxEiQW3UK8JqEU_lZKHMGBl7fxjTagwRCWgU4Nv0KBr6dCs_Mw5DZ6NtjKknvbZ9wrnKPEpkasXzlpqJA0xO8BAVJjNEnOAdr5IDXg1w1_Y_B830BkJROfNn",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWg0XlJk_a3qfnFtqiqy7TFGk_jazPAnKeff4LVZV2M2ZOgRXaSn1K1q_Lodkin-dy6DQ4Kl3GmfF5iMKaN7c_L_ooxS9F1eFiXK_bsYARU5n_AgqdDtKVUBiTVXFk5V6W95VnHif76-wNxGze2-2erxuCut--MQ_mzwBne9TsNV179uM5CXr_0BxKkR76Cz-VAqVMDhSI-lXTSbkFw-vEGjX7zqB7gXPMiETb",
+                  "title": "theguardian.com"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "endIndex": 165,
+                  "text": "You can get a full eye examination—which checks both your eye health and your vision—at any registered high-street, supermarket, or independent optician in Leeds"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 167,
+                  "endIndex": 336,
+                  "text": "By UK law, the optometrist must give you a written copy of your glasses prescription immediately after the test, and you are under no obligation to buy glasses from them"
+                },
+                "groundingChunkIndices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 488,
+                  "endIndex": 557,
+                  "text": "**Specsavers** – *Unit 3, Merton House, 80 Albion Street (LS1 6AD)*"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 488,
+                  "endIndex": 640,
+                  "text": "**Specsavers** – *Unit 3, Merton House, 80 Albion Street (LS1 6AD)* (with suburban branches in Headingley, Crossgates, and White Rose Shopping Centre)"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 642,
+                  "endIndex": 687,
+                  "text": "Standard private eye tests are typically £25"
+                },
+                "groundingChunkIndices": [
+                  6,
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 691,
+                  "endIndex": 792,
+                  "text": "**Boots Opticians** – *87–91 Albion Street (LS1 6AG)* and *Trinity Leeds / Bond Street (LS1 5EY)*"
+                },
+                "groundingChunkIndices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 794,
+                  "endIndex": 889,
+                  "text": "Essential private eye tests start from around £29.95, with advanced OCT scan options available"
+                },
+                "groundingChunkIndices": [
+                  7,
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 893,
+                  "endIndex": 1027,
+                  "text": "**Vision Express** – *Trinity Leeds Shopping Centre (2nd floor)*, plus branches at White Rose Centre and inside Tesco Seacroft Green"
+                },
+                "groundingChunkIndices": [
+                  10
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1029,
+                  "endIndex": 1080,
+                  "text": "Their £30 Advanced Eye Test includes a 3D OCT scan"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1084,
+                  "endIndex": 1177,
+                  "text": "**David Clulow Opticians (inside John Lewis)** – *Victoria Gate, Harewood Street (LS2 7AR)*"
+                },
+                "groundingChunkIndices": [
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1179,
+                  "endIndex": 1234,
+                  "text": "Offers NHS and private exams alongside designer eyewear"
+                },
+                "groundingChunkIndices": [
+                  12
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1238,
+                  "endIndex": 1289,
+                  "text": "**Ace & Tate** – *7 King Edward Street (LS1 6AX)*"
+                },
+                "groundingChunkIndices": [
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1291,
+                  "endIndex": 1392,
+                  "text": "Offers eye exams (free if you purchase glasses, or free Monday–Thursday for students with valid ID)"
+                },
+                "groundingChunkIndices": [
+                  14
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1448,
+                  "endIndex": 1576,
+                  "text": "Independents often provide longer appointment slots, continuity of care with the same optometrist, and thorough health screening"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1580,
+                  "endIndex": 1675,
+                  "text": "**Eye Room** *(City Centre)* – *9 Mill Hill (LS1 5DQ)*, a short walk from Leeds train station"
+                },
+                "groundingChunkIndices": [
+                  16,
+                  17
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1679,
+                  "endIndex": 1762,
+                  "text": "**Yorkshire Eye Clinic** *(City Centre)* – *79 Albion Street*, open 7 days a week"
+                },
+                "groundingChunkIndices": [
+                  18
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1766,
+                  "endIndex": 1858,
+                  "text": "**Bayfields Opticians & Audiologists** – Branches in *Headingley (14 Otley Road, LS6 2AD)*"
+                },
+                "groundingChunkIndices": [
+                  19
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1766,
+                  "endIndex": 1901,
+                  "text": "**Bayfields Opticians & Audiologists** – Branches in *Headingley (14 Otley Road, LS6 2AD)*, *Horsforth (123 New Road Side, LS18 4QD)*"
+                },
+                "groundingChunkIndices": [
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1766,
+                  "endIndex": 1938,
+                  "text": "**Bayfields Opticians & Audiologists** – Branches in *Headingley (14 Otley Road, LS6 2AD)*, *Horsforth (123 New Road Side, LS18 4QD)*, *Yeadon (93 High Street, LS19 7TA)*"
+                },
+                "groundingChunkIndices": [
+                  20
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1766,
+                  "endIndex": 1965,
+                  "text": "**Bayfields Opticians & Audiologists** – Branches in *Headingley (14 Otley Road, LS6 2AD)*, *Horsforth (123 New Road Side, LS18 4QD)*, *Yeadon (93 High Street, LS19 7TA)*, and *Garforth (LS25 1EZ)*"
+                },
+                "groundingChunkIndices": [
+                  21
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1969,
+                  "endIndex": 2037,
+                  "text": "**Simon Falk Eyecare** *(Oakwood)* – *456 Roundhay Road (LS8 2HU)*"
+                },
+                "groundingChunkIndices": [
+                  22
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2041,
+                  "endIndex": 2107,
+                  "text": "**Brosgill Opticians** *(Roundhay)* – *55 Street Lane (LS8 1AP)*"
+                },
+                "groundingChunkIndices": [
+                  23
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2111,
+                  "endIndex": 2235,
+                  "text": "**Daniel Hayton Opticians** – Branches in *Headingley (10 North Lane, LS6 3HE)* and *Horsforth (31 Town Street, LS18 5LJ)*"
+                },
+                "groundingChunkIndices": [
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2276,
+                  "endIndex": 2423,
+                  "text": "**Asda Opticians** – Located in larger Asda superstores around Leeds (including *Killingbeck*, *Holt Park/LS16*, *Morley*, and *Owlcotes/Pudsey*)"
+                },
+                "groundingChunkIndices": [
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2425,
+                  "endIndex": 2480,
+                  "text": "Private eye tests are among the most affordable at £24"
+                },
+                "groundingChunkIndices": [
+                  3,
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2532,
+                  "endIndex": 2873,
+                  "text": "**Free NHS Sight Tests:** Almost all of the opticians listed above (both chains and independents) offer free NHS-funded eye exams if you qualify—for example, if you are aged 60 or over, under 16 (or 16–18 in full-time education), receive certain benefits, have diabetes or glaucoma, or are over 40 with a close family history of glaucoma"
+                },
+                "groundingChunkIndices": [
+                  7,
+                  24,
+                  22,
+                  25
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2877,
+                  "endIndex": 3013,
+                  "text": "**Extra Scans (OCT):** Many opticians will offer an **OCT (Optical Coherence Tomography)** 3D retinal scan alongside a standard eye test"
+                },
+                "groundingChunkIndices": [
+                  26,
+                  27
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3015,
+                  "endIndex": 3168,
+                  "text": "It is great for spotting early signs of eye conditions, though it is optional and often costs an extra £5–£15+ unless bundled into a higher-tier test"
+                },
+                "groundingChunkIndices": [
+                  6,
+                  27,
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3172,
+                  "endIndex": 3368,
+                  "text": "**Buying Glasses Elsewhere:** If you plan to take your prescription to buy glasses online, remember that **Pupillary Distance (PD)** is not always included on a standard prescription automatically"
+                },
+                "groundingChunkIndices": [
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3370,
+                  "endIndex": 3452,
+                  "text": "You can ask the optician if they will provide it, or measure it yourself afterward"
+                },
+                "groundingChunkIndices": [
+                  2
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "\"Eye Room\" Leeds address optician",
+              "\"Specsavers\" Leeds branches",
+              "opticians Leeds city centre eye test",
+              "NHS eye test written prescription right to take anywhere UK",
+              "Boots Opticians Vision Express eye test price UK 2026",
+              "\"John Lewis\" opticians Leeds",
+              "\"Brosgill Opticians\" Roundhay Leeds address",
+              "\"Bayfields Opticians\" Leeds",
+              "best independent opticians Leeds eye exam",
+              "\"Simon Falk Eyecare\" Leeds address",
+              "\"Ace & Tate\" Leeds eye test"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "6wUba62RKsnN694PzbuO6Q8",
+      "usageMetadata": {
+        "promptTokenCount": 234,
+        "candidatesTokenCount": 1370,
+        "totalTokenCount": 4240,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 234
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1370
+          }
+        ],
+        "thoughtsTokenCount": 2636,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

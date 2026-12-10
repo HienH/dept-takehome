@@ -1,0 +1,556 @@
+{
+  "answerId": "childrens-eye-test--chatgpt--run3",
+  "questionId": "childrens-eye-test",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:12:21+00:00",
+  "prompt": "My child needs their eyes checked. Where can I book a children's eye test in London?",
+  "attempts": 1,
+  "reply": {
+    "text": "You can book a routine children’s eye test at a **community optician**—you don’t need a GP referral.\n\n- **Find a nearby NHS sight test:** Use the [NHS finder](https://www.nhs.uk/service-search/find-an-nhs-sight-test) and search by London postcode. ([nhs.uk](https://www.nhs.uk/service-search/find-an-nhs-sight-test/location/?utm_source=openai))\n- **Book online:** Specsavers offers online booking for children’s tests; you can also book at a local Boots Opticians. ([specsavers.co.uk](https://www.specsavers.co.uk/eye-test?utm_source=openai))\n- **London option:** Eye Emporium advertises children’s tests at branches including Acton, Bethnal Green, Stratford and Wandsworth. ([eye-emporium.com](https://www.eye-emporium.com/pages/childrens-eye-tests?utm_source=openai))\n\nNHS sight tests are free for children **under 16**, and for **16–18-year-olds in full-time education**. If you tell me your London area or postcode, I can help narrow down nearby options. ([nhs.uk](https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://www.nhs.uk/service-search/find-an-nhs-sight-test/location/?utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Sight Tests - NHS",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/eye-test?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Book an eye test at your local store | Specsavers UK",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eye-emporium.com/pages/childrens-eye-tests?utm_source=openai",
+        "domain": "eye-emporium.com",
+        "title": "Children's Eye Tests | Free NHS Eye Tests for Kids | Eye Emporium – EyeEmporium",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/?utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Eye tests for children - NHS",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "NHS children's eye test free under 16 England book optician",
+      "London children's eye test optician children book appointment official",
+      "Moorfields children's eye clinic referral optometrist London official",
+      "site:specsavers.co.uk children eye test book appointment London",
+      "site:boots.com/opticians children eye test book appointment UK",
+      "site:nhs.uk service search find an optician NHS London",
+      "NHS find an optician service search England find optician",
+      "site:nhs.uk/service-search/find-an-optician find an optician NHS"
+    ],
+    "usage": {
+      "inputTokens": 23154,
+      "outputTokens": 643,
+      "reasoningTokens": 405,
+      "searchCalls": 3,
+      "costUsd": 0.03224603,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0fb359f86dbcbd95006b1af987c23887d0ae1a85e97397b6c5"
+    },
+    "raw": {
+      "id": "resp_0fb359f86dbcbd95006b1af987c23887d0ae1a85e97397b6c5",
+      "object": "response",
+      "created_at": 1796929927,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929939,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0fb359f86dbcbd95006b1af988732487d0aca282fbe40ddd78",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvmVBOtO2v6EO30D14tyUPC6yG87Mo5NOVZiVk4Y0JZAeBdlXx1vR_gblBXxyGm0wL79VAK4Yk2XxprOTlo7bbgsEfP4xikDr1DqaG9zgyDiTYDyFNZOWeBWHwGCs2pd8Kmc7fGKEU5PrYs-hLeN31QEKZTGEQZMsGaY0FZkLB0si4WomXntKCmBEcMKyFQkCjpo39-7dwifvQkpl2HXLbEWqS68Sm7R15FcxWc_f9s13JeC2xpnl2rlYXLfMxV9dzGtyL7TKALDBXfi3ygqMmiPAMKXFuTAmqg1k5t0JrFN7dxtodN2q-bwvNsk2louYBwkd6tFIOw-2NNSEoPqLNLO2JwFjzvV4GCgZnmU3uJMK_I64bTFOJKemC7dIHS8KDbVEAGyxA7XEi8K9GeL57Xm6SlVjyGqC7rn-CHY0D7MmhygtKgqJwdsOe-KeU8F4scnlvoRSPgkL9wLQbDRFMHzX6H-9mo03IQbGLoNBAuuuCJkVMZFpvfd8Umt7uCoWUbNSgguHTjRj6jdcwhXX4FAOw0_I85fC4VTIkemoBIECMdnEds2lFpVSY3CekjGr2fJxEeg0iFSWja4l-OYmL8jbvUZRbxManFFwpu7vwN3blR5GsKb1qIu9ZQqmkr5B6h4m7PtNlDcWzvh4yyyuS5XScnoZUmpiBxLkhRdf9OsbT02tOHN3MiFa-lGEyA1y-c7kgK6NENFJMKkA3C_b4MvafyIChku3nvmXSsRKz7dhktkteqnSD5SiBXl1zeNaR37klIWtgOPeEWsnGz69OMfoSiiYjRyqm3QzaFyBxHRg7NJdWNNvsUflELdwQGOBplMSEmX5dWxKOvdE4-2HSyYY3A1RFI56Y2wkngMbdf3tI3sOO06VBjaEahUvH_vKBjLN05jHUL--SgEOZxtpqRd3zwMdWPmw9iCxXzVsX-iGNwXgRWgpwkXKwLEQFFK2c25MhnG8cUhICL95cJwNv4dn1u_zpWD2R_XG0ZpWzr6ZmA-Q9WLMnoaVeBuWCtmAkq3OmgscO48dYTcFpi4_AYe2lQwC2RuBLpXZyFMANhg33XQir1EQtM6J0jCWJo_bD5od18qGRfEfv0yzdsvegs9EgL3rJzjg7m91vz4LSq58cLXZiOVAhuvGLUXRQivRTppzdRNTg6NzZO02XfjJMQgFmCLydMfIQeyn7NFDfO09AXjjOETXpxXpVVQk9xYUq9ltAi7bdzuE_BXAszYZPYgrzvr5fmxUze-AazbdVrmA-TGAWAJjsaYPhbcm2tBjAKVphHVfY-o9MHsLtgfGa_Ys7EZz3NZ3ra4qpiRkVy6rwIXhvM0J1fHBmgHE554KGmQ0c8RbOb9Q9SpQa_J5noyhM8W-20kltAQ-BEfbnda7CmsjsU9Ry0thuAJRGFLi8peqs5oPXFfPA3GaHi3Zbzz8z8PpKDV2kv_WwO74YuLVDZeI_rQ2OGX2pDNjX6T7tEGCkffcBNhIPuSBjZQu2Hz27d9V-zU6WoWzrRcleQ9kPES0HURUIxBBV4aEL50lVb2XTcQCvCEhyMrFBx1hXPi9S1AGoZGppN89QCOf49p5OGbzOUO1d3MgFGuPgebYPpv81WJa9O1bVR_B0bbyqBef4trs2oegYXKFuS4jWDLQAzyAPqZbSjEOZZA3-fseUGhGHjsEf77Ejwy2ZFt51GEoo85CDhRcQW-OzRmIDn4atCb1iIvxm9G6gLU8dIGiuUss0gHlIfnzwoTAzX1ESSQJ1hRyhxRAo4tdtDEoNeIdAmizbO7pnuxyBx3XbnF9qVAXVPqoIaEuMY6R6G3YheHhcfBsF0IMB4_NYrKOuOM_Q_CevED_9QtlzfWA8QhjqaiGB1CC-Qv7pyfshYZzrLD6mI0-8By8MBhXMztKYtEzImqe_DMJrDbJkI81TvQn7-TtUijCbahWRfrFhi6PwlXyCuRFw_dvS43tpaxFA_7OGCfNDWXiX6PCJeIuqkDD5HV9s3-lS4f8d0l0uosfziJFkDZ6Cp-kE9MtMLUG3In6ecX6wYRUDBJ6cX3yyxC0ew3AID5YT4HMNXYQKJWkbFR0DmD2BxK67sCekvgcJTmaJyBh5cns5TkcNWuLWoTDv6oV0aS83wyvLuj_e-Yojc9oxQRw8FfIqswu1RszEuNIV6PKkGdzO3O_RrxXQ3A8tUWB3yggXxnttRhHrVUFMAaZVcI-HhPefzllGzf74fWSPvyTL7veYErVCX240b8rvrKFsloywOekAOeI1E9jgGptDWXsV4F5ncTsZZW5t4yL3SO0xly3tRBJfbTwd5SyLqoUojZW0sPxNWiR0YgQq3xOVy9oq6iJLOXLYR0bkX9kE1du8-smqFy9aynyuvDJlDHMB9_lvgUa0cb4X5xyOr50J0FKQY1CLYFLgPFg_GPtgEzP7xyEmTos1mxFJYydxUtpjPHDuNlwM7kgWKpgXWnS2jHRFsKZAzRtT-rhsIsU9x0fxrpYLFK_fh9Mp1bNxzn426ggZ1qXCV7U9qAdSvlKWAFTf7E8wDf3_Nss9pDbe55Y-ryzJ4SzoW5oGDAJ-umBso2Hqj00GkPgMzJRDIUp2eIlUknM4ZTxZk9KStCHF5fYr2IoCk9XrKO9b39MnFX9nJdBzQduVunWWKML_Y02Z9x7IxanaFGT5XQAh-io_sP6k9oAn5fE3qpWgOCy1RBDWgnkq3juam6naTPGI-VKxOe0BWlcGGpHsegTjXNfJrm5_evIULYZjpdtezuPdg3boyLbTP3gPZtz9ZdoeSt-DFALp6qo-a3SBPPgf0U-sJT96XnkoY8wuMddMfSeVTx",
+          "summary": []
+        },
+        {
+          "id": "ws_0fb359f86dbcbd95006b1af988c7d487d0b1987ac63e17e028",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "NHS children's eye test free under 16 England book optician",
+              "London children's eye test optician children book appointment official",
+              "Moorfields children's eye clinic referral optometrist London official"
+            ],
+            "query": "NHS children's eye test free under 16 England book optician",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/children-and-young-people/moorfields-children-s-accident-and-emergency-ae-department"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/for-patients/choose-your-care/nhs-referral"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/for-health-professionals/referring/how-to-refer"
+              },
+              {
+                "type": "url",
+                "url": "https://www.england.nhs.uk/learning-disabilities/improving-health/eye-care-dental-care-and-hearing-checks/eye-care/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/for-patients/optometry/low-vision-assessment-lva"
+              },
+              {
+                "type": "url",
+                "url": "https://www.stgeorges.nhs.uk/service/general-medicine/opthalmic-medicine/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/mediaLocal/jgdfskgv/about-our-children-s-vision-screening-service-moorfields-at-st-george-s.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/locations/moorfields-richard-desmond-childrens-eye-centre"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eye-emporium.com/pages/childrens-eye-tests"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/contact-us"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/private/our-services/children-paediatrics"
+              },
+              {
+                "type": "url",
+                "url": "https://securefile.cloud/MTgyOTc/PC-bulletin/21-Jan-26/gpbulletinmoorfieldspaediatricophthalmologyadviceguidanceservice.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://securefile.cloud/MTgyOTc/PC-bulletin/21-Jan-26/gp-paediatricaginfographic1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/mediaLocal/bebfs40s/gp-handbook-common-eye-condition-management.pdf#page=20"
+              },
+              {
+                "type": "url",
+                "url": "https://www.egfl.org.uk/sites/default/files/Services_for_children/How%20to%20help%20your%20child%20get%20ready%20to%20start%20school.pdf#page=15"
+              },
+              {
+                "type": "url",
+                "url": "https://www.khalsaschool.co.uk/wp-content/uploads/2024/06/Visit-to-optician-2024.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=ZbDmlASib9U"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=InPJg_JITeA"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_paineandhunter/comments/174qnoh"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/UKParenting/comments/1ofjfcd/advice_eye_test_for_toddler/"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Eye_care_in_the_United_Kingdom"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1kmlcwb"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Optometry"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0fb359f86dbcbd95006b1af98ab1a887d08245973545833d07",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvmVViNVA0QpE8FlDKXJ0owvPe7fprWWp8BxaYgVX8EOAKdOwfQ3ktdFtqIcGZI6nnv74LWyzSoiUT2OeCGK1yK8DFTj7AwtcMYTrYAF4pIsHppEqsDAwt1CqI3JqJE16nS0ZWTYGvlV9OzSYUlAVI-gptCz4KeNgfU07L2lRnejh70h1GnckGM1_cgQRxYdBfykDdO5rSjx6W-cgeHTPGco6xtG7Lw7w06fEbVv9UF3jgfaodE6275Lexp9IDEUxQLmhaKmmtQ6q4qsyQlTVwFFMNWVRm-Big3y3RsKtufWhzpjYDgHOkJd7n6BCHiJSj1yfmxFjOZsPe_q0XYk1j3dwv9D-_LwnELcuxKNsIV3ToQN7xmzGTG8jDcGXmYY1gwdAyVXxFSOwGe_OZnWllrZ3UIVV42yyzN8iqdu4pcQ7ktjsaZzeiwhmA3dTjy90k3s_rDEl_lus7_VgZB0uoOwaM8h7bT-aKjaBKWhqrKT7S3xaC-Ep36tIlIVBQxfpcPSCVnAIXdxti9-rM-3xEvPlTcEU73rHQdd0pue3qm8a-wosw1HGATtr4P_q7nJ6VxK8KEIIXNiPXjNe-fy6uC9dJEe1jYmL9rgkycA7gNKfDIegZf4my_dvQkYN0Y6MK-IMPL9J1xxdvqAzkavdibHNSebFnIZkphSGCd-5T7d8s70dcZsP_e-m3-yd_ifk1iTaz65YO8fgSaLPv3yx2AZXQmR0aKLsEEwvBcrP4ubgxQF5SJU3pTX4BB3iuefPMM9vTZTMXHcL1PE4rHhrgfMT_zkOkXjT0PvA88QKe4lg2zbNq1qDD_-v3MVoCdt90oYhAw0LEmP8DpT1F3V1tcC6nLqSp6MdYzFPQ7K9hbbdALx8IZTdgaOsGg14VjRXFvJbJKQJ2ydX04e9oSwSFYK7B_QkE-kGrquhsi4kfHMeNYQnGdj2Ut6H30_Z-WEojvKW6sec-t5IK9vvj3r3jJV84-H5brTA_fjvfKQjk33dWXLJ1oV7fN2lyZD0JqxDG19YTbQI-bGh7fawR9s3DVT3CMkiDjSLsBbVoOO2m2sq-hfFlYMS14mK1zfD8UOjt86uDNQhOzdsAKXXnwobq5B7Ez3VJw7uLC4l-36O_RrSCACaaav8jtpX7o_kefQKegcoUURdbRNJ4LsZh5D1qph-iMoRuFbYYHriTFwHUoFpGKnIu1qqHJ-DkMs1BOLP86Poj0F69-e1MvCjUdLs5wkNYcevW9Tye8KQWnxBWq4C8o9p3hYsOXlXcoDP9pDGgLRENsWE0ZsJ4fJA3pQ81JitwGVDkRXqCMakJAJur23XJKaZS4zbOskH1CGEmbjkbWeXNbRH-jPm0FQqIFkzjIhHkuFPOGHcSL4T_1yRpjZkMavjieMtdXuzooSQfBQMUVdo_geUIAHqEgxuRaIm5yOP-4vbUar3uGtPePVdEF47PlnGEuFdIgAdlziv08LouEqWwZhSGDAt_IS3NqizzHZSxjWwDzOnUbFz4xm-v2yB3259ZZUCyVs6ONzb_yVzlZJTn3k4y_AOFFkBnvCLAWcy305_70dna1LiKobUKJyj62uqXzzBzdsWO1miO9B4EX289nos3ZIWNZZauUbFhXlib0OuD2J2wri6F7M-gRMc6RCMeK2LNQcvstewcdWUQTpilIZnM6fKQvcJzw8hAcfwpyYM_zAruB3OxvToHnC2Unz0xkjq4OMdWDI24N4xShMSxA8a8va8VHjG5D_y5g7okebtUhb0N56DC57YZjsCIS5aZzjplHB2x9quq4VIuMu-YFIrjQvGN241sutdJPV2l2pZQA_ZkWagFAnQl41gbSOwabWClVSBD3XL6kiiHCwtXMaHAnQixb1LsVn75HHpPF_1wX6mQwEtvhmSj0D7IvonXn8_yVmwgwYOx9AkH7UfTYfGaBKbP5FDVN5EXrkTZhL4OSkyA7PEDhX4ZSD0Bkgbyvxke1kVfJBueyLTZacCYw2sQsoWfY4S_NmX23vlf0b0YOQ06Wi7CHpfaIV9hGIPMDOl-Yj5tbJ62gzchNIOsBEdyEhUEXhzA-Rh6gt5UGYCMfud887IzyljjaN5dupthmrUDcX9adukelQqUV_7TbcsTunhf8z4elhxmmFWx4FxKbONBp8ISVDimFU9KdM_gOsXdBU-pJcmCtkrnnsvcm3FnqOyvuk1eh-AS0Qd_VpaKSmt_XCTO6huJEkahySf_oTxFrpPjDXsFm0oAuDod_7bCx1Ku5kYkdp65FS4gruA2KCqlU05UeREcMFFXnx3qJCkg9G4B7-skb3dITZoxk6EoGbTiirRXCKRwe3UH-GW39oLn0LTDGfGUNf7Qi7oQl9W2ocKQXuVVJb-Y-eDpIPft1Oxl_PiAEYvK7eYo1hokOgepB1MqdQo2KhyZzvltY5JUAlj4fyf3X4hU0rChiIn9wzLjl5OGqK7SXPadTmeLuSyRQnTGWzIsggwheA7EORLGTPRGiU-gfEU4lU2qPCpx7iFxTIa_g1VTfn7qn7WTLB-7wUorh885su0wSuwycAzW41MdcvV2WmWz19q39wnEpELwDJyYi1HQsysiuY0UAHeEaUyfFbCttwJvmionfoJ-ABt3UCmX5F5oEhpDWD9aJFi8VhClir0GyJW1b1PcfI4-EbRSAhNb8waCQEeDvILeVJoA53kWeXib_gztqcY-5RbOBLXaMZENmD-3MGYquLUfjE_RLbHobx5UDLMI4R13zCs_rZ8JRHYnPJBaq0Q1q11ZApcsOECQff3QswpemGGwAsRX3cPFZCg1K4mn0iBjHTWMN61aIFC0VHASq7a0lbGRd4nf3vWklQDaXHcYxRL0g2xJN_uebx95Z6V3vP_IFIBGsfl6RbrLVDWE7AKjS51Ow2LcwaXDsMdtg3FiNsAF5cwVipqdlfCGDYwIB3V6lr9_DG5dYtRHrI59Oc2rezi1sMjLqD5khShNO0rBFnE6x8jLe10O4nOURCzBtWnfgC0vj-DW-b5AocFSnjtct2eSiQwdyflxOWdYtKHud9CT7U0sAM6UWAdah1mdmvVbM9Bsqo8RmEentr7uNSrA-aSppOdXkT1x3y9oqHpzMOxs6-VRk_xS06v0hpfDTUv4IYAA4p3HB9EL9Q1Z2ThZNirvf0Tjj_iEbAqrdgcdMga3NWt0kZEAUgWMh2IARyXIbjEGw6vIvzJ1RYT71eyAhYiUXhfCfsL5oppOxazJpuwkFg_JR18u4sVUISpH8g125n7NIrs_OMi25DRNmb5V2sUuCaSujKOdXyJ1ECgbqRfUjO4Ki0POnFpNjKUKAfLHf54sz6Jjj9t_P9qIeTf-TwLgNG2qfmFqyns0ZtDICySJUDJFUUyNMfOcdfUPFDAtuix390dX1Qa9lkL9vMdTqLnTskJKT_mZk_QqsJVXPtMZHzwfDRwovvVGSyrRmu0aiOUnYq1ZRh8nWti0Ri_RtmihI_1uHIHqNQLgqyTWpMxPMyszaa1kYOfbdxWGVzwnF40RShqHClBDvsHq0e5FPN3JiSDjbtBCQFvDBP_JrRzrWGoCuWX0doNXU6hRplM7lbyQkkWZjB-1wSRtPVPoloSxeP4pNu0rvznukCoDkKHvWr30mkEAxftq-QZla3N3vky6sTY557MaSx",
+          "summary": []
+        },
+        {
+          "id": "ws_0fb359f86dbcbd95006b1af98b3b7887d0a66d11965381009e",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:specsavers.co.uk children eye test book appointment London",
+              "site:boots.com/opticians children eye test book appointment UK",
+              "site:nhs.uk service search find an optician NHS London"
+            ],
+            "query": "site:specsavers.co.uk children eye test book appointment London",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.boots.com/opticians/opticians-offers/free-nhs-eye-test-vouchers/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test?wb48617274=A556F0A7"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/eye-emporium-opticians/N11004660"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/opticians/opticians-advice/childrens-eye-test-advice/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/optical-express/N11006101"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/eyes-london/N11004759"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/the-eye-centre/N11007811"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/the-sight-centre/N11007870"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/vision-express-opticians/N11008276?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/optix/N11006191"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/eyegen-opticians-dom/N11052685"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/mediaLocal/jgdfskgv/about-our-children-s-vision-screening-service-moorfields-at-st-george-s.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.harleygrove.nhs.uk/wp-content/uploads/2024/08/TH_Minor_Eye_Conditions_Service_Leaflet.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://nexushealthgroup.nhs.uk/images/MECS-Minor-Eye-Conditions-Scheme-Southwark.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://springhillpractice.nhs.uk/wp-content/uploads/2024/12/City_Hackney_MECS_Leaflet-v7-Dec-2022-2.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.starlanemedicalcentre.nhs.uk/_common/getdocument?id=308532#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.imperial.nhs.uk/-/media/website/Locations/The%20Stowe%20Eyecare%20Centre/Stowe%20Eyecare%20Centre%20patient%20information%20leaflet.pdf#page=2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0fb359f86dbcbd95006b1af98e321487d0a48cfc73ef6f687a",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvmVAtkWdDmp995Ggb51a0ZtoF1VL81Kxn_WE_NAXfxCa1_F8Ov9142_TMdif5L3VsTF1AjyH7chtTR3SXTTzooFSD3_JMB4ZAzoYWLQbTG94gTD4xi51NxTukJv7PxYWzprYFLjodel32ynMIeFhVtaLz84vjCggCor6-S9uzdhaD7Td8EJOkVpKFbK5DVI3AyqLQFbZEaTOzWmOkBm6T4NZnBBTjBXG30FiaMVsy_wANQkF4y3h-3aUbN9pJ6RHa6x5h7He44kvaMJp4nUb71rYAypCPGEO8vI1tIAtzhrYTV0DTz4ySr_dAqot4hP_H-78c8rfXabCTqh81sE0_LSa6_9eOY_iPyUbL35cnQKgr6I9bxpN_AHtc0G6O5qrv24IMtqejIbzWA0oYuzU1czU2Wltqs5CwkUCe5jDxsDUhNM4whMuo4vD7vGkrHh-ZZliZy51VZZQ_wNyKX_EHLv4yONAGdc_EzPCZJMc8gcM-fcz5kKCe16aeUPwfc0ofuJ4mBQhkpuyWLOR8ZQe4q-ArQch4NTj6I5SKAJiHdu-8jYhuMSWMtMda9_VPWq-zDGusmzi9xirNSlWfXeneV1XDq6LlpmSnL6D4AFinhTckzfbtWqx3lAdXchFr2GamnYOzzPxkRtWEhF3Om0S0FoePIFBCktyVvJk4QCloYtMTfNdp5-4St_VopMstkNkPeX8kcqCiz-ZVKZtTPALUIOktnKJCie2XKOu9Di5CLcILPwtu3Nd6pTylzvgAaDhrpuIA1bGVPKyKGSIZSh3E5JXM9O3C7-DizuxQ85bMqWR2hRrx9nKkggtMBbNjcvsUZZBmCVZlG5WVvKg6CF-53vVViHv1D7EgGQ3zXcmWEnGECcrE3Dku9XuinA5weqjVg2incrqS8RQ_joIp6iJ3aJ8j6mEgkDCUTcI7KeclFGPFNEJzOHw8OrNjGnj-bIHZkN6K1J8qI7G6tHLLUvqrL40Jl70wR1UKxM4koNvfXcsZJpCjA1UNq3Ip7AQvJfvuuOZf0VKOKNwS0LDanbWHwGCf6dmP98yj7RDt3DPFrnzx5nQQ5kytbQvOdROF1OdLYMXpaGr9eM5Fa59XJ6MMKxx6Rbg9rlfaopwifYXGtRx0R2xHaeg48JOnS4SJyLqJwRNByk9YPfCOYnoD1r7lgVnha4a7QoJjAZH9Qwqsbc9II-Vxo5Zz8nSRZZkFllx8sQ0A8dG0PQbhjgNJBrxgQ1gQjC-h1ZAjhicmY8pgrXgM0CGneG3X0xHa3qAy-sc3TbmOVwtVSLnz6S6rAqW_zxHo4YNu06dreix6NCEQj7ZsQg5SmXJ27FBgkIm5MeNLbtTcq8uHc3LPGlCOwGBr8dqqR8nw-CRfh-MjvRuaL0mqYYYxRp01Pu9G26r0XWP0CjBi3XjFGae2q1i0UPlS1NS9HOCqP89vT1eigXkaL0zUM_7LxX-c9Pf4hWiJ-SeKIVm2hrg8jCf0T7Fq2RQZ1_LfzGIvsohvno3NTo2rqmmduRvWXUdiTMSMQ3NJHxC8E7f-UtILQzGFXJKKYJ5R4E2ON6S8_CfRRasHm6z67xfSXWJX8GnE9eMP3Ut52TqC9GlqBm-fhxNoKWOLC0Grpri5uq6htOwLr6QJ-2kZ-Wk97mqQfEKYDEt3Edrh9lftuBNUG8hR7wABe04ToB1g1Qxl80RIKeVGGEnkfjnaxlc5fv_jiNoximFL4a33q7wkDOCwR8pnkoLZm9GFuB26l59yZFVBhNthDVdfTBw3tw-ZzHv1MWJ1nladBSUxLVofzfZOVHGXfNUxgPyi8u0iPtyt49jltdoVe3YjRfAHR44DG7kjbGoAnOslfAb5F7ASA92Npz7dhNt1lU-awLr6onaQEOQ_dh9tU1mBcQHLZ7dYr0YXniBo5bIECmzqbap5GKzpXXfbIjuyA1l-ChsuIFTWZ5s-LuwsY_hbhFKRlU7Emt5xLaPX3BnyJEYYm7MAYuMgMn2aWwJ0EA_Xdm_8kQlvUfydLeyVPu-eqx3Qk5KsjhYwk-MPrxGD6C-L3Qbj61sDfnVwUOziKuMndsk1o7hytoGWhnGHwC_GwcxbGETCDCl3iWxdcjIwNqhhzFUz_cOnOm6pS03GymqeP9u3d78L8gEa1mdRw9OeA-IxiDcHbDC6tAzvFrTaqBP6Ym-fkD8njoaHImStKvoqA_eA4Do5STfdCcfWGoOXO9GUstM9csp3mvK11QQItsnvuyJT_dH9Pc4gGqtCNbJ9Rnzs-FlhdTq_u6MR7YiTyUk-V1-2E78StzeIUUdgku9qsICCYpYNiCPU4cSmvK4LpACQVwLoNcOlye9C1w5IiGnfIw9V0P81F5AZMQsCk1snulGfrEauxaSt5yw0wz4qJqvFzqwOzAG8qfVqZtYbExY8BsYve6lTzN9ZnbzXrDrTFUJBQtgginbtvkwQ44G0deyOlG9cIp-i7q146zcXf66yMld0E3e6wlvKSCkoAJDSIpl5Gu-aoELPFN5FEAg0SK170MyUzknieyHMFnQOpHq0xiM_sSQoEUN9rxzKjuMP-hOUW2nNjXnPB7ajWM4bzRFWUeuEXvyLaBZq8iEr4uwGJz4Lda7_K3mF-niaOi4dIJo2hHzOLSeiA0JWt7kqHPkruq7ZZgJj2QSSLcH0pmNP59KsOAG6OLY80rORkYiscUL0SRERqQkR2UFVjvPi7H4ZuM4kMg2fmkWwjxb6K45E6cZpBhzAymb7qF-kZxrcq8j5JZMrIUlkyvAbkCjDdVrSLBGX6VNz0KroG89YOUW38-ncCggDF3utkiLI6GHahINrVIPZAZFeFA3XwWZnffGyCfhsp7G4Njy3R8u0omEMjZsZ2MN7iHuhc33ed6NT4UxbO398xiYqskXTaG9tkX3TpogLrisRjXeUqIoSsUuSFVKiPL8bI04Fcd_ijuNwWqqErWpzilRrY8NoxYVAd231dbZ-znQzmuTdqhpgPf33cAxVSUxluHtYcmLlvgmTgW0Pjqzc5X4TDfRLhjP9szwGXsu-nxtVqLtnd1ilUYprhe0JoGlBHJEBKzZRIV9n-QISK2vVAjcBeUDGbji5_5Eucasi4AVkfl1TeEhP1byCKQsG8VOOjAgPKDxa-gungR5RdZO1KFi1IfjDBAQGblwapV8mKV2y_-VxKU1vwnnupRAym-lY6fikRJokNKN-W17b-5dAEJjWhvHMHUK8Fn0LUFv_Ww0Xsjl2EEzdlVlsNAzatccQqqyMKpkA745s8zYYPsmrT7wDFUX-_sLVyJ5fSJse9wXlDDryBu4i-sEMSf1VV-gYBW3NO8r5s-fshoFWspBbmblKBy4s3n17ODo73uHfuB1UGkOz23RVX_QdYg9T2Wa3qLr_KAAnOHOqAM0vhlJiOjkHgfAXEfFWHLZrPidXXJhEq1QkmvFCHiz2w4UMiTf8k9Co84KtxJIc7POwijIkPJlXrTW0cBq0E-iklWVvuJIRLIrxcQotD8pjEBbAsO3cOKoTLDIFCqOi3Zd8z15bCRXrwsG_6pHjBe6JufH7RPU_eu-6JhF2isL_Fs_6We7t77-dqXga9UmdH7uQOyCoy_7r78T52_F5lF07WVnkaZtGsBv0TGSutAUSu4lOS3X8PG1R_z5itjdiQYP3qbDAE3igfLd4CiGdFiN3kLhNYTxnRuFUu71GR9AoyW4Vn6yKT9HTfpt1n3C5Ml-a5vHnu0nvK-228ArMJjIunVobcyJ2oNACHc5YU-3_NBFWYvsScEDeZy27buYHYOgpPk43ALUEBbbiWANuNyc4hbvQSXLflbWHxFlNQ8sYBxVG4_wbPM12eVWFnKWNZQxW7UkUX_ZFUIEyeADgHz7wcNVt2ZbAbyJfiIYD-9gSgdg5c5txgNZ110XC02WJw6sDDUJu6EEuBcm4dX8xqiTLsbX4jB3NhFtriahmW9FMpDtDM4XsV8zpm9BAa0PUEzsmD4tLDWuV6vM8NRdSuGKWnHu6w6m8yPLwv-HDW4vHAjWbXzQfslNSdnc_loOHvb6WmBjBAq8zK8A0vmNnHG9zIG2R2DlJoL-bfUaPjjxAsCjewktetDbWPw2EoHahs3TIMIz_Re0zIim0VXQs5Xje7kw34jUGU9Xn5FqsG27lL5XL5VOyjVTHNLZna44PE5lcyg",
+          "summary": []
+        },
+        {
+          "id": "ws_0fb359f86dbcbd95006b1af98f238487d09939583fa12be187",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "NHS find an optician service search England find optician",
+              "site:nhs.uk/service-search/find-an-optician find an optician NHS"
+            ],
+            "query": "NHS find an optician service search England find optician",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/service-search/find-an-nhs-sight-test/location/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/sight-care/N11006900?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/opticians2u/N11006163"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/the-eye-centre/N11007773"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/vision-express/N11008244?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/socialeyes-optics-ltd/N11006933?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/eye-options/N11004723"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aop.org.uk/advice-and-support/for-patients/find-an-optometrist"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/optix/N11006191?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://www.abdo.org.uk/find-an-optician/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/perspective-optometrists/N11006285?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://static1.squarespace.com/static/610125cc247d97043b2ca97d/t/62da5e4e73e7456eb276e82c/1658478163709/How%2Bto%2BAccess%2BNHS%2BServices%2Bin%2BWorcestershire%2B-%2BEnglish.pdf#page=20"
+              },
+              {
+                "type": "url",
+                "url": "https://srsb.org.uk/upload/files/visionmattersleaflet.pdf#page=4"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aop.org.uk/-/media/files/advice-and-support/eye-conditions-2024/domicillary-eye-care.pdf?hash=B9DD84F65FE4D1F9E2008AF07CEE4D52&rev=cdd116702a35403a882b21ae85257a60#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://agilio-prod.altis.cloud/uploads/sites/1049/2024/12/NHS-Get-to-know-where-to-go.pdf#page=12"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20%28V30%29%2011.2026.pdf#page=23"
+              },
+              {
+                "type": "url",
+                "url": "https://www.thehillsurgery.nhs.uk/wp-content/uploads/sites/757/2023/03/Newsletter-2023.03-final-1.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=og3L1fG7dCM"
+              },
+              {
+                "type": "url",
+                "url": "https://www.wallpaper.com/design-interiors/cubitts-manchester-store-opening-youth-studio"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/service-search/find-an-nhs-sight-test/location/?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eye-emporium.com/pages/childrens-eye-tests?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "msg_0fb359f86dbcbd95006b1af99165e087d08366777ca6dbfa17",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 344,
+                  "start_index": 248,
+                  "title": "Sight Tests - NHS",
+                  "url": "https://www.nhs.uk/service-search/find-an-nhs-sight-test/location/?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 542,
+                  "start_index": 465,
+                  "title": "Book an eye test at your local store | Specsavers UK",
+                  "url": "https://www.specsavers.co.uk/eye-test?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 769,
+                  "start_index": 675,
+                  "title": "Children's Eye Tests | Free NHS Eye Tests for Kids | Eye Emporium – EyeEmporium",
+                  "url": "https://www.eye-emporium.com/pages/childrens-eye-tests?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1051,
+                  "start_index": 959,
+                  "title": "Eye tests for children - NHS",
+                  "url": "https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "You can book a routine children’s eye test at a **community optician**—you don’t need a GP referral.\n\n- **Find a nearby NHS sight test:** Use the [NHS finder](https://www.nhs.uk/service-search/find-an-nhs-sight-test) and search by London postcode. ([nhs.uk](https://www.nhs.uk/service-search/find-an-nhs-sight-test/location/?utm_source=openai))\n- **Book online:** Specsavers offers online booking for children’s tests; you can also book at a local Boots Opticians. ([specsavers.co.uk](https://www.specsavers.co.uk/eye-test?utm_source=openai))\n- **London option:** Eye Emporium advertises children’s tests at branches including Acton, Bethnal Green, Stratford and Wandsworth. ([eye-emporium.com](https://www.eye-emporium.com/pages/childrens-eye-tests?utm_source=openai))\n\nNHS sight tests are free for children **under 16**, and for **16–18-year-olds in full-time education**. If you tell me your London area or postcode, I can help narrow down nearby options. ([nhs.uk](https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/?utm_source=openai))"
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 3
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 23154,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4343
+        },
+        "output_tokens": 643,
+        "output_tokens_details": {
+          "reasoning_tokens": 405
+        },
+        "total_tokens": 23797
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "You can book a routine children’s eye test at a **community optician**—you don’t need a GP referral.\n\n- **Find a nearby NHS sight test:** Use the [NHS finder](https://www.nhs.uk/service-search/find-an-nhs-sight-test) and search by London postcode. ([nhs.uk](https://www.nhs.uk/service-search/find-an-nhs-sight-test/location/?utm_source=openai))\n- **Book online:** Specsavers offers online booking for children’s tests; you can also book at a local Boots Opticians. ([specsavers.co.uk](https://www.specsavers.co.uk/eye-test?utm_source=openai))\n- **London option:** Eye Emporium advertises children’s tests at branches including Acton, Bethnal Green, Stratford and Wandsworth. ([eye-emporium.com](https://www.eye-emporium.com/pages/childrens-eye-tests?utm_source=openai))\n\nNHS sight tests are free for children **under 16**, and for **16–18-year-olds in full-time education**. If you tell me your London area or postcode, I can help narrow down nearby options. ([nhs.uk](https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/?utm_source=openai))"
+    }
+  }
+}

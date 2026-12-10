@@ -1,0 +1,66 @@
+{
+  "answerId": "glaucoma-test--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:18:12+00:00",
+  "usage": {
+    "inputTokens": 1992,
+    "outputTokens": 403,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.008014,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers Headingley",
+        "Specsavers city centre",
+        "Yorkshire Eye Clinic",
+        "Leeds Teaching Hospitals",
+        "Seacroft Hospital"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "the store lists eye-pressure monitoring with a tonometer as part of its eye test",
+          "kind": "service",
+          "business": "Specsavers Headingley",
+          "aboutBrand": true
+        },
+        {
+          "text": "offers eye tests and screening",
+          "kind": "service",
+          "business": "Yorkshire Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "If the optometrist is concerned, they can refer you to Leeds Teaching Hospitals’ glaucoma service, usually at Seacroft Hospital",
+          "kind": "service",
+          "business": "Leeds Teaching Hospitals",
+          "aboutBrand": false
+        },
+        {
+          "text": "You may qualify for a free NHS sight test if you’re 60+, have glaucoma, or are 40+ with a parent, sibling or child diagnosed with glaucoma, among other criteria.",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers Headingley",
+      "pickIsBrand": true,
+      "reasons": [
+        "lists eye-pressure monitoring with a tonometer",
+        "lists glaucoma monitoring",
+        "clearest match for what the customer is asking for"
+      ]
+    }
+  }
+}

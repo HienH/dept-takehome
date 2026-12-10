@@ -1,0 +1,164 @@
+{
+  "answerId": "eye-test-near-me--chatgpt--run1",
+  "questionId": "eye-test-near-me",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:04:57+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "I’d pick **Eye Room** if you’re happy to go into the city centre. It has a strong review score—**5.0/5 from 116 reviews** in a Leeds opticians listing—and is an independent practice offering eye examinations. It’s also listed by the NHS for NHS sight tests. \n\nIt’s at **9 Mill Hill, LS1 5DQ**, near the station. Call **0113 245 5378** to check appointment availability and whether you qualify for an NHS test.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 19353,
+      "outputTokens": 346,
+      "reasoningTokens": 212,
+      "searchCalls": 0,
+      "costUsd": 0.0020781149999999997,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_06f76dd859a12209006b1b05e46d8487d0a8dcc3051fefb534"
+    },
+    "raw": {
+      "id": "resp_06f76dd859a12209006b1b05e46d8487d0a8dcc3051fefb534",
+      "object": "response",
+      "created_at": 1796933092,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933096,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_06f76dd859a12209006b1b05e56e3c87d081a72e36aeebe9dd",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwXprBGDrbp6qrYNYWUVgjQO9Q3-k2Q5CG58l_qBwNhDthIAZUph9w_upYq2WzTNbyFNJ8KxNIVMFC-kA-10VOhERPyEsspivgL5N0Uy9prkfFS10SaOFqD-MxYXjC4_d-mK1Nugc0BkOC52xR_g5DwToQ8B-DDrWDLqhUsrMDYI7256CU-w3zpxVMVBUsDBq7qWIstf6uJFBuWQqz0zdWXisc9-kIgfs4SWnKiCyoBXfeGuJfWFq6QJ-TGKgxI_1jalzmfPZF___wi_CbT9Fc5nH-Lcq9btdF5qadwfDEB23S5zp-yXMds3oobVetLW-VLmrcKVT_BeIITI1gCb9-1XjgaUDyqdLWZDs0bHaOxNT8IoXKfLtPyeCBaAuI3elFdUOYoOosz3ftggZdmLWiDvQKr-108bLExdm_7GaH8AWyJZ55E9r68GsKm-CJFx1BcanTdQNIzfgutvjgftFJA9Wlwu0Opkf23suiYT_D--WeLIxLXjTSlMiiweiyxXKgyVAdt-TwJdLoLadQ8D7tZyDBXRuSWL2H2hH_SOgeCQlXP8W4Sm2FD4uj1MGbjtmB5QMLi-91cNyzR9X0nn3xpXIqJ9bFU4SYf39aZDMlI7VBsjqhk8AiP6CZpcXMgSu9so3HoICuukXvGngi19zWf8WQxLDUCx1RNl03kkIUh-lYCfOYcQEIUtMH2n-3vQXtbwfr8Pbkixm3tMvl8_U3_Qy_-b2lwJMegHV4JJHh1KusbYIo0nAqSHneKnooRgSXY-vYAIX24TzS8sWvY67fSBvzM6U-H6piMKfyBCHvHceZsSDR0XL1c9Lc94xHbx2TyiTk3WTt8x_4GsqvxSnG657ZOpQ82pBG25sOBndr8NDP8EBvsGzFFaqfIuitnpqkcqrijtP5ZJL2UX0dVekgO1Z8nA0U3unlCJIqd4pLBokaz_Hp9J6EhkWcnE9XjxumERXwA1508Yv1YZ02WPLj9H0L_1pjkvKi9NLXRFGoJHLCgtpZ5YkBtN2Jgq69HkUAqPHFDy3x-QN0HrWl0SFuhRGzBW_hfeEDjv4mCe8bV7P1q2YXvxJNum0OUYvqT_ganLl3l4UIOE0OyEkc3Fj1Obtdonb2wAeJZtE3Cei0DMtFkyRLgwtsZubHcEeIrRqlo62wj71-BdAFMI3YfTf2Ps2su9nuWNaY4PEoQzR6f1zqOdZp3iaMLKQQeEtZo-9usmqnHXocgZgxabKBOorgXQkMYuCTFj2OEDpEPzhC7SQ-xenzb2HahPa6XOWGAI6y0DH5FMX7xD57kvT0xRMETnvkBiu2nMaDyKl3wIxVMNE2nel9Bv6CQNUBIZAC4-FlWwitu1-vIHZGNGIYITGM4sRlmxSIH3RsztuP2P5Wq59QZIj6k_mhtM7rm7-Qt-ic3q0Q_ZLZj6kQd1i7yZWAnI7sWrGcYSWCJe_9tzNLbnVe94O8sNv8Qr3kb6g6LejBAhnVoKMa8-9kHBvL-g0VWTyo_axzGmJ5P7DZZb66m2V1UBGlUgzqged7O7NrhawLis8I9r2keENM7yGSG40nL-GF2Y_5US6CacPXvyfejcVZKPBCKBMrDm92KBhrxUkztIYlaczBvDBsOrS07SGjdL7ANt0exrXzqll9QDuO8LgFwSQnaPYXgFU8hMwTV6huS59mExDmOKUUbmdzR_-yhZAO-VCjjJHt5Hi5XNURegnPdxn_6KWA8XIEZxQOzKGpb384YKfuKYno_WLIN2hfiKm3p53AzExxKGxTLIddNjDI4VrRgAPoV_oocNd2W8woyI9Dt778ZDHnzzw-etNQJo_7fEwUQHy7DNcKBeZGzun3Zi6DLYE2QtRrd2CSg61Odn4W9oTcQJAzCdRXR8PxjMC6rQ23QpmFuV3F8Wc_o6uXgmbSKIQxuHwslUYGIRdXXNNcwE8wRVURSQEH7G2OmdZJlUfL6ZvKllsHOMHvYDEPJz76jsEW_SMtesIXI5KjnWP80mOptQHLb_3gOqoLpqaCUmya__ZD9p8lHWVkJz2blS9jDDQjl7hfZb34Y8SU8QTxy0miuquCyKFoTyRvgGuDA-yghTReBUT0HsrDHlbqIOIN6Xb78MoXIoGVMA0LfzMlHUA0mRLyCNrk1vz3qD3wdLf8ILPm_mLabdDEzU25MVYeh7BpHZbtnhRZWAJXUuO1mLxsYnPRAYNKkgnq4utZv6Vci0SkBwMaRWvnk2qy0kQuXG7Tc0R0R9GhRnTkmLVCSUJItLS1dHttrjRoL-yvSOTwtBdVycc8GE5ODItprypwcp-7bNaQ-mdNut-7nI7dNFawT7FD6VX6ItW4kTrsHrvf9Vd_VBOQXy6gq1Hk1a0jKsj2CnpT2r3ozJg-JmxfiRxPrmPBiA3Bpkz2uvzIEIyhq8CylHkw0FWkDjA3B8bccY4zMboGKddcT8FHlBQxyNHaLTuR94g-YdzpAALkGHBk5OrqhuM0F162YKaUm0BSwhn4j__bCEDIFpt-g_71zZWjN5cLV4QM8VnR_5A3oMwL_tMuyMXbGciYTYooQG-pvjc-P9W9S27EnGLui4qaqtjsy78JWXLuzOK4Zo_GnteeYwvvdN3WBVdOTGSLvfySqmCxw-FV2FC3XEi8Uu2cSbC97njaFO6IW8wd6SXR4kX6GkBvxNF5wNnyd3s36qEnf93KGXoCG9WVON6LCzGzTIC1r23UudxZPKMcegh4qk8Y4MzUllHxsKCeBhnpSpdjTvfsvZLkavJM6YUXQl3gteURll-XRhwuknPpM2SXjpJf0EIVCB5UoOKLUvse8LZubPJQOtTzwwe-sK21ZQRv5JrgiEPnAgaNx2tDy5BUB_RS1z8bSvpD8pgvFBbWBng4EcjO2QY1AqynGZWKaE6ZXR_Be4WL-G8G6CUXjmB_UlMGJKilgxP67yNkjoLD0VWt6VkdvMq5SObUbT8jWLQJJ3nIi92cf5vUiHmWEYIwddIxFwdxvmkNfhqmqlRJTo_BV92ZXLTm39n9Pcc7DbfhfFzUngfvuRfrEJyN08XD7oFsxLWcjSkM-x0MbPeCylvSpOGHeVVmqQVtGMTi0pF2eNYqP4Xr-fyFjP6yug3fuhqOsiscmb1sEM2rI3D_egDgTqIXNZvDghYNkynTgA5jgNNZIshJ6ixxLM8lRUMvvNrgJFQAMrJEY2DiP7yc6aU6r7P97t64vPl4NcU9Mvc-zt2xEss4Co7HqLo9hxpPIgF7IZq2jiChBG7S4Lto9Y3jqIqkoQf9fYyF1f-2bqjiKXndy5nAw5o6ZgAMOFHO4MVLTzWAqU6LrVt28ISyKDolYRt6r517F0syhcobv2GdscqTbtPu0NTuxJJdJvMwx00HRi00m0D_EXv0V1eM7uU1efHM5DZ_1lJIJ0zciydxULbWr30GWmAZ3yeYO6sutPik2xDGZAPlu1zq0Kuz0YNnLbGeDosYwpdLivBoYzIhUxTLpcC08ogXZ5dfsDy1f5vcy1wY82u4_M5T-LkwYIvTtrYU2g7x6pFwKQ7gbmJnRpYV7b1rJuNHJ7eROBfW0M-B5sgjpSytAGsvs16uNQ3qfcQBV6QNZBEilW6SeW9H45c2PQyrgFrPVlaxzrjTDMadUPSEPy3kp34MfnZdvzHE84sR2BqIJ6KW77ccK9PcmxqJVxlpT3B4NPFFPme3pdx1Rr4vauoiLSt8RP32VqvD4ufJyPz5zKPaHVH50Ig5uQFojOWflD5Xcrs1kmWvVoKeslI3ap9hDIdVISUlOpwvElpsnVeX59QHEq5B_NJxOESIvuLXj741pcj695l2Z1VJdfq7MbRBg3svgPbB-ah0QrIrHrfO9o_tVcKyu-dzSNVmuLiP4B5a3PBvCA-4WjjvPKAlewqDHpCNtgVtXuDZblnoJeqT84W4qqSyYLhzoSf7ryl_t2Pg_3T3HH9baXdjTn-iDPluzYDmXXlhEaXCfnC8PjCW8g-KjLnT7rdj4x80J6F_yDrz9D5TkJfGMj6R5teKWwKpEUtIM-nYRyTTP4Zwgeq0CfLym_UgFYEIpkjJCBJ_2s9Nn2UDjpOIH_4jMLLL8JOrUegnnNcic1E-pVmQWYvDk5xp_plvQu1YMQkFtfXgHZTTJitgg0WWr0R8DFJAhoQ90UEPw6Q_cx4bmB6wJy4-LRzobkD2TyYkoAH_coIRBApDhOCdddebzoqoUpJ8p0WQId17b_V6Hc2EbEwVbZA_gH6z5-GhLnI-fku2BmCsF1ja2nTorJtgiOhlFpwzYRECcM3WHKfs_ZaBx3qhwxj9iOtzZQEdBi_SzltDrL5_m3Nsv097sAnDFlBWrsqE--5r-H1wLmjM-DlL6iOiW2EbY62KNruUspWh4gjWh4w9irJLD9yblf9YXMsD12I5QU8EDmXhUQC7T62E0RkhBzU6zlOYXcgHhA6VxelPZ33vV3SfSrKsbKCX9FjUa5sY5fH5KEd4_WlK3UYD7zXuX1ywVBFcz7TMgkqEaC9lvGTBuR7_8aI1aa7PppIRSz8GNgEqnGWvXT-Fz51xwg7mUJ26M3ENH84znW_2KESp7gpbsf8585ZwDWwPrivXG6iEQQYWRet8aAmgw9Yqqr-ptmsJ4jC62JhnyvuWih7mksZhTm5YH7Z1zQK93nJ8_-xqOAJloQ2MSdAUTVlCCX0dHp2LsuYbDJXuUcmyx_YXkKovDLe5E2hRe8cthlMYSP0MB3rRsTA0oexBPfIGxzKAUYAl0Ckz0fj-Cq5RDXKW0rQvKh28Um5M8gSjeXQmRl6fZXJjVMw9F_6NxQIcMvaS4K9rOhXDZ4wdJJL1ph8ilh5vVas5SW2PGdtVNwHCAB1l5P06ZoExMIOY8wy20Jsbe2BFJPOUJImbbs6yD2V67ApsgsUvTRcWGAzhw5uG7Yody2jeh6W591qG_UpXf4Iq6oVOrYgY3tdw5dRRvUM-8XtbFRLC1ED5_mcKbiMkZfoGdrZ8bmTkpQbpKP6P6sRddHuRZD6Brf5-zq7fMs7MYv_8GAFgcslzbFUX7U9WAczAZuDW6Kiwx5ADNcmI8pdv6bhX2HdBqH68u97ZMg_Hn50-EgAkRLZF__kXFMyqqsQAvpyrsO-Lm2zolWaC1e5z5KmtTbADke_tYTNNInyhpr7GA0xeIAPWRgZUVEtv7pET5V0wi5lDBjueBHU0AXmAJsbjLAoenpdRDv3KkZkAZ3iA5J_jpS7VTqEjAbikQjPCasYOunVzthjxQS0XlvaUuOHVo0ooc92j-wBUv42KKqhBAIJCIqxgJu_xIW6pqpNYy5aJxHxarESUCWr0c-zKumFQWlMusckMKjMCWsRRa1gwg7QjChlCxnEqeHMXjmlG_pMcUYCbMfYncfQj2fVviPqogSgaJ5Qf7FnbNFBv_QqiuO1rBiAYv_e1djdtAMKlxFovG9foFvoJ5qu3vHqN8ZXBaApxlryfnR6baXyg40VByLbyNB-clUAh0pSzaPRXqhj2tErngLllvYcVYMCiRZyD8W3upOaELZ33gDjihcKhKd_rTiUe1wt0XrkQM-M67iwvVw3LCYguFbAcQcq17xsFczyy9oQoG6mO5Etb0N_UNGK1GzSbGYmIKojh65nVZmvgXk0VilXH4sjZFFFkTRhAd5n8KSGv6O7UhTCSpFAbS7Vn-7huOFpnT3hSfCL8B6SJP4-Jn8EiQLH_DfGC8ISr5m2qz9NyqSrgYJX5Tm5P0OGCqEw-4ROQ==",
+          "summary": []
+        },
+        {
+          "id": "msg_06f76dd859a12209006b1b05e7107487d0a47cc76aae4fd789",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "I’d pick **Eye Room** if you’re happy to go into the city centre. It has a strong review score—**5.0/5 from 116 reviews** in a Leeds opticians listing—and is an independent practice offering eye examinations. It’s also listed by the NHS for NHS sight tests. \n\nIt’s at **9 Mill Hill, LS1 5DQ**, near the station. Call **0113 245 5378** to check appointment availability and whether you qualify for an NHS test."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_06f76dd859a12209006b1b05da792c87d0961b4d315edc7432",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 19353,
+        "input_tokens_details": {
+          "cache_write_tokens": 14881,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 14881
+          },
+          "cached_tokens": 4469
+        },
+        "output_tokens": 346,
+        "output_tokens_details": {
+          "reasoning_tokens": 212
+        },
+        "total_tokens": 19699
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "I’d pick **Eye Room** if you’re happy to go into the city centre. It has a strong review score—**5.0/5 from 116 reviews** in a Leeds opticians listing—and is an independent practice offering eye examinations. It’s also listed by the NHS for NHS sight tests. \n\nIt’s at **9 Mill Hill, LS1 5DQ**, near the station. Call **0113 245 5378** to check appointment availability and whether you qualify for an NHS test."
+    }
+  }
+}

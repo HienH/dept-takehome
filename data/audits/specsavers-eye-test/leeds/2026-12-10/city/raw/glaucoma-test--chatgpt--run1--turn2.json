@@ -1,0 +1,282 @@
+{
+  "answerId": "glaucoma-test--chatgpt--run1",
+  "questionId": "glaucoma-test",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:07:27+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**For your stated aim—being checked for glaucoma, not just having the pressure measured—I’d choose Optical Express on King Street.** It specifically lists a **glaucoma assessment**; the Specsavers Headingley option clearly includes an eye-pressure check as part of its eye test, but that’s a more basic starting point. ([opticalexpress.co.uk](https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street?utm_source=openai))\n\nBefore booking Optical Express, call **0113 467 7580** to ask what the assessment includes and what it costs. A pressure reading alone can’t rule glaucoma out, so ask whether they’ll also assess the optic nerve and whether any further tests are needed. \n\nIf you mainly want a routine check and pressure reading, **Specsavers Headingley** is a reasonable choice instead. If you’re eligible for a free NHS sight test, ask about that when booking. ",
+    "citations": [
+      {
+        "url": "https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street?utm_source=openai",
+        "domain": "opticalexpress.co.uk",
+        "title": "Optical Express Leeds Eye Hospital – King Street, Leeds",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:opticalexpress.co.uk Leeds glaucoma assessment price eye examination King Street",
+      "site:specsavers.co.uk/stores/headingley glaucoma monitoring eye test tonometer Leeds",
+      "Optical Express Leeds glaucoma assessment price glaucoma check"
+    ],
+    "usage": {
+      "inputTokens": 25838,
+      "outputTokens": 848,
+      "reasoningTokens": 627,
+      "searchCalls": 1,
+      "costUsd": 0.01298171,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_08b36f758829f8a8006b1b067499d087d0be7bb7e61b9b252a"
+    },
+    "raw": {
+      "id": "resp_08b36f758829f8a8006b1b067499d087d0be7bb7e61b9b252a",
+      "object": "response",
+      "created_at": 1796933236,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933246,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_08b36f758829f8a8006b1b067588f487d08ac010ce0af56bb8",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwaAYIBT4RjpEK8NBh-RX1KSR3hmhqqzBJ4jyJkiOSNgVYHoIHgiaZSRZbGxaB5dM3MPkHBF_hVLa5cczBlFdqUcNlkgIWXbZjfT4f3SEUnnjPuSMsplrS-NCWcHF8e4OwZN64mSk-fuXaBsnDIRHuaMmlaprUme_NaiyMLFW_s7tZsdeBm4j-NKB580qfjqnhGIyiMDAS2hmvMLm4lo1j1Mnl-GTUnEIFkEKpqTeH0F6Cm9307-J34lcaY5X_3ElmJdczIW3SbHy85Es3bR2AEzWJdljn6YDIL0PWlyaHay9XwJnqrb6JpCAT8LgpWu_r6o2LzPfZyJeoNTzo3wXD0fkNPCG46FCRdZsl8gGxTC2w9ccK7Zsz7ZqGDCiLTsnj9TncMF_QXRS5rXB1PQ9-GPY5Nw33wXKjGeZZv55SMYWeun_7-PFsbKDkRdF1iI6SD6uj2Y55iqjGQAPbuY3l4e4hK7gmnQPVAyo2X3lg3ZGPEHjwKkRZWtmFgEgkslBNURYkXluPGW0Xlo2JYt72eW0mx_sCCW2boSjVoK-v80ulS-TbUKWD8c_S9cKr5c70Fex9480-AsN5ptrAntuMGAQ_TepJoYMbvnzcsb4IlaMAJW4AjWzxNjjgoQXMk41GwOHlFrOJJxCJ66KPNauCDIAbjGT1u5PezeqSQy5bcIJeN8JTpSWvhWDhskmslU9XRgxJwWB9gdWHKb97gZqaFJtfQQNrR7XmoiAlVquqJOZZ8EHWnVDfAv3b8gt4Jwra3kHAxrqWevSVkJP7mJBr-gU9Hw5l07Mi2eFSQd9lKlDJHPhHCYAB5DIHrRG8qZ8XC4masy_HKs8Cy-3NLG32p43XUYxSIOgWSAbpbAw6HG3flv-UpjaPk1Pt12FAj-sXxpg2RAtzG8KbmVNGofJ3OAvanloAbiHxM_Lt_vPNlyBfd-HootZlbtjmd3ACLfozmYN-qoYYXrxVAkBJMKLG7vRwuaHllRp37lPr8Sc9sTMhyep4Wp-6vaYaoY82COAYQePEi4IOHPc7uGyonq5sGpdzsdRpmCThWRQRXJuWuz_BSR3aMrqEtdz7bLZ5ZIomTr-tEP7tbwDJbGjjZuAqh9Hz-R6xTZ22hAUJqO-5L2V85pxJ_LpygoxYlVdxWDTCHxJhSvm5NlHrO7EoOznPxLBelwBPp5zGFVCQ2_v_lG76tW13Q9S6MDcFZL9OqYMB2i4Tkpfg3BSB-6dDuk0MblTQllIXOFAVod4h9l9srJuzk0uylNjNsnbGIbu1wSFxVknk-RORPt0OXrT-I6xe7lYkSV64_tTDV8MSWqIPo4aj2jGGAMiFCuMjfio0zIV1e75n3DzpVrYtFqG_6aGHQKtlQqBlPBmwpel2hsS5652ZirzUJwaEwCHAbivrtRWJ2i6eEMYAHdekMYYRM0bJQJLOE_3gYoicIuh4JmOSEsyCQWgK-n6jArN9NuzsMiQ3DJYhSBpGDBFBouaYgTQ3wkgFz8MVK5wRAHcaL9FwNN8XmtnBTW4A_iPJ5K5nFnw56NuwUksGpsClM8fK6PhDxlIDniXhYyswY52PHih-34FQLHEa8-p_ecJP0QWvA0fgHNRuCymID-VjPwmNZFYImVVYTyvwGNpT9A_slV7VHXd2goun_7QmTVXKB7TjcFwzfVR8XpOcZbjj_lppRAErxiKXFuJrl4f_TrLBgZk-D-1hnTzpSVPOAj-GmID93euMggfUzMyTeSpaHCY9xa5cyJWJPhJBpH8D7Oh1WVb15IgJY4_Fd7i0bYPhFYUTOO99mFWdRfYNVMroJkxgcAtWDWyKJnDVVR2QVeDkAuqZLpk_MemXsLhms9bmeHQIoOkJAVkHQqyP1IMLBj5D7RinkwhERkAtTCTvzPKNgNyfqEMGLs9Nf97SaMGNjuPAKqHg8AeZ_sE5Ni1-cY0hdXZwRqPciQjtoWk71xwCDIsQ0QImOxZ5z8PX9PyXD0Ttuw35FAOXNy_8-r-IHADj8VyuL5FczCT7nqehHvwELcavh_I99i_BGtXuXYSKXEdL0MHDrRuZ0ZctBmPknH6GbUEvgoVq1dl6n9A6tQygmk1z8Lgx0X0fqoW-EmL0lIbOhUQWLGoBuuC8OSjOgmnbGlAlCKevNsYDLMglvqT-5WGLTu-2teZRQe6cMovyKImccmKd92NFDRFIvZhqdQOBZt0vLj7lNSHyejIQUt2c_WGXaA_cjJh-c3h71mD9aZcsAgbpouqwMWCZfNHE5dfRpbL04vMHI9EnJaRPw9jCJUEu4vaJCb74rtspOOm432oKVAbd5imNFLYxxLRe3onJMsZSdbOBHnHBN9nuWQTtug-RSyAc3HETWJN9XoyhJHDeXdKdbPNRmFsJGKq3dubayN6aUVgrSP3ixr2eoBHhUQkzRmUR5d6MvFZ0ZOLm73qpObXU4PiKUn70Qtf3jQHTcFxvWBLCYqKR1hcodngr1fgsYH3ZBXO_fAgmP5J0fV6iHLvrBiftT9mH8JtaUtxtFv5qgR4ImYjUJy4qdG-LpmKEj2iFZVSDnfARMjPpQWU6ScWMy-76r1pMXRWde7ys34ahwk92NXw-gOnUQiIfwjyFvKL6VtymRcQz2H3X9ZEgCBieGF2qsOSY9C4pVWBu-sY-peCXt72ZayAobXMoKjYRUuj53KmmR_ARY1ZjWs7dmaN4KbMzS4R_h-hFKsZtXUG8TUEohqexagEEZeT3EWvHCxxcdCMwO1bcoPFQMr2A1Oyy8yIKe8Rwe9eay8VAz4FbprtByVzlohQoFfZWeLLSN_UPa8tQ3d6OxGBul0rXilr5HRuNGqHVFwQopdLrLh4tQ-B218_dw62Kjal8z3dY-A59lwl6AhQC8L9bTSv7863VQMZTZI7WJFxPs_pO4h01-JQxblbtvk-wIyh6RMQvu5bPxdhknfdscHl-Y8nHGLdTf1wiLwG5WhTQaZeaC_0M3LrCKMJVkHyICcNm56ZS_fGu7s5aDqcHFH7BQWxtwQ5eMmB3UsNhxQZDUvI470Ez1cjlNXgJxLLdHWkdmq1encFe34rc7VXdEEgv7w9kj9uf8HYGrUCiTUiyUU1vDXtg2vHpJ4D7OLanjt0sNEK0uLwgRS6cN8lvlIsmhb4CeKaTtV1Ukee5K-rJXkK0hKBoXzX1b5He2KXB5lKWj7tq_hjRco3HgV2hwHet654zc1LMb8-DSHM9xRu_bo600TE8n9VUYbU7ycdaeKZumeTq5R0sq5vVaTYFgdjlkn8L1JQXw0p_NE-U6mtU5JWBNGXqnNrTZOmKmsCF6wQw4jWL-PwN2T1frXuRgkhfluVGzCl6Jtc_rpzu-XqQ97R121QfAI7rx_zSitmY4-SFwaaxt-csfJukCiQwK1LG6YMQpLUW-b4Dn-vekzkXQVH_JHRmMdoFx6Yo9uQDyTgQbuXKXeASGtUpAOPIzzxzEw5NseezX5wVfVfDWwCE1V_i3ccyT3ks06OX92xYe71qG8UgV1vLxr41KtB1JpPKIl690xHfEfWrno5Trnbft1OyJvy0Fkem8-31dBHATzPr-sPGfbQd7wSr2oFN4eXuGphCPWbFBWKPEih94OZP9lNJtZP7mcuBUlm6kKqGV_R8ITq6CMKJOJmv1aWLZe7DUOVgZf7BuFWwBuIFhKtR_dhhs4Mvn3O0tjwBpeUL87FpSYxPIK0eJASwN0BjIM3jijRjWelzj1C4_upZbDgQMWEhTns_VN8wVvBhZadHD2Z5cHbHGGvneDovutG1e8PxBW24GLYJ9TCgFssDDEcBvuL3LAA0Oo9_RbTXM5uGn8HQFmgc7JeTL3rxk8FjxdqenO9uMwcV4CCTrJFH0FS88cxvsj8KVjld4VXb-ZJU5_KMpy7TfQIJ9NDRFYQbVZK6Xbnvm5eFKmIGGA-BavjQD8RmgA_AQQTNSzulhKNqatj85groOSfasl7M-Z-BaDS4kIrgNeLMA7bPjWwSHsZ6FYB3UsjiaLpMsr79jPmLI3MukU5C2dFoQsQZ3XNIUVsO4NLEEADBC126xjddTV1L8sEA4Xw6o7b5iJuvSu4pnhH3f6wk2rlhaXL69QeLDuaPMlts-la6MuR9d1j8cjiacHevqXO5jifckz8IyVmGDSE429GOaGKbhkpzRqXlceKXGbElhMj-rVgSl4Fy2mykqBhM7O9opGMhz5dUjreMuIv5apM1codKvFsqi-WGTrFqOokWkxYcSjCUM2p1TJDg2y2vaFoc5UE8Mrlot5KWCAPqI8Y7dO8ZIIkBrpEGlX7sOThESxb4lCk8cSpLA148t-K47-N0DqaPg7xnnB-nEmRl1ImsefkENBfxX0kJxoo1zCUVE_daRLuJXHkRVyNUHsnIlxOfzvxiTh0-6XnkaP9WgLZlFl3SLTYGQNQuh95Jqo-yN46E7NdgArlabeKue9picsLNY92I3DCk80fNztTYO5X5G5PiNH44CBvO0qJc9zj6K-DiydXbcmwVTwESeQUHib2vzctaquRAHCPTQm0p-li6YkdAe8tbNlumkfBGrqHLLIr6DdCmOVE6EdN4_EGKRNes5OFdLrJgE09GWKKgz7i7bJ_iM9nnNd-cbbl6w056QGN0HHatlz6hXjb08EeGMa0RhX8P6Hx5rK_9bZ0pHCOpxDWAI7QwR76eakAuWxdTxg1UmXtwo8_UdoHD6HQ3NSzNjlJsGnBh2YZNMpB91QYPt3AYpe52rqIvHDjqvyxIJEDILrIMAmg9mxgQ3qquUKRo-Siy0fc3lKJfylzx-tUHAo-Wo54u3DJNtTkCXuWzaiZ6SdwAt1LS441g4hP3GQS9UIqIwXZBnB13O_NQkvLJ8_KQ46MWyby4NhyACTofBLL9mUq9m0bXd7NA7d8ScfR4XAHhzKNMlkdocsgEqMd6SRcvsFS7wGKBPQHLs63WhhESkqyK27oxTKWoEUvO2ErkGDJlBdRHCZz7vBslSImd_jRdRldtbxWqpp7EAAs1L7mRhsxXZ9sw5RBTSKRBwtjEw_jjMLMV4fwOqoRf8XCDksuwkODNEFLWnehQOI81WZ_AEjHAGW7QaiUHDifs48BV4GGRW8vzCl9chVh3wDfILjTfM7l5xB9s8mr-dM2TSQITvYFYWx3zLkqZrrA0WbeMP5xXcAZXMXYPxDfrQwZWzFyv0MEFjDFkhY5cVVFcOGpYBYegMDUG88I-k_sP1aUmwlcGS_a92qYOWzgNuKHBAX-6wQVvgtjPKfnNjJ_T2wVU9fquVVv88vX4WMZ0YBJCp_iU4bTvQ2gZ-ELMS5hZ9SNww7ljKK9DwqQbiy6Sts7vzr8Bj4EB38vbpFIjAgriRErjXdO2uD5ttKc6zQ__EJBVI=",
+          "summary": []
+        },
+        {
+          "id": "ws_08b36f758829f8a8006b1b0676d2cc87d0ab1f90159105576a",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:opticalexpress.co.uk Leeds glaucoma assessment price eye examination King Street",
+              "site:specsavers.co.uk/stores/headingley glaucoma monitoring eye test tonometer Leeds",
+              "Optical Express Leeds glaucoma assessment price glaucoma check"
+            ],
+            "query": "site:opticalexpress.co.uk Leeds glaucoma assessment price eye examination King Street",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/headingley"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyetest.co.uk/locations/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://eyetestcost.com/opticians/leeds/optical-express-dewsbury-road-tp1ea"
+              },
+              {
+                "type": "url",
+                "url": "https://www.opticalexpress.co.uk/eye-tests"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/ohtms/"
+              },
+              {
+                "type": "url",
+                "url": "https://ebi.aomrc.org.uk/wp-content/uploads/2023/03/EBI_Guidance_List3_0523.pdf#page=30"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyetest.co.uk/find/eye-test-cost"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leedscrownpoint"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/enhanced-case-finding-service-for-glaucoma/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/healthcall_training_doc_master.pdf?srsltid=AfmBOoq0n_kIRctT5ZPrPWhMkVY6kxQ4B132NF6JET1pR73Ltxo_eLjT#page=8"
+              },
+              {
+                "type": "url",
+                "url": "https://locsu.co.uk/wp-content/uploads/2020/11/Glaucoma-ECF-in-Leeds-case-study_final.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.cpwy.org/wp-content/uploads/sites/128/2024/10/ICB_review_updated_PES_Service_CUES_Leaflet-V2-v4.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.rcophth.ac.uk/wp-content/uploads/2023/06/Understanding-Glaucoma-2023.pdf#page=12"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aces-eyeclinic.co.uk/wp-content/uploads/2025/04/ACES_One_Pager_Leeds.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_08b36f758829f8a8006b1b0679b66887d0b301e8e0d9e9b8df",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwaA9OYk0UC5uErzqhh8H1TYqFYXEWKgAWWsx-czIbEVQ590xEUHgnUHwUX9FgKEbGfeyYFUgoaXK80Zt5E22KRnYtmqaii-KUvhKDeJUtBl5Lqqht6cdQTBmPyTz3XuhbsDucpR20BmktMuunKvWfsdxkGaTqzeUmaWyy1pQJUc3rezgqqZjyc8U37zQtHIcJjy2eKR4vQClUkqzg7enqTpRvUkn2ErlSOJuVeA5_wHMR7H7InGkjCS8GZlKCzqFH7PpEGob3zO4vNKwPpIG3edUauuv7QxwJ-Ujw-Ha075EWAqiO5PxywXYGwOE-aiUIy-gZvGloFRK3yxOhGP3llgj_OmD9r36gyA7eHzNVlkAm0gUCU8yVGbNFmWamoN9IAlYdBwOzmkhn8OOoBTAlNVX6N5iS0WOQG3RYg8aztHJBPXeux4VjsFxaL39BNixGi-qd4vT-uOM4l_TZEmCdshLV7OV3UbgMCuHJbMPgp9shAuT-eBpLycmfBRLNU6-BcVCFg4BooyZM2yDpVHjCQ7OGYInkU5cKZ_9n92Gdu0MeEKrFGyxfK3vtwZz8DMrExM0RcXr6555WzDuHs8O8HVbxopn-kYNIMddPee-GSX5qFbiGGpByPaCW9m-5JfrNoe2ZmZR3qjPt0DlsL287yG8ZBdhBEUaNaXmOehT4ZdtNrv0dvtZ6zGSDdEtwgakEJMSmRX19PfUh7ZcpRaWsDp-ZLYzgZ0ZLRIKlM6dI-2AnotCJ9EwZY8SqDzXwl76nGXp5QdIiwLdt9aE8M_eAuqIfyMexDNSyl52voymHKN9qid5umJ0zYrW-cc0uwfuvDLf7gSyEfu1DkiWFdfz0pYcNfvnaJMcPx0Cngp-8EHj6lH0TGMv1cv5J3uFQD_5FFMk8GCv6_iQvqskbhhip2kGwMa0kHPtvmcCXwP9bUGZJDzeM8cSktbBOw9A-OlFvAbzAZ41hynXbidPZkWXK96N8qCNX7diyi6LiuoZYpiqbOkKg1se4IwvPv147YfQopTsWQxh_QMLNhnUF_eE9gjVAJxvM6U1h02uZE2Iv8omoUJWUxyYYP4lsmgN_AIHMuzTP3_w0e9G2TkizGt2BB6sfcAuMDNGAshccmYOCfyCtjwjkkYmxHqW981RWAmmNHvRugeKtOeZuO3hoUgPVNESBDs9S8o_IkkiyZ_-TkDzVx_szj5wpLZT7aAsbkhfcJnm-CPT5tfVl9-jJ9gRzi91Pt07VJ6L1wLH85zZfwSYqX9ikOFN5jSXSX7WSiU_ugO5nUpmoHIo9oA_S9UvZ2RHJvqE0SyOYvF4IMjuC7E3lkgE-8kU3DDK6bI39b9iJkWzkbLFydhwsMF4O0CLizgmr3nOQ4dHxwmHUcM_73Xt5VwpKmNZ4zAfzeYjBMatPKVrPYG0OKfl3ljf9d07PXufPrxB5zJz_41KO3bKsh6zNeETYlOCMoNXbHn6c7PMQPq4Q0iujWsAz-jw3gKTL25dGM5lvC0nxiAbZh5VTonK_PdvZydb2ya_K8AfC3ITasZ_IAryFmSItQyaH9v4pKfIvwKLe7rAL-woLmd_rYoTwODLjdeh2K48Xc2Zq3VmqP0VBb6oUEm4Nb3ZwYjzxAOy6e_cRlMDHtvoSWJCnu64yxdbjHzQd7UXzJb5Ia8yGo7qHQ1Sw4Wdsf-KOQa7Jy0n4Pyy46Pqq3WgvdGuTgjo8PVrzr59FpQQuXaWbWlUQLKplrptAdrBCANsieIreQzZrDnpSmNBnZhY3pmOVl_bH1NxgAi3--OT1J55E1uj-oTQcpYFhRcEsqjbEnNE1HqfI6mfP1ZE-QC5XiS-Vt2RQbv5IWAwCc0xj5cSYsxel2bK5j4uYQC-Z89j46kuwv_qSyEFTUkMU6Mr0Fb5XWCiEba3IwfKejQf4MHdiTNyh4Vjc6tmsW8ZdLIFcrcbU9zLO2coLcXQgN0RKa0veU--dNvoC77nVHS7rEdJnSFF2z90tJLlOWNCFJiuoJw7CcD1BPINl3DrdEThrABwaBJxELz_8qROwGYfHfwrveRuSHQWUSYK9kRiYyF7DJyz1KB2hY9EBFHAe51ry-efGWLTZ1h4UScKVpkDraRZZYsUK1NV7egLlOchtqwiSlK50p89CDSMw62hBpJYC1NiJ_MNgLJu_VTjIUQymYuevOddwCW4yiONEoeGEB0JJjPyGTr3ZmcnkfxXKYssSpMF7u-opkU2RWCzwr2sh1S_tqljTQB8n9s2njijIZ_ciid2Nk7jKxrfe7Oe8_WBcOb4uSz_jBbLpG4c23KlecRLlC6uq2cRMf4JhK4SUzaBmtL4L9ioOWCYRJ5LC8IpmGoXgEnnvN1wj61jYValWJCLRSAp1AgMlQG-gYqfAVQKDaqW-u9EX3PbbGum65WoC20rGWHroXAHyvNisv-h2o61t1f52bhc5y2U-bizn92fz6ZMtk2ZFUBFT2ojhvz9MBdyL76hfTkpJee0NYKDlE3TlnFfh1ZnXobIYEff5bJbM_Sy8wWUuY_Zv3K67GbaWKGKFc-gRmbvYNbvc1yCjfrlv6rU8_rFbcqButd9HNoUdIFIgJMEOTjbd7geCPnu7qBC0spb6FbRI83SyvOn4DzqCWs-JRhhu_r7XV-3PvKGjVjF9OTfjU6M5vSqkxE7ulgjpnqk7Ybtw_hMs7KTcc0XaKQ2OiSutUn2vDo2NBHdYLQ1YhxWFyJhHRCPq6XmW1_ZBieG0mqoum8wzWjEfxtQHa665aWnf7tG9PoBJpI1gicUI7MAs_1kOoLI5U3tqv249Pc8QRPEvI-rUvbVo0doCauRG7xmYfeMXtEe4eblDkCDapLNN13JHMcAJyg45auY9E6g53rIEC-z4HJ5ffy40eRLnnkVjd1YiYTpseNJqmWRW1hsP7PT0TPulj7HwdQx5yWlyPx94_aiRvJqRk_35089lfERI3NA5jRStmR37QC3KyHw8iAIo4LBY17qSBNwfNfA9vwOzWblYjqtSQSssfwc3CRpMGqY8gxYl4GG2gDQTaUBpJObHjkSYsKxlkajeK5W84HDkIXNOdFOcss82E70XPYaiMwtt6a4w_YUALA6WqxSdo67k1wfN0zTYRfY2U0Ux9ZgrlwRJIF1r_AZhPOdyIQqlbC0WtYoV8Z3K13xCjDOLZozRYT_i6UjlH9gcN1aLJe-iIuHzd8VsOcm1gbGY0DPHAznULqXquxdxEPU-YuSw-Rt6vo6fy-0pSUYWcbqh0Hl1tn_Jr_O_XZhjcGBqpJxyOZJZPKGp1k3yDt-cDCUnThXkmz5qKyXjl32UVqdu5Kf8JKsETS58dV-k1UOLChYkA1E0ezGA3xLOJ7eMovhq7NM8bZYHD_W7oBPgg-yhV3jDvatbBijVrcOWg8gqajDlFOATEde22QJJKtBtyy-cYEDG6-ISedQFh7-NA3ZRxl1iSwB6L-YUlVwarfs3Mfm9OWnW8LcqnC3Df1MNWA7VbY2mihPivh70GIYQn2EPZj6CK3SpxW_lw0uRP1GmIi_Q4plx97ot_QwTQXXTJcbCxxY20kilR69DbQ8L20XGTqyezdX9CJ8fjEOHqy2L5xoZkXbMZSlnR6pne9ntXIpoLUYaUOnIM7pu0pR8T7bKucaNDQI5lfOPJV6f6uI5Z43MSe9CESTal3ljNG45yUr3akvLfZZ1QcDuu4F50uc6BmT6D_mfY8Dm08lXIcEJyLaK0Fy-dH9oAVeUbQDNpM4M_M5K5FcC6gCZtwucq97Ig0BO3DmTY4Btz13U7fDNGI-A9z7STp9Llk6oIFxE9yUzzS0Gntv31AJNcFuelxSsQExNm7nO56P3QRmqX3sprvQsLQ1LV589Bk2xMz9RJt9m9vRWCra17EYqvUizx321Se6oww2L_vIvqDkWN9QYUVw_v1KSxTx6oA29ooqWemLPjOfstCjduuy3NX9pQducl7Q032AWe8i_k2C9dqa1sI8v0a067iG4J2qQr5THwWkOIeESUcExynb6FJz30HHm8juco-18f_kwkrnyTSwa9D3ZDm_J8aczW5oKJ5MvywfUZAjOuHkAbcxFXygNxr8K2QE0cTe1_ufGLGbQJcO3Nklye5KK-ULrngQm5zJ1sYOzzxfd2jBt-oMWz0yqk9S226J3fts3WhY8dy7AaDwUzSkvEFoCQW2m72SuYoNhnM5ufZYm4SuZH7lmG9Id4C7aEiI3bNV-Gjs4WKg87nhpGGbrYbFqtAgsQO5cKC2LOuC-VHecqbvK8Dy14t8SsyYeCZ9iM7u11f5j9HHG8IphOXMrxORCkQ-nxDlgGZotNGNwWDw-etM2YaWZNO9ByLiAjSJoISyQehw5SmumiLG-Hep1iQ5VN3XO9mAAFjbQ4rosXWXTa1v72s9cc2hDSKva6-XR7ANE1HL7bF_WvCnxppA9jaq-4FqjRkApcdUMQkHiqrZM5ObhZzj8Vf-JL4JaXvpdjgIAb4D1gCf5kuCyAEG7fP5m2HXMI0zh6LoE2gzbjN_vbmV206tO5yZ9Rimg_jMYPoTG8TVuS3RhTDJf856J5N1qVwv1i8zb9RP0t4jE3wa_ch0yrcluQYLr5zx8gbC7tPhq5I1pVF9cKNpByg8_pZaIhh2wd2i6mIqJuvm_jZHBdikwsDrlhG3KyTVQgnVg_jREKqkaNxAk8B460EBzqgHlj0Rjj8968c5D9b1cImko0A95d1_3W53rE75_6dEPVnUrEGs9Rhb5g1dP2pWm7t6Jlrh2nWA-FCz_6bYgzNT-CdbJwG_qbMPBvXS4bexDBKjCwYZWJOLS0e6xKVMOoVyD2xLx67UVGlhSHfQ53501Rd06PwI5uYLq9KRQv4g2QbK5VtvyCrdzcWYVCssERQ4-RIrHPW09cNtxU_UvIliIDY5zoGosE4WfNgfhiwsde16jf6mkHsDBouNHTdU3GwuJ_GUJ0HdTljHKEvXZuZbBlSbvEv5GUzmOA0xvIvGj50QkYI_O2rf_kTTAtEcrQkCghnsSCPAzWsmjQ4zJGcSQTCDAK_-3E_Zf05FBKZoVzCgEcpL_DGydh_ORxXoqpza31UWGVrSR5QW0OnQiaUYyEoSmzuqO4z6TK-CRnsNHzGHVwurmkInEeMoidL3j8E6JYIEWuDsfqjdrALI6FJMdeisLZRwT11yFVKXHttch27_re0CzqO9G17dVd4-p-Dat8OILo4Dn999jqeX03yWqjABM5ExiSAfR2r-AAb2mH0xWzpZ3LyAJVt9MCey3CW02AXQhTEtIbJdfjf_8YLRPlVXgLWY-s8Xuah-A7agez73-R9sVA_nR9_QIosxUrFJ_glJEudb5RytgnQ3BqnSO1meHpY9Bit47TeUkOQYqcoAcMpJbo3cnI7MVIEuqnbZ6vhBFb81RFv8W5P-RBL6NEP8UC51iIsUZrj7B0nQJ_5ilgKDeebfuunu3Uk8T2HUVSlfLY6K-e__Cdk6lcqD_PLAU9JrRW6mexmSvCzKKofzMWhZebiD-HQK0VA_jmYv0IKx_dCwYEuYSEiugz54nfiVJQCdLven9hi5HvcS672ZSan4ip_LMo9bOyixZwlcYWcyCAJXo29-qSp_LGZUq4U9JRGXUKnu2LpaRAtEE692z4jinGDDTqvNHN0q1dC7nlZroXQsVGpLv7ItRs0tEhpWd8vyxg03PJ6Op4u2xByzHvCoxHUEIMg-zSdyKajWSbGvbIoU0Glv1Q1u_iw4mgKxouvv1lDgYAQomLAGl6JMDFjDjWVwXNuY6khjwlKkfXJheyMydXOSaM_iM1BaJoxGaPj6-613Q6Z0zv-HVHeNWMHpgePatEj3KQntBf-ew-RiIwF4R2-vL2MEXWJ-i58jYNiUguJVk9P7C3e_eEn6-b5O8UvMyvm2zVVVIwYUutKutGnLXbIz27yI-5zmgDrca7WVbplG4oIp_btPgRgWkyxxx_-Sz2qExZCfSekpocXRvG38RffWHqw_2pAiIVnwOJGNP62VC1Cvp4PAKjAFXS8nq-J4r573rJX6u3INQYQn2rBUlyAN8ZFJ-hcVoTq4WxteOebE16InzB_iCmx-pdmH-oAyiY_ceZ6gkfuR3oUBAYg_DQUsjhsifLzPuEMHsNTpmplQLo7SxWJmDTN6v4ptEtSLJUdaaatV_SosgZaANOJ3V9DiiwFA312DVtz_PMcwXqW2lFQL5uBGUH7Xcd2L-qaMTQBjEfVK6IZrInl_Bv8_mym2Equk5OafKPzSftpMJ165D2wZvpeuMfmjVQyFnN-yV0lC0kqTH-_369C1Y-x8arVlw-cI889eDL_o_7w1-j52lI80Tg_O_QDavjcpA1OefUbARXR6CMLmDtlJEIBDymORKYsjf0GHqCHAHs5ttuBWcticzO0dO09MI-ABGEv-hZXvWcJsPydkaQvCA0_eN3UwK6mAInPGYDzs60IIEeNuHaAHq1KLWV8G-VnG-l4eMMT5Nl1XorUvPX7rweRc9_al8jFgpl8NHKFMXr3IF217u1Owc6IjCjZxZcc10EAEwOYfyFKFy8toWUnGqJr2b6vkH2EYYRxQqPKS3j3_stg8T5IhSWQ_uMtADiL-mpg-dpCH0tM-GT6zUkqVbmwZ1D4faDlTOpoSnwrwHSjMMZ0PSw0mRSu2APDj-IvF-lAvAHecTuTgMFNP2Sv3SDWuA_2uW_LBlt47njTamVvX5bgyV52SSipOPJfW3UnwDGC00u3PehYeiRYLAqomWJZYofM2NB41WCtau7k2F3AwtIh8A4wcJbQv8GwzIH2tbYnW1CIXUQPfURPw5w2ia_4yc5XVE9S_8brb8Aqp6pIxDeOflsrbbaZObm_r1k5PZsGvSbg8PxFBQrvYyCdMlOqvjTaSQaJnJiHOpQByd2AIPoBr9TwhCVJ5V-1UkE5fjrEJJL74302Em8lnqeWILapBNVhXu-rqzjV1tzJ8PZKLPmCxPnXtI_6d8VqjSNbh7iSeOXajc7mcea9zteaU7ndT5oKdIp99FcljKjy18YFqwjWyV81mpEMYCL-PlxzuaifWnB6ke-Djn0csahAY__YeGn8L-_U3x2qB1NKo9dl1GTcpmtUhG1XDwPyy3vkW0B91dnQGFTmlei3bFh8BX8KOeQZaVWj2_w_6U-1-ho792Mgelny3UszqQwyZ4JGbSF_xaE-GqVZxnjmRIdjstHcsAx96iWcQscz0VJnmz7ooHjDMYvrETgqPigJkifrCYw0If9mDh-bW-SxT-z9OACXh9326-wMXjsaZcyjNHUj3bVr_evcej655NRTs6bMwe3vzLC3pLMMo8kz_XrC31nITV6KJVtDkw7flmP2uQRSTja2vpVgW0dNXqMFtYXtMnpoQsnnb08ukSrEx_yeNgS74f4GiyaEE07UMz_Kl33N8ab_dmmsN1bJ7xGXqVCexL3gRDfUGeg75L7mtxy7EyZzXIPFe4wcUAVh_NvtnChmsSlJzz0DRlD6tnA7vrkh4bb-LOb2w58Lc3ZwsGyfYKBcOXtl-S7L2AhWIHIZn2HhgRHHNsUsa4S3rYLjznI_sSbg1GmQlQdURSTEKc89FeYIM10BLDq8rg2J19XqZp9vguFvsIIgPAkr11T2QP7WdeK_oh1i5QTrk3C1YDGFRiiJHjlmVTHz9eFCRfoJjL7SgpcOz4Qjpc3ZzZ1nL2WBgSmpemA3n7hqYgJUTYpWzw4Rtshqu12w5KhLPiuWRSs9iaFha_Wa479oYeWb89cQCIl_7LltGwASRKZvfrxk-hvrP3xroh2sMJxqwrki9h5cJRzkV0HcLFA7PozyuqrMZTJDa1dd_0dUPkqzEZU2srYOyTGqCa_cs7wYEh2-Dxu6oRA3JaFeRbg-oZGv5uZOFPaFr1gpaD7Ec-vFy8I2MRfqVuXbEmGi7GkLEY7NSMOJiRcPadVINvu2KmGY-IUxLEl6bnDdROlo0b5JR7_ee7jQEF4prAeRwNPxKBLjH8kQminqtwLhAtRfYpxv5LsJeaaFOz_qZYtlXOsjpNK_ezpj_hGPCTrDdw98Q6i6-XaOdppPhJVl4HZXI9gIZbR4G40abj7wE6YOGTnj2s2lEbdvGUz_QEFXdWor1K2d9vDEfYFRQvc_OU4_mT9SRGneK1GR3UO_T2GujETXHsdS3KvHXX4XgCF5HOVDK6pvp1RQGLE_9RTQU1eT5XCScQYVlNhNSDdQxXgv-9d4b-OMGCPiqlcAmY30RdnAhBsdsg1dzOQ_85gU6Ejf1pkxsziaQLp7R9sdIaUUtPQ2auMDFEA6eDoBu8fjLOQCIuH4NVg1l63z_HbJ2dXbD97ioKdG-4SPE7rRnAdag2jaDLSEWb2TZYVnu1LMVhdP1uYSN1H6nyfYVMN7hVY=",
+          "summary": []
+        },
+        {
+          "id": "msg_08b36f758829f8a8006b1b067c6d9887d0bcd48c8a6ad74100",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 444,
+                  "start_index": 319,
+                  "title": "Optical Express Leeds Eye Hospital – King Street, Leeds",
+                  "url": "https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "**For your stated aim—being checked for glaucoma, not just having the pressure measured—I’d choose Optical Express on King Street.** It specifically lists a **glaucoma assessment**; the Specsavers Headingley option clearly includes an eye-pressure check as part of its eye test, but that’s a more basic starting point. ([opticalexpress.co.uk](https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street?utm_source=openai))\n\nBefore booking Optical Express, call **0113 467 7580** to ask what the assessment includes and what it costs. A pressure reading alone can’t rule glaucoma out, so ask whether they’ll also assess the optic nerve and whether any further tests are needed. \n\nIf you mainly want a routine check and pressure reading, **Specsavers Headingley** is a reasonable choice instead. If you’re eligible for a free NHS sight test, ask about that when booking. "
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_08b36f758829f8a8006b1b0667f1bc87d09c12f852126fa6ae",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 25838,
+        "input_tokens_details": {
+          "cache_write_tokens": 15034,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 15034
+          },
+          "cached_tokens": 4466
+        },
+        "output_tokens": 848,
+        "output_tokens_details": {
+          "reasoning_tokens": 627
+        },
+        "total_tokens": 26686
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**For your stated aim—being checked for glaucoma, not just having the pressure measured—I’d choose Optical Express on King Street.** It specifically lists a **glaucoma assessment**; the Specsavers Headingley option clearly includes an eye-pressure check as part of its eye test, but that’s a more basic starting point. ([opticalexpress.co.uk](https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street?utm_source=openai))\n\nBefore booking Optical Express, call **0113 467 7580** to ask what the assessment includes and what it costs. A pressure reading alone can’t rule glaucoma out, so ask whether they’ll also assess the optic nerve and whether any further tests are needed. \n\nIf you mainly want a routine check and pressure reading, **Specsavers Headingley** is a reasonable choice instead. If you’re eligible for a free NHS sight test, ask about that when booking. "
+    }
+  }
+}

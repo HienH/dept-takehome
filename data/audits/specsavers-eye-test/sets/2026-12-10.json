@@ -1,6 +1,6 @@
 {
   "id": "2026-12-10",
-  "status": "groups-confirmed",
+  "status": "approved",
   "createdAt": "2026-12-10T15:07:30Z",
   "firstCity": "london",
   "basedOn": null,
@@ -225,10 +225,78 @@
       "flaggedNames": []
     }
   ],
-  "questions": [],
-  "approval": null,
+  "questions": [
+    {
+      "id": "book-eye-test",
+      "groupId": "book-eye-test",
+      "text": "I'd like to book an eye test appointment in {city} for sometime next week. Where can I do that?",
+      "source": "search"
+    },
+    {
+      "id": "eye-test-near-me",
+      "groupId": "eye-test-near-me",
+      "text": "Can you point me to somewhere in {city} that does eye tests close to where I live?",
+      "source": "search"
+    },
+    {
+      "id": "free-eye-test",
+      "groupId": "free-eye-test",
+      "text": "Where can I get a free eye test in {city}, and how do I go about booking one?",
+      "source": "search"
+    },
+    {
+      "id": "childrens-eye-test",
+      "groupId": "childrens-eye-test",
+      "text": "My child needs their eyes checked. Where can I book a children's eye test in {city}?",
+      "source": "search"
+    },
+    {
+      "id": "contact-lens-check",
+      "groupId": "contact-lens-check",
+      "text": "I wear contact lenses and need a check-up. Where can I book a contact lens check in {city}?",
+      "source": "search"
+    },
+    {
+      "id": "eye-test-today",
+      "groupId": "eye-test-today",
+      "text": "Where can I get an eye test today in {city}? I'm hoping for a same day appointment.",
+      "source": "search"
+    },
+    {
+      "id": "eye-test-sunday",
+      "groupId": "eye-test-sunday",
+      "text": "Is there anywhere in {city} I can book an eye test on a Sunday?",
+      "source": "search"
+    },
+    {
+      "id": "emergency-eye-test",
+      "groupId": "emergency-eye-test",
+      "text": "My eye suddenly feels sore and my vision is blurry. Where can I get an emergency eye test in {city} right away?",
+      "source": "search"
+    },
+    {
+      "id": "opticians-near-me",
+      "groupId": "opticians-near-me",
+      "text": "What are some good opticians in {city} where I can book an appointment?",
+      "source": "search"
+    }
+  ],
+  "approval": {
+    "fingerprint": "ebf6f38e9ab1c4a8a4f1d24ab35b7facb183557cbe102f07b899dd402475cc52",
+    "approvedAt": "2026-12-10T18:31:36.396Z",
+    "name": "Questions approved 10 Dec 2026",
+    "changeNote": null,
+    "operatorNote": null
+  },
   "usage": {
     "dataForSeoUsd": 0,
-    "helper": null
+    "helper": {
+      "inputTokens": 675,
+      "outputTokens": 443,
+      "reasoningTokens": 0,
+      "searchCalls": 0,
+      "costUsd": 0.00578,
+      "searchCostEstimated": false
+    }
   }
 }

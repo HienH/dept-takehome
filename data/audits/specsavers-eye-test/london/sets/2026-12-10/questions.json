@@ -1,0 +1,107 @@
+{
+  "questions": [
+    {
+      "id": "book-eye-test",
+      "text": "I'd like to book an eye test appointment in London for sometime next week. Where can I do that?",
+      "groupId": "book-eye-test",
+      "source": "search",
+      "role": "weighted",
+      "volume": 930,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "eye-test-near-me",
+      "text": "Can you point me to somewhere in London that does eye tests close to where I live?",
+      "groupId": "eye-test-near-me",
+      "source": "search",
+      "role": "weighted",
+      "volume": 2400,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "free-eye-test",
+      "text": "Where can I get a free eye test in London, and how do I go about booking one?",
+      "groupId": "free-eye-test",
+      "source": "search",
+      "role": "weighted",
+      "volume": 2400,
+      "lowConfidence": false,
+      "mustWin": true
+    },
+    {
+      "id": "childrens-eye-test",
+      "text": "My child needs their eyes checked. Where can I book a children's eye test in London?",
+      "groupId": "childrens-eye-test",
+      "source": "search",
+      "role": "weighted",
+      "volume": 390,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "contact-lens-check",
+      "text": "I wear contact lenses and need a check-up. Where can I book a contact lens check in London?",
+      "groupId": "contact-lens-check",
+      "source": "search",
+      "role": "weighted",
+      "volume": 140,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "eye-test-today",
+      "text": "Where can I get an eye test today in London? I'm hoping for a same day appointment.",
+      "groupId": "eye-test-today",
+      "source": "search",
+      "role": "counted",
+      "volume": 30,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "eye-test-sunday",
+      "text": "Is there anywhere in London I can book an eye test on a Sunday?",
+      "groupId": "eye-test-sunday",
+      "source": "search",
+      "role": "counted",
+      "volume": 10,
+      "lowConfidence": true,
+      "mustWin": false
+    },
+    {
+      "id": "emergency-eye-test",
+      "text": "My eye suddenly feels sore and my vision is blurry. Where can I get an emergency eye test in London right away?",
+      "groupId": "emergency-eye-test",
+      "source": "search",
+      "role": "counted",
+      "volume": 10,
+      "lowConfidence": true,
+      "mustWin": false
+    },
+    {
+      "id": "opticians-near-me",
+      "text": "What are some good opticians in London where I can book an appointment?",
+      "groupId": "opticians-near-me",
+      "source": "search",
+      "role": "separate",
+      "volume": 8100,
+      "lowConfidence": false,
+      "mustWin": false
+    }
+  ],
+  "flaggedKeywords": [],
+  "approval": {
+    "hash": "6cd2bc56d4ec026989471971a3380e612ae706a66051bf48e2b7aee0a491c930",
+    "approvedAt": "2026-12-10T18:31:36.396Z"
+  },
+  "draftUsage": null,
+  "drafterModel": "question-set",
+  "promptVersion": "question-set",
+  "questionSet": {
+    "id": "2026-12-10",
+    "name": "Questions approved 10 Dec 2026",
+    "fingerprint": "ebf6f38e9ab1c4a8a4f1d24ab35b7facb183557cbe102f07b899dd402475cc52"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "answerId": "eye-test-sunday--chatgpt--run3",
+  "questionId": "eye-test-sunday",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:13:32+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**I’d try Vision Express on Oxford Street East first**: it’s central, open **11am–6pm on Sunday**, and you can check appointment slots online. It also lists NHS-funded eye tests, if you’re eligible. \n\nIf you’d rather go earlier, **Camden Opticians** opens at **10am** on Sundays and takes bookings by phone. \n\nEither way, check that there’s an actual Sunday eye-test slot before travelling—opening hours don’t guarantee appointment availability.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 12956,
+      "outputTokens": 492,
+      "reasoningTokens": 355,
+      "searchCalls": 0,
+      "costUsd": 0.0013521800000000001,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0b4ab6f106db696b006b1af9d600e487d0aa3e0c0377d821c1"
+    },
+    "raw": {
+      "id": "resp_0b4ab6f106db696b006b1af9d600e487d0aa3e0c0377d821c1",
+      "object": "response",
+      "created_at": 1796930006,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796930010,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0b4ab6f106db696b006b1af9d73c9087d0a37a72edbfada52c",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvncbJLMLSoS-Gvolwwh-KdAKyTE41Fo2mGAtw34_C_o8_WZoKIS4as_SnslEUz4y5D6Gidzqxj66TBvr0dXm--oVsaEGHT6FQAfADEszwZgqrQOpEKhi6zQjnyNy8GpnzWzdz8iLAeWxjR1sMj_YIM-_mi7vUwuYncEcfWgbx-emq_ANOg5EATI55xirIwdQySknR97yKiOt94DOPK7YxQYNBX4ZHd9Hh4GB_SEMIy9uIc0P_RNiMD4DXm09YkDMzZpu9EmNruZ6t7rIm8LGSPDALhU4xkKPlZ9tWywdfj1AwFF6Q71JSTLNGR-rdmBu7azK7S4O_AeVCbG_frPVDtX6U_9b00tkH_G7KC2HE_CIA6C5ayqDNdic1Gb0X7Q1Fn6rhYzDGJ0o3_18b4CHUimBxJVjMfNBbsjNV7H5LAuCiT5ik31S4dSgVzwR896jWD4ei6eUm8-I_V2MBuGFT-LETIRSHuJCwod2iPGLKnZJJ-SOqe9VDho9CDAleXMLy2MWVj7vnxjHf_XiF_u1lW_5MuOS7e5CX2RLzDyplbz2CDkt7srp9XSVtUUQYR8kyKUjgd75wuyPUhw8yMt3kgP0WhDqjb-hCWHIxBDhzjgEcx-gJe7igQ3nBpNJUkD0gfTV4WVJxsX7ZLDPqfEU7jS3aluetypulPZcmT-hBG0ocv-0FgFgO2zdnvn5ojDXIxiQyZeBrd65PscNcDNP5_Zl2Oi4KuWi77ybTRlwfx_TYlUUIzajCq0FXzlZfI7febpIWudnJHyfuyAHa78qXSkmO-WYIvhazfD06pBBIsKSneMnW9h10ZaqUkj7oLhb2ucNG1tscTZp3sq6gDGMn6Ql6-fA1YVWdAry3dLqhHAcB14AoSaV9uOps6_Yo0XXFOZsrhx5qErQs4iRVwq0zuKeQXr-Upjz-WWp7y-K-LE5sC7oCO9K8q6Xp0lbCukNIUD26Ya40ZZE--up0BDgChQfZholNlLlYLmmUJwSVP0P9Z98vNK4PstVMHj27WXV_96q-5_b4uxTTmBJxj91IrnfhLuNL2Bq9kYK0HmxhldPrcExECj2uwqZAxyv1A2HLlPDwNENqXu5cwFH4DzPA1wFFRjHG2NEcdCOxEKpOG_IZle_7ccC0FKtXoFBdwZDz9qh10i_nK5tnuURl1EoPAdzpt1UZ99UTatbNy1ZCrwy0b9dxp7NJoCyQNk7n8Mea8a51wLcKfoo_6pTay2Wffc0sUjCl0l5IIr3qMDo3M2edreqlDxAP8TapKVOaCIu-6GEmQJ3fy98FOD_6ihGcj8LNuIVtGP0qNtYQCkTbiZ2ZgI54PjxdfvtOOMn4xWC_iOXSMMvAPjQd8P_kDh03sn8hkJn-jKuMzKGjS9oZWAvmuPKvKsyc6u4aEYE0qaRBNCSCR55J1FpVQvAW9MwgFlayjqnrErFI9UlIpx6d0fbUOrftwerR7VPKlqrzy56WVUEellxPtWZn0PFrZ4F0et3Bkdp6Vrf8f2i80FDTrAm5EVl_TjWsVXS6Ty43C-DWrHyArsPJs4bHFMe80Ic0PgFoeLa1yqveUsAQkhBuSbu6UuYjJK0anH6QAuDL9ty8AIG9ilubYYkxwrxNs9L06V4iPJfwo2jZR3yu5VpltFWR71zBzcnfA5QqnAX__VXSKLF3-0tzJgNn3BpuZcFmSStnnpwv8sIOqjG-VSgrmkqBF_Dq4Hmo8REH1FR02iJxfN9DrO4Yna7k0TXTpOtyY-tDcWHVPsFvOg5gdRtnh8tJJEQ3Vum-1hES9jkEjrtCquM-fzU8YMCyXwu6ZK8gw3jVzBMeBsUje5VjFe7njX4Y-VejO3gnJaIafghvSqAwGbf7iGOT6tL8sAoPaw3JMh2NKhxOwHxDliMmmsu7shf8AZPl4Q3JokMWUbrfJOrLsJ_BSlv-4zwhmz_OaVh_E10eMc9lXP7b5SPOI9M-klS41StcxYitFzloR-oQgvBCFKT7gMa75t6jEfeDhTnpvOnbByktdUa6XNY38yZXAH64YWxmrgd24xP7r_CFyK_AYvB8a4wK_-VxdOzyBypVHVyzEduvA0Zl8sDkwz6rXwGqNbyAemuYexeF9xz-H9OJXzjRGxYRM5JBVAJuKgq3fWNPg3ZVTSklltQdKR1giylz54BzEKbq4CGt7tjkQNA3gAMW_U3Hpo_1cwsYdWpDva2EgBPVEvEQaDDA_TlFwaWRLZqYZNT9LWcJoJgh0TvY-_Qru663WBQERfDU5_OR4Rj0KOtVLDIAowx1C3lBzuH_IfMjfAYfgIPHdPlsnVAbuTmA26DC-Wt6rlFWDpNn_jGaWiLB4IkWVK4i39WC819ovBDCtXzkeK5sYbDMfpZu5sc6eExrHlFU5wE81QeXP4nP8uY_jbmxlHqh3a1p4kEoFG0hIiG9ws_ZMt_frGk2qA0i4qf2gVOrZHuIRiaMaBKvORaP0z6-2cib_4pj7OTBYP5J5IXmOmvV67Lw0617KUFlkyLWYu5y_ru_LttK-0bB3cbstiO3Eban6tHthbHuB2b54ViART4YZMsnQ6uwlgyB4HJ6yUmlsRzBf_-TNoyrPIjKFgipCP-KCtj8LbteZrDIRrrNtzt5Lwj28LG_SnpyBGVHvwAGL0qorswqGq-qI1GS2t7Z8rROVolN4V5JGMZx0COK5ybbJe8i0sUtM4E0Kc2qkZnf7VuoFiLw1Oo1wrTEifWdZ13Fziox4h-amAt9eZWhpQfar1DRLa0-PDHyD3JZHFAhOs6_9_RvIxRLpxXCkuKc6IMivgfqoOAixKpFpR-M5jcRHKjJfp6HdGrjutGB_1Pf6Z9zP64nFtryagc8d9hiutLKPPXBtmeWsM52gWJh3z1EwjlRbcg7oNGjatJzJxM0tcAx4snW6nqFyUUSCFecYzpC2Txby0HgybgYbKWBHnOSey6kLxY0_F1Q8IUGIU_3Q83ZTEU10A0rSiZyNdaJzUoF-AwnRVGNXJPJ-kQPe-xmVnD0Hpy_1YMybg2XqEMlpOFOSyJKxMD1zHcRk2r-YVJ56Zv_BRhRz5bmdCfsA-XhDtnHe07PXx67bh1qx1Oe9FEyn1GFcRoer9L6cAub6aHQktgblbYmBK3CPz0ctbBjYJZuRzkhWO-ugK_CGonmKWvVgGWkT4P-VjIOLbksEQPfEsAhIqXvEL1AM0kyKjPI8lFv1bzdze3IfOL6lqWcYX4Rdu5J997vRRJP6XKrNOfqXFD1RVT4SJ2gMNqjzas7rtzrrVweQKaPAzA00YCewW6ukbtEL1Pv9i_k2F2PWDwwSH6nYEwXJEAf7nlEFMK3XZOq20w9O7yuY8RAq3v0tIBtb2moAZQXnLn86HvSKNqY4veJTE8m14ZRcU2MCU4XS3ZhgLvcg0wgmKW0emihV-XSYh23meoCyjMrv-8sTPefiZY6ofJg49RluP83e8t1yzrpUOJUjpdWI1cmP8BcFdAd5J8oHCDCzWKrMGCkGxW5JpRE6G7A6EGLicb31gQ3kUvkHg572a88U5zfUANyUr6SCqBBpdIyYsR_SA5Yf3nZE4ObUUhQSCwLGF6Y_AK4jp_MAFfjXXfeF8qNFNSFyQ1-Z9YXQwypAXVG3zSKhPlHHY4hGcgxV1XZRizrUAVbZnPoYtweFU3O-4P4kaQfxx9LwJKFVEuoJcZTbpiKrXvJE3l0HfgroTsToLlqmWvJQxZUl1Bny2ZkMh9J7C-PR_ahuyC-MMA4jepga1AdViEEmwerbB1neFWfOIy205lOPxNhiN50uHBSEZZp7oGHG3VDAnsY0wPqGmhM1Fvg25QH0Rawq2SPipbvS9GvuErLNd4hWqLxycFvCgj5ko9p0q5r5T47-eaZxUn-RiQGec1lHzxbyNP8ddS9voEBlpG8T88tAAIQ6dQqtI3R7540sYx2x2-adMbydvWCHaGltTtveFjoyqarA9_6dgnP_ZF7yFp6Oo6BvJZKskCAi6AOw9GU0NtarnX4wnQPfqxMThNNxIrkzni9i8TtPbjuCBu2CVf-NQ4_vhZCRZ45zyNd0h1pO2FvRby05x6Z-YhinbVF6x3XnO3ir3U75k_6mayP5tv9Br1zQIeSzqN1XYzWaYx4al05H6_qAJ5w-NrbbD2g9Dt68mCNCHYPu-YgKqj9HDX4BJLHNm27cVjevQxOBqiObcv87LXuni72mKc24PTbetwK25cGytc-ajwES1mi2wo1pPCEz7aJmMkB23xzhSdO68pDiOc7tPPDHIZArOQW74R7olwKp4yH4raqr2gk-AoDitIT8QR7Tx7YuHU8v3uSQ73jVgLdbNPDTB3g_xxImeHfT2VRylxXySMLfdOcqpoEIdoWJAudex1DSrdwJb_6j0qp6TxMGgOSpQmmoGHzBRlvlehFI_6MM1OWSMGNmUZv-NakcCWsErX9CCXBf4BdKaLmsEsxwlRwAIOhNUJy1gu5AAHHNOcZUaQpjg4husihKR_XRF3hLFmDQpZECjJddoiXKNDLI1MA7E9PLg1SQlnlYALeF1IujRXefEmL9N3bvfSpk6fVFQ2YxofqGt38PbQU0s7LVC2qI3Z2NjCDgRKciafaVSOJprmKmq54pOh0b4LL4l6nretL4M8SJn8STGwwdQt9mUabhrieRc2Z7d08rKtW02kr0tF9rPye6pkeWVRZfq4iovyj1DCORsR12KoGcpdoUx2LQuL5hRxE86Yp0cGginkzwCn_nHgXqRfKuQJeWNJDrUGPn9pC9WBW7mxNPAbLqIifP4y6KmNu8WVoH7l35gptLSxWcNfeLrQlLQPKH0TFcUxb94skiylw-RSqMn189vht0B_ogRg4ift006clL17t6pYia6OX63-FOXFtNYbwkCsB9oJ6--aCCso6oeBIUSIM9PQGsahqcqw4d9TSoK6DdDTwbnYoEZs7gT9KD1Oi6vUSN6Uaz0SqEn0zrCJ84KGAq8HoTq-t2i9XZ7OxOQh85iUm0a_UfHGx1F9VMdRTT_EepFcp_ZdlDIK22fM3UJizvlAiQcxkOTsQT2xdMHWVBNIx1__9My_leN24y8GNKcZEw1daUj4FHKoYxSUkOldP-TWH1XsLbHt8BQ4SBSAQvSE7rib1R3B3lzhO6ccBr1n9ixOqkHAx-DyJaFIY6kXv5okWsV7L27sHvaXz-tr-Q5gouVurY3QxTARMdp-cfuHVIAEpcwmXUACgcunpClPkCJ3NBCT2VvaHTtu4YcjQPd5TasQneosyKTY4Xnxe3JTAr5D54FUSPupOswonA8HlLYsd-hX9y61qiAG7-NeUQWZ-WnHC7aYU0XS8iJqq4FUhWPG_f4bxYOQ4E8_UWF45FORq0jbWdw307N4qPxZuWlX0N3mP6J4BMeY02Prz4Bf0jsm4qVSwMMXvbM2XZBon7yPaf7zgNM0R5N99dlosytQFHNCNah3dBsSpUOoz53_N46pmKKQZgtD91sE16q060Xppiz83fUq4k9D9hzuQC6XmhIqPyp3oDKHa14mQqRXi0ZgWASZzDsl5urqVD76XmsaEXHlmcnl_gtqlCADd0VUnz3GZYl7qBwsGaY1_JJCa46xrEjP02MytbnzW9EsCfZBnZ9LxUHjn7FCl8hasRfo9M0GlAkPbDzr8szR7tfOXj8I_fvRJph-47fKy1XshNggRlovZjeNsel7JVK7WMBfypXObjiVcu1b4o1nsMVt-ThWCwHQp1MUMkCebBw-scTq9KNs8oqWTi7F6rRfyywYPOBCS37gHPmwiD_vkzcbVPg6DsKzBipofyLTsHm3351kki-ABVUlKw0-YfQoJ2ev5OKleGgSE3On7tdm3beq6j9X3R8D-Yv6ht9Ihc8db_Kuqk0nfTUpljSloCSFWe8a-pEmPC4jCSjU9Cb51oqjS9XYgR10qCkdj3ZNrf2lQBnUvak9QZbT6Y0WpSarL1qN5aq0AYfgxDG-0bWJ3L86pNk2uvP2uGMR6MW9HU433WfaMqIhM7nviuAS2PxMCxYx7TY29UejnGAjhAwzJzdA5W1lfWZYFY7XB2gLS-LXeVB-9kYIU88IAydG5OiWEaJRTEPnld81iB6w-PB6RzrHyAqGidNsbXMXtdkBmQ9s3jCPVXTz02NSIDpNwmFHTPl6bsl4rOtGX15Np4w4EyyRqu8ucPHxr6nXpw4FMzmbrPp1yb4dP9n7Rr2w0_iA6JnrYVyDUVj2GJ9nHvGMluZaYQDXUWHNmAFhHQyeDzURg-qvJ4seCsJPUXzjHWEsjqU9Fo_ju4vBx8sU1bCoDRcdYZ4vCEChPSjjUnz6ckKccL2ULFeULX6M8Abm539q8iEH8qvbc59XiEqcqIx1da8zML9WVVSo0Yvj1maFNSrpwOFkj7aIRL-o6xDGpj3wzQP_Ro_m1VuIPwc-svKx5t4OftqFMFEj111UrMFQZOIKdxjg6VBGALzzyOC5dinigi2vm6Uksr79z79O3fqj0UOzO3jMiKtRG6J0VvYp1Hk6pv8Bnvxgd4Rabxc2S6-9M1WDT2gfhE7NOBEL9BoUwLmCpB5HcG-k3EkGifo3-d3Qtv7LJNHzxs1bqLeggfk6qnrXn5Pecox6SjTvof-lxwKY2OsxMZGb9gstj3NeunFjR7nsWWTQGdNERFdFSIflwPCMJd_pwETWXv4q_bdB3NcDxVMd9jktoXh_luoqCQvT5t-L2WVkbhnEOHIa-BL872uxBDz9RG6XatK5NbEtCojDOPylb9xDTcbvdxrlGhOUsy0rprb1UWhCEMP0DQlO02qkeAa2NdWbApkjNcOPp8tmNjXcCbBzgDkmzniNOSJjX1pKfoADCzAwNxJyVFydxJtMG0xO5L_H4vmIOgTcSO-3INnknIxxCahvNcrRZvI0n6O1tFPDk-keKeI5ynShHruQZpkcCPM7d6hY3kFqb5SCaSn36mPRI2G3tFl1kfQyXH4noKbFKbQUbxsdMhc2xWdFYSdSJUvNeY2cU4H3Jv2w6qsQkQmvU8Bw8bsOOpo-Vp5YX8zXjP7tahtmGLnMfil_9d5Dg9BA58eF42Vq1vQCpO9We11QHSU1EidlMD_rmfgR2cJyYZdW-QcUD7Qzw25VBw9poeiA3RA4dUAkPUovHg-rWQbE85jDMXXWxKZrcUDjNAWgoLKOLnAnSSoDqOWyg7dpGnWBVn0rljXOarAqJ__sdRj1G1BMlneQ7WM7Pkr43D1EVDbeH9cuYK-1svTKPygyrMB9yCAOPQsJKO0xrnWWr6SNUpyz9oB_mnizlVJJkRBFDXQZRFECE6yph5MgzW52hTULuZBEKew4sYrkglbsclmxAXwCqUVDN3qMgcGawoikJqCYRZgZWriAWVHiT5A3wVVIA5GWVeeZrkXjAsOAPqRDdRUY5sF_uB3PNY0-ZzBc4oxLX5doONCoHsiqI2ZLvVC2vDdF9GYF_1FL0rlWb4AoIBvpLViE5ZLejqiN6WmxXv6Rzm1VZBP2PhsTXomOM5xO7SXDXFL29qbO4RHIcKRyawafE9Y3wQftV87AiiBEI-GU1V4O64=",
+          "summary": []
+        },
+        {
+          "id": "msg_0b4ab6f106db696b006b1af9d9d52487d0b5c7e6d83204f689",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "**I’d try Vision Express on Oxford Street East first**: it’s central, open **11am–6pm on Sunday**, and you can check appointment slots online. It also lists NHS-funded eye tests, if you’re eligible. \n\nIf you’d rather go earlier, **Camden Opticians** opens at **10am** on Sundays and takes bookings by phone. \n\nEither way, check that there’s an actual Sunday eye-test slot before travelling—opening hours don’t guarantee appointment availability."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0b4ab6f106db696b006b1af9cc61dc87d0aa84c19f945cecb4",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 12956,
+        "input_tokens_details": {
+          "cache_write_tokens": 8490,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8490
+          },
+          "cached_tokens": 4463
+        },
+        "output_tokens": 492,
+        "output_tokens_details": {
+          "reasoning_tokens": 355
+        },
+        "total_tokens": 13448
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**I’d try Vision Express on Oxford Street East first**: it’s central, open **11am–6pm on Sunday**, and you can check appointment slots online. It also lists NHS-funded eye tests, if you’re eligible. \n\nIf you’d rather go earlier, **Camden Opticians** opens at **10am** on Sundays and takes bookings by phone. \n\nEither way, check that there’s an actual Sunday eye-test slot before travelling—opening hours don’t guarantee appointment availability."
+    }
+  }
+}

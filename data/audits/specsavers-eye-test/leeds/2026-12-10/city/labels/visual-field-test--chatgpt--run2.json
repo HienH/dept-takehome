@@ -1,0 +1,58 @@
+{
+  "answerId": "visual-field-test--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:18:44+00:00",
+  "usage": {
+    "inputTokens": 1702,
+    "outputTokens": 261,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.006014,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "LivingCare, Thorpe Park Clinic",
+        "Brosgill Opticians, Roundhay"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "Their site lists the test at **£50**",
+          "kind": "price",
+          "business": "LivingCare, Thorpe Park Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "says you can book without a GP referral",
+          "kind": "service",
+          "business": "LivingCare, Thorpe Park Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "They list peripheral field testing",
+          "kind": "service",
+          "business": "Brosgill Opticians, Roundhay",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "LivingCare",
+      "pickIsBrand": false,
+      "reasons": [
+        "dedicated peripheral-vision test",
+        "standalone visual field test listed at £50",
+        "no GP referral needed for private self-pay",
+        "ophthalmologist reviews the results"
+      ]
+    }
+  }
+}

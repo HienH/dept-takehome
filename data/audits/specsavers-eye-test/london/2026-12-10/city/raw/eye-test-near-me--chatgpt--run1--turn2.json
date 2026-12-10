@@ -1,0 +1,164 @@
+{
+  "answerId": "eye-test-near-me--chatgpt--run1",
+  "questionId": "eye-test-near-me",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:05:39+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "Either works—send your **nearest Tube/Overground station** if that’s easiest, or just the **first part of your postcode**. I’ll use it to find nearby options and help you choose based on distance, reviews, and whether they offer NHS sight tests.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 8563,
+      "outputTokens": 135,
+      "reasoningTokens": 74,
+      "searchCalls": 0,
+      "costUsd": 0.00062421,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0576e98dd5f87acd006b1af80041e887d0a5d401546ad619a7"
+    },
+    "raw": {
+      "id": "resp_0576e98dd5f87acd006b1af80041e887d0a5d401546ad619a7",
+      "object": "response",
+      "created_at": 1796929536,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929538,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0576e98dd5f87acd006b1af8013c9c87d0ad67b478146d90cd",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvgDubAol2unjJEUdFv8E0ql5YUZopCVxwOuK7KXnl21wRKSbuMPnq_fvPFtQjwpnI-SRXZ4Sp_HThzBx0jPNURv8JDivxKXY2jE1I8YuQ8NeUsXgayyHBEgtkorvugbq38lMxRp0u3XOcYLMpXjNb87mCYAegtr60AbWiPGUXJMBSlE-laQ0_NsLKV9OeBsjF8gZfuFnjrlvw_siPpz-E1Z0p2HYTZXpDAPsXUMducwv6tHJN0mY22iPpZYx7f_BAE32Rp-5hhJimRBZBhQDBctA6u7tBjxe9yvLb-X7aW2pZW9EZ04-4-np3QmZX_4su0J46DNZSnypOOukbTC8UO25qGuyq0DfpZVNDuM8l6DQS1R5kDHCajUsalXgQQkfL4xAPyCY2dwMdECPupxTqqmwmZzsCRtxUNkeeSRVBczWaOlRWd1aJb_gZU0u0dEqDDDYGdE1YATAFF920Bd884gUSZh4cTOJNg90dW_UEbiUAOpkti7tYY5bWq_7cQHhPT5DA7s_11zqF4xSwjsVboNG5ISzm2x-iTIGQCG3StZTZxTXmDc6QtkNEpoo3K_7_BZP1eo09ZWDAHvhbhsK_lmrtpfHDpXkqznVYjmhh-DKwXrM3ndjcTDyT_zSgVvVKbplm08b8IVtmjmhowMV1NdXi2wUrAWJhZ0XE7ZvjZsCAlPJpnRPC5eSQUcJ0EHe8iOk_hHpGiAc2CEuFNXyurUnKX9R_xS0-AZLCtYQNjW7z_DA3U2c1kFreUt4Ws_AluuPQbZtnmB8pImtgtUrFChds3DwXFucDTcM508WMcF0_1K2NtK_uxQjfK40c9Lye4HhKrysa5-GRIXPsNoUibJsvbC-YCTl9ZUyK2FYhiAP_wQa65LfmysENSTtamblCl6JG2zU734bQBtpelDPF-NERCDGUwb6UNGyMhnktnpYuLH79RKiWfFaWyztPn0oRHU6CfgbAWGZdBoQv94Ul13E-vrJTzJkmsIdtmFCPEjCm8xAC5c5HsCcQWauXJVssAd_iIoDg7pO_sPBUjTODFOAnt4Q-J3T0UCvFplWq55WgvopvWjTzdY0Xob89OnrMLRYiVsC-Zj_l6p15rhS7J1LrmjsTTP0RL7UFo7PoZyOe-3Hr4xbZSkXJ_xtGeFJ_Zgxb3Lq6gcmPQEiwKDFhkOTzWxckU7PZ20hJGDXzuV_dZDf_0Ot9oHj8s5sWbNbbaz80CIxJMtGl6TYUlJ71qAkBqEKwu3Yah0M3370MKscPfoTqwr-AUSGrh4xBJBoDRJijfvjSJA9oAyrNOxGGf8h-dTY4aeX3a_yAXyldcQak-Zwmkw4EIoTPHU2ygGymjYserGjVpQNbHJJoQ8cCt8SorXgLkl5Kk_sFZR2UVn63NToLFmOViTDZ6gUavu5z5pnOPVML3M9zih4SuoO5KPl8vUeX7-kP-6LDjKuhEJNt5MjIEQ4UXddlrfzZWrosQgiZZxcSm8Abb0IC_uh09cK51kBgF5nL91dbxADIGAuiNLsf0ShWwPFwl2EJd2ByPLl53NUzK_7p82kEDoHynB4veN-CFv4SevhpFe4n9fM9LHfnsMYos0VgVlFjt3_89jFNCQQKRZfJWjKuUaumRX0leRlrfEEfT4LLIUE3G7ZlBGG3DNV-HlWTjWtP_X3bodSlINh5S7QlPhE7bIIsfGTHuNJXLS4i9rRT6dz_cSPKM1j4vEur_s8eYtJ1Co2OF-zFP9ouPTHL7JyNJF5FQSjVI1Bsc2oFi_16gPEvVAW3lROJ-6DcUOxjhRtJwPfBxFbBbKUrhOIRZBj-KgGGKFh0myqGz-duRjsMBRfeHo8ZlDqTOPpneryUGVb2n7R6dh8WQydK6bBd6xsMuVeuJ31LBtqjeHTLeMLWuv0kt9TMoqMlZ3Qvp03soPffameBMkgGopTV1A5MfJD6er6Y-kFbFGO3nYk6mZnNkElSCx8ouQ-DKCwe0sUlHdEl8RBrat7Wmj80cY2jNHID362GK-AzO6_UZ47kqFpalQmfj21UBMijdBE_LuIIvVOiF6KsYJbDeVCTSxir9LbYgF8LqfLlKCFOjok6o2RER-PKEW_arOSAy97ix2KxGwtopC4nRA7UTd7tUBqNHAwgyIGgo7lGrd6-03rpDKkhaXV-OVv5CCpzM5c1cqlM2Httd8U9hy32jV-0IkQ6y6ynsSY3WBBdGhvcbLRF88BezwvXO10_i4ZJ6mod_Bw3kfiG0Q4-2Y0wtkFsIjFynsg676RM8JADcKxgrQo228xwhFLDXHDhzCOXRkAKq3WZ7-_V7Xetiz7EqZOSn9H8EWlNMsFlfz6CGzLwuv1O8t8TZqKBw_qqT7QrdqKhJ9RDtUkAF0Bk3TxY07wC58kdmtu6GzC-2vm2Q5Gtye30pSzg4P67Bm95VQYB4j285L_4-CRePjowke-Vu8CiS93EPy6KVDeO6ZAWu1SEUJ9tZTJoQBlHmffFIcLPA2mKvs47YxCj5anws9wf3d4y5i97dy7vF6_5ZWOnO8CmvEth5zYhgYcgiD784zbduktGbuphaJBKBipz6yM0XUt7L8O_wu69Hv736TskncsTWvXO4NW37n9TdVNRJRkPUpwXo1jT2IiHSC5v75LNWKk0vighWeP_AdRHRLqi2UuLQ-QTSuMXHUNmWNTMVkZpJzyY3V5Ixp958S9NtjOyVcV6AFFMKFlkfCVDOqzgfRBGV4ChyAKsDkqhO8t_4wA3w9I_lhRUUkIufZlkoi34QAJtypT1pZDIZtdQq191TnRbgqfEsFYHpMJu7b-x8zmotWOJstka-ioTlXIhA0-bhObQm8q2KhiqGhc5o1SWn1wiv7rZVHDFP4wtclpeEfETCjhgyUiehCjutby5x60DruOGU5vNqfW4wyyiWi8LoHJ1TNyOwut58akoFs8sawC2EmyhjKfoHcKhpev6OLGwkqJFX61ZjN-vRj6a6VBpHZ_hc5yTNyq1nfWANloQ5ChPbFSEZvzm0n4bKMS5tutyjBeq493vu2F-NZsxxKHJCyXlnuaUDj0g-knXeGudBbe9GIFOqP_IoBax-Fl4JIpZssGGwq7uPHdTVBWlTEvdONZ_sv6ej76LBevPc2hU88veXbBkRGiIWhOAeh9NLS8STZ5JPl1nJ-GLTipynaoWb93pUnFyKnJrhthfBuIIonCIdoq6X_NgA5qfCcVsz-dExWAMTJDWMeIwIuIQk_UlCLDGEP90pYP208CStnaMZ9dfxKmBcQ_o1V36rzpv3ksOuCDKWgnG07Ekc_mYzs9F46GN5c8nzwoNdbEVkejzu15RL29825WmJSki3D1YXDjGcZPcydLc8to_TGm3zsTRxCFvSDtw6h8iIlKCLoRRsEqmjMU5tXQp0VoEo8nRS7TrwEZQQaty_HLpB0tGPYWFTVvOjYLTRnQnBKZ4ZV6b_U8BSen617FK7eFLQrKjRnP5aBe-HCnIuQsLp4LzvnltORHvtEKH5h8AVuUoc28pWr3FUpeFoAhXBlSugpJ9kcgE3uE3FcofbrR4m5ms_j2gV_wyBBrW94i9H8Q8yOgXuGLbePSi54JgDgpKKB50_u8JwUU2rXl2g5WUXJsb7JMvF_9Vat_0yuQnqmrACCHzQusq6rrqN50Y5nikqlEsxCQvgsR64rZKcWclTFiPddsg==",
+          "summary": []
+        },
+        {
+          "id": "msg_0576e98dd5f87acd006b1af801bdcc87d08124e0bdd22443d9",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "Either works—send your **nearest Tube/Overground station** if that’s easiest, or just the **first part of your postcode**. I’ll use it to find nearby options and help you choose based on distance, reviews, and whether they offer NHS sight tests."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0576e98dd5f87acd006b1af7f9d2a887d08948a39618c3f00c",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 8563,
+        "input_tokens_details": {
+          "cache_write_tokens": 4094,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4094
+          },
+          "cached_tokens": 4466
+        },
+        "output_tokens": 135,
+        "output_tokens_details": {
+          "reasoning_tokens": 74
+        },
+        "total_tokens": 8698
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "Either works—send your **nearest Tube/Overground station** if that’s easiest, or just the **first part of your postcode**. I’ll use it to find nearby options and help you choose based on distance, reviews, and whether they offer NHS sight tests."
+    }
+  }
+}

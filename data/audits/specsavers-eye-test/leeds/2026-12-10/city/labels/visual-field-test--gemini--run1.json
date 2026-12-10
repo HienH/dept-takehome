@@ -1,0 +1,102 @@
+{
+  "answerId": "visual-field-test--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:18:46+00:00",
+  "usage": {
+    "inputTokens": 3276,
+    "outputTokens": 1933,
+    "reasoningTokens": 1218,
+    "searchCalls": 0,
+    "costUsd": 0.025882,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Brosgill Opticians (Roundhay)",
+        "Bayfields Opticians",
+        "Yorkshire Eye Clinic",
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "Asda Opticians",
+        "The LivingCare Group",
+        "Nuffield Health Leeds Hospital"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Explicitly offers dedicated automated Visual Field Testing (\"click test\") alongside comprehensive eye exams, with online or phone booking.",
+          "kind": "service",
+          "business": "Brosgill Opticians (Roundhay)",
+          "aboutBrand": false
+        },
+        {
+          "text": "offer comprehensive eye health checks",
+          "kind": "service",
+          "business": "Bayfields Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "offer comprehensive eye health checks",
+          "kind": "service",
+          "business": "Yorkshire Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "free if you qualify for an NHS sight test, or standard private test fee around £24–£30+",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Preliminary health checks before your eye test can include a visual field test.",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Includes visual field checks in its eye health screening depending on individual need",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Lists visual field screening among the checks included in its standard eye test.",
+          "kind": "service",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers dedicated Visual Fields Tests reviewed by an ophthalmologist (accessible privately or via NHS GP referral; private bookings typically require a referral letter from your GP or optician).",
+          "kind": "service",
+          "business": "The LivingCare Group",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers visual field testing via ophthalmology services (requires a medical referral from a GP or optician; self-pay enquiries can be made via 0113 322 7251).",
+          "kind": "service",
+          "business": "Nuffield Health Leeds Hospital",
+          "aboutBrand": false
+        },
+        {
+          "text": "Monday–Saturday, 9:00 am–5:00 pm",
+          "kind": "hours",
+          "business": "NHS Leeds Community Urgent Eye Care Service (CUES)",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

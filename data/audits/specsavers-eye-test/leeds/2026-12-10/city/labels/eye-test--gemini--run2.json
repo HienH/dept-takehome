@@ -1,0 +1,165 @@
+{
+  "answerId": "eye-test--gemini--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:29+00:00",
+  "usage": {
+    "inputTokens": 3796,
+    "outputTokens": 2185,
+    "reasoningTokens": 1119,
+    "searchCalls": 0,
+    "costUsd": 0.029442,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "Asda Opticians",
+        "Eye Room",
+        "David H Myers Opticians",
+        "Bayfields Opticians",
+        "Simon Falk Eyecare",
+        "Daniel Hayton Opticians",
+        "Ace & Tate",
+        "Jimmy Fairly",
+        "Cubitts"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "These are usually the easiest for quick online booking, weekend availability, and NHS-funded tests",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Standard private tests are typically around £25 (free if NHS-eligible)",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "optional 3D OCT scans for an additional fee (around £10)",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Standard private tests start around £29.95",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "upgraded options including OCT or optomap scans",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Standard private tests are around £30",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "typically include an OCT scan",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers one of the lowest standard private test prices at around £24",
+          "kind": "price",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "alongside NHS tests",
+          "kind": "service",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent city-centre practice offering both NHS and comprehensive private eye exams",
+          "kind": "service",
+          "business": "Eye Room",
+          "aboutBrand": false
+        },
+        {
+          "text": "offering advanced eye exams, OCT scans, and an on-site lab",
+          "kind": "service",
+          "business": "David H Myers Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers NHS and private exams with OCT scanning",
+          "kind": "service",
+          "business": "Bayfields Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "offering NHS and advanced private eye care",
+          "kind": "service",
+          "business": "Simon Falk Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "providing comprehensive eye exams",
+          "kind": "service",
+          "business": "Daniel Hayton Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "these typically do not offer NHS-funded tests",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers 20-minute private eye exams",
+          "kind": "service",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "The test is £25 (reimbursed as a £25 store voucher if you buy frames later), or free if you buy glasses on the day",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers 30-minute private eye exams—free if you purchase a frame on the day, or £25 otherwise",
+          "kind": "price",
+          "business": "Jimmy Fairly",
+          "aboutBrand": false
+        },
+        {
+          "text": "Provides private eye exams for ages 16+ (no NHS tests or contact lens checks)",
+          "kind": "service",
+          "business": "Cubitts",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express (Trinity Leeds)",
+      "pickIsBrand": false,
+      "reasons": [
+        "best clinical value",
+        "£30 Advanced Eye Test includes a sight test plus 3D OCT scan",
+        "also includes dry eye assessment and UV protection check",
+        "other chains charge extra for OCT scans",
+        "OCT scan add-on is just £6 for NHS-eligible customers"
+      ]
+    }
+  }
+}

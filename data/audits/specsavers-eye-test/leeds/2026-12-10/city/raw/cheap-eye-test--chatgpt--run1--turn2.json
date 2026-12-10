@@ -1,0 +1,322 @@
+{
+  "answerId": "cheap-eye-test--chatgpt--run1",
+  "questionId": "cheap-eye-test",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:05:57+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**I’d pick Specsavers on Albion Street**—unless you’re eligible for a free NHS sight test. It’s the cheapest confirmed deal I found: **£12.50** for the standard test, compared with Asda’s listed £24. The Specsavers offer is valid until **7 January 2027**; you’ll need to present its voucher, and OCT scans cost extra. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n\nFirst, check NHS eligibility: if you qualify, the test should be free, so there’s no reason to pay for this deal. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf Albion Street isn’t convenient, Specsavers also lists the same offer at its Leeds Crown Point and White Rose stores. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Specsavers Leeds - Albion Street Opticians & Hearing Centre",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Free NHS eye tests and optical vouchers - NHS",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Specsavers Leeds - Crown Point Opticians & Hearing Centre",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:specsavers.co.uk/stores/leeds \"50% off eye test\" \"7 January 2027\"",
+      "site:nhs.uk free NHS eye test eligibility sight test England"
+    ],
+    "usage": {
+      "inputTokens": 28158,
+      "outputTokens": 496,
+      "reasoningTokens": 306,
+      "searchCalls": 1,
+      "costUsd": 0.01309328,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_031bf6667b83c3a0006b1b061c68dc87d09677d88aa91af623"
+    },
+    "raw": {
+      "id": "resp_031bf6667b83c3a0006b1b061c68dc87d09677d88aa91af623",
+      "object": "response",
+      "created_at": 1796933149,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933156,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_031bf6667b83c3a0006b1b061d9d8887d0bffddd2db3d85bee",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwYlURp9N7XHxCq3frNW-gT6kfNajfGWQaKbyLAfDJpR5OIF_UbubU3yTmKYEitshh664g56T9FKNijO0WX-fGTEjR7dKS8p593fAt0UFoe8TwP0zvYqImbBu64336NEAVI-X13rqYGVXecHhCXHFmUchCqQIcgWJ32K-k5rH1lMMeyOw6IlCQj7Yhzcv-PA82mkEBgIXHqsdZO2qIxhmiGhswOfMp_7sDSjwl_Ka9vtNOIK3hkm0l24tDEIo-YmrMCv59O9QPUh2iACE1ONvv__BIfkt-qV74qrleIghWohhwIOkFW3x1lkrW9sUxUaass8Ka__BZauywVaixlBSor0DZBPduFcJOBdO5LIKHGzC7KSxgcfvt-mBm1hlXYmBLC6b0Y_rvYykYds8cAjhXnk0wmoUbn9NklznKv0ADjPuh4RKkleVl7Zzovstq695tCs1-3LMmZNAplGOllNRtQPmJLdAE7bY3CjwLTAImCNU6DegVpz_S5CT2IjsMCYDP3XupYFWxiBDU1nVkYm6L2hUJ-jCN0naw1-GCxvC_R0pKyADcK-KkeaznUVO5bPh0i5Bh5N7B9QEKtPSy5I9UsmVNT14HUfJlUrYHym8umPsk8iYikmr2b9GiGQKDf6W2qLbB1klOpSpIYY-HJqb_izGhd3qP7VjmbtQ1EY2QL6Mdj6_VvJtM9I1ox4_QxEiFDHCZhjRejhDGebtiuzxSLUECIV4bssuDn-nnnZck5Gfd7XmSCU-8saXgNTNVQIv4sulwx4MCjH8sTq4R0bbuVEDECqeVuIXBZ0XH_0Zzbfh-Y6DT6L6uFv-pqJ5eGGDbMU0MWbF2LkWZpS8E37c9eZPrSrWmLVKqUcfjfVLIGqyGquZZKgu3gmxFCmEsf03Lsvm1fWTsWHZ8LMKwjXVM1yw0JbN4Rhy3fEJa-3fwyRDeAWwIM6k9QcRqcgg4jiBwmD1DQQ-CrxlMKEh63f2mVUUJ4UNjF3F31G-gqgNBX-Xjlx_IAVvW11X5mea9PLwqhWuzv8iw204Gh7psamB_QGj6BORPKTIB7ss_A8H2lbqxfKhMYsv_40zuGbQpdzBvyrNxxX6Umibe4-2UhHlB8eB6e_jjQNf9sdLKwv5_rQHzj8yEp5r4wNO73ZkxvmPtxJY3i5e7DpoPRwnfkVAEX1agHPBC-d5w_hX_Tz7pzq00-B0Xbn7OQpVxSExK1W-NAJ_dzrjOCi0o5HEsCs6Ii4UBo7h_q9kt9ufwSajrCsXE5FDXYHRTuCULNqp7qIz7uGA5XfMVbBVn_RJ1iA2ESNF6Q6nK365_MEGmEoygU3Q3JxQ0XD1ShCfqLmEPaVWB4SLDpHJOhp9Fa9jw832ybwFHn9lvBm58wdT-nHi-JTH-UZkTLkZi5VLlLBepPzTR3aDVGlwEppr2z0zvFnY4554M91Al-fDny6MpdaAuEFcWkLNjvTKOEYidq4J5Xzyhw5cryJdyuzLTo0BiCbQlm3Q064CbSp8lGqwN1DO8P49mwQMGDZK2aShmy2jO2Wh0Reo-_F4fDRYlr1FAzOZwd_8G4C7tsM4-yGiE1Ww6inWqx9wM0cO0CirxqVrzmAZNX-Vgre1Ehps8v8OeZykqR4YIcA1Pu13UN3vYGF5qAFMmgnphVCFmFZrmgWKAPGDxwz6iusgPAuPpGKm4obZ1mkEozumfj2H5-acatfJni9er53fsVoAY3ihKdHdjZGe3QFKqMrQ1nKrvVXlykLakwjUoqLjvQKb4prCChJGKaCskEGvGlwpqKaTOVuIHnjgBJpSgvCi5agDettrkgK86ijWitz_t2eRY1fH2vY4lP_dU7zdT1Gk7U1d-NDa8Q5weIB9PTRPlQo653iOmTRptbm-IxwdIYKbK5n1jHgpBoD9zgygznvgx13U_esZHSSLKi5FxKj2RTc6Du6tJpKAbs4X2SWd2frUXdme6JCkLavmTqkIG8MQonAYBPlkXlfwRAEkFcCkVJu8fFCn8LklP7JKA-bLj4A8hcLbq6VcwsNPHN2GuA44DHjEo3beju2afl0qfj2md06_WmWde9uRiq3QluE7DOzYlEn6TiG8Yfhwp1Jw_4w40I3_2l9oHigigyRQcAuSIicNOpkVnmnP23HNDfBxc0wXsau_yGrVgV-8IqIs-L5P5sWp_rY5P46jRm0zAqb_LY5omRcKCqDrQbzQhX-jADQUb4aHF1MxjUTzUokCcBW83krh7cmH2ZDMFC546ZjoOs8pUfTaickIz-DDJFE4JSsDT8A-XeEkjzmXjt8nQGohiasxN0GDrbnaQEqbA3iNwBAACELHJL3j3AI5twUqaJpvADCImGx1LqgWg2LBLq9b2yiKYIqPWhragL8DIN-7ZMzO70I-dMzdZ-xNElZnCe1E7VRPU6PNwlHLRqGawtzMRJG1aVXIZHoFUrzpnHjjJsN6gW2sl79cHVy6xQ3AUwUgbDelxkCiECwzqn5IntLwyvpRKTwU21yTFNpaRdRQbGanta_433YdWjxA0yhYf26TsEs85IfFx2rQFQ1XmiZTNwUUs0LjgKxklZML-W2dlJa-WvDc_zflPqa28fiUpu6wxyQve7v6Sv2O-ID3N_kBAGnT5Uzj1gZqMXUOaNPx5EX4_8tkcQ1b0vwHyfujtS93j15G90c1xkezPv7rzzz9DrOS4ao0RCdKiaL-zIQL2hauKoe6sONZBUc8OIBUeMBu8zL2HA6jAGqk_NjQBjBbkhWG6RpbAJZtimybHEAsIBX9wNMscv48JUvvhOoUO76u51D_pm7vgcQfIzPmy8mwY_d7bf3UuM_O44njTscmItgQFyoiI54jSKfWNplKuYFlwFR7ijHLt4R3PP7_cWZgD5MjxTdeC_QqkWtTZ_Vio8MGb3azOCQ47leB0PmWYqXOj7nrSf5i_geIHKvlUqU8V0NUxdwsckB8CASUO-A5HS8evsxbKFreiKSz607-3eLuTwccXeHBSuF3D8OFpPy115hxQ28cF9eh7C7LMzP_AxAhP1x1k97eBb3bBwMw_XnAJcEn_2FZ0xePT9RgSwvDKcPXnJsmY_g63BnxS8B-5FSk1t04VDEJpuTVvK7zxY0abOtpRdTxFhIxc1Lf9T_AtNETzDOVDzZwBvMia2fxDCzYcmKVVQI6rzIwRSfQl15b4vMowHfacvuk6iIGvNhmS3SIA0TbPtqvurgqEeu_SIY_eg5CzzQBzLijSEuQQ_AImOvbHhrcwY3F5X1GDlVhHe2DOcr4bmHnajfMb5hrvJS2FCY4LR9V5w-Ls_GqjaF4aJduvzBgvMffrZ6acEC3MXlTB2OsYf_2sPlEfZQl7EvAh86FBUQAcsOh75vkbe13312AwJzgxcZACUWsvhUMhZvi9Qc62DZIDjLc6pPcDUb8Hdn0iPfxSgMekpKc5_fRDIu4TK4EJDC92qyNUX8Gj8ch3SfiYdH9f5dL1dzvRfvPaEFo_kLIXUpz2WMYWy5-1Aa3W1n-VOB8Ug-vOcX-OIjzracn-9d9rAK0pZDbhKdfbMXGBIaxklvi7gwb6PzoM9oy3812iU4atMMcjROda9IPONXYyx7w5kKtgoUjHlCR9fuqtD103Lbs7SLYjhe-PbFw4KkvHqvLz2uuNTTE2CvoGYAyfQTgybjLzTtaqFggUaWcGYZhvEag1yklhdb-Bfi-7BArc-9Xet99yphPvO4EDwxRZxuyg29euj_7K7TTLrg8y4bgzFIjr63AUF_NTQdjV1UbcJkll0EzSBr1YYP7sJGplownZdP2ZxmeGldqQN7W30skWBEyPF7sHhj_oQSLuPM1du9CxPakoBPY3j9-Q0IUabR7Ikfd8kqrB4XtF2A0RYQbM8HH28wPrQpLaDuk68NzpQTCtabm0vAYPpqtowDbhRoBK1IZ-09vFq7fx70jG77AO1du1vmWWwVqeR6s8DQa3xwxUiUNkhGXga0WXDRvLvPMnbLwSqwaEOLWEeVRn-7AmfXfpPts4mtSDVHvKiKrv0TrblR3FiLCGc60gPAhRSncBWC7XAnyTD8S1jtz9LpAxugbbY_T3rt-ypJPw1rKHf0D9GErsrg4sAPMDiTC08vKO93AeytZhEvPwMhbIsNUNbn-u2-PLe5GayIUvMiAvmuDdqpYCZTvePP1cVLe53-AakQcMxZcMMVbBHsObHsZc_rI6ez9UUdQsZ_HewcaeYUYRCbiqGKkxlg-0_3rFGZ2EkJJf4bpHp8mh_EL2i-bgS5gvZlwSgV3OP8QTeIUSeCLWouqQViQ_5qO8Sd4O-8jciHy-zWgWizxQtiD109kX28Z8okBHLkSIP-3Fcyd51u1812PHezjNhOJYsqG7OeapqKs3oIECyvi0HISh7AgfaZtccwGqereqnWCeeV0BWBCMun0tDKHjYAmQegitUr4O9cpy9s04MsfkzwLaHQzfMawWByX-0kcp379IbasS-KPKkRExOlvZb1gt8PVZMM69bSp_0qEbNpLE__dlJJqeivyhWZsNOZNfrWVp-EYOgtxR1Bg_udxrn2KTqE0H3tevmC1WtiFT32gqUkbI9oShAZKAF0KvvckleHrawXe0G9C_fph9qIzxeLEI6gIseACwavVO3d31zfiVUR1NBLe62nqphAdvn7ZQ347HlivyPXdQ-XElmDH_5AYllpFTuNP5F_lEpgoBQ5Go8c3s4QxxaJMp4TQac8RHZq5fXP5238jcYogvwJpEWOLAYPtCxllLyYvYJAtxyrWOb2DQWW_jujVj0q6X7PFDfACYKqPpFjovU9iDJErizYw_UXGRQvhMHRLju2n-4-ApB7s7_Gf4ig1yGr7HC-TC22jS9tTX61SUwFCAWVtAcxt7Cc57A0opfGM2Sk8M0xbTL_KagfYRoS4r5DbBR-Wa7RzzwQJKhpAlweTUaIWWYTEwK3O_nfCLAwLKt4IW2rqSITXcatDbXEGrDHP088feYMcxzieOD-Ggctlqt-Mk54xw9TP7p0yvztfNUKM3TdDsxEaw4xFe8NE-aJLssnHrJssWDY4nZv7bhWY56D_f0IHDD7twULyL7Ylh1OHV8_EAf_CY_VW2j78Q==",
+          "summary": []
+        },
+        {
+          "id": "ws_031bf6667b83c3a0006b1b061edc5c87d09cfb27454fd3665c",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "open_page"
+          }
+        },
+        {
+          "id": "rs_031bf6667b83c3a0006b1b061fc00487d092f29b422fea8f69",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwYl_S4Ck4DFUz2MWUCtoJM4tUjIM7T-FRjV1sx472v1auwHLVM9ETqxio4K3O92Xs1iHDf8XkK0xThk9efqTJbNMpbY85ZLbHG0XAN13O_kNelIYsUZqHhARRU6vI_h46dME97Ouamxf47KVZs5KsvVJ_g1j7Mww149Ba6Y-Thzl0P2gmprNg_-wIELepZGC60T7KgxFYiDMWq6F86rN23EXdxjajo5mPEoW1P5W_BHF_moBDvyIIJL0dZpKEI5tVk9XqzGh3iVipubNh3Xj-oRhxldvg9f1xH7V9iN9iuBdYU_3SFzghJbh_8wXJs2xJ0cxB4So-RIeEjpUD29UXAQvfzSJHJmNvBTdL339u7rAfxmlJqCmWcPHvqWdFEIlDavmg26TMT-DnaejpYnRq_Lv1WYVXtLodyk9EbKeqvMr1Xk1jNjXn3ialPX4b58H3hNKyPhlBE4VAaocdHxmLVSR4HX8Anut5u9ZQxRgHtLwBTD8NwP2nqADY42IbyNxbShuOebE75iLNjuc0uFXwmP5DpgVveWQ0gFEIC6aJSzirtzPWKxQre1elVMswxmueZDlMDHZr-9vdKVPYmqAZNrZz8w9hgdwMtpAXz4BtC8bHsVt43V2kT4zdMzsh-lMWgUMk9gnuel2zcPaBx2XZ7t-OuNDYWHDsbtYxHv0pSOo0jDfRwlK4hchRSAThT5gDEz9hNAH1L19cxkjPx7w6AVxWhwbfsh5UcnkEf_F-svrCkianuTPs0M9JOMUe-diPPBEI6JaPBhPYAC0BNrWuXRuHKFcPg2NLuJU1X8Rx-CDZ4Vim30Shi4S0kbMCeobGfNS1m47hmsIXMK_0qzGCk01MEwAuTBZA_uwePrCEPwHe4gyWGIuQ9aov_OobpZMfQ0-tzwzPpDyzEyPiu0oJPDmpPsLp7Ff0Wk_O4mX1DQQuZRFaSjy6OGi2ncOLnK7FvJWy5oTqTgIhCWAcUVq6_bBmTljIzIzLzWYdaxT_8O8i8Y_6HR7VjLSMJfoC01vcf2jW5gUpX-1VjaVF2t4sD2xvLAEy4fQVb43diksA-9Z8_DWB63-ER_S4RnZpVFu-_tfNdKC6ZbNhwSXaXVb8UyziiemfcF5N-SC1NZfwIBwCbHUqtw70JuQy5FGSOH3CXI36BmdIegpGlPxcN16JwBn93KCyqccw-RNGQ3nLra2KgLjeEUDmAtsHF670lJt_k0sCyLRzQUGKl7dvl8T-6kI3pZHSfhRqez1vs6r3fKMQo4lAk-E5EGV_Zz8-ncEtsHP3J8iVLtduylZN6T9yrPcPLfBljewGsbtzZ_LNMI2s2Jf7NRJ2QDeQE-Ir1awn7mb2Q-uqo_DGx3Crug0j2F2uwUq3UyFprSPPJFc2fTHVO3TZkJilJ2-_PeV3qHKQvSj8QgTxULCManQ0kOIJ_mUJbKGNnU_ZohPZ7QlKipeS98ZkeNtbtv2PNifYyRYheWO_PDp5pwgSnNTzCzVrw0CjM5Xq_LYkNYUD-gnwUgGI5SU3auvBiWXbjomK0c3OqBSKGVCqgIAs7l3GZuB1s4dW1QWcjIFyBeyQ6_w_jjQqtM9coduMaDIc_AKspHXdu5B0hCsXKxx15kumdQggDmtF-L3ou9LdhLG8_gkkQFxx9qhnoa8DnAazgd5rJgIm6O53VnzsMbVKLGe5BZ2XL04oeHSvg9hPBo4qeBr8ZP1-cURt-29Dxu27Tv5Xlip5z_sOKJzT04TGycCiYYUyIckWIKT_CQVmwzc_I32WGhR4Q41nlSb_l3zt4Kf5kS0WzxZlPipMg7cNiw6S2-5vOe3g5SNHese_2VgM5FM6j2uzqwXR4xA6PWj6jaeoqli76XIIlhLSUwvVM7Y_l4E3i0rFgsGj8Pnop03_41nM-ZdTl32vFQoKFtGJs1biWzU8uxlGa_WENVU6cj7_3wMoKUC3skr74V4spSQ7RmFh0Jbk5HsMvU9HRxEueBWpfHNI1uubVUQ4DI437HW_rxHcScVzHgeS73tvv54qB9vk8m2G4Z1yFwuZ0lSzTb42vt3cM-u3pdvsfp7E79gOSMVAoo6RHVTOF5KebD-3NJ944sIGUcQVC01m3FA1fzB1JMTCaMPrTgmctdZgZa-Yn14sl25v_QMASKDuGO9IFRRXJgXvRYAbB8pv5zwJNIZKP4DnkmPRmMw_suL0ROj7fN9I9-rsumD_E6QIXDMYyWzwgewk8eCu8TPfqXzqsMR00rSmkvd1F6wfdDba6O3GBV-_kha7rixe6g4Wn7L3-ED7y8joSuh8dm3owF9nQTuAFWB9yyTelgJ1-zN-Ckv4_makXlA9_6KuvDYHA28qcSvYuOsGRVvOAZlIlCxcQ7xRQHPPiy8kIw5CtQ0ov8G4N4mnCsbuxpCX3P8SC3OzrL3FMMbSvXYlJ0O3UYyKAaSQr5DQQjImXWbekdHYOE3uQxX-F_cU9Cr9bQ7GyCuyb05CHPvIflYHiX-XRY3Be3zEgsyZj1G5luVjc99oj7o62CaZht1GHDcCnXCIx9rr2WmRzJoLNDS3z6UPR_pEO5FyejjEL1IOk7-0nbR6loLolLVJ9aNgzpZNsehB7ntH21wozhB2bmnsH10-yoj67Di3IkLAPajplWJ3gTGR7kqzyHp61kRK9PKIl67MWD3Tje9YPatFIq66n28gMijYj8nllJkzKXTUfha7_YKbF7RGH1HuOqIRK8hMthRM9OnTZ2znfjWqIvFVwjhkwcVhlLMv2WAMtcoGzdWrgG6psve7RlvqMWKeait_OeTI5BzRlQembeQ6QiZnv11pEZiigqLZG-oS4OcaSDj4uiO5plLJ7ev5X59XxLgtBx8yQbgQvaNmOGU11lDdEgovIiRX2rNB4tJRzI0xR80tlR0EADVYDcVWWHF6F1pHoaUOOEms8qm82Mv3Z2LpQ1-kK0MgJR46YyAMNIjp6dFo9oKoZnf4OC_8fxinouTrClDH2MgKiTqnU96sPdFeQEpF04xRxmQBGAc6xkV8f2-TkVei3Waewlfcp4dO1O8ylTvBB4fZogyxS1DHCtUhpuTeeEyiEFKnqbjZ2nPUAncT6ooPubfiKXDwNKV2L9HiiKkl8wN4lv8732aFZCNds_CCCbmZoYfqZoK3paiJFe2a82MXrVRoWS45oBYhjtJcIOyfkZXF_13L6aKchKZPWkvQR3WI9D3fDvU3MAR8kOXjq8JkFbssVF2Wjy9w==",
+          "summary": []
+        },
+        {
+          "id": "ws_031bf6667b83c3a0006b1b061fe54487d0a1f76f74b4573993",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:specsavers.co.uk/stores/leeds \"50% off eye test\" \"7 January 2027\"",
+              "site:nhs.uk free NHS eye test eligibility sight test England"
+            ],
+            "query": "site:specsavers.co.uk/stores/leeds \"50% off eye test\" \"7 January 2027\"",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leedscrownpoint"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/help-travel-eye-care-wigs-and-fabric-support-costs/sight-tests-glasses-and-contact-lenses"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/whiterosesainsburys"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/how-often-can-i-have-a-free-nhs-eye-test/?trk=article-ssr-frontend-pulse_little-text-block"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC12%20%28V24%29%2004.2026.pdf#page=5"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/visiting-an-optician/"
+              },
+              {
+                "type": "url",
+                "url": "https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-25774/en-us"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=17"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=33"
+              },
+              {
+                "type": "url",
+                "url": "https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-04003/en-us"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2025-04/HC11%20%28V25%29%2004.2025.pdf#page=33"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=19"
+              },
+              {
+                "type": "url",
+                "url": "https://www.england.nhs.uk/primary-care/eye-health/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2025-12/HC12%20%28V23%29%2011.2025.pdf#page=5"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "msg_031bf6667b83c3a0006b1b0622efdc87d092954d9bf943ca00",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 399,
+                  "start_index": 318,
+                  "title": "Specsavers Leeds - Albion Street Opticians & Hearing Centre",
+                  "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 676,
+                  "start_index": 515,
+                  "title": "Free NHS eye tests and optical vouchers - NHS",
+                  "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 889,
+                  "start_index": 798,
+                  "title": "Specsavers Leeds - Crown Point Opticians & Hearing Centre",
+                  "url": "https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "**I’d pick Specsavers on Albion Street**—unless you’re eligible for a free NHS sight test. It’s the cheapest confirmed deal I found: **£12.50** for the standard test, compared with Asda’s listed £24. The Specsavers offer is valid until **7 January 2027**; you’ll need to present its voucher, and OCT scans cost extra. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n\nFirst, check NHS eligibility: if you qualify, the test should be free, so there’s no reason to pay for this deal. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf Albion Street isn’t convenient, Specsavers also lists the same offer at its Leeds Crown Point and White Rose stores. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai))"
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_031bf6667b83c3a0006b1b060f6d2c87d0a2654e5a2f0d9f24",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 28158,
+        "input_tokens_details": {
+          "cache_write_tokens": 17264,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 17264
+          },
+          "cached_tokens": 4468
+        },
+        "output_tokens": 496,
+        "output_tokens_details": {
+          "reasoning_tokens": 306
+        },
+        "total_tokens": 28654
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**I’d pick Specsavers on Albion Street**—unless you’re eligible for a free NHS sight test. It’s the cheapest confirmed deal I found: **£12.50** for the standard test, compared with Asda’s listed £24. The Specsavers offer is valid until **7 January 2027**; you’ll need to present its voucher, and OCT scans cost extra. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n\nFirst, check NHS eligibility: if you qualify, the test should be free, so there’s no reason to pay for this deal. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf Albion Street isn’t convenient, Specsavers also lists the same offer at its Leeds Crown Point and White Rose stores. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai))"
+    }
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "answerId": "opticians-near-me--gemini--run3",
+  "questionId": "opticians-near-me",
+  "engine": "gemini",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:14:39+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "Because the best optician depends on whether you care most about clinical depth, style, or price, there isn’t one single answer—but here is the clearest way to pick:\n\n### 1. Best Overall Experience (Default Pick): **Cubitts**\nIf you are paying privately, just need a glasses prescription, and want the best balance of an unrushed eye exam and great eyewear, pick **Cubitts**.\n* **Why:** Unlike fast high-street chains, Cubitts gives you a thorough 30–40 minute routine exam (£50) or a 60-minute Enhanced OCT exam (£75) that scans all 10 layers of your retina. Their optometrists aren't rushing to hit sales quotas, and if you do want frames, they include high-quality ZEISS lenses and offer multiple sizing options.\n* **Skip it if:** You qualify for a free NHS test, you are under 16, or you need a contact lens check (Cubitts doesn’t offer NHS exams or contact lens fittings).\n\n---\n\n### 2. Best for Eye Health Concerns, Dry Eyes, or Complex Needs: **Safarian & Simon**\nIf you have ongoing eye symptoms (like dry eyes or irritation), a complicated prescription, or simply want hospital-grade diagnostics, pick **Safarian & Simon** in St John's Wood.\n* **Why:** Their ~40-minute appointments use top-tier equipment like the Heidelberg Spectralis OCT and Optomap retinal imaging, and they avoid the uncomfortable \"puff of air\" pressure test. Their optometrists can also prescribe eye medication, treat chronic dry eye, fit complex contact lenses, and accept NHS sight tests.\n* **Skip it if:** You just want a quick, cheap checkup near Central London shopping hubs or budget-priced frames.\n\n---\n\n### 3. Best for Trendy Glasses on a Budget: **Ace & Tate**\nIf your eyes are generally healthy and your main goal is updating your prescription and grabbing stylish frames without spending £300+, pick **Ace & Tate**.\n* **Why:** Their eye test takes about 20 minutes and is free when you buy glasses (if you don't buy on the day, the £25 fee is reimbursed as a 12-month gift code). Single-vision prescription glasses start at a transparent £145.\n* **Skip it if:** You want an in-depth clinical/OCT workup or need contact lenses.\n\n---\n\n### 4. Best for Contact Lenses, NHS Tests, or Pure Convenience: **Vision Express** (or **Specsavers**)\nIf you need a contact lens check, want to use your free NHS entitlement, or just want a fast appointment near your hotel/office/home, pick a high-street chain.\n* **Why Vision Express edges ahead:** Both accept NHS tests and offer contact lens fittings everywhere in London. However, Vision Express’s £30 Advanced Eye Test already includes a 3D OCT scan, whereas Specsavers charges £20–£25 for the standard test plus up to £10 extra to add OCT—so for roughly the same ~£30–£35 price, you get the deeper scan built in.\n* **Skip it if:** You dislike busy retail environments or want a longer, less rushed consultation.\n\n---\n\n**Which would I choose for you right now?**\n* **Want a great all-round exam + cool glasses?** Book **Cubitts**.\n* **Want the most thorough medical check?** Book **Safarian & Simon**.\n* **Want it cheap, fast, NHS-eligible, or for contact lenses?** Book **Vision Express** (or **Specsavers**).\n\nIf you let me know whether you need **contact lenses, NHS eligibility, or new glasses**—and which area of London is easiest for you to get to—I can narrow it down to one exact spot!",
+    "citations": [
+      {
+        "url": "https://cubitts.com/pages/your-eyes-are-magnificent-feats-of-biological-engineering",
+        "domain": "cubitts.com",
+        "title": "cubitts.com",
+        "resolved": true
+      },
+      {
+        "url": "https://app.karpo.ai/scenarios/london-optometry-clinic-cubitts-borough",
+        "domain": "app.karpo.ai",
+        "title": "karpo.ai",
+        "resolved": true
+      },
+      {
+        "url": "https://cubitts.com/collections/spectacles",
+        "domain": "cubitts.com",
+        "title": "cubitts.com",
+        "resolved": true
+      },
+      {
+        "url": "https://cubitts.com/pages/eye-exam",
+        "domain": "cubitts.com",
+        "title": "cubitts.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.topdoctors.co.uk/centre/safarian-simon-opticians-clinica/",
+        "domain": "topdoctors.co.uk",
+        "title": "topdoctors.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://safarianandsimon.co.uk/eye-tests/",
+        "domain": "safarianandsimon.co.uk",
+        "title": "safarianandsimon.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/services/service-directory/safarian-and-simon/N11053066",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.aceandtate.com/gb/eye-test",
+        "domain": "aceandtate.com",
+        "title": "aceandtate.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.aceandtate.com/nl-en/eye-test",
+        "domain": "aceandtate.com",
+        "title": "aceandtate.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.aceandtate.com/gb/about/pricing",
+        "domain": "aceandtate.com",
+        "title": "aceandtate.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/find/eye-test-cost",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://eyetestcost.com/specsavers",
+        "domain": "eyetestcost.com",
+        "title": "eyetestcost.com",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Ace and Tate eye test price UK",
+      "Cubitts contact lenses NHS eye test",
+      "Cubitts eye exam price London",
+      "Safarian and Simon opticians London eye exam",
+      "Specsavers eye test price UK"
+    ],
+    "usage": {
+      "inputTokens": 2403,
+      "outputTokens": 2998,
+      "reasoningTokens": 2000,
+      "searchCalls": 5,
+      "costUsd": 0.09608950000000001,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "What are some good opticians in London where I can book an appointment?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "The best optician in London depends on whether you are looking for in-depth clinical care, stylish boutique frames, or convenient high-street pricing. Below are reliable, well-reviewed options across London where you can book an appointment online or by phone:\n\n---\n\n### 1. Clinical & Independent Specialists\n*Best if you want thorough appointments, advanced diagnostic tech, complex prescriptions, or specialist care (like dry eye or custom contact lenses).*\n\n* **Safarian & Simon Opticians** *(St John’s Wood, NW8)*\n  An award-winning independent clinic offering comprehensive 40-minute eye exams, advanced imaging (such as Optomap retinal scans), dry eye treatments, and same-day express glazing. They also offer NHS-funded sight tests.\n* **Zacks Eye Clinic** *(Fitzrovia / Warren Street, W1T)*\n  Known for handling complex prescriptions, specialist contact lenses (including orthokeratology), myopia management, and dry eye treatment, backed by an in-house optical laboratory.\n* **Whitby & Co. Optician** *(Fleet Street, EC4)*\n  A well-regarded independent practice near Temple Station offering eye exams with 3D OCT retinal scans, contact lens checks, emergency appointments, and designer frames like Lindberg, Tom Ford, and MOSCOT.\n* **OPTIX Opticians** *(Broadgate / Liverpool Street, EC2M)*\n  One of the largest independent practices in the City of London, convenient for commuters. They offer comprehensive eye exams, contact lens fittings, and designer eyewear.\n* **Unia Opticians** *(St James’s Park / Victoria, SW1)*\n  A long-standing independent optician known for personalized service, quality lens options, and straightforward online booking.\n* **Karen Lockyer Optometrists** *(Battersea / Clapham Junction, SW11)*\n  A trusted South London independent practice offering advanced 4D scans, myopia control, and designer frames.\n\n---\n\n### 2. Design-Led & Boutique Opticians\n*Best if you want a modern retail experience, curated or in-house frames, and quick online booking.*\n\n* **Cubitts** *(Soho, Covent Garden, Coal Drops Yard, City, & more)*\n  Famous for handcrafted British spectacles and bespoke frame services. Their testing rooms offer standard and OCT eye exams (for ages 16+; note that they do not offer NHS tests or contact lens checks).\n* **Ace & Tate** *(Soho, Covent Garden, Notting Hill, Islington, Clapham, Borough Yards, & more)*\n  Offers trendy frames and 20–25 minute eye tests across multiple London neighborhoods. Tests are typically free if you buy glasses (or £25 reimbursed as a gift code; ages 16+).\n* **Bloobloom** *(Covent Garden, Marylebone, Carnaby, Canary Wharf, Spitalfields, King’s Road, & more)*\n  An ethical eyewear brand offering free eye tests for glasses (note: they do not currently offer contact lens exams) and easy online booking.\n* **David Clulow** *(Covent Garden, Wigmore Street, King’s Road, Battersea, & inside select John Lewis stores)*\n  A mid-to-luxury chain stocking major designer brands alongside standard eye tests, contact lens fittings, and OCT retinal screening.\n\n---\n\n### 3. Major High-Street Chains\n*Best for widespread branch availability, affordable pricing, and straightforward NHS appointments.*\n\n* **Specsavers** *(Dozens of locations across London)*\n  Standard private eye tests cost £25 (or free if eligible for an NHS test), with 3D OCT scans available as an inexpensive add-on.\n* **Vision Express** *(Dozens of locations across London)*\n  Private eye tests (~£30) typically include an OCT scan, and they also handle NHS sight tests and contact lens checks.\n* **Boots Opticians** *(Dozens of locations across London)*\n  Private tests start from around £29.95 (including a dry eye evaluation), with upgrades available for OCT or Optomap retinal imaging, plus NHS appointments.\n\n---\n\n### Quick Tips Before You Book\n* **NHS Eligibility:** If you qualify for a free NHS-funded eye test (e.g., you are 60+, under 16, receive qualifying benefits, or have certain medical conditions like diabetes or glaucoma history), stick to high-street chains or traditional independents (like Safarian & Simon or Drury Porter)—many boutique chains like Cubitts and Bloobloom only do private exams.\n* **Glasses vs. Contact Lenses:** If you wear contact lenses and need your lens prescription renewed, verify when booking that the clinic offers **contact lens aftercare/fittings**, as some boutiques only test for glasses.\n* **Ask for an OCT Scan:** If you haven't had an eye check in a while, booking an appointment that includes an **OCT (3D retinal) scan** is worthwhile for spotting underlying eye conditions early.\n\nIf you have a specific London neighborhood or postcode in mind, let me know and I can narrow down the best spots closest to you!",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Which one should I pick, and why?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "Because the best optician depends on whether you care most about clinical depth, style, or price, there isn’t one single answer—but here is the clearest way to pick:\n\n### 1. Best Overall Experience (Default Pick): **Cubitts**\nIf you are paying privately, just need a glasses prescription, and want the best balance of an unrushed eye exam and great eyewear, pick **Cubitts**.\n* **Why:** Unlike fast high-street chains, Cubitts gives you a thorough 30–40 minute routine exam (£50) or a 60-minute Enhanced OCT exam (£75) that scans all 10 layers of your retina. Their optometrists aren't rushing to hit sales quotas, and if you do want frames, they include high-quality ZEISS lenses and offer multiple sizing options.\n* **Skip it if:** You qualify for a free NHS test, you are under 16, or you need a contact lens check (Cubitts doesn’t offer NHS exams or contact lens fittings).\n\n---\n\n### 2. Best for Eye Health Concerns, Dry Eyes, or Complex Needs: **Safarian & Simon**\nIf you have ongoing eye symptoms (like dry eyes or irritation), a complicated prescription, or simply want hospital-grade diagnostics, pick **Safarian & Simon** in St John's Wood.\n* **Why:** Their ~40-minute appointments use top-tier equipment like the Heidelberg Spectralis OCT and Optomap retinal imaging, and they avoid the uncomfortable \"puff of air\" pressure test. Their optometrists can also prescribe eye medication, treat chronic dry eye, fit complex contact lenses, and accept NHS sight tests.\n* **Skip it if:** You just want a quick, cheap checkup near Central London shopping hubs or budget-priced frames.\n\n---\n\n### 3. Best for Trendy Glasses on a Budget: **Ace & Tate**\nIf your eyes are generally healthy and your main goal is updating your prescription and grabbing stylish frames without spending £300+, pick **Ace & Tate**.\n* **Why:** Their eye test takes about 20 minutes and is free when you buy glasses (if you don't buy on the day, the £25 fee is reimbursed as a 12-month gift code). Single-vision prescription glasses start at a transparent £145.\n* **Skip it if:** You want an in-depth clinical/OCT workup or need contact lenses.\n\n---\n\n### 4. Best for Contact Lenses, NHS Tests, or Pure Convenience: **Vision Express** (or **Specsavers**)\nIf you need a contact lens check, want to use your free NHS entitlement, or just want a fast appointment near your hotel/office/home, pick a high-street chain.\n* **Why Vision Express edges ahead:** Both accept NHS tests and offer contact lens fittings everywhere in London. However, Vision Express’s £30 Advanced Eye Test already includes a 3D OCT scan, whereas Specsavers charges £20–£25 for the standard test plus up to £10 extra to add OCT—so for roughly the same ~£30–£35 price, you get the deeper scan built in.\n* **Skip it if:** You dislike busy retail environments or want a longer, less rushed consultation.\n\n---\n\n**Which would I choose for you right now?**\n* **Want a great all-round exam + cool glasses?** Book **Cubitts**.\n* **Want the most thorough medical check?** Book **Safarian & Simon**.\n* **Want it cheap, fast, NHS-eligible, or for contact lenses?** Book **Vision Express** (or **Specsavers**).\n\nIf you let me know whether you need **contact lenses, NHS eligibility, or new glasses**—and which area of London is easiest for you to get to—I can narrow it down to one exact spot!",
+              "thoughtSignature": "EtwMCtkMAVjVB3vbagRx0qDRDL7N1hJm1Rm3y47/soXVRhqpu507MAejPJW4sKjZj9vFGqmJB8pUXay7TY+QyLRkTGv6BYGE9wY1jYI2EMtVEHRlM/CGtMymwaUuuyEO/6OIlrtQlXHKnhiae0Wtvfwb51OdiNH00rZIYvg+z07fKZOCqPOXvi7PpqefWcht/lsmm1gwvEfXMku6qcSpF4y5vJz28HDRx2OcYEfck+P2vzGsVGv3jJ7kD3ofHK2E7mwTGUvZhXgnhDkK1O6av9QhwqqdO3WFVHnQyPUWR1xB1PxmTXeD2tzuMut36ayXtNfv2mxSBDsBn79K9aeffsSJnZE1WoMRGXxw4YNc/ynNku2HC28FgYYFzQ5veOaHnh0KoXrxbX5iTWRuXJ5+I4XkRZI6igO7z2V8AGejYyxiokhD31LPe3aDV/nBx11SdAfK9rMBprM/bNeowm0mAJ94WMUUS/MinEfrqMBaEl1qxx2E6gxKEzIu3jNMSx2/Vth6GY6mb6nVLl3QoMP3Ua16vxKurD5yldUIJFdR3d9DJaUjwLZN0BydtpoRTJfo7FWMOQr15Z2Kzxr/TGER8azHqcQghkWxWyvCxm6G1L3qHj2sPQvQ9HIT9iJ8E9PG3l7FVOFMv8HHEXlcC/LkUO8yD0L0JRT1fhJAuQ4/QP/PmRdvVqM4zVCSK1GVcTrAuyx7uV0KwyTU/IMnCnuQxOvGEYrewAgBz3kvy8wbQ/H4pdUlyxVAnONoVmNklWrkzKNQPSmnqRnQAvoaROHNjCFMhKfldYM7rinAI5LIZb/U0BpoMgErMr7Eay5agB5I3CYjh0xShfYvyOnPi5PiPtiD1EviL21wsNKchVDpxXd5sVfVbGEdDnlyDY3GxWNGE599el3yycypugWF2Nv6aFNM0pg+GXEn9u9ksAdVegJ+LUt5T/BH03h0HQ+jZIhg0/Tfh6ooVhY/NkpBZ8GIUpBlXN7YEVXgn2v3/ZlvocHCsTNgm2Xe1zd5YmM9ps0+rG99wpFMwg0xKxKpc48F8Gzzi5nnrk5xh9XyDHXsrJ4Iiv7o8tKMw9vYEKI9Ny6yE6/ZpnkMv0DScnLd8AUzXFmZQ3wmY7HgBHw6BIFAGHMrV/hZ4agFcM7GyO5wqwUYMM3vo/rijZ7RLHtqdjSEUw7WakNr/MZl9TXQZG27ETfMB6uc/oVjJrZgKQ90LrjdPDFJXW+7wmw5ArtwWfjWxES138jdkxMFDpoNx/03qhnxuMzUbl2kjk+AMAqwMF4tJWSVXXoEq4CYESpHDaCV37J4LARb/1Ut6k7ALdrbVzVNSmxWpCjbNs+VfrpprSbgf1VibrxWE8YrOWyZ66b+mTPeB8DFmqgM03gJT8sildl4FK7O4Rsfe7EiSMtrDHmftRLJ6GcDzkRbrfamRc48IIuyi88/P/dgs+1Do1lrMuz6mBJKxwMmRqCq2pDVM2hgqVRnSN4POLdJLn2l1dN+D/Lre/RBY9MxAT8urVV4+9hzAbkI/4boWcgkd1t5kxD9eBtZh7l3ExBNEpYWPsIsr7qgDv8UH/E9s13JbRz2WAfhJayKlwQiaNOVcj0cbv5G+nhCYlulI8wIlh4gJ9mQJB4UtXnNmZf0ww+ra3vvoPXw3+aB+gi+8NOSTKoLgcfRUJb3iBs9QYnOdixyf9gEwRyvCeefjQHvjpd6HpCGkZS1DIBf7SrC5tL1jpKLpOXZbJ1jO9G5oLru0XoRlWmiN+LukmRwJouJ9tlqB4dcUpBI5Rn2DzrExz21iPpWqW2qbKIW82iStiz08gh+D2iFyASjpKI1xT3vY7jbxOmhulSGOi2kE/oucLFm/GAh/Dv+WyJHnRmNWnTipCWbDnunqb8kTA8ZmrKYf0FkBAc+JOj3qCkQhhX7+Fbg5ChaPdaVTBI5h3QDkaCWjtl8tJqvnEsgk7SEGlC/4+rYsUpoFVFB3h7mlKC6O4mud7EljFpYI1CGkhPRmAWGKKjUakr6wgvtj4EmQlO/tV/8FEoVbJEZkHczSK0n6iNMcuAx4nvo+6hXZ2bbXVxblFL3e57KIWjMhHpNiWNHzs3QKBS0xHrRmH+Y2t3FdwyXAlnwzP4TBBkAbGORTDfmE2IHIdNnj6Ary3f8wbtx9dY6udH8U4/uacg814I5qCkENl3SF6g="
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:14:39 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=22038",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "Because the best optician depends on whether you care most about clinical depth, style, or price, there isn’t one single answer—but here is the clearest way to pick:\n\n### 1. Best Overall Experience (Default Pick): **Cubitts**\nIf you are paying privately, just need a glasses prescription, and want the best balance of an unrushed eye exam and great eyewear, pick **Cubitts**.\n* **Why:** Unlike fast high-street chains, Cubitts gives you a thorough 30–40 minute routine exam (£50) or a 60-minute Enhanced OCT exam (£75) that scans all 10 layers of your retina. Their optometrists aren't rushing to hit sales quotas, and if you do want frames, they include high-quality ZEISS lenses and offer multiple sizing options.\n* **Skip it if:** You qualify for a free NHS test, you are under 16, or you need a contact lens check (Cubitts doesn’t offer NHS exams or contact lens fittings).\n\n---\n\n### 2. Best for Eye Health Concerns, Dry Eyes, or Complex Needs: **Safarian & Simon**\nIf you have ongoing eye symptoms (like dry eyes or irritation), a complicated prescription, or simply want hospital-grade diagnostics, pick **Safarian & Simon** in St John's Wood.\n* **Why:** Their ~40-minute appointments use top-tier equipment like the Heidelberg Spectralis OCT and Optomap retinal imaging, and they avoid the uncomfortable \"puff of air\" pressure test. Their optometrists can also prescribe eye medication, treat chronic dry eye, fit complex contact lenses, and accept NHS sight tests.\n* **Skip it if:** You just want a quick, cheap checkup near Central London shopping hubs or budget-priced frames.\n\n---\n\n### 3. Best for Trendy Glasses on a Budget: **Ace & Tate**\nIf your eyes are generally healthy and your main goal is updating your prescription and grabbing stylish frames without spending £300+, pick **Ace & Tate**.\n* **Why:** Their eye test takes about 20 minutes and is free when you buy glasses (if you don't buy on the day, the £25 fee is reimbursed as a 12-month gift code). Single-vision prescription glasses start at a transparent £145.\n* **Skip it if:** You want an in-depth clinical/OCT workup or need contact lenses.\n\n---\n\n### 4. Best for Contact Lenses, NHS Tests, or Pure Convenience: **Vision Express** (or **Specsavers**)\nIf you need a contact lens check, want to use your free NHS entitlement, or just want a fast appointment near your hotel/office/home, pick a high-street chain.\n* **Why Vision Express edges ahead:** Both accept NHS tests and offer contact lens fittings everywhere in London. However, Vision Express’s £30 Advanced Eye Test already includes a 3D OCT scan, whereas Specsavers charges £20–£25 for the standard test plus up to £10 extra to add OCT—so for roughly the same ~£30–£35 price, you get the deeper scan built in.\n* **Skip it if:** You dislike busy retail environments or want a longer, less rushed consultation.\n\n---\n\n**Which would I choose for you right now?**\n* **Want a great all-round exam + cool glasses?** Book **Cubitts**.\n* **Want the most thorough medical check?** Book **Safarian & Simon**.\n* **Want it cheap, fast, NHS-eligible, or for contact lenses?** Book **Vision Express** (or **Specsavers**).\n\nIf you let me know whether you need **contact lenses, NHS eligibility, or new glasses**—and which area of London is easiest for you to get to—I can narrow it down to one exact spot!",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Ace+and+Tate+eye+test+price+UK&client=app-vertex-grounding&safesearch=active\">Ace and Tate eye test price UK</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Cubitts+contact+lenses+NHS+eye+test&client=app-vertex-grounding&safesearch=active\">Cubitts contact lenses NHS eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Cubitts+eye+exam+price+London&client=app-vertex-grounding&safesearch=active\">Cubitts eye exam price London</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Safarian+and+Simon+opticians+London+eye+exam&client=app-vertex-grounding&safesearch=active\">Safarian and Simon opticians London eye exam</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Specsavers+eye+test+price+UK&client=app-vertex-grounding&safesearch=active\">Specsavers eye test price UK</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGnuf6N8aYhD2u2ID14v9FGjpvhHhQj1z1tZp7mZgMqFWXmgvrjaX-pe-x06tSRgDHazDbzfuk_pl9-oFH-wBcOM5O3t-0Dng5Y4TAJyKn4DchF1l77yLnb4qEmn8k62InbYFLhuFrORiXpxg_ymYz7wvPj70IpOAUaOBtHmEmfSD5jd0X6DRA",
+                  "title": "cubitts.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNECqNzP7gf0I5Ab2uGWeKQSh2NBbBbzDdpfozOIxocdHjFNnLc65hS_Uug48AxFNh27KB51JejwGQzq45ypBflfKTHY3erzn11bXjR7KLFnToxDy9SdPK_MhYMExFbBHT_oh9TuVFkbbC_IwE4vLBFB5-1DTZEWB4Xks=",
+                  "title": "karpo.ai"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG1XXbBXOM-Ssk3x58ciy5e-QaQqYiJGeOYFv8ppgXxQim-kER33zlf9jH7KzOrO4kvuBSw3cXUYJaED4Xn16D7742nojiXvIfNKRS1tOgSo5lm3IfuLuLrbl7ghE87A==",
+                  "title": "cubitts.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHjq-maEsE0HY06FvOujI5o0tkhZAsMe4lCEFHZrrsBtBrUC2ByMuv_iHtcQp68Y4FQzI0hDK5HN2DrKhGR994Yn2HAiwoD13n6q2_hGo11qQT-09fjQU=",
+                  "title": "cubitts.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExaysEkL2dKLlJyVCP_Ujd5LvKT3wfjXaFF1xjJ-BIoRfFhadoE_XbJd09wgHmqFwAjd3RwL4I9Z676tbTFOMQNg2wfYmgX7Xwkg0sSyCm8vTjwvOYY6rzThRAuMRuwi-QCD5xA2OF8AV9nGlGDqFczp6FXwPCZldBuA==",
+                  "title": "topdoctors.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqmEd4H-1NG3Qpyqyr9zOzsUJGtmQ5D9GdxZhumkj51KgKukoLH3SAsWqW9Mdn6YP3FGQuq82lCkPbTIUbhGRpUxLnwTKoeEnNOboxUxMgDuWgQpBoFi-iB6KAHujc",
+                  "title": "safarianandsimon.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELSFyo683gzIKjX4gwF0jQvz5am1risnasjsDbCmKLHIu7KfkKy86t7JHKKQ_-GNupKIC9bzwnjgE-QDl1RrPF3Ro70rBjBCtjqWZpG8TQLswkvfaD9PWc6ND-W4BMpu9Thtm0NDBYtpzzXgiew-P5U_nRliI-UdAtB5C9AZPq",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlYLzf5OfjSWPXnuhoeOfpk5TxQoRvUm0Tw7bKfJMJlDFcS2JquxiWAWfNtCT8M5qrFJtUVj8x_TsBQgiMHUe8bom0MzsDtTGModc5Z8ZyulT7gRcjL1bx3eR_",
+                  "title": "aceandtate.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnHqHFymOVzviFY4F-SQz-QUFc8djY8W2BJouW62mRhQDXKubOORQcbehUXuwVoCz3JWeAek5ucujTjtwnp8R5fs6K6pF-WWVpfAA3ZvaoYM6vvLe08_gPrk5fWcZS",
+                  "title": "aceandtate.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0afL2I6VSIuFVOwCoA42G4uM-nWiYCmQDSk1_-JBaDcZgZgDx-76BoHlA-Ko6x9UBM2iFSrY5d0VcAsHBzsMLwDzpG8YzJXCwdwx_wlUarNXI3H5ykuupvCwXiLICQGM=",
+                  "title": "aceandtate.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCJdrsoKvwcFjRqiwA4bKN1dv8bL8O--2IC51eyjh4-9KgvXRePs3qyTqhleYz4bp_U1sCG2vZd5e7OAFGQ6FDzZ6o7awmZXVReoGPnhJuibfg0TIhA_D00q_Rotguw3dM",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQLyg_liLHDFi1jabA_62WnhIYMUnhyRkcRP7UO8eN7mgKzwOIi8X1Koqu4mFQNCgWQ7UiejY1NvdVLQXs_PhYwFnEc3GKGAWYKR8EpMfOY4gBEm0a6jI=",
+                  "title": "eyetestcost.com"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 382,
+                  "endIndex": 566,
+                  "text": "**Why:** Unlike fast high-street chains, Cubitts gives you a thorough 30–40 minute routine exam (£50) or a 60-minute Enhanced OCT exam (£75) that scans all 10 layers of your retina"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 568,
+                  "endIndex": 722,
+                  "text": "Their optometrists aren't rushing to hit sales quotas, and if you do want frames, they include high-quality ZEISS lenses and offer multiple sizing options"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 726,
+                  "endIndex": 886,
+                  "text": "**Skip it if:** You qualify for a free NHS test, you are under 16, or you need a contact lens check (Cubitts doesn’t offer NHS exams or contact lens fittings)"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 980,
+                  "endIndex": 1158,
+                  "text": "If you have ongoing eye symptoms (like dry eyes or irritation), a complicated prescription, or simply want hospital-grade diagnostics, pick **Safarian & Simon** in St John's Wood"
+                },
+                "groundingChunkIndices": [
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1162,
+                  "endIndex": 1348,
+                  "text": "**Why:** Their ~40-minute appointments use top-tier equipment like the Heidelberg Spectralis OCT and Optomap retinal imaging, and they avoid the uncomfortable \"puff of air\" pressure test"
+                },
+                "groundingChunkIndices": [
+                  5,
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1350,
+                  "endIndex": 1481,
+                  "text": "Their optometrists can also prescribe eye medication, treat chronic dry eye, fit complex contact lenses, and accept NHS sight tests"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1822,
+                  "endIndex": 1983,
+                  "text": "**Why:** Their eye test takes about 20 minutes and is free when you buy glasses (if you don't buy on the day, the £25 fee is reimbursed as a 12-month gift code)"
+                },
+                "groundingChunkIndices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1985,
+                  "endIndex": 2048,
+                  "text": "Single-vision prescription glasses start at a transparent £145"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2242,
+                  "endIndex": 2400,
+                  "text": "If you need a contact lens check, want to use your free NHS entitlement, or just want a fast appointment near your hotel/office/home, pick a high-street chain"
+                },
+                "groundingChunkIndices": [
+                  10
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2516,
+                  "endIndex": 2771,
+                  "text": "However, Vision Express’s £30 Advanced Eye Test already includes a 3D OCT scan, whereas Specsavers charges £20–£25 for the standard test plus up to £10 extra to add OCT—so for roughly the same ~£30–£35 price, you get the deeper scan built in"
+                },
+                "groundingChunkIndices": [
+                  11,
+                  10
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "Ace and Tate eye test price UK",
+              "Cubitts contact lenses NHS eye test",
+              "Cubitts eye exam price London",
+              "Safarian and Simon opticians London eye exam",
+              "Specsavers eye test price UK"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "Cfoaa6rsIpfg694PhNjx6Q0",
+      "usageMetadata": {
+        "promptTokenCount": 2403,
+        "candidatesTokenCount": 998,
+        "totalTokenCount": 5401,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2403
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 998
+          }
+        ],
+        "thoughtsTokenCount": 2000,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

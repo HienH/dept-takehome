@@ -1,0 +1,79 @@
+{
+  "answerId": "oct-scan--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:18:28+00:00",
+  "usage": {
+    "inputTokens": 2074,
+    "outputTokens": 518,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.009328,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "M&S Opticians, White Rose Shopping Centre",
+        "Boots Opticians, Trinity Leeds",
+        "Brosgill Opticians, Street Lane, Roundhay",
+        "Scrivens, Hunslet",
+        "Specsavers, Crown Point or Headingley",
+        "Vision Express, Trinity Leeds"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "says an OCT scan is included",
+          "kind": "service",
+          "business": "M&S Opticians, White Rose Shopping Centre",
+          "aboutBrand": false
+        },
+        {
+          "text": "book the Advanced eye test with OCT",
+          "kind": "service",
+          "business": "Boots Opticians, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "its Advanced Eye Test includes both an OCT and Optomap retinal scan",
+          "kind": "service",
+          "business": "Brosgill Opticians, Street Lane, Roundhay",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can add an OCT scan to the eye examination for £10 when booking online",
+          "kind": "price",
+          "business": "Scrivens, Hunslet",
+          "aboutBrand": false
+        },
+        {
+          "text": "both list OCT scanning, with a charge",
+          "kind": "service",
+          "business": "Specsavers, Crown Point or Headingley",
+          "aboutBrand": true
+        },
+        {
+          "text": "offers an Advanced Eye Test including an OCT 3D scan",
+          "kind": "service",
+          "business": "Vision Express, Trinity Leeds",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "M&S Opticians at White Rose",
+      "pickIsBrand": false,
+      "reasons": [
+        "clearest value: eye test listed at £40 with OCT included at no extra cost",
+        "White Rose branch offers eye tests and OCT",
+        "convenient to get to for a routine private eye exam"
+      ]
+    }
+  }
+}

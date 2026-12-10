@@ -1,0 +1,51 @@
+{
+  "answerId": "eye-test-near-me--chatgpt--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:59+00:00",
+  "usage": {
+    "inputTokens": 1362,
+    "outputTokens": 178,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.004504,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Eye Room"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "offers eye examinations",
+          "kind": "service",
+          "business": "Eye Room",
+          "aboutBrand": false
+        },
+        {
+          "text": "They’re also listed by the NHS as providing NHS sight tests",
+          "kind": "service",
+          "business": "Eye Room",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Eye Room",
+      "pickIsBrand": false,
+      "reasons": [
+        "strong review score of 5.0/5 from 116 reviews",
+        "independent practice offering eye examinations",
+        "listed by the NHS for NHS sight tests",
+        "city-centre location near the station"
+      ]
+    }
+  }
+}

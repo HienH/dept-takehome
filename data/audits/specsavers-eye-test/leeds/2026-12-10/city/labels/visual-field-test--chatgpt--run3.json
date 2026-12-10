@@ -1,0 +1,64 @@
+{
+  "answerId": "visual-field-test--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:18:45+00:00",
+  "usage": {
+    "inputTokens": 1873,
+    "outputTokens": 373,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.007476,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "LivingCare",
+        "Leeds Teaching Hospitals",
+        "Robin Lane Community Eye Clinic"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "LivingCare offers a visual fields test at Thorpe Park Clinic, 4600 Park Approach, Leeds LS15 8GB",
+          "kind": "service",
+          "business": "LivingCare",
+          "aboutBrand": false
+        },
+        {
+          "text": "Its website says no GP referral is needed for private treatment.",
+          "kind": "service",
+          "business": "LivingCare",
+          "aboutBrand": false
+        },
+        {
+          "text": "Leeds Teaching Hospitals says its glaucoma clinics usually require a referral from a GP or community optometrist.",
+          "kind": "service",
+          "business": "Leeds Teaching Hospitals",
+          "aboutBrand": false
+        },
+        {
+          "text": "Robin Lane Community Eye Clinic in Pudsey. It has Humphrey visual-field testing",
+          "kind": "service",
+          "business": "Robin Lane Community Eye Clinic",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "LivingCare",
+      "pickIsBrand": false,
+      "reasons": [
+        "explicitly offers the visual-field test in Leeds",
+        "accepts private bookings without a GP referral",
+        "suits someone not already followed by an eye clinic"
+      ]
+    }
+  }
+}

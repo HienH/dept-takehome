@@ -1,0 +1,173 @@
+{
+  "answerId": "opticians-near-me--gemini--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:50+00:00",
+  "usage": {
+    "inputTokens": 3990,
+    "outputTokens": 2944,
+    "reasoningTokens": 1532,
+    "searchCalls": 0,
+    "costUsd": 0.03742,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Safarian & Simon Opticians",
+        "Zacks Eye Clinic",
+        "Whitby & Co. Optician",
+        "OPTIX Opticians",
+        "Unia Opticians",
+        "Karen Lockyer Optometrists",
+        "Cubitts",
+        "Ace & Tate",
+        "Bloobloom",
+        "David Clulow",
+        "Specsavers",
+        "Vision Express",
+        "Boots Opticians",
+        "Drury Porter"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "comprehensive 40-minute eye exams, advanced imaging (such as Optomap retinal scans), dry eye treatments, and same-day express glazing",
+          "kind": "service",
+          "business": "Safarian & Simon Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "They also offer NHS-funded sight tests.",
+          "kind": "service",
+          "business": "Safarian & Simon Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "handling complex prescriptions, specialist contact lenses (including orthokeratology), myopia management, and dry eye treatment, backed by an in-house optical laboratory",
+          "kind": "service",
+          "business": "Zacks Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "offering eye exams with 3D OCT retinal scans, contact lens checks, emergency appointments, and designer frames like Lindberg, Tom Ford, and MOSCOT",
+          "kind": "service",
+          "business": "Whitby & Co. Optician",
+          "aboutBrand": false
+        },
+        {
+          "text": "They offer comprehensive eye exams, contact lens fittings, and designer eyewear.",
+          "kind": "service",
+          "business": "OPTIX Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "known for personalized service, quality lens options, and straightforward online booking",
+          "kind": "service",
+          "business": "Unia Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "offering advanced 4D scans, myopia control, and designer frames",
+          "kind": "service",
+          "business": "Karen Lockyer Optometrists",
+          "aboutBrand": false
+        },
+        {
+          "text": "Famous for handcrafted British spectacles and bespoke frame services.",
+          "kind": "service",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "Their testing rooms offer standard and OCT eye exams (for ages 16+; note that they do not offer NHS tests or contact lens checks).",
+          "kind": "service",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers trendy frames and 20–25 minute eye tests across multiple London neighborhoods.",
+          "kind": "service",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Tests are typically free if you buy glasses (or £25 reimbursed as a gift code; ages 16+).",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "offering free eye tests for glasses (note: they do not currently offer contact lens exams) and easy online booking",
+          "kind": "price",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "they do not currently offer contact lens exams",
+          "kind": "service",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "stocking major designer brands alongside standard eye tests, contact lens fittings, and OCT retinal screening",
+          "kind": "service",
+          "business": "David Clulow",
+          "aboutBrand": false
+        },
+        {
+          "text": "Standard private eye tests cost £25 (or free if eligible for an NHS test), with 3D OCT scans available as an inexpensive add-on.",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Private eye tests (~£30) typically include an OCT scan",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "they also handle NHS sight tests and contact lens checks",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Private tests start from around £29.95 (including a dry eye evaluation), with upgrades available for OCT or Optomap retinal imaging, plus NHS appointments.",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "many boutique chains like Cubitts and Bloobloom only do private exams",
+          "kind": "service",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "many boutique chains like Cubitts and Bloobloom only do private exams",
+          "kind": "service",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Cubitts",
+      "pickIsBrand": false,
+      "reasons": [
+        "thorough, unrushed 30–40 minute routine exam",
+        "60-minute Enhanced OCT exam available",
+        "optometrists not rushing to hit sales quotas",
+        "frames include high-quality ZEISS lenses and multiple sizing options",
+        "best balance of exam and eyewear for private glasses prescriptions"
+      ]
+    }
+  }
+}

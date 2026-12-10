@@ -1,0 +1,814 @@
+{
+  "answerId": "free-eye-test--gemini--run1",
+  "questionId": "free-eye-test",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:06:28+00:00",
+  "prompt": "Where can I get a free eye test in London, and how do I go about booking one?",
+  "attempts": 1,
+  "reply": {
+    "text": "In London, whether you can get a free eye test depends on your circumstances, though there are a few places that offer them to everyone regardless of NHS eligibility.\n\n---\n\n### 1. Free for Anyone (No NHS Eligibility Required)\n\n* **City Sight Eye Clinic (City St George's, University of London)**\n  * **Where:** Northampton Square, Clerkenwell/Angel (`EC1V 0HB`).\n  * **What you get:** Free comprehensive eye tests and contact lens assessments carried out by final-year optometry students under the direct supervision of qualified optometrists.\n  * **When it runs:** Only during university term times, Monday to Friday (typically October–December and January–April). *(Note: Term 1 wraps up in mid-December, with Term 2 resuming in mid-January.)*\n  * **How to book:** Call **020 7040 8338**, email **citysight@city.ac.uk**, or submit an enquiry on the City Sight website.\n\n* **Bloobloom**\n  * **Where:** Eight London boutiques—Covent Garden, King's Road, Westfield White City, Marylebone, Carnaby, Canary Wharf, Spitalfields, and Notting Hill.\n  * **What you get:** A free 20–25 minute glasses eye test with an in-house optician. There is no obligation to buy frames, though they do not offer free contact lens checks.\n  * **How to book:** Select your branch and time slot via the **\"Book a free eye test\"** page on [bloobloom.com](https://www.bloobloom.com), or ask in-store for walk-in availability.\n\n> **Watch out for \"free with purchase\" offers:** Retailers like **Ace & Tate** and **Jimmy Fairly** advertise free eye tests, *but* only if you buy a pair of frames. Otherwise, they charge £25 (which Ace & Tate refunds as a 12-month store gift code, and Jimmy Fairly lets you redeem against a future frame order).\n\n---\n\n### 2. Free NHS-Funded Eye Tests (Most London Opticians)\n\nIf you qualify under the NHS, you can get a free eye test at almost any high-street chain (**Specsavers, Boots Opticians, Vision Express, Optical Express, Asda Opticians**) or local independent optician in London.\n\n**You qualify if you:**\n* Are under 16, or aged 16–18 in full-time education\n* Are aged 60 or over\n* Have been diagnosed with diabetes or glaucoma (or told by an eye specialist you are at risk of glaucoma)\n* Are aged 40+ and have a parent, sibling, or child diagnosed with glaucoma\n* Are registered blind/partially sighted, or require complex lenses\n* Receive qualifying benefits (such as Income Support, Income-based JSA, Pension Credit Guarantee Credit, or Universal Credit meeting the earnings/child/work-capability thresholds) or hold a valid **HC2 certificate** (an HC3 certificate gives partial help)\n\n*(If you qualify for an NHS test and cannot leave home unaccompanied due to physical or mental illness or disability, services like **Specsavers Home Visits** or **HomeSight** provide free NHS home eye tests across Greater London.)*\n\n**How to book:**\n1. Use the **NHS \"Find an optician\"** tool on [nhs.uk](https://www.nhs.uk) or go directly to a high-street optician's website.\n2. Book online, by phone, or in-store, making sure to select **\"NHS Eye Test\"**.\n3. Bring proof of eligibility (such as ID showing your date of birth, a benefit award letter, or an HC2 certificate). You will be asked to sign a standard NHS **GOS1** declaration form.\n4. *Tip:* Opticians often offer optional upgrades (like 3D OCT retinal scans) for an extra fee. You are not required to pay for these to receive your standard free NHS test.\n\n---\n\n### 3. Free Through Your Employer (Computer / Screen Workers)\n\nUnder UK Health and Safety (Display Screen Equipment) regulations, if you regularly use a computer, laptop, or screen for a significant part of your working day, your employer is legally required to pay for an eye test if you request one.\n\n* **How to book:** Ask your HR department or manager *before* booking. Many companies provide corporate eye-care vouchers (often for Specsavers or Boots), while others allow you to book at any London optician and claim the fee back on expenses.\n\n---\n\n### 4. Charity & Urgent Eye Care Clinics\n\n* **Vision Care for Homeless People (VCHP):** Provides completely free eye tests and glasses for people experiencing homelessness or staying in hostels/shelters. Their main London clinic is at **Crisis Skylight (50–52 Commercial Street, London E1 6LT)** on Wednesdays (12:00–16:00) and Thursdays (10:00–14:00)—book by calling **020 7426 5650** or emailing **london@crisis.org.uk**. They also operate clinics at the West London Day Centre (`W1H 1NT`) and Doctors of the World in Stratford (`E15 2NE`).\n* **Urgent eye symptoms (CUES / MECS):** If you aren't looking for a routine prescription check, but instead have a sudden eye problem (such as redness, pain, flashes, or floaters), you can self-refer for a free NHS appointment at a participating London optician under the **Community Urgent Eyecare Service (CUES)** or **Minor Eye Conditions Service (MECS)** without needing a GP referral. Contact a participating local optician or call **NHS 111** for guidance.",
+    "citations": [
+      {
+        "url": "https://citysight.city.ac.uk/eye-tests-eye-exam/",
+        "domain": "citysight.city.ac.uk",
+        "title": "city.ac.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://citysight.city.ac.uk/",
+        "domain": "citysight.city.ac.uk",
+        "title": "city.ac.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://studenthub.citystgeorges.ac.uk/news-and-events/news/2025/october/free-eye-test-on-offer-from-city-sight",
+        "domain": "studenthub.citystgeorges.ac.uk",
+        "title": "citystgeorges.ac.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://bloobloom.com/stores/book-appointment/carnaby",
+        "domain": "bloobloom.com",
+        "title": "bloobloom.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.theindustry.fashion/bloobloom-strengthens-london-footprint-with-new-notting-hill-store/",
+        "domain": "theindustry.fashion",
+        "title": "theindustry.fashion",
+        "resolved": true
+      },
+      {
+        "url": "https://bloobloom.com/stores",
+        "domain": "bloobloom.com",
+        "title": "bloobloom.com",
+        "resolved": true
+      },
+      {
+        "url": "https://bloobloom.com/gb/pages/home-try-on",
+        "domain": "bloobloom.com",
+        "title": "bloobloom.com",
+        "resolved": true
+      },
+      {
+        "url": "https://bloobloom.com/journal/say-bonjour-to-our-new-store-a-love-letter-to-spitalfields",
+        "domain": "bloobloom.com",
+        "title": "bloobloom.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/opticians/jimmy-fairly/london",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.aceandtate.com/us/faq/eye-test-and-prescription",
+        "domain": "aceandtate.com",
+        "title": "aceandtate.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/find/free-eye-test-over-60",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/nhs-services/opticians/",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://opticians.asda.com/having-an-eye-test",
+        "domain": "opticians.asda.com",
+        "title": "asda.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.feelgoodcontacts.com/eye-care-hub/eye-health/how-to-get-a-free-eye-test",
+        "domain": "feelgoodcontacts.com",
+        "title": "feelgoodcontacts.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.opticalexpress.co.uk/eye-health/nhs-entitlement",
+        "domain": "opticalexpress.co.uk",
+        "title": "opticalexpress.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.england.nhs.uk/south-east/wp-content/uploads/sites/45/2019/02/290226-NHS-GOS-Sight-Test-and-Voucher-Eligibility.pdf",
+        "domain": "england.nhs.uk",
+        "title": "england.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/home-visits/request-a-free-home-eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://homesightonline.co.uk/nhs-home-eye-tests",
+        "domain": "homesightonline.co.uk",
+        "title": "homesightonline.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.treatcompare.com/eyecare/eye-tests",
+        "domain": "treatcompare.com",
+        "title": "treatcompare.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.moneysavingexpert.com/deals/free-eye-tests-uk/",
+        "domain": "moneysavingexpert.com",
+        "title": "moneysavingexpert.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyenews.uk.com/features/ophthalmology/post/vision-care-for-homeless-people",
+        "domain": "eyenews.uk.com",
+        "title": "uk.com",
+        "resolved": true
+      },
+      {
+        "url": "https://visioncarecharity.org.uk/clinics/vision-care-london/",
+        "domain": "visioncarecharity.org.uk",
+        "title": "visioncarecharity.org.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.vchp.org.uk/clinics/?scfm-mobile=1",
+        "domain": "vchp.org.uk",
+        "title": "vchp.org.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://allhealthandcare.co.uk/providers/W1H-1NT/vision-care-for-homeless-people-west-london-day-centre-TP6EK",
+        "domain": "allhealthandcare.co.uk",
+        "title": "allhealthandcare.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://thehaveringdaily.co.uk/provider/vision-care-for-homeless-people/",
+        "domain": "thehaveringdaily.co.uk",
+        "title": "thehaveringdaily.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.kclnhshealthcentre.com/news/nhs-local-eye-services-self-booking-available",
+        "domain": "kclnhshealthcentre.com",
+        "title": "kclnhshealthcentre.com",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "free eye test deals UK 2026 Asda Optical Express Boots",
+      "\"free eye test\" London \"Ace & Tate\" OR \"Cubitts\" OR \"Bloobloom\" OR \"Jimmy Fairly\"",
+      "\"Bloobloom\" eye test price 2026 OR free",
+      "City University London free eye test clinic",
+      "site:bloobloom.com \"free eye test\" OR \"eye test\"",
+      "\"Ace & Tate\" eye test price UK 2026 OR free",
+      "free eye test London non NHS specsavers boots vision express",
+      "how to book free NHS eye test London",
+      "NHS free eye test eligibility criteria UK",
+      "\"Vision Care for Homeless People\" London clinics",
+      "\"Optical Express\" free eye test 2026"
+    ],
+    "usage": {
+      "inputTokens": 239,
+      "outputTokens": 4210,
+      "reasoningTokens": 2335,
+      "searchCalls": 11,
+      "costUsd": 0.1859335,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Where can I get a free eye test in London, and how do I go about booking one?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "In London, whether you can get a free eye test depends on your circumstances, though there are a few places that offer them to everyone regardless of NHS eligibility.\n\n---\n\n### 1. Free for Anyone (No NHS Eligibility Required)\n\n* **City Sight Eye Clinic (City St George's, University of London)**\n  * **Where:** Northampton Square, Clerkenwell/Angel (`EC1V 0HB`).\n  * **What you get:** Free comprehensive eye tests and contact lens assessments carried out by final-year optometry students under the direct supervision of qualified optometrists.\n  * **When it runs:** Only during university term times, Monday to Friday (typically October–December and January–April). *(Note: Term 1 wraps up in mid-December, with Term 2 resuming in mid-January.)*\n  * **How to book:** Call **020 7040 8338**, email **citysight@city.ac.uk**, or submit an enquiry on the City Sight website.\n\n* **Bloobloom**\n  * **Where:** Eight London boutiques—Covent Garden, King's Road, Westfield White City, Marylebone, Carnaby, Canary Wharf, Spitalfields, and Notting Hill.\n  * **What you get:** A free 20–25 minute glasses eye test with an in-house optician. There is no obligation to buy frames, though they do not offer free contact lens checks.\n  * **How to book:** Select your branch and time slot via the **\"Book a free eye test\"** page on [bloobloom.com](https://www.bloobloom.com), or ask in-store for walk-in availability.\n\n> **Watch out for \"free with purchase\" offers:** Retailers like **Ace & Tate** and **Jimmy Fairly** advertise free eye tests, *but* only if you buy a pair of frames. Otherwise, they charge £25 (which Ace & Tate refunds as a 12-month store gift code, and Jimmy Fairly lets you redeem against a future frame order).\n\n---\n\n### 2. Free NHS-Funded Eye Tests (Most London Opticians)\n\nIf you qualify under the NHS, you can get a free eye test at almost any high-street chain (**Specsavers, Boots Opticians, Vision Express, Optical Express, Asda Opticians**) or local independent optician in London.\n\n**You qualify if you:**\n* Are under 16, or aged 16–18 in full-time education\n* Are aged 60 or over\n* Have been diagnosed with diabetes or glaucoma (or told by an eye specialist you are at risk of glaucoma)\n* Are aged 40+ and have a parent, sibling, or child diagnosed with glaucoma\n* Are registered blind/partially sighted, or require complex lenses\n* Receive qualifying benefits (such as Income Support, Income-based JSA, Pension Credit Guarantee Credit, or Universal Credit meeting the earnings/child/work-capability thresholds) or hold a valid **HC2 certificate** (an HC3 certificate gives partial help)\n\n*(If you qualify for an NHS test and cannot leave home unaccompanied due to physical or mental illness or disability, services like **Specsavers Home Visits** or **HomeSight** provide free NHS home eye tests across Greater London.)*\n\n**How to book:**\n1. Use the **NHS \"Find an optician\"** tool on [nhs.uk](https://www.nhs.uk) or go directly to a high-street optician's website.\n2. Book online, by phone, or in-store, making sure to select **\"NHS Eye Test\"**.\n3. Bring proof of eligibility (such as ID showing your date of birth, a benefit award letter, or an HC2 certificate). You will be asked to sign a standard NHS **GOS1** declaration form.\n4. *Tip:* Opticians often offer optional upgrades (like 3D OCT retinal scans) for an extra fee. You are not required to pay for these to receive your standard free NHS test.\n\n---\n\n### 3. Free Through Your Employer (Computer / Screen Workers)\n\nUnder UK Health and Safety (Display Screen Equipment) regulations, if you regularly use a computer, laptop, or screen for a significant part of your working day, your employer is legally required to pay for an eye test if you request one.\n\n* **How to book:** Ask your HR department or manager *before* booking. Many companies provide corporate eye-care vouchers (often for Specsavers or Boots), while others allow you to book at any London optician and claim the fee back on expenses.\n\n---\n\n### 4. Charity & Urgent Eye Care Clinics\n\n* **Vision Care for Homeless People (VCHP):** Provides completely free eye tests and glasses for people experiencing homelessness or staying in hostels/shelters. Their main London clinic is at **Crisis Skylight (50–52 Commercial Street, London E1 6LT)** on Wednesdays (12:00–16:00) and Thursdays (10:00–14:00)—book by calling **020 7426 5650** or emailing **london@crisis.org.uk**. They also operate clinics at the West London Day Centre (`W1H 1NT`) and Doctors of the World in Stratford (`E15 2NE`).\n* **Urgent eye symptoms (CUES / MECS):** If you aren't looking for a routine prescription check, but instead have a sudden eye problem (such as redness, pain, flashes, or floaters), you can self-refer for a free NHS appointment at a participating London optician under the **Community Urgent Eyecare Service (CUES)** or **Minor Eye Conditions Service (MECS)** without needing a GP referral. Contact a participating local optician or call **NHS 111** for guidance.",
+              "thoughtSignature": "EvwvCvkvAVjVB3uM2ptowlHH/img/oM6tAmjZ1RB1amcVDR1MAcsmQlnLm/5w+F/JQhLepDocSWeX2f3F+GGArF1z0Xh8ryFKX2szStOUo8xRPy3TY/E2ZH0Mzo1/bMfHepZfCw3/kJpm5Pz9J9kaORTgw3f7ZjwmyYQoY4xkeaqL7N2mNLMpMp9J3s8udYGkcK6YyAfkz97n/dKIO7d5wG7FeQy+MZKlhOVFZipij9Tw6THiumUtDM7Z6Q06Gb6qawNLKAkt/MRgWgFXUDedhHQ5EeSt3el16vXzwu/NoZUmMOOeDbpjWlG5xMMlOj/SZIMVd8tjYBZp9ZP0a14w5UEa9FxbKT4abAz4Y0m0CPaYzKO6I60+yCVEk7lulEgQiLf8jS3o34fyD+bHfW8DTrXQtPTQzfpWmXcDYNl7nZAf79ZeNQ+BFPmKJsCc+9+2IwHnvo4WZ2w8Y5BRY9O67nic/xGj8nGJ8Io9AUM0+M1tMuIwAhb8cHX0ndolqY5HJoFpsvFqRyxpGsVn5rJehE7aTL2+Hu1QQi+q3g5YECtbiS2jbCupLHMw+RpYQw7OlcEC8Cqx0D2VI0+RNEMxUnudb470WLNLsMulxMx/gUp2DQP4xLISn3zpKGd5uVZZCG5/TnevQSbSh+Q7JIrDd1FfN7ylSedD/j1ZaE1DNaI9X02tKadhKLW4Cd1+3GW+I+krnEK/qBPfBKuyTd8bguCQrdxjoYuB3kq8Ji6MdDGSl13mxAWoEuFnwhmJ0lttcvVrk+WreXPlFir7FIxne8+IdxHZEH2cb8YPEdC59tc49r8J87wrmUNgDRXDRCbwFpGaDUXlo+8tgS6Nwh/8fVDtrl1VO0DRxjOxfbMJh3W2Jo5hch79uR4UapDZ8deIw1+5Ae93q+m15eSP1NReZi7iZgNB8fDD4RlLfwi6/D99UCyjwloBPc9GUUW1npTKyVH/Twi2dDf7oXtYjYO35qHbS4l6qS3bntB4pA+aSzkd5ZFRkWlp8RWNpy8pPMJ3SzM7M/ynzQfVUrThwDx6YMTAikyjij84MDa8z4B1aCcGATibAL2GTzCxWEpafk5n3ax87qwitXLsS4lBlMBsGmp163z84GLsy/yaiFupt5LV5po0LEbwWulj3r9eqUhyQr0d9gXQQzJb0DaLT8JjdnfGfMgiva+kFQgy5tM1wlN+yNzAEVaCA8DIv/qdVx3R2gqHDLsMznWs8JtptySO+RU8bOs1MHu2gTIJSwWnnw4gWWm8uEXrkAj8wSQPN2lyx79RmAikiY8FvIXONrjoTncmTW677bVhfbs5A/m6YvWFoVQd1XGYHd9co1p/r1pkesMfKMzYXl0SjixXfU54S5KwiGdvHzER66UCCCcJY+niX3LEmzExPpwq/3o1pFgNFVZ0wZnvaSFO7H6dqekzJtL69olTx8o3qUOcjpfM3AYMAMgl3x+IerxVHYQApmw88v4UcsM/+MHVOps4oUahBz1IWqB2scz7Irs6memqlGY+2WcNvLUyJOhvJkZ6daPuiUx5vRWRXCbQ0Ju3z+cc4gfz3Bauc86BCQaraz+H+K3EmLwhkJ/2Ou6CLeutSdHi6YmyJkPOxVN0JQkvv9bad1gUX6Z5WMIzUduNueSU28xoI4dzPhtCi50ky8TH34gopMe8aXwpKfBv3of9Mm4ZuK6rp0xP6zuej1sbR4o7PfO7d6ZWmgS1PfuspwdL6sVHo2wRnRjlb9xsbCfiWLEOuXxC5t+Nse/YYI/vg8Q8iZf2P1D9DUKg+pl4NuEuWhQyzvwmffggj5jG100dAuE89btl01jAa22S1WF0XI7zMVLuu3YznMVZhC79YGercG/91bbwlmi2ixIKsoVKjo5ihgYy2wflSD82GHBw4wzpK27PYZqMSiIb9iE11buKvY0wbKOyqjZRNYaqUFM0qCnUT9inZ4B2KPn/F2NLI3arFN0J80aGZIqKGO7Wjdj+FNlyfe/fawQafXKnh5WNFrb2i+ApuLQn6jpLVSDyknexhppm0N2lQ9J6fh0AVRA7Odemag+SvEAODlKlGUY9MJTpeEzNjMqwGoJjEA8kE0Xdj0paQWTcLmqt7JqvOFd/q8BcepZOknsCt0j85rF+7dnqPjykRntYlZcjecZsxqx2x+JijeEkzxQYLGNdIuP61yMW+z7/Djzn9m2tcxIU3q2DCoxxbvL2QvjtsSoO8A/1IXtOpdqKTGcwvx3rVuwNOm2U61r1dMrTYO/I935gZiYUn+8piZ2JcWq9SR5huqrtxtl2DhbL4x8Bg80wwCq4DDFyqXIjITJFGJr+JkBw8eWUeW7ic/FPuB9KUxcgcYVIjNV0jIcBYHU+l9nC6ayBIcRTbeD0R3Jygm59Alimd/iEFTBBTwQDp3LOeZK3011EZgqXEXdzjqAuZNgECsVEbwAJTgU5n31Ms3dQXvMSEUZj/NItIQIFGbCx73PEaO6/AeV2cUff6CkMNwWBkdMiF7QkW7oXAtA6DUMvxdlhftk6G1xRN6sBzvEgSckXbsUWb6ro6qrc46NmeHySCKZrcmDVTTlNbudwNil9f1gEbwtsM2DOBGg7If/kDRjD5rSrSoXV1ZkoqS/r2mGUy4kI88heFxZpNsXmoKlKpKuIZswynf0KdDATUdY/zR/XUm6/N+SWqrRYZ8yp23/T2NAVchfRGLRkjMDZnBvqjYj7k2O4l/VXfESeqz4WoKdaz82SRClpuYArqBqMC0aKNowDWrdQfbBsMNPj8THikI+hKxUTuNOuitouqstqPX7d3m/UlGskLMxvcVwwIv0Ti8uKA9ic1VwxNH0uykDkEpOHG4a8fBgk1YNmJMRnKv4vjV+2mCGod5ZDWFUBtO4nD+WYa251iiDcYTexFOy+oXmSUESg4DsDBdRxtIN73PehwhxKPRXCMjhS/wu2BKy+2E9EEWg+edtOvBYfLXV0WVOxFTdCE7zYsqWU0dS4iE+wSaOEINdr/n17ujg0NaJ6DI28nJ2zI1vEgiRJQ1kZ9X3GSqxWS/JcUaHhBThH7GbwPzue1XErqpLP6QqrA5Vge/tduMmRyAvV52DCVerAEidePDZamv1Szq5GZnGfkO9NIlLmKLTZ3l2hqT3k7jf08kGhSGdN7EmpNfriSMsqGuDqSeiluJFdT2dFIj3Vl6HKnAo6sgIXRsvOUuYH+4IP08K5imqGWoXfvaAsDkRoHviiHmKDIaQ6uIIPcX7kR59YeMznSK1Ov1nhSbnCm5ampVRYjEqIKjft+84hTOx84xA/+PXqylaabtDiO2eJfN4Atv6mP97QqJfgjHvQKwswSfvKpO/YNrkdplacRni33qc3SRlueFVRUd0G8VpaMCtykjWWCHD/M3eh7BmAKyzpUy3T1WZSE/o8ah7wR01yhbeJ9zske2K/lTDcQUIWQnp9MYWA3QNRGkmg3+ih5Mt82bnihzdkuWrz88LkCMebRf46n+jUDMEB2VaQ/bsHjQdymXk7OUgnhLVZXlZnZbje3xQzdyp3U8EIJD6EcmNBQ89j3e5o9guwrY1Do7MLeOJq028frU3ysUoJxHYLbKDqD6anKJvRVzqv2SdWOg6YwtEpVCtfltPj5Jg2U46cazFxjGNZp/5dnQYcV8BOCvKHp47eQDOHiyNmXgsoFSKjA/daEwySTEk8GpGq/oNpQKvcZNvBkM5od/1gyhYyBIwjP1j3OFEfK2UUDJfZGJGGvCQxmJEZoalNSfhdmWHuVVZ787qefvKobe/nk77b7DzSVk7bCMGdU0zMcuQZI2sG6SIbfKsyQjpinBwcJHy6oG0yRlXFHPiGmlQbX4tsoW5tSXbKkSuZbzSpKHjMaXJl/g58rii0k5cIXY2u6fq49DhJmYXqWYAQ5y8KyLoUkWGO2BB87LGLOotKrRrukuLwmVXpYvsMPZYvG6gRGRJ7cKuRmipslF1WuWJq+KfI6tr20KskiVpXyDb9QJnuNZx+4UEKu/UXqyEf5AIfeEzaIwfndoQ7aWsb9G5Bas11ccaUsmP04zSqBODR2fShLTNtzOOcfW5eo9z0KKn5LLgVTulShv/e7nRxxjrce/Z4RS0cXFFFDWgEIgEmKu1NZvEuEnGzomnlAxdRlhHLKQU5rzKTpECzWhSPAbbIKQ4N3X4gcOGUn1Aki1LfpCOX1b4c3e59cnnxaX2xHykIQ7yJqE6EOGUyWtxvIAJRb2qOvczEeH4ycBEEPK+T646O06cI8YFq1KAKC32AssADRbKYiNw4ohIiswQge3y18J6SXUr24FcAgR51fB/ZYI2Zuf4I8mDQ4jfpfAf1ffopKF1gbt+OnM8bEj4rVOuCW1CqbMOTXDHg1yTkMpGXF2XZNS8rskfFPuSybHPAuFOWc4qBCiGbVlwK4pEKPygXr6ugbNmQ6M/38vZarbxLliniYGtzJ8MEe5A8oTax8UzuyyvFAofsgMlFDmqfh7nDaIPOOOPXGSzhxVGvrf48Zhx5wb1WlNNNT5dIe0qcOSdsBJYmD6roslodXUINMLoctibuNmaY2xY6zhqVD2vCOy2P3TjAVvyD3KuG7wRVstyPXlxcF4sZuwyWVAR/ddHPYMXyakIr66f9QnEyl235lMQROJAX+l4DNcn9dBaYvT3U9wznd0HBzaLl4pq9TdBuRUJIMa93MTjNNYNvkEH4Y8om3G7PylVoDwWyUZKWvIcrMQcBDUzC4sNFGWiORH7nNDFeFMcNk83Zll9kTlSG5tc2PSv40chUuB1+E8Sg2X2Veyxx6b/ifSJCHjUT1y/6pI2BPwr5DlR6NF7QRIb2J+OYqb5dwEuwtFH0D9kF9LH5+X/FgH7EmNT5UIejrypC2qQV8ARcj7fcSZmKkUYL14LTHyJF7jKQW8LEwkZGEf6ZR6E34G8ApP6uaOiUBerIOG3zvPWiJPPXntOlvZJpLyqSU8alNS8BVFXD3U77MY71S3imDV16C2bNbNG1pDEzlYMnG8Nj6p9mkyG/aEY08vqht49MTxgRcg/DcdRsKsmKpxQeL1YxHed/UKyhdOOVJ6+LXsJju4hS38ZWSl9AfNX4p+/nfNwKDdzC/94b0yzabe66u5QFQHzLWKslIK6bqhD01/Q4Ga55XBy4PMGOr8ZgPINihjOSRfBITiKzbw6THiG4e0fj3ADpdsQbwwVKJtSehMBJ6Fx+uGigjirrhhS2YVBduxSpe44GtH3+fPXpS1CEztSvclGCNKkJFO80DWannmER3F6LpyH+ssk79SqPRg57Q5MY523xmTwrMmKcW0jY0jjhOcMcnvpzDRFAJFdRYsi7d93NFciGjH+7Mp6q9NhGtMmIequr1+GxU3Mt9+bIxmap1xBxCwGPk07ipSut3GQgVTb68xl71ZrC0GkY/XD41KPOCayeBJ9ZtBMy+D6uSAr/CDI2PPeoLdMsh5sR7D/K/NSWj9qxzXKK7mxysuAkmcpw86+6AlPd5V2Rz3m6onI3K/AkzV1e0/fwAdyinmt7CYCeSYA5btBE5QsdifVXCKgNL7DqShWZUKt+Fof1urRRk/3BMYAgDk8aptTLqS83xycAWFAExiCmnVD07nAleJXhoYN4sbEC68i/QjqKXW7lhgvYco7e2VyYKp+o9j/xc+rnN3pfipHcRgFXjdocwHKVZZ8zokXLV5EIZhKzyWq/bkQqAGfZ1jmymqLe4ungsDDpJck50ueYOyKx05MPK3XwGPcaH2l8gR8YEtCuH17FYlAUZe/uCyOdEKW0eIAutsWUawDknAgp11suk7ZnnQ/Bm21vY2yE4oe9EgWT8rM5JYiGTwHtrW2QwKmteKnB2ChtVxUSEycVFYbZZqSEvktnlwPdl+o+9931ekJ/84nE7+fp7sexOf8bN8GoweMLtDnwDeRdUEXBV8WksLeIu188549JoJ3w5MVN8A0BD6IFlRYExNewJq7MIpSI639oY+t5YVTT7CRifpCPfY6HyF4nbcVnZiyPHfsGQ5pWhxaINuY6cQxLDvviRAEKxJkBlyh51wZ8qY5yQG9T5NIpkHEaaGREzWdVZOSEsRAAk8Ig9MaSfhEm8/qtTuyp7MuePqYxOgpxMvlcF0uIcgBMyboYg/WXiXNkT/tL35lAI6coFP/nPaVYXipF8TdcTsnHeKpf2mgqN9JiAyfJsW0BwH5jG0RyCShVqL2z4Oj79+oO/vo7u17+5+yrsyveDfhPJX4l56wySnCUr0+yPmxY0i8wL8D06XE0YZyrlA69O4GQUYgvTAXqC1wFwIpizRIzRWPyzg+qanL+wYUUKcMM0+jkqtFuSXqpZ8vjfGYg7lBnbCbY1FJ3LkDFaJfCD/mdHDiaB9fFtfHXHGWSLYgTXcG+PMhmGhNkPQknHmfO73Jr4LpHRrXFN8ItpqmbPC0LmajhMdj8hiqaI/Eaw3oX2FbWVHB7pKpHcfmD2rdC5dstRw3VVk+WeHF1NBkX4Mlstzc7tATD06mJ9byQSyxEpOlC7iZmefY1+DhVWJIjl9azVN++2nAaExa/U8a4JReDDpSuO6/ob2OH6q9PwZ4wI7eFbV/Ui450BqIHNzLKYsOgrQS44CMky4p9ZBf6fm8ofKTkkh1o5TjBP0LNieUSEXO0o1rSz7d4ZCUgjA4M+fxAb5kUkrwWAy8b3BqQ4G8JVE0mtjMlN4Tu0gRvLTURXOiTcCJhnmxYis8rvTUy6zq9YTc7aOTugsQg5ujBWHHE/to14rlJzSi+cFxi0z6OK2L3qMKQSRHIoYgeyDH+I/BNlXIAMwp2T7Vdun5/ZSsSJgUnsuxnisVuYMj92lY+LH2zTpLgIcmzZDqLVBWlc+vrqJInHZyhwG6XOFWPN2s9OTHlr0BCBRGV33Im6eP2zpH6jFk6wRAYPEQ0C/ignFdnPZ/TteipLqvNQHfwLehEcSK0/wPPFDDm1xsi4vdyrA2nknVixFJ0KoUz7DVBWRZNXh/sORYbrVSTf4U+hfsnPhS8QA034NWMlZWciNQdDHypnlq/B7R2o/ri9y/+j15XepLOZgEf0vv41IgBNO3L4GAua6K3gg/Ik1uLrMEOqFm07zWMhsC18rMSeVGPUMTM4EpJ+cLwrgeyyYSMbrOTjsaeo896v/lNqmAAxaZfwhPqawgzl9hrmQIvL4lFtQQSo/7CWDab4nkbk5mEEC7UsKGYvn50eeC2YhVWRJ/4jPgsuoP97HqMF1NbN7PRoiF9z/3ABXMONracOPg1cAGgSsluzEirzD18JDHDM9u2Amep/AmxJ4olcZ0DUlfAur3Ahqq5YmCMt+F1Gp5ZIh1mwNeZDbnmP6bC0em1wKSk/rH1+YKf9woNio50cQsX62LEmzIB5MUiwrsCpP7npOY9ckwdV97JEAQcAwW9rbb9Imn+nMENpqUwrordpHEyfPKVXDhuXQ+RExUsDiuoECvn3YaSYJavccpcYFcSz8JLaoNFgewT843JGcr9EVv4MEm2dxN2S0nQ5gscfRDCDJyXmv+9CzENJKgbxkGTHZg1UROVDT6PSvq9TnSX5EpJG3ZOxbC4+DN9MqsuCvTSJ4AWqwKfimeAD0Kx26e6dxFdHWniV53twublMHkE7J1Nex1Iu8seprIlbyQARo3Nwv6K/CbykovnEs9/qGPpicybJL7+gzOx0bPbNuTgV6Eh0KZX2WNDG3esryNChiB9INAfPZ4ACccj88YutSBj2zRABjJGVPy3xF1QBOlQSN5pG/LVy4HGDPpUbZ7xrV69cA6MI8Gj2YtoZNZQiVM7JXVfZIa8xt5De7F10CXuS/WhT0jHi8mM70789CjjiFE0d6gGtLj4gT37CMo3EZ792Q88TGbiGwkKmyZmLHRDJVfW5AdGYuokXKdOw22hBtk79Hq6Fzn0bxCLPEv4W9C2Ar9xzEMkBftjixCQzVBj0KbMLHQTc2KBSe5O7Au5LRGpgGNFSLXc51K9gX63KMmttjgrWWr4fXhUOUDDQlGbNsQ0J0u9DhLBlhOPtj5n7RtINoyckKvJGDLtpzX0iwAmkGXDFg+POjcX+g2Vr+hDYPrhRF9FXlPUTrdvVxyh3/fOQw/YEgqUMVgDp/EUbeU5F04KDOHO1OJFdvh47rZ/enfHX1+1p0ByOE7TF2ZJTQlDPdr7MO4Z1YfTsbwSnFUykm6JZylR533joxXSZ9HbUIB0TFVkCzp/fbYGQiP1VlHfojQ2JNoXII="
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:06:27 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=30360",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "In London, whether you can get a free eye test depends on your circumstances, though there are a few places that offer them to everyone regardless of NHS eligibility.\n\n---\n\n### 1. Free for Anyone (No NHS Eligibility Required)\n\n* **City Sight Eye Clinic (City St George's, University of London)**\n  * **Where:** Northampton Square, Clerkenwell/Angel (`EC1V 0HB`).\n  * **What you get:** Free comprehensive eye tests and contact lens assessments carried out by final-year optometry students under the direct supervision of qualified optometrists.\n  * **When it runs:** Only during university term times, Monday to Friday (typically October–December and January–April). *(Note: Term 1 wraps up in mid-December, with Term 2 resuming in mid-January.)*\n  * **How to book:** Call **020 7040 8338**, email **citysight@city.ac.uk**, or submit an enquiry on the City Sight website.\n\n* **Bloobloom**\n  * **Where:** Eight London boutiques—Covent Garden, King's Road, Westfield White City, Marylebone, Carnaby, Canary Wharf, Spitalfields, and Notting Hill.\n  * **What you get:** A free 20–25 minute glasses eye test with an in-house optician. There is no obligation to buy frames, though they do not offer free contact lens checks.\n  * **How to book:** Select your branch and time slot via the **\"Book a free eye test\"** page on [bloobloom.com](https://www.bloobloom.com), or ask in-store for walk-in availability.\n\n> **Watch out for \"free with purchase\" offers:** Retailers like **Ace & Tate** and **Jimmy Fairly** advertise free eye tests, *but* only if you buy a pair of frames. Otherwise, they charge £25 (which Ace & Tate refunds as a 12-month store gift code, and Jimmy Fairly lets you redeem against a future frame order).\n\n---\n\n### 2. Free NHS-Funded Eye Tests (Most London Opticians)\n\nIf you qualify under the NHS, you can get a free eye test at almost any high-street chain (**Specsavers, Boots Opticians, Vision Express, Optical Express, Asda Opticians**) or local independent optician in London.\n\n**You qualify if you:**\n* Are under 16, or aged 16–18 in full-time education\n* Are aged 60 or over\n* Have been diagnosed with diabetes or glaucoma (or told by an eye specialist you are at risk of glaucoma)\n* Are aged 40+ and have a parent, sibling, or child diagnosed with glaucoma\n* Are registered blind/partially sighted, or require complex lenses\n* Receive qualifying benefits (such as Income Support, Income-based JSA, Pension Credit Guarantee Credit, or Universal Credit meeting the earnings/child/work-capability thresholds) or hold a valid **HC2 certificate** (an HC3 certificate gives partial help)\n\n*(If you qualify for an NHS test and cannot leave home unaccompanied due to physical or mental illness or disability, services like **Specsavers Home Visits** or **HomeSight** provide free NHS home eye tests across Greater London.)*\n\n**How to book:**\n1. Use the **NHS \"Find an optician\"** tool on [nhs.uk](https://www.nhs.uk) or go directly to a high-street optician's website.\n2. Book online, by phone, or in-store, making sure to select **\"NHS Eye Test\"**.\n3. Bring proof of eligibility (such as ID showing your date of birth, a benefit award letter, or an HC2 certificate). You will be asked to sign a standard NHS **GOS1** declaration form.\n4. *Tip:* Opticians often offer optional upgrades (like 3D OCT retinal scans) for an extra fee. You are not required to pay for these to receive your standard free NHS test.\n\n---\n\n### 3. Free Through Your Employer (Computer / Screen Workers)\n\nUnder UK Health and Safety (Display Screen Equipment) regulations, if you regularly use a computer, laptop, or screen for a significant part of your working day, your employer is legally required to pay for an eye test if you request one.\n\n* **How to book:** Ask your HR department or manager *before* booking. Many companies provide corporate eye-care vouchers (often for Specsavers or Boots), while others allow you to book at any London optician and claim the fee back on expenses.\n\n---\n\n### 4. Charity & Urgent Eye Care Clinics\n\n* **Vision Care for Homeless People (VCHP):** Provides completely free eye tests and glasses for people experiencing homelessness or staying in hostels/shelters. Their main London clinic is at **Crisis Skylight (50–52 Commercial Street, London E1 6LT)** on Wednesdays (12:00–16:00) and Thursdays (10:00–14:00)—book by calling **020 7426 5650** or emailing **london@crisis.org.uk**. They also operate clinics at the West London Day Centre (`W1H 1NT`) and Doctors of the World in Stratford (`E15 2NE`).\n* **Urgent eye symptoms (CUES / MECS):** If you aren't looking for a routine prescription check, but instead have a sudden eye problem (such as redness, pain, flashes, or floaters), you can self-refer for a free NHS appointment at a participating London optician under the **Community Urgent Eyecare Service (CUES)** or **Minor Eye Conditions Service (MECS)** without needing a GP referral. Contact a participating local optician or call **NHS 111** for guidance.",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=free+eye+test+deals+UK+2026+Asda+Optical+Express+Boots&client=app-vertex-grounding&safesearch=active\">free eye test deals UK 2026 Asda Optical Express Boots</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22free+eye+test%22+London+%22Ace+%26+Tate%22+OR+%22Cubitts%22+OR+%22Bloobloom%22+OR+%22Jimmy+Fairly%22&client=app-vertex-grounding&safesearch=active\">&quot;free eye test&quot; London &quot;Ace &amp; Tate&quot; OR &quot;Cubitts&quot; OR &quot;Bloobloom&quot; OR &quot;Jimmy Fairly&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Bloobloom%22+eye+test+price+2026+OR+free&client=app-vertex-grounding&safesearch=active\">&quot;Bloobloom&quot; eye test price 2026 OR free</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=City+University+London+free+eye+test+clinic&client=app-vertex-grounding&safesearch=active\">City University London free eye test clinic</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=site:bloobloom.com+%22free+eye+test%22+OR+%22eye+test%22&client=app-vertex-grounding&safesearch=active\">site:bloobloom.com &quot;free eye test&quot; OR &quot;eye test&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Ace+%26+Tate%22+eye+test+price+UK+2026+OR+free&client=app-vertex-grounding&safesearch=active\">&quot;Ace &amp; Tate&quot; eye test price UK 2026 OR free</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=free+eye+test+London+non+NHS+specsavers+boots+vision+express&client=app-vertex-grounding&safesearch=active\">free eye test London non NHS specsavers boots vision express</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=how+to+book+free+NHS+eye+test+London&client=app-vertex-grounding&safesearch=active\">how to book free NHS eye test London</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=NHS+free+eye+test+eligibility+criteria+UK&client=app-vertex-grounding&safesearch=active\">NHS free eye test eligibility criteria UK</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Vision+Care+for+Homeless+People%22+London+clinics&client=app-vertex-grounding&safesearch=active\">&quot;Vision Care for Homeless People&quot; London clinics</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Optical+Express%22+free+eye+test+2026&client=app-vertex-grounding&safesearch=active\">&quot;Optical Express&quot; free eye test 2026</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9zEbm5nswU9GABib_V80gIK_5zGZJQuL8EIu9f2xOxyThsn5VyCGFEPa8LW-1fJZiyTqjz9Mu5opAvExhUrFi0adDxgtxEqxUcJfTIepaPCoXus44DoIoriXX6IsvT_7j1DgX4w==",
+                  "title": "city.ac.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE224B4crTXKp7euZ7C7gQUhUjv98YxD10sEm6-KV_y755KuEY1US22F-GKSdqCbrSq_q89gvy5t7T_7gWIMFETrPYsxZxBKw34JZv3N71M6iAg",
+                  "title": "city.ac.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlNXNg5EibMz28GmnEcbfSbHfG3byVo4NS3lckROxsMivPlbOu8qU2768wxU6cRKLTvxHh2OK1QKdnOc4rNOZh46Bfg-mvk_IqnIV7gW1mcbnslAGuZV-iEuGv4Q8dbHJU3bDrGi5ySo2BBWYSs-_6W19quHvIhRjldlGpeQx2LUQKWXDmTLkJkzXfSP6xdF8pJdRhppKb9j_DHMpnLMq1i3c1FQ==",
+                  "title": "citystgeorges.ac.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFttG76pSUISOWimGaznba7hn8Pv8XtzavltwtxMjJt1Tur5sLAHsgGuQy0wloAzuu3doBXRJvG3wA1-O2YEwpTzqsSoP8Bm0txzfpBmOMpNKg-ZHlNVi5fAiHn9G20ZgzyQAeYiQmFLJv71A==",
+                  "title": "bloobloom.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_roQiVEKKpd01EMCYprir6ssNcDUrx8xi44B4CogPoVhYIOUefVSv9KKi4ql5EQ8QGgxS3Y0hczqr36-YtJHUe25xQb-bZg-afOiCLCXtZccJX_r2xvAJcb_H6nc-fTlE8wt1204mTyB48xLQW12FaI8FWVgiFyibTuCNIAht-A5Tb0z_zkumc0JKU8GctnKDJe4CSp-ff-A=",
+                  "title": "theindustry.fashion"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBq_hFm_W7mJeJegjhA6lCPLcuRN8mnD_HgmCH-W-Pt87AdkQSoSERYKUEtIm78S2oMs56BizC00KdOULPRgRNdOA4_BazAsaThk2a9rzGx3Gg",
+                  "title": "bloobloom.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbARQu_nERVpClcajK9OYAXGb4-xw8B6z8RfjnTr0kB-TqMMplIW78606qHED3gUBON7SBwa0qlUe0VB2rWfj94994pSLOlGelX43tmcxg_vj1HLRnikr4dJ9rhMrPWYU=",
+                  "title": "bloobloom.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGueB1Tayb_FxwtnTJ103AJxu-vxr65SSMKhQ_in4mOxjPS7uoxL5FFA5WUbMS9D11cFbFTj4zbH6QM7NjzFP0YGcaS_EYUDX6Dd0JONBTO8EHR4wHS-QRETUFQGWU3dRHXL0G-sWXDfYS7jGLnIsTDL7sXjMgW5pUhgn6OP6iazbZjkYjQVGSkvF8fMWCA",
+                  "title": "bloobloom.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGH6AlfoQN3IF02IhzcSjGvBpgEC-13QlC6Z2xZoPRMUiH5Ydw9Y3yX2owO0hDa1Z7tUWNZnVUEX98ElsCfYaT05sXB4vyXpsREKeBsC3LOe9VPQHTOl_C-80gg_n3Dbo9sFA63wQmBRFKWmbIr",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgr3xFKAg9YZcJ5c7ASEpbpnuYweMQVXsVPE-GpWQ6z1Rx8sKnC8pAYytFK6A-A4_nRFxdCg0aaH43d3cT1KbiXOh2iBHJWSQk8m5a8zgQlvfHd5i8n02yAwcQCgdYFRCV_PnF1aX0pI6nOlgj15rwWA==",
+                  "title": "aceandtate.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaFATbMFu_d_QBn56VJbQXKkhU8UR2VdkbZXVLM2K6-6DGDAqjPvVpMSQlyH5BfCaLykbk6xuug_3VkZ20jTCblVOds3HyU9FEyt4NHem5w9yRCDuq6VdsTS6iHj9sNStradDm1BE7JZY=",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBMaqEZJjOwdsgv1bu-Ufffm1ZoKE11q6P5SqMQqUknkozj5v5G4B6Fl4EYTt2Nh1Y4x8pBFJHfNnqSeDd5LA3u1EgXEh2hvFu-I6JLZEbyWFKmxAk7QbQcCR9hPMRkQ==",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJEU6OCnhNeKoS1vbkbHLcknWf6DESPLoBwvGLq19Wg0XTL_H4E06C9f5qZxc59LcdauMllkLYhhOH_p3yhnfXizXmVBntfSUzrZ6dr5ON_05NVbQ_OBnhmwsvINWh_4NWFHA=",
+                  "title": "asda.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD3U0aGDkzcFLWIw4HIXGQDEBNvaEZ6b5wQQHxHteZSo3H4nZVSe4PqjdQxPOYL2epmMYxxmuogdBj3D8NE2BU_6a70XrH0DTEuQk0QaxUflXCNecjreo4tKamdU-AZ_JCHtdmMh8Jj6E9IoC9KFC1VMmFQGRub5KNYkdk4adAnXXW4R9r5_gOcw==",
+                  "title": "feelgoodcontacts.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQVS61xzsBPWi0MjK-Ejyyxw8au6RTIJYpgA4tmdaaqe5bqcUql8hy351bStt5dSd8FwqDzysIOOgwWw3N4z0Vyy1l8OKRmBCO-ZNC-Q6Qi18I_JTDODmwIJVWrlzNESzd0vbkUWo_6GWBYk2oks7KHg==",
+                  "title": "opticalexpress.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8b7q7BqxfDdea4DjM6tKB6iJ7sdeBuyYTdAGinJ611c2C3l9XyuP11kzpuu8N5UEv8jq-FNAkqSqHUKiwl-UlcwMiPEsj2v1GZxLHuONwXJoGod6GHMdaVpyXFu0uukfJiWq3qjPPgXUOUVWWvdlEh62PDqQkG8PGpIdu3LB030IVzeuLHfg=",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRG3VFDeSEf3vilhUeICNX389iIWSFKZ-oHUShsM6KZRPqqLt6GFzuaFOC0RP-9U-wPanSaWSjpt3ssZxvmdjaTSVy-s240fIj8o9NNh5NRdWq8VkTT_3UPCnwMAk3E9HQu24RL0k65qJ5SVVVpdUwH1sXfT4vP8gW0mZoP2GQVOCzGpYWYNe4T1WTe3jvJVEGLy9IfAtx_eNNPACEWwcOfbgF58coAP8fvwk__5Hv0CWcPOU=",
+                  "title": "england.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC5rnRPq3u7RaECBYejAW4Tw893XIt6ZzzGNiuEG1G3OX2kgNQbehsfwPvUt1fmfXl5HB7pGxsT4GkTq-HZBHIVxoNRF4OKtDMnDTU4oSxQP0KYtdHzbgtEBfDR2lT1FHWtXC20LvIKP3UcapJFSEurkenicDck2xkWg==",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgpEF2frRDYwPngOGHkpvzgo84CdhEeqF9ow84t1f4miZAOiY_im32nv-bSfz9VxgBXJF0TxC7mRK0iP6tEGHt23GtaSne_1kYsOXjuODxc6enA1-HYZc7IgiFYrV1MvQ0lbUQcg==",
+                  "title": "homesightonline.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9gsJKgB3pGfzsxi_IDMKbESvmJsl8dt_W0pY2XDeM_TiS08zoBlTr6ioAMBh9Ja5dyZxcqfm4hJ-v32XA9i_L4nTdDcDceOJzUUY2RRDVroRBQ43xMINu27i9i-mEyyq4tG0=",
+                  "title": "treatcompare.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYbLQs9J3nYiS84rp76NLr0UhU2ucfW1ZFfdJigCt0vE135-tQZ1iOHLMVhKn9sqoIIPH6-5rZH-dK-nI5ChH6TMAvsyh2guRCxN_mY2QLJiYcrHvSG5nzDk8I7e9pjxe5d72WJlWX-Lj3bE2tw84=",
+                  "title": "moneysavingexpert.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZjvYeMZUXbtjg8_eG4b9H6vPiMT6tjaKXMWp0vWIL6g2bC-UF_-NKt6SuyjndOHtuEpNwkcU8CjNw-wV-eD9HMfkLpVlUafpreauLkfHlLv3raLejWVWllycCQmE959bc-kNDwQuQV4BV-XhgT1uhp5dpO5vnGpK8M-NKOd8Kc2wrtTcfwmMXqHrG1w==",
+                  "title": "uk.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTVuBgYFjvPQGlHrBAMsoq6CDYhJ2_GV5mt5KVKlnVjXIn0cMG7fmejsDzfAdSGJvxPasYqj9JZD_ynCH_m5pm-HzT4qhcdZcCLf74s4af3oty5ahMGPkWFSQfKCoI0z31-aacrNM9AiG7btvi1iXgtEQ=",
+                  "title": "visioncarecharity.org.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHef1dM51DomImbex8H8OUtXtyvRHzZSfv4J4nT-pvEe2rpu30w1TCqeHJO7toLnLON3h9mgA3akbCwR6kG_o8Lu9shU5oO8wJq_DrOTkQW9yZnhvZ3LTd4cT57K-Ca_m9FG5in",
+                  "title": "vchp.org.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp5fP1iw881hTZygED9S4Du8OmiG9LZRJzTh37GAKJTC1rrsQew5Wb-8E8xuE5JVyAAkt17k9mAodyJpUvGJNwJfDVTXSPGdygqeQIAXqgTtPJkbZj3JDdI3zZ4x99JjROqeUhuR7NqC7isjf1OIo9m6JmaLs355zs7mx0RbGsKdic0ovMIaYvXvQUMVJUZynJy_9qmtv58j5AKlF2qhu4XHqw",
+                  "title": "allhealthandcare.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEctnTT0dVSqjicu5N9WGlUpy4M8rBcNVaWmH1Exfn5C0t8tzEAzmWP5HIMLLkbFm-WsUiYAlG9OU2nQXBP7ro0L7PCaR_MfBpGqwGzjCts3-hQTWbaXmmDpgl7mXKMo_KlbHRJ9rgbEgM09twaBbibCvlXclYtzWdOmpPZ124=",
+                  "title": "thehaveringdaily.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqRJWZDXYFkLme7aG4RzdUgpJ4SKuXwyLKLNvVnGlZZs-4ybJVfnPQ-249SAdsU2-VZKbvba2qTogONVKJhsw7-n3p1KY7Mru0YzN-97Km09AW_KF8wsQcf5F9yleWlxeSeyNdPYV08c6cZBxHri_aDcivuIRpcSXCLogOtFds4canbP7sU-khuSs=",
+                  "title": "kclnhshealthcentre.com"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 229,
+                  "endIndex": 295,
+                  "text": "**City Sight Eye Clinic (City St George's, University of London)**"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 300,
+                  "endIndex": 361,
+                  "text": "**Where:** Northampton Square, Clerkenwell/Angel (`EC1V 0HB`)"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 367,
+                  "endIndex": 542,
+                  "text": "**What you get:** Free comprehensive eye tests and contact lens assessments carried out by final-year optometry students under the direct supervision of qualified optometrists"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 548,
+                  "endIndex": 668,
+                  "text": "**When it runs:** Only during university term times, Monday to Friday (typically October–December and January–April)"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 670,
+                  "endIndex": 746,
+                  "text": "*(Note: Term 1 wraps up in mid-December, with Term 2 resuming in mid-January"
+                },
+                "groundingChunkIndices": [
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 754,
+                  "endIndex": 873,
+                  "text": "**How to book:** Call **020 7040 8338**, email **citysight@city.ac.uk**, or submit an enquiry on the City Sight website"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 896,
+                  "endIndex": 1047,
+                  "text": "**Where:** Eight London boutiques—Covent Garden, King's Road, Westfield White City, Marylebone, Carnaby, Canary Wharf, Spitalfields, and Notting Hill"
+                },
+                "groundingChunkIndices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1053,
+                  "endIndex": 1135,
+                  "text": "**What you get:** A free 20–25 minute glasses eye test with an in-house optician"
+                },
+                "groundingChunkIndices": [
+                  5,
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1137,
+                  "endIndex": 1224,
+                  "text": "There is no obligation to buy frames, though they do not offer free contact lens checks"
+                },
+                "groundingChunkIndices": [
+                  3,
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1230,
+                  "endIndex": 1407,
+                  "text": "**How to book:** Select your branch and time slot via the **\"Book a free eye test\"** page on [bloobloom.com](https://www.bloobloom.com), or ask in-store for walk-in availability"
+                },
+                "groundingChunkIndices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1412,
+                  "endIndex": 1574,
+                  "text": "**Watch out for \"free with purchase\" offers:** Retailers like **Ace & Tate** and **Jimmy Fairly** advertise free eye tests, *but* only if you buy a pair of frames"
+                },
+                "groundingChunkIndices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1576,
+                  "endIndex": 1723,
+                  "text": "Otherwise, they charge £25 (which Ace & Tate refunds as a 12-month store gift code, and Jimmy Fairly lets you redeem against a future frame order)"
+                },
+                "groundingChunkIndices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1789,
+                  "endIndex": 2001,
+                  "text": "If you qualify under the NHS, you can get a free eye test at almost any high-street chain (**Specsavers, Boots Opticians, Vision Express, Optical Express, Asda Opticians**) or local independent optician in London"
+                },
+                "groundingChunkIndices": [
+                  10,
+                  11,
+                  12,
+                  13,
+                  14
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2030,
+                  "endIndex": 2082,
+                  "text": "Are under 16, or aged 16–18 in full-time education"
+                },
+                "groundingChunkIndices": [
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2085,
+                  "endIndex": 2104,
+                  "text": "Are aged 60 or over"
+                },
+                "groundingChunkIndices": [
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2107,
+                  "endIndex": 2211,
+                  "text": "Have been diagnosed with diabetes or glaucoma (or told by an eye specialist you are at risk of glaucoma)"
+                },
+                "groundingChunkIndices": [
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2214,
+                  "endIndex": 2287,
+                  "text": "Are aged 40+ and have a parent, sibling, or child diagnosed with glaucoma"
+                },
+                "groundingChunkIndices": [
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2290,
+                  "endIndex": 2355,
+                  "text": "Are registered blind/partially sighted, or require complex lenses"
+                },
+                "groundingChunkIndices": [
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2358,
+                  "endIndex": 2612,
+                  "text": "Receive qualifying benefits (such as Income Support, Income-based JSA, Pension Credit Guarantee Credit, or Universal Credit meeting the earnings/child/work-capability thresholds) or hold a valid **HC2 certificate** (an HC3 certificate gives partial help)"
+                },
+                "groundingChunkIndices": [
+                  16,
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2614,
+                  "endIndex": 2843,
+                  "text": "*(If you qualify for an NHS test and cannot leave home unaccompanied due to physical or mental illness or disability, services like **Specsavers Home Visits** or **HomeSight** provide free NHS home eye tests across Greater London"
+                },
+                "groundingChunkIndices": [
+                  17,
+                  18
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2868,
+                  "endIndex": 2990,
+                  "text": "Use the **NHS \"Find an optician\"** tool on [nhs.uk](https://www.nhs.uk) or go directly to a high-street optician's website"
+                },
+                "groundingChunkIndices": [
+                  11,
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2995,
+                  "endIndex": 3071,
+                  "text": "Book online, by phone, or in-store, making sure to select **\"NHS Eye Test\"**"
+                },
+                "groundingChunkIndices": [
+                  10,
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3076,
+                  "endIndex": 3189,
+                  "text": "Bring proof of eligibility (such as ID showing your date of birth, a benefit award letter, or an HC2 certificate)"
+                },
+                "groundingChunkIndices": [
+                  10
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3191,
+                  "endIndex": 3257,
+                  "text": "You will be asked to sign a standard NHS **GOS1** declaration form"
+                },
+                "groundingChunkIndices": [
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3262,
+                  "endIndex": 3353,
+                  "text": "*Tip:* Opticians often offer optional upgrades (like 3D OCT retinal scans) for an extra fee"
+                },
+                "groundingChunkIndices": [
+                  19,
+                  14
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3502,
+                  "endIndex": 3739,
+                  "text": "Under UK Health and Safety (Display Screen Equipment) regulations, if you regularly use a computer, laptop, or screen for a significant part of your working day, your employer is legally required to pay for an eye test if you request one"
+                },
+                "groundingChunkIndices": [
+                  20
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3744,
+                  "endIndex": 3811,
+                  "text": "**How to book:** Ask your HR department or manager *before* booking"
+                },
+                "groundingChunkIndices": [
+                  20
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3813,
+                  "endIndex": 3985,
+                  "text": "Many companies provide corporate eye-care vouchers (often for Specsavers or Boots), while others allow you to book at any London optician and claim the fee back on expenses"
+                },
+                "groundingChunkIndices": [
+                  20
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 4037,
+                  "endIndex": 4195,
+                  "text": "**Vision Care for Homeless People (VCHP):** Provides completely free eye tests and glasses for people experiencing homelessness or staying in hostels/shelters"
+                },
+                "groundingChunkIndices": [
+                  21
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 4197,
+                  "endIndex": 4423,
+                  "text": "Their main London clinic is at **Crisis Skylight (50–52 Commercial Street, London E1 6LT)** on Wednesdays (12:00–16:00) and Thursdays (10:00–14:00)—book by calling **020 7426 5650** or emailing **london@crisis.org.uk**"
+                },
+                "groundingChunkIndices": [
+                  22,
+                  23
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 4425,
+                  "endIndex": 4542,
+                  "text": "They also operate clinics at the West London Day Centre (`W1H 1NT`) and Doctors of the World in Stratford (`E15 2NE`)"
+                },
+                "groundingChunkIndices": [
+                  24,
+                  25
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 4546,
+                  "endIndex": 4933,
+                  "text": "**Urgent eye symptoms (CUES / MECS):** If you aren't looking for a routine prescription check, but instead have a sudden eye problem (such as redness, pain, flashes, or floaters), you can self-refer for a free NHS appointment at a participating London optician under the **Community Urgent Eyecare Service (CUES)** or **Minor Eye Conditions Service (MECS)** without needing a GP referral"
+                },
+                "groundingChunkIndices": [
+                  10,
+                  26
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 4935,
+                  "endIndex": 5006,
+                  "text": "Contact a participating local optician or call **NHS 111** for guidance"
+                },
+                "groundingChunkIndices": [
+                  10,
+                  26
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "free eye test deals UK 2026 Asda Optical Express Boots",
+              "\"free eye test\" London \"Ace & Tate\" OR \"Cubitts\" OR \"Bloobloom\" OR \"Jimmy Fairly\"",
+              "\"Bloobloom\" eye test price 2026 OR free",
+              "City University London free eye test clinic",
+              "site:bloobloom.com \"free eye test\" OR \"eye test\"",
+              "\"Ace & Tate\" eye test price UK 2026 OR free",
+              "free eye test London non NHS specsavers boots vision express",
+              "how to book free NHS eye test London",
+              "NHS free eye test eligibility criteria UK",
+              "\"Vision Care for Homeless People\" London clinics",
+              "\"Optical Express\" free eye test 2026"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "Ffgaa9_2C5bM694PxZTaqAU",
+      "usageMetadata": {
+        "promptTokenCount": 239,
+        "candidatesTokenCount": 1875,
+        "totalTokenCount": 4449,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 239
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1875
+          }
+        ],
+        "thoughtsTokenCount": 2335,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "answerId": "emergency-eye-test--gemini--run1",
+  "questionId": "emergency-eye-test",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:08:23+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "For most people in London right now, **pick Moorfields Eye Hospital A&E** (162 City Road, EC1V 2PD)—unless you are right next to Western Eye Hospital or having a severe emergency where speed matters more than a specialist eye unit.\n\nHere is why, and the quick exceptions to help you choose based on where you are:\n\n### 1. Why **Moorfields Eye Hospital A&E** is usually the best choice tonight\n* **It won’t close while you’re on the way:** Moorfields A&E is open **24 hours a day** for eye emergencies. Since it is past 7:00 PM, you won't risk arriving after a cutoff time.\n* **You get straight to eye specialists:** Sudden pain and blurry vision need specialised equipment (like a slit lamp and eye-pressure check) that standard GPs or general walk-in clinics don’t have. Going directly to a specialist eye A&E avoids waiting for hours in a general A&E only to be referred onward.\n* **You can get nurse advice right now before travelling:** Because it is a weekday before 9:00 PM, you can call **Moorfields Direct** on **020 7566 2345** to speak with an ophthalmic nurse—or use their **A&E online video consultation** (open until 9:00 PM) if you are NHS-eligible and either live near City Road or are already a Moorfields patient.\n\n### 2. When to pick **Western Eye Hospital A&E** instead\n* **Only if you are in West/Central-West London and can get there well before 8:30 PM:** Western Eye Hospital offers the same specialist emergency eye care, so it saves you a long trip east if you are nearby. \n* **The catch:** It closes at **8:30 PM**. If you arrive after 8:30 PM, you will be redirected to **St Mary’s Hospital A&E** or **Charing Cross Hospital A&E**, where an eye doctor is on call rather than based full-time in a dedicated eye casualty.\n\n### 3. When to pick your **Nearest General A&E (or Call 111 / 999)** instead\n* **If you have a chemical splash, physical eye injury, or severe pain with nausea/vomiting:** Don't travel far across London—go straight to your **nearest hospital A&E** (or call **999**).\n* **If you are in Outer or South London and getting to Moorfields feels too difficult with blurry vision:** Call **NHS 111** first. They can check your exact postcode and direct you to the closest general A&E that has an on-call ophthalmology team covering tonight.\n\n**Bottom line:** If you can safely get a taxi, bus, or lift to **Moorfields Eye Hospital**, go there (or call **020 7566 2345** while you get ready). If you are right near Marylebone and can arrive well before **8:30 PM**, go to **Western Eye Hospital**.\n\n*(If you want to share which part of London you're in or whether you wear contact lenses, I can help narrow it down further.)*",
+    "citations": [
+      {
+        "url": "https://www.moorfields.nhs.uk/ae/before-you-visit",
+        "domain": "moorfields.nhs.uk",
+        "title": "moorfields.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.moorfields.nhs.uk/for-patients/virtual-consultation",
+        "domain": "moorfields.nhs.uk",
+        "title": "moorfields.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.moorfields.nhs.uk/ae/emergency-care-video-consultation",
+        "domain": "moorfields.nhs.uk",
+        "title": "moorfields.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.moorfields.nhs.uk/ae/virtual-consultation",
+        "domain": "moorfields.nhs.uk",
+        "title": "moorfields.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.imperial.nhs.uk/media/f2shkbs5/your-visit-to-western-eye-emergency-department.pdf",
+        "domain": "imperial.nhs.uk",
+        "title": "imperial.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.imperial.nhs.uk/our-services/ophthalmology/ophthalmology-accident-and-emergency",
+        "domain": "imperial.nhs.uk",
+        "title": "imperial.nhs.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Western Eye Hospital A&E opening hours capacity",
+      "Moorfields Eye Hospital A&E video consultation eligibility"
+    ],
+    "usage": {
+      "inputTokens": 2731,
+      "outputTokens": 3816,
+      "reasoningTokens": 2998,
+      "searchCalls": 2,
+      "costUsd": 0.06071650000000001,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "My eye suddenly feels sore and my vision is blurry. Where can I get an emergency eye test in London right away?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "Because you are experiencing **both sudden eye pain and blurry vision**, you need an **urgent same-day medical assessment** rather than waiting for a standard high-street optician appointment. \n\nSince it is currently Thursday evening (around 7:00 PM in London) and regular opticians and daytime eye clinics are closed, here is where you can get emergency eye care right now:\n\n### 1. Specialist Eye A&E Hospitals (Open Now)\n* **Moorfields Eye Hospital A&E (Central/East London) – Open 24/7**\n  * **Address:** 162 City Road, London, EC1V 2PD (nearest Tube: Old Street)\n  * **Speak to a specialist first (optional):** Because it is a weekday before 9:00 PM, you can call their nurse-led helpline (**Moorfields Direct**) on **020 7566 2345** (open Mon–Fri 9:00 AM–9:00 PM) or use their **A&E online video consultation** service on the Moorfields website (open daily 9:00 AM–9:00 PM) if you live locally and want a clinician to tell you whether to come straight in.\n* **Western Eye Hospital A&E (Central/West London) – Open until 8:30 PM**\n  * **Address:** 153–173 Marylebone Road, London, NW1 5QH (nearest Tube: Marylebone / Edgware Road)\n  * *Note:* Doors may close slightly before 8:30 PM if they reach capacity, though a clinician triages at the entrance until 8:30 PM. If you arrive after **8:30 PM**, go to **St Mary’s Hospital A&E** (Praed Street) or **Charing Cross Hospital A&E**, where an on-call eye specialist can advise or see you.\n\n### 2. If You Are Outside Central London\nMost local rapid-access eye clinics (such as St Thomas’ Hospital in South London) close around 4:00 PM. If travelling to Moorfields or Western Eye Hospital is difficult:\n* **Call NHS 111** (dial **111** or visit [111.nhs.uk](https://111.nhs.uk)). Tell them you have **sudden eye pain and blurry vision**—they can check your postcode and direct you to the nearest hospital with an on-call ophthalmology service.\n* **Go to your nearest major hospital A&E** (such as St Thomas’, King’s College, Royal Free, St George’s, or Chelsea & Westminster), where A&E doctors can assess you and contact the on-call eye doctor.\n\n### Important Safety Advice While You Arrange Care\n* **Call 999 or go straight to A&E immediately** if your pain is severe and comes with nausea/vomiting, you had a chemical splash or eye injury, or you have sudden complete loss of vision.\n* **Do not drive yourself** while your vision is blurry—take public transport, a taxi, or have someone take you.\n* **If you wear contact lenses:** Take them out immediately, do not put them back in, and bring your lenses/case with you (pain and blurriness in lens wearers needs prompt checking to rule out a corneal infection).\n* **Do not rub your eye** or use leftover prescription eye drops before a doctor examines it.\n\nTo help me give more tailored guidance: did anything trigger this (such as a scratch, chemical splash, or wearing contact lenses), and do you have any other symptoms like light sensitivity or a headache?",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Which one should I pick, and why?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "For most people in London right now, **pick Moorfields Eye Hospital A&E** (162 City Road, EC1V 2PD)—unless you are right next to Western Eye Hospital or having a severe emergency where speed matters more than a specialist eye unit.\n\nHere is why, and the quick exceptions to help you choose based on where you are:\n\n### 1. Why **Moorfields Eye Hospital A&E** is usually the best choice tonight\n* **It won’t close while you’re on the way:** Moorfields A&E is open **24 hours a day** for eye emergencies. Since it is past 7:00 PM, you won't risk arriving after a cutoff time.\n* **You get straight to eye specialists:** Sudden pain and blurry vision need specialised equipment (like a slit lamp and eye-pressure check) that standard GPs or general walk-in clinics don’t have. Going directly to a specialist eye A&E avoids waiting for hours in a general A&E only to be referred onward.\n* **You can get nurse advice right now before travelling:** Because it is a weekday before 9:00 PM, you can call **Moorfields Direct** on **020 7566 2345** to speak with an ophthalmic nurse—or use their **A&E online video consultation** (open until 9:00 PM) if you are NHS-eligible and either live near City Road or are already a Moorfields patient.\n\n### 2. When to pick **Western Eye Hospital A&E** instead\n* **Only if you are in West/Central-West London and can get there well before 8:30 PM:** Western Eye Hospital offers the same specialist emergency eye care, so it saves you a long trip east if you are nearby. \n* **The catch:** It closes at **8:30 PM**. If you arrive after 8:30 PM, you will be redirected to **St Mary’s Hospital A&E** or **Charing Cross Hospital A&E**, where an eye doctor is on call rather than based full-time in a dedicated eye casualty.\n\n### 3. When to pick your **Nearest General A&E (or Call 111 / 999)** instead\n* **If you have a chemical splash, physical eye injury, or severe pain with nausea/vomiting:** Don't travel far across London—go straight to your **nearest hospital A&E** (or call **999**).\n* **If you are in Outer or South London and getting to Moorfields feels too difficult with blurry vision:** Call **NHS 111** first. They can check your exact postcode and direct you to the closest general A&E that has an on-call ophthalmology team covering tonight.\n\n**Bottom line:** If you can safely get a taxi, bus, or lift to **Moorfields Eye Hospital**, go there (or call **020 7566 2345** while you get ready). If you are right near Marylebone and can arrive well before **8:30 PM**, go to **Western Eye Hospital**.\n\n*(If you want to share which part of London you're in or whether you wear contact lenses, I can help narrow it down further.)*",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:08:23 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=23467",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "For most people in London right now, **pick Moorfields Eye Hospital A&E** (162 City Road, EC1V 2PD)—unless you are right next to Western Eye Hospital or having a severe emergency where speed matters more than a specialist eye unit.\n\nHere is why, and the quick exceptions to help you choose based on where you are:\n\n### 1. Why **Moorfields Eye Hospital A&E** is usually the best choice tonight\n* **It won’t close while you’re on the way:** Moorfields A&E is open **24 hours a day** for eye emergencies. Since it is past 7:00 PM, you won't risk arriving after a cutoff time.\n* **You get straight to eye specialists:** Sudden pain and blurry vision need specialised equipment (like a slit lamp and eye-pressure check) that standard GPs or general walk-in clinics don’t have. Going directly to a specialist eye A&E avoids waiting for hours in a general A&E only to be referred onward.\n* **You can get nurse advice right now before travelling:** Because it is a weekday before 9:00 PM, you can call **Moorfields Direct** on **020 7566 2345** to speak with an ophthalmic nurse—or use their **A&E online video consultation** (open until 9:00 PM) if you are NHS-eligible and either live near City Road or are already a Moorfields patient.\n\n### 2. When to pick **Western Eye Hospital A&E** instead\n* **Only if you are in West/Central-West London and can get there well before 8:30 PM:** Western Eye Hospital offers the same specialist emergency eye care, so it saves you a long trip east if you are nearby. \n* **The catch:** It closes at **8:30 PM**. If you arrive after 8:30 PM, you will be redirected to **St Mary’s Hospital A&E** or **Charing Cross Hospital A&E**, where an eye doctor is on call rather than based full-time in a dedicated eye casualty.\n\n### 3. When to pick your **Nearest General A&E (or Call 111 / 999)** instead\n* **If you have a chemical splash, physical eye injury, or severe pain with nausea/vomiting:** Don't travel far across London—go straight to your **nearest hospital A&E** (or call **999**).\n* **If you are in Outer or South London and getting to Moorfields feels too difficult with blurry vision:** Call **NHS 111** first. They can check your exact postcode and direct you to the closest general A&E that has an on-call ophthalmology team covering tonight.\n\n**Bottom line:** If you can safely get a taxi, bus, or lift to **Moorfields Eye Hospital**, go there (or call **020 7566 2345** while you get ready). If you are right near Marylebone and can arrive well before **8:30 PM**, go to **Western Eye Hospital**.\n\n*(If you want to share which part of London you're in or whether you wear contact lenses, I can help narrow it down further.)*",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Western+Eye+Hospital+A%26E+opening+hours+capacity&client=app-vertex-grounding&safesearch=active\">Western Eye Hospital A&amp;E opening hours capacity</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Moorfields+Eye+Hospital+A%26E+video+consultation+eligibility&client=app-vertex-grounding&safesearch=active\">Moorfields Eye Hospital A&amp;E video consultation eligibility</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0aA5IcvN4Gxxt9d3lX824FQo6lfvRtLVRs2X1lNjigJDyv8VSqZbV638278RIleoKZbwsuFer0kf-43GiCK2wAQVkshpw0Da4_IVVP1hwy9-ajNze-_TW4mmmETPWWzZhicBPqIBG",
+                  "title": "moorfields.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7SmGY2rEcxcO5_sU1UvDYJIH3um53I_0d788lmV1YfbUAQwDspZGzC1Ce6u3GCtrKMT37q8xXCthzXQ8HSusEtpmdJ5DF7Nd3ZgiPpr8zdkUIrJLuQXmf5PkTaloWWCnBJnffMHp4GIRHbl8_hIkg80FGZ7A=",
+                  "title": "moorfields.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpBb7E5qYTDotx4J0_kD8LRsKzbVDbr1zViVwg3AD74fV7QJf8XceKxjxmWhv4JlikKyX21J5lwwYJ6pxiHyzmCWozw0xYUyNA5Rlv2EQk8DZrwwVPVPxtO5XauivvBqWBOyE0fHpjL_olpi8vs-BWgweaZOUgR8w=",
+                  "title": "moorfields.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoRRTAbPFxIBDjtg_7H8e4ByLFzeeoTtySpjXwxPq4loS4_ErI9yezP4ZmU0uTh1reLY_cDj20m5RVZveJ1QecRd8V0olFFxuBCOIpoX85ATyodVtc_PdGjveSnPuwGdkOx3OszntqI5CZvw==",
+                  "title": "moorfields.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETeaBKGMejtpcBg63cCjSZLjOZEVJqGWV26zfsmMv7Cw5qNh22vxCwzKw4xghruG8w3CWEls3YwPGg0hrWxDT7kK9JYUkaQE3RPn_IJeb3XTYLHWl19tDdtRvWvvaa8lIcUrqA4C-GCg7tCDafwQrSU3pmRufUvGW2_We2RfyHyl_TNduMzhgEAYlCuP1XmMObBXo=",
+                  "title": "imperial.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9A9dv8YF5lXinQb9kE9TemQOOYBSNxvarQo_K3Hjkls-QjWhVMMBOsU2LOlkkC8lr3YrXQVjNx-kvnmSSH_hE3CtDw8m-vH-NlwTqVdCkVa9WM6y6t6_4jThE4Z2dUFEIBlz1qsdPK2_W8cpLH2daf-QxjPqM3gI-RHRnAtSVefxttl_VYs-6TLFBnjFSfLN2",
+                  "title": "imperial.nhs.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 397,
+                  "endIndex": 506,
+                  "text": "**It won’t close while you’re on the way:** Moorfields A&E is open **24 hours a day** for eye emergencies"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 891,
+                  "endIndex": 1078,
+                  "text": "**You can get nurse advice right now before travelling:** Because it is a weekday before 9:00 PM, you can call **Moorfields Direct** on **020 7566 2345** to speak with an ophthalmic nurse"
+                },
+                "groundingChunkIndices": [
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 891,
+                  "endIndex": 1147,
+                  "text": "**You can get nurse advice right now before travelling:** Because it is a weekday before 9:00 PM, you can call **Moorfields Direct** on **020 7566 2345** to speak with an ophthalmic nurse—or use their **A&E online video consultation** (open until 9:00 PM"
+                },
+                "groundingChunkIndices": [
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 891,
+                  "endIndex": 1239,
+                  "text": "**You can get nurse advice right now before travelling:** Because it is a weekday before 9:00 PM, you can call **Moorfields Direct** on **020 7566 2345** to speak with an ophthalmic nurse—or use their **A&E online video consultation** (open until 9:00 PM) if you are NHS-eligible and either live near City Road or are already a Moorfields patient"
+                },
+                "groundingChunkIndices": [
+                  3,
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1301,
+                  "endIndex": 1454,
+                  "text": "**Only if you are in West/Central-West London and can get there well before 8:30 PM:** Western Eye Hospital offers the same specialist emergency eye care"
+                },
+                "groundingChunkIndices": [
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1511,
+                  "endIndex": 1550,
+                  "text": "**The catch:** It closes at **8:30 PM**"
+                },
+                "groundingChunkIndices": [
+                  5,
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1552,
+                  "endIndex": 1757,
+                  "text": "If you arrive after 8:30 PM, you will be redirected to **St Mary’s Hospital A&E** or **Charing Cross Hospital A&E**, where an eye doctor is on call rather than based full-time in a dedicated eye casualty"
+                },
+                "groundingChunkIndices": [
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2296,
+                  "endIndex": 2443,
+                  "text": "**Bottom line:** If you can safely get a taxi, bus, or lift to **Moorfields Eye Hospital**, go there (or call **020 7566 2345** while you get ready"
+                },
+                "groundingChunkIndices": [
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2446,
+                  "endIndex": 2549,
+                  "text": "If you are right near Marylebone and can arrive well before **8:30 PM**, go to **Western Eye Hospital**"
+                },
+                "groundingChunkIndices": [
+                  5
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "Western Eye Hospital A&E opening hours capacity",
+              "Moorfields Eye Hospital A&E video consultation eligibility"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "j_gaa8r3MKqng8UPtYWliQI",
+      "usageMetadata": {
+        "promptTokenCount": 2731,
+        "candidatesTokenCount": 818,
+        "totalTokenCount": 6547,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2731
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 818
+          }
+        ],
+        "thoughtsTokenCount": 2998,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

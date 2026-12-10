@@ -1,0 +1,115 @@
+{
+  "answerId": "contact-lens-check--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:12+00:00",
+  "usage": {
+    "inputTokens": 3261,
+    "outputTokens": 1863,
+    "reasoningTokens": 1100,
+    "searchCalls": 0,
+    "costUsd": 0.025152,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "David Clulow",
+        "John Lewis",
+        "Vision Express",
+        "Lenstore",
+        "Boots Opticians",
+        "Ace & Tate",
+        "CitySight",
+        "Moorfields",
+        "St Thomas' Hospital"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Charges up to £30 for a contact lens aftercare check-up (depending on the store)",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "includes it free if you are on their monthly contact lens plan",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "A 30-minute contact lens aftercare check is £30 (free for \"Contacts by Mail\" subscribers)",
+          "kind": "price",
+          "business": "David Clulow",
+          "aboutBrand": false
+        },
+        {
+          "text": "Charges around £35 for a standalone check-up, or includes it free with their Complete Care subscription",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers free checks for eligible Lenstore customers",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Charges £50 for a standalone contact lens check-up (or from £79.95 when combined with a standard eye test)",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "It is included at no extra charge on their Contact Lens Rewards or Care plans",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "offer glasses eye exams, not contact lens checks or prescriptions",
+          "kind": "service",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "their teaching clinic offers free eye tests and contact lens aftercare consultations carried out by final-year optometry students under the supervision of registered optometrists",
+          "kind": "service",
+          "business": "CitySight",
+          "aboutBrand": false
+        },
+        {
+          "text": "Appointments are available weekdays (9 am–5 pm) during university term time (typically October to April)",
+          "kind": "hours",
+          "business": "CitySight",
+          "aboutBrand": false
+        },
+        {
+          "text": "independent London opticians typically charge £30–£60 for a contact lens check",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "easy, affordable one-off appointment",
+        "standalone aftercare checks cost up to £30",
+        "standard eye tests typically £20–£25, so a combined visit is cheaper than most rivals",
+        "branches across London with evening and weekend slots",
+        "checks free with their monthly easycare plan"
+      ]
+    }
+  }
+}

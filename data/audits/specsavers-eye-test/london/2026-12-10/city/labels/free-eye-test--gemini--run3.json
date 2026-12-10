@@ -1,0 +1,112 @@
+{
+  "answerId": "free-eye-test--gemini--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:29+00:00",
+  "usage": {
+    "inputTokens": 3930,
+    "outputTokens": 2100,
+    "reasoningTokens": 1217,
+    "searchCalls": 0,
+    "costUsd": 0.02886,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "City Sight Eye Clinic",
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "Vision Care for Homeless People (VCHP)",
+        "Crisis Skylight London",
+        "Lidl Plus"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "City Sight at City St George’s, University of London offers completely free eye tests and contact lens assessments to the general public during academic term times (typically October to April).",
+          "kind": "service",
+          "business": "City Sight Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Call 020 7040 8338 (Monday–Friday, 9am–5pm)",
+          "kind": "hours",
+          "business": "City Sight Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Outside of term time (May–August), qualified optometrists run limited clinics that charge a private fee unless you qualify for the NHS.",
+          "kind": "price",
+          "business": "City Sight Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Your exam is carried out by a final-year optometry student under the close supervision of a qualified optometrist.",
+          "kind": "service",
+          "business": "City Sight Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Most high-street chains (Specsavers, Boots Opticians, Vision Express) and independent opticians across London offer them.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Depending on your employer, they will either give you a corporate eyecare voucher (for chains like Specsavers or Boots) to enter when booking",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Runs a London clinic at Crisis Skylight London (50–52 Commercial Street, London E1 6LT) as well as mobile clinics.",
+          "kind": "service",
+          "business": "Vision Care for Homeless People (VCHP)",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can access completely free eye tests and glasses with no NHS eligibility or proof required",
+          "kind": "price",
+          "business": "Vision Care for Homeless People (VCHP)",
+          "aboutBrand": false
+        },
+        {
+          "text": "walk-ins may also be available depending on capacity",
+          "kind": "service",
+          "business": "Vision Care for Homeless People (VCHP)",
+          "aboutBrand": false
+        },
+        {
+          "text": "Anyone affected by homelessness can book a free eye test at any Specsavers store in London by completing the Charity VIP booking form on the Specsavers website.",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Some high-street opticians offer optional extras like 3D OCT retinal scans for an additional charge",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Occasionally, loyalty apps (such as Lidl Plus) or retailer promos offer free eye tests, though these often require spending a minimum amount on glasses",
+          "kind": "price",
+          "business": "Lidl Plus",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

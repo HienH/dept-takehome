@@ -1,0 +1,173 @@
+{
+  "answerId": "eye-test-today--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:10+00:00",
+  "usage": {
+    "inputTokens": 2871,
+    "outputTokens": 2429,
+    "reasoningTokens": 1176,
+    "searchCalls": 0,
+    "costUsd": 0.030032,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Vision Express",
+        "Optical Express",
+        "David Clulow",
+        "Boots",
+        "Optichic Opticians",
+        "Moorfields Eye Hospital A&E",
+        "Boots Opticians",
+        "Specsavers",
+        "Ace & Tate",
+        "Hodd Barnes & Dickins"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "most standard high-street opticians in London have closed for the day",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "optometrists often stop taking appointments 30–60 minutes before closing time",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Vision Express – Westfield London (White City, W12 7HT): Open until 9:00 PM",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Optical Express – Westfield London (White City, W12 7GF): Open until 8:30 PM",
+          "kind": "hours",
+          "business": "Optical Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "David Clulow – Westfield London (White City, W12 7FU): Open until 8:00 PM",
+          "kind": "hours",
+          "business": "David Clulow",
+          "aboutBrand": false
+        },
+        {
+          "text": "Vision Express – Westfield Stratford City (E20 1EJ): Open until 9:00 PM",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Vision Express – Oxford Street East & West: Open until 8:00 PM",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "7:30 PM may be the cut-off for eye tests",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "major Boots pharmacies (like 361 Oxford Street / Sedley Place and White City) stay open until 10:00 PM",
+          "kind": "hours",
+          "business": "Boots",
+          "aboutBrand": false
+        },
+        {
+          "text": "their in-store Boots Opticians clinics often close earlier (around 6:30 PM at White City)",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Standard hours end at 6:00 PM",
+          "kind": "hours",
+          "business": "Optichic Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "they advertise out-of-hours appointments by phone request",
+          "kind": "service",
+          "business": "Optichic Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "open 24/7 for urgent eye emergencies",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "speak to an ophthalmic nurse on Moorfields Direct (020 7566 2345, open until 9:00 PM Monday–Friday)",
+          "kind": "service",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can usually book a next-morning appointment online at Specsavers",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "you can usually book a next-morning appointment online at Vision Express",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can usually book a next-morning appointment online at Boots Opticians",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can usually book a next-morning appointment online at Ace & Tate",
+          "kind": "service",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Vision Express (Oxford Street East) offer same-day glazing for most standard single-vision prescriptions",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Ace & Tate offer same-day glazing for most standard single-vision prescriptions",
+          "kind": "service",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Hodd Barnes & Dickins (Holborn) offer same-day glazing for most standard single-vision prescriptions",
+          "kind": "service",
+          "business": "Hodd Barnes & Dickins",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express",
+      "pickIsBrand": false,
+      "reasons": [
+        "open the latest, until 9:00 PM, giving the widest window for a late slot",
+        "better fit than Optical Express for a routine eye test",
+        "fast public transport links"
+      ]
+    }
+  }
+}

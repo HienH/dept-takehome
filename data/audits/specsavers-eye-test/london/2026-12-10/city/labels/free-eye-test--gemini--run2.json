@@ -1,0 +1,125 @@
+{
+  "answerId": "free-eye-test--gemini--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:29+00:00",
+  "usage": {
+    "inputTokens": 4255,
+    "outputTokens": 2105,
+    "reasoningTokens": 1219,
+    "searchCalls": 0,
+    "costUsd": 0.02956,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "City Sight",
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "Asda",
+        "M&S Opticians",
+        "Specsavers Home Visits",
+        "HomeSight",
+        "Ace & Tate",
+        "Vision Care for Homeless People",
+        "Crisis Skylight London",
+        "West London Day Centre",
+        "Doctors of the World London Clinic",
+        "Moorfields Eye Hospital"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "the main way to get a completely free, comprehensive eye exam in London is at City Sight",
+          "kind": "price",
+          "business": "City Sight",
+          "aboutBrand": false
+        },
+        {
+          "text": "Eye tests and contact lens assessments are performed by third-year optometry students under the close supervision of qualified optometrists.",
+          "kind": "service",
+          "business": "City Sight",
+          "aboutBrand": false
+        },
+        {
+          "text": "student clinics only run during term time (October to April, Monday–Friday)",
+          "kind": "hours",
+          "business": "City Sight",
+          "aboutBrand": false
+        },
+        {
+          "text": "Almost all high-street chains (Specsavers, Boots Opticians, Vision Express, Asda, M&S Opticians) and most independent opticians across London offer them.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can request a free NHS home eye test through providers such as Specsavers Home Visits or HomeSight",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "opticians often offer optional add-ons like 3D OCT retinal scans (typically £6–£25)",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Most employers issue a corporate eyecare voucher (for chains like Specsavers or Boots)",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Eye tests are free if you purchase glasses (otherwise they cost £25, which is refunded as a 12-month voucher toward frames).",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Some stores also advertise free eye tests for students Monday–Thursday with a valid student ID",
+          "kind": "service",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "provides free eye tests and glasses for people sleeping rough or living in hostels or shelters across London",
+          "kind": "service",
+          "business": "Vision Care for Homeless People",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open Wednesdays (12:00–4:00pm) and Thursdays (10:00am–2:00pm).",
+          "kind": "hours",
+          "business": "Crisis Skylight London",
+          "aboutBrand": false
+        },
+        {
+          "text": "contact a participating London optician for a free NHS Urgent Eyecare appointment",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "go to an eye emergency department such as Moorfields Eye Hospital A&E for severe symptoms",
+          "kind": "service",
+          "business": "Moorfields Eye Hospital",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

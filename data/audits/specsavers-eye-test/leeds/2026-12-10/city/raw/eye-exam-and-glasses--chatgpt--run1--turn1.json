@@ -1,0 +1,476 @@
+{
+  "answerId": "eye-exam-and-glasses--chatgpt--run1",
+  "questionId": "eye-exam-and-glasses",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:06:26+00:00",
+  "prompt": "Where in Leeds can I get an eye test and buy glasses at the same place, including reading glasses?",
+  "attempts": 1,
+  "reply": {
+    "text": "Yes—these Leeds opticians do eye tests and sell prescription glasses, including glasses for reading:\n\n- **Specsavers, Albion Street** — Unit 3, Merton House, LS1 6AD. It offers eye tests and prescription glasses. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n- **Boots Opticians, Albion Street** — 87–91 Albion Street, LS1 6AG. You can book an eye test and browse prescription frames there. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126?utm_source=openai))\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT. It offers eye tests, including NHS-funded tests for eligible people, and sells glasses. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n\nIf you mean **prescription reading glasses**, tell the optician when you book or attend so they can check your near vision and advise on suitable lenses. They may need to make the glasses after your test, so they might not be ready the same day. Specsavers also has Leeds branches in Crossgates, Kirkstall, Headingley, Crown Point and White Rose. ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Specsavers Leeds - Albion Street Opticians & Hearing Centre",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126?utm_source=openai",
+        "domain": "bootsopticians.com",
+        "title": "Boots Opticians Leeds Albion Street",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Vision Express Opticians - Leeds - Trinity | Vision Express",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Your local opticians in Leeds | Specsavers UK",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "opticians Leeds eye test buy glasses reading glasses Leeds city centre",
+      "Leeds opticians eye test glasses store official Leeds",
+      "Specsavers Leeds stores eye test official",
+      "Vision Express Leeds opticians eye test official",
+      "site:visionexpress.com/stores Leeds Trinity store address glasses eye test",
+      "site:specsavers.co.uk/stores/leeds Leeds opticians address eye test glasses",
+      "site:bootsopticians.com/stores Leeds city centre eye test glasses reading lenses",
+      "site:gov.uk NHS optical vouchers reading glasses prescription eye test England"
+    ],
+    "usage": {
+      "inputTokens": 21175,
+      "outputTokens": 813,
+      "reasoningTokens": 538,
+      "searchCalls": 2,
+      "costUsd": 0.022135735,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0a414aca13cf762e006b1b0635be9087d0be9f5ef7db7edcac"
+    },
+    "raw": {
+      "id": "resp_0a414aca13cf762e006b1b0635be9087d0be9f5ef7db7edcac",
+      "object": "response",
+      "created_at": 1796933173,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933184,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "ws_0a414aca13cf762e006b1b0636754c87d09238d519cdce0719",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "opticians Leeds eye test buy glasses reading glasses Leeds city centre",
+              "Leeds opticians eye test glasses store official Leeds",
+              "Specsavers Leeds stores eye test official",
+              "Vision Express Leeds opticians eye test official"
+            ],
+            "query": "opticians Leeds eye test buy glasses reading glasses Leeds city centre",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://cubitts.com/blogs/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340"
+              },
+              {
+                "type": "url",
+                "url": "https://mandsopticians.com/stores/stores/leeds-white-rose"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/book-appointment/what?storeId=165"
+              },
+              {
+                "type": "url",
+                "url": "https://www.trinityleeds.com/en/shop-listing/boots-opticians"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yorkshireeyeclinic.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-and-audiologists-leeds-white-rose-sainsbury-s/N11053671"
+              },
+              {
+                "type": "url",
+                "url": "https://www.jimmyfairly.com/en-gb/pages/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/crossgates?y_source=1_MzgwNzAxMS02MDAtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/leeds-glaucoma-level-2-and-ohtms-accredited-practices-1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yorkshirereporter.co.uk/wp-content/uploads/2023/07/YR-JULY-2023-NEW.pdf#page=33"
+              },
+              {
+                "type": "url",
+                "url": "https://www.befund.org/assets/uploads/pdf/BEF_social_impact_report_2024.pdf#page=12"
+              },
+              {
+                "type": "url",
+                "url": "https://device.report/m/02e7ebcb49f8e4fbfe8763d6b9bac053050c05057e286be146bc39b1fb063752.pdf#page=9"
+              },
+              {
+                "type": "url",
+                "url": "https://optical.org/static/8d346307-6802-4938-8b60784411ef34fa/Monthly-Amendments-to-the-register-February-2026.pdf#page=11"
+              },
+              {
+                "type": "url",
+                "url": "https://manuals.plus/m/dac56d0a3985336165b20871ece322061eec84650bce75c04837e3104520c9a9.pdf#page=10"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1kex9lw"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1uv4f1r/optician_recommendations_for_someone_with_a/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/17fjia1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1akhrbc"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=A4_bpJ9D34o"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/CasualUK/comments/1ttkaiq/where_are_you_folks_getting_your_prescription/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/15jtwco"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=yR9jlJ2NfJc"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/nhs/comments/1uxlqw5/is_there_any_nhs_discounts_for_eye_tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1nnw18z/what_opticians_do_you_use/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/o43our/independent_opticians_vs_high_street_opticians/"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Vision_Express"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0a414aca13cf762e006b1b0638cf0887d0b975778d749f0fa8",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwZCkVYeOgiwz-0NeAcQrEryf2SYrWJlFcxUdtCLwJVszBRCu9rRlmION1gOlFwtF7fxjXZ-9E0k0t2IJo_1YHvP-R8gFGkDvVVqErtlG5uLQOe9fhfGcSyg4ZLWy2ksUAyoY2_WTpQdBqVWnCVokXOtJZCMA9Xcm7rXJh76RuJmisoeeB4-kZyGDUUa7CI6exyuA1QR8WpZBQxeIAsZg3WFcvACUOQssR_Z9D4xmaE6nwZfSf4d8fqh56DuHdzmgi9VN4AyDgtRFxd9X3lJFGmLuEs08_jaANbGB3Fn3g-knCBt3PzPRcaB8KIlqPw9E6RLlh6PUzNlumbZadvmVBvrrO_OlFIdQN1F5pbfg705dUnCopns69Ew084997wdPZLnJEGjb_vh4kfG2raxDkFMk-hv5JTeC944w19zlEzEi9qhMdQuXNI3yVUxgwITDMvw_Z4py6U4z89b9H7tLRO-30umcUIQcCGxcAmavtpcXgzKdeBHi5qY0ugmvo0iP17aByr02MW8hz8LYN3XnyPy-UOCzgf1W2aLzjtsYPdcKayNJkXlXGcjsKsRqELBXStk37QXg5BcvKgNXIrF1VbIrvr9tkkSCxcsg9Pm_tfZoalLqKep8imhlb1OuEXRjbR7rl203OmdjCKgT329XkREelgczhonfFh5tKJ1XJZV_qpch_KVjWOGklYd-y2WEDQB48JpH3PoXK24Q0q1SjscDmmepbSPB-ZxNtcugoXCTyfcplzOD1ApHyYoQajOQ63mF35pdcBC1kK9wZdFVrQmw8p118YqAmz8xaIItTF3m_dPcUPfYHWkNZQZEgADZjso1y3xPr73XSk8Aa92gJt0x5nNpVNN8xPmKGbya0En0AlO4b4rMigbFDF5oSIPazHvQrcwZ_lv-fVGrf8zIZwloRXu3omd0crNgl7cwoiM8siWcKkkzrcsrZhj7MXf3NklP_c28BWos42Ne4hgx0FI72reeKqjcojK5rQIEexjasx83eOtNBkr_8gABwnCKOuYU07ArpltojWoUVtuhaBQ2_DRRHuc1_AYu4GqYoiBPe71X6XQIwoQHKsoioomA-IZo8ylieqV7u9NNHIkVNi7WH7IiYvsvknchl2HDQ9OJ7fBu-HhWnRjYEy9pFynUQLzVTO7lsNrmZndygVufCn9R4vsY3Cs1ylIsoV5jo_fOkNlfdNmPMUAd586E3-4Ad94irhXVKzsEDwQQ7wcrPGBbJkgYYFA8rpjg8Oxg07Pw69a54qoQCn5mWaltyKY4slKdboCNvxQzyvOMHqKqVrI_XJ7tQlYmXd0Vnb2C5lZ1J17t_Wvjz5hafLNmEgJz8C5FrFVUMp-5FjwlZpsLsWH00nd3PmfAlCOalMYTtaq2C6wDeLD92s1bzyNbPNqf0bPhm-uiiID8EwTGHoR6rZ0j_FHlbMoaffr4ip4F6lCNXKkz8EDHuxk5m80GhjB0X_OG8jbw4KpPxkFcTm8HSBpgtG6rzzyQSZ4Dk9Vp0sg9PC1SFF3sy_xaftZfrAb77kKpL9IFt9sOuc-VZixfw7M0uaAiqoSOe1U-GeKCtCcjRG02hM4QzE8Rkut8emfTcpP21CrdBL_FmxiE91osVgjGVikph4kKMpJFUmdL_vxphcJxa19ZcbvDIKt-HCUwvjXnbfXC9iNK_x2BRWkEvT986SUkHnFFUOXk8etus5dcqHoHYWd_uGpNyAWObBM8udpj1yXCu-8Tswbo3_Vw20FBgBfK3EViW-8OzfDzNI7nJqfl56ru0RVxhD8GoPdr33a_HHW4uQ0r5IlALqTDF9AyB3THu8kCTyy4NVdnaCGo3ee4jS89xueuALO9XOFGuRe45A59XWHv1s-bPmen40pn059X-pOS0Ixh2jlt0zFp_iss_MeNC1IFe5049YCO20gICB6XxsWaixrfZJbQx3U4p7KzQUGRtIBc-t0REYteL7Wq_iyxafWlEorjzyX0G4QqYrgImOR-K-a8HtOoag_b3Gv1v-CQeoTPeLw3Pp9BPuK643CGUlJN5TuKLw3l5mVgiD0KXpmD-ClEPWBpOQGwkJHQJArwulI4pqds99rm5Y7rZyQqbs6KdW9HtJjSF_cJ2zBKWevGrsDdRzxqCN0qmiYgid7lzq2TutIeaygb7Il371hDozX55wvwDBBH7bnP_a0c7_63LL4DSvrtX2b2tUAybwQzj2yX_AU8M0q1_XcjxTxufGjsywKG_on5zN4nxL8B8eviVds5RcTQynWzxogkbVJDenk2JNd6fqN_iNCel4pmBlnSCzzJ4dV_cDGoHD-yVKMOxQ6oqJr5bUddnyhiWHFgYjWXvY03IaCfOMPO1Q_fJxkbDByq8_iYWJZpzNqXhoyv3utk0__5gxLfTCU0z6Ka9CZt1w4WR_tf5RRsqrggZzF2_lKJfOx4t3wLP0uGdiRBfM0T11_M9APlPBUZ_WHDlSbKbpbzYNiYR_QuZPB_0F9R3BVUtsohzcTrdT1_qVmpcElS-jIMSF5uWGhv0YgLH7NoTzy2rAVTeONsUw6BExlVc5h8ykIp3AyLxKsZH5DUThRgcG_iiHUF71RwxPARIyvICYkftbnhSATM9KQXog-3G0FMYLwbHL7ZWOvGxzOPi3SlNiJN9rIsb_PuRWq03X1dkgngjXrQY9ildr_iRncSthWODwUs5qi1bmVWGyD0pwhjej4NQW3EuM1FmY_eLnER9TnuscQJS8DcjWm1K4unCgf57GDzbFCFKBru7PSDuyOonpsMJY6uERQUCIwTaT7iOFfYQMmmMXD_cUn7F3WDocF5ZWiL3wGhNCkD7bmI-aQxRly56OQL7ZxjiJqAC6umD97ffDCV3mJlfcxabL-3gAhBUVwhvauq2npZLaeKpp7-d5oveTPtFAwiF_k9WLOTzzTcfZp5oMu4Fse9o7_fq_e4aWqN61nQukuucCpYoBkbdQCzF10NQk4-AMKgCZc6kn2STRhbYiG5SFOLDpfM0ktGoPLLgb3ZPLqsgcguwpEN6FHLMaEkvwBpNFqmd4n0k4xbvbIcGGAaaobr-j5sWnc26wyeznVs6gjVWcVXL1tnXB6HscTG-vIK-CbcyEbkizTG-PO7YAmhKFFcDWswiTRbUdgOIJhwV6xVcSEIHFwEYhtl9Q7aKQw3C8dBn2WvwY0d2Zs7sHgX8qpVQ31fYYk8uNO5r3SoS5v-H-meHUw9xzzKzr1onU15AUqyBOxaqMvI6h7X27SgNVROZY7IgFoYiEwCq8j1XBRxFBuJfwFEr-Axv-JW0ffowl5lTQd4WR5FFL0qxCNWknz6z8OO6IqemC0N59bcH-Ov1dKug_Q9rUny_FUTDK2pnHvUIQkiIsLRdtTrUN9c-r3g3XN8ppTeeE4_VDJA2cMcpvkcqdXT-GWYdw_KxkQfJ0CXhehoz-bGdTqLOxP0BkDrsTzGZtDUSsKeLHXedjQLQCPVBHZ_KS0blXOY6shcd4EuH65CyfNoG58HQitXMHsrpCNxAprJ81bVF_bf4sBgRv7cUKSrAnUWfhkusW2DE9mzAbdgLacZMXtMXC9lAmDj2hycc0Bqy5ft7yiGznQZ8X7pPSyBiZdhpUt5A3rl8VMfQWQ5EvOLOWkYWxNdrSb3zZNFKnY80HMLIr7Tqlkk-1dvU-5I0vrMKSgMi_ivjh0o5TnNS8gJDko6AcUKEqhi_BCX3elOIWyEIy7CikeGzR_oRJ-oExauZGetcVTQeAgW6c-BYBNSeskxWXzq-wWuxsOqqQdBpeVFswO9YD8K89dqmJ6XwlEaJ_JIPCMEKp207ucBKnLyGsYoyB3MsDH90nyAnVCAk8czQ4a-zsivxaLs47LtCWX38GjRr0k66JMQYc6g5umYCyT1yeU5N7xokvNTvqlsudbWPKbzj_2-GCLywgx47UgLpUZtcZW8FsrpQm1d0MMDGsBwzRqpSQcO1ZsYxF4HJ7XVD_WJIl0Qy8ksKCVQMGPvWdOcKnWwf0QrdbjjKXP0cFWbu6xYyo91VjRllvLmDd2MHdnWDvlNI7yhoR-X4B2CW2Muj-KGIXW8mYt6jD1bd8tmEla1bH1u81sipboZPzVHMPg4uSq0d2JzWxnFY_u7E9O-H10UzKkF4HZiJPiHHN3hnqpWqHaICXydCNK4Q0xuF4TEvBsuYfZRMaJFWp0NB4lsKK0aC7YUkP7h7E_1JDRvjw=",
+          "summary": []
+        },
+        {
+          "id": "ws_0a414aca13cf762e006b1b063a072487d0a66af74da177951a",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:visionexpress.com/stores Leeds Trinity store address glasses eye test",
+              "site:specsavers.co.uk/stores/leeds Leeds opticians address eye test glasses",
+              "site:bootsopticians.com/stores Leeds city centre eye test glasses reading lenses",
+              "site:gov.uk NHS optical vouchers reading glasses prescription eye test England"
+            ],
+            "query": "site:visionexpress.com/stores Leeds Trinity store address glasses eye test",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?y_source=1_MzgwNjg2MC03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/book-appointment/what?storeId=165"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/ultimate/optomap-stores-list/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/storelist/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/crossgates?y_source=1_MzgwNzAxMS02MDAtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/kirkstall?y_source=1_MzgwNjk2OC02MzgtbG9jYXRpb24uZmVhdHVyZWRfbWVzc2FnZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.legislation.gov.uk/uksi/2008/1657/pdfs/uksiem_20081657_en.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.legislation.gov.uk/uksi/1989/392/pdfs/uksi_19890392_en.pdf#page=8"
+              },
+              {
+                "type": "url",
+                "url": "https://assets.publishing.service.gov.uk/media/5a7c5544ed915d338141e1ed/6922.pdf#page=11"
+              },
+              {
+                "type": "url",
+                "url": "https://www.towerhamlets.gov.uk/Documents/Community_living/WelcomeToTowerHamlets_Booklet_LR.pdf#page=30"
+              },
+              {
+                "type": "url",
+                "url": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/483870/NHS_charging_acc.pdf#page=25"
+              },
+              {
+                "type": "url",
+                "url": "https://www.legislation.gov.uk/uksi/1989/396/pdfs/uksi_19890396_en.pdf#page=9"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0a414aca13cf762e006b1b063c883887d0a25fae7f5ebd9638",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwZCzQ1lZDf7d9IKxYFKSCLpaE1aZxaQDEqo4Eo7tR_bdYtkyN9A9sV7SKJa_vFAt6qnpjzp8F2ADc3vIh6LgAIvIFYQ8ZZp4PJ7lNNgXwVkr7QYWO97oAbYmNIaBLamoUkb2qHyjcAwgvusUp19K-k8aWexcHCJQGfymeX8ajxFs4rDeJi5TmKq1n4uRQ7GTHghhsu8qkel5QoFF8OgFrLujoVo8VU1k3FoXuh7GSUb5ufefytXO01j5M9XtMooChJxUZqbhKsclq7dT3QJ4v8r3kpA_7Di57KYDJag7td4eBP8kkEsktDE3CQnBr4nG7aKF1g76gr2BrNZoIFGtqx0TgS3K-nocbIQzSJ9hZl6KUi5bOUKb5hMPtMG8KUkZfu9gHsb5ajunn5Ii7BgJWCL02NNJ501CGBY8pP8tea21DqwAGlg4Wc825G0q33Gfzzs_5nQrpc0Y9_SBYhgCoVwnehobPWhapwczzHhyxX8Z0tgi_0KhfPylNo9W2vGHu0au6yHQvvZ1_pf178PSGx_HXuqlqDR_8TGsSClc_tE7mBDUw0B9jIeBE0ec2q1AKxuMOB4XnfLj-B2cVAILCbkYgvo02FD1n802FuvWG6PL3EeAr77KAu29bzALIAsgdOMb0Qi2OChnYxdfkP5rRMFnFmPmeq_L0gA6u0-6oRH6MJHSV4Ky-2fvegwU0Ep8e_KrbGQIyYGpqDoAZKtjtDFpMUAr9tdSdC2FD__roEDnheFYB9UvYE7wrQFCJmMYTVwiHWcXdLJSUwTSZAcf3-UEXwADHQiMQoRg67Jn-JrKUPQctlv7HoSuZ14I11-9IWFvFT4ID5OWrpXPEBtFLJZkfLeGi1_uB4sfKoTDPWfrZSXFwm083wJPMD0fg7QqPltnRdaQ_6VauXazKV8WKzFyjZbLUXG8BlZRqDw6FilIPIDXepPp_6TdPyCUdOaYYnmbHzlAX7sy-ARMtpqFnmWwkxsaE1V9ZZ_Obqh-HzK52DsVPHgPaz2cllgcENABeo3kTMjeIXmi-UVTrGWvZal-4IY5ryq9hAGx6LT0vOVtZjUTslDzwqNluG63rKO0NoPFho8F1HiPjiue4nVB7Oq28_lEPR6lFl8HFaXm6Df9DqfvXcDeJlgFJnAsi_i_l03K47dJfaUT-bjG6bE8wct36wLX5VwhKieYOqQ2lMOEEO34UNuk7r2HIAvV78DAv2kjKNadtk4A8qG1g-UDtKf3UDsTilvW6avIQamaY_vRHRWPBpfmnYPVg3KC0dmjxlVa17FM3s1sJyCrdQaOmPo3tDNCUurLqO54UJ5QXPdNjDe1LuotSVnRwvedfkNgJ7WBJMW5LFB3HDQarljVtez7O_GPBUj_8s2hQ05Wi6S2F-XOqJ2cFqa50R6nEmtczA0GijlV8WGfrYgHaJevT-t34ZPnrOTXeVFJ6Pe2fbQ6m-Usotw3FPM3ksYGoE2gdp_yB5sKHxzgX6CYlTAoWS8zzIrqwS2wimKf1uGvqon9gRL3kdSc0LNgRXdxswgtqOpwW_iwnBgWivAZwVmrMFfn4r91XAaLAFpe39M3R_7bf-WghCaoay8-OnNBTTX6d0MzGOD4g6pYkq8yUU0TY5ElEFyTjfO-IbnkrxjOPUEgCS-IyhT_FzMWw-7j5XDzscJJIMOYGVFmI1oqk4F5Rc97y4uDm4PTX0C8cPGURLTWgrBI-NqAcBv5A36xmBZ7dXsKeMdyGZ5HMCUVOAhGAA0qCoAkQP5e8XLXmLGac17X2lwu4mfYK8JcGmuPvWIO36bavqYVlJDdFa3lFsmS49202DsBi56EALz9EaPkdOykthg0dYv6jkKabmQpCQds--Y0i8iHP6Yn0Mhn2KpZsScMJd-s5Fo-r-25ZGadpsidxN0-uH8KAl0PnGOcj5atpZhsRNxBcqDW9uwhdmUg47MMqaZnt9JEZ9nc_NL5lUoUqz621VS_mBgCVB59yFaNyyaBo6-vqqzR9UIdOwxaTb2sVrQRuoX3i7OMCiXg2S0tXzd5S9EdEH9w5VJUazsbXklhnaiPxJ5lF09AhUptAa3jzaXWqXk8gfUrihdUWU50VaPV03gcKQGwq6b_iGmbI7iEHgstZxWfPFtVFDGpP6tyYodrQ4tKc5xmEOFgvlA4aC6AwNJWVrt36jyveo8U-IjFZ_uFBjTblqSZz_rLsl2boQmB9RAq-t47OW6Ku6xoTfvFrGOKDZAGGxnid7UDoRuICXhE7qTfRsOAzUjL4BeLi0h-RcLFxYrc9V9OPswvt3mk-q9t3kKmlbm-7Tj4gs1r7tiYxuMlcTp_AZi8bSNTT14WVrHexYvKgwPt9z-HA1ElpDPMIJhyex1Hb4Wb1Ked2dQpD7VcSLYe5r8eR5X8HvASLnbn0Rf7jTtphoWKkypizt2V3aalBlyWd7oncAMCPgA6g33zB7yeasUXLfML_D_HdMbEryPEnKUR1uafzEZpvnX-DmFD6SCKG33d_jcVdXWxL0yXrY-Q3U7azZOJeYmdNPQClABZZMCZtO4j58o3arXPgG1-DUJke7k3SjEWTAGDdEnkA5pAJkbl5SBUbeiMoeufWODW8V2JuQ4QWRTCzH0L8HqhG898y2E-CwErUcEt-iaWqmYiDMxXciXhXlBi383FtsnH3F8czzatHx55qZF8zkk3F-ca8qD4V8S_g761QS-tdzMSeDOYOs35ysGs4AMt7F-zZgKeqT8kZlf6YGwLjC6tIyT5Ed1Pm3L43Qwpbkhhs1bZA65bfmfeZguRMY7mnX7hq7G4_xGJf3IFDsSPwl667WjevsuykCz4It6xZ2dxbKl9pHdg3PqDTHXNVcBq3JnGKEc4F04QG1FW4y5Ko9tDA6W6x8lsXpws783R_vwAJlbYb_XBoMn5wjaow6ZHWjidFJJbnV2FDNQnYzmY8rZ5qQK_4J3ceFKlYhLYaB2-m0SXMA_A83Bpz-AyXxQdiSUpPQSeLdOunbjU9C-68tMG43JTnAhZZ_GMZxKVb3E1EmSnWgUr_cd9R-YJvcNpCjvUyY8s-ce5lBVAJmksMVz8h5LS_fmIZod9wT5ULFdL6guQjqRK3Jh4Hi39SnNdZgVrosNUdvxFHcNRv4NR58b5ixrJw-7MHNjCWozl23NoPjTq02xiJSKGrjEDtKFWO0DaZCiHrdnN1533LWyIT6lplmwXJ06p1Y082sLDdwq4oUPKlHvKwh4G4tTDxj_1Zg0-GpmIcIY-LI9Q8Qv6YCy9KdofLtWIfnbCaE_ItM3T2-RGSlJ4pKdgGBYOy60TzAI8k1o1_TscyrT6G1v24x3WELj-fZrtZE7Sl3SVjrPz5MpGpPuj1k58qddsAUh1Nno8M2EJhS1KOGGbbiEO8dDqfrXzQcB8DbZOQETfjpPfc6NZvCLVar_MfuG0__KkzpNTfWUaymnatB0ecL0yHIEDmqC5sj29X7lhTsCl5GGMxw0Q9LSH7Joert0AGoJpUsABmaTgydWYOg_0mhwLWyyPH3ylmeHrBO9oWz3WUyklGwQRePQBFjdoB5eL57MFgMZwf9qs4ST5byuD8IL-NIbySXpWLChgCbgb848Pd-5RpuO31yeh1SE0Rz8Iw1028gzIS9O71pWz0noQnnJokFFSUGSaNpcQMhjOtZCdrLz9Qk5kN7MZhkM1Nj6YZS44jeRphwFvz4OnsyQoJ5kv-vukTrj7b9zHWo0AImFF2snAeYaEwRjqtsNUthiEtcBzQWjNvAHtWmfOh6dx9a7nT9cRtM_AjCJXJvEO5NLeSswUj__w3XadL1vM4AZH_dmC66pQzkZT9oHmtx6zcK74wts7O61Y7WGLIIJoXRHCKck9eUsupjc3AzTrsCuIvfYEDr0gQdZsUsVUK04Q6KWsmc9u_veBnfs8Bh_Y0VZ2o1TTvraLzHP3MoOK4Rcdf5JV9Jse8gLfMBZdf8a2shTSe7ifUbY4xe1ylKz4JFs-thxwoYAabeD9IWQANQxFFqKFhCvWIOPX7rJnxkogti0GLNfdQSqc-qfj6dhxZlbaCJsutCFtT_zb_RWKcoYYgtMmlCBZiZGCFoamzWcmOluvzI8XIFuvSqUSy0RiE55nWSUWPu-F2TouGfCaJw5SUHgaDmIwGBhtonnqAeSmKBZJY8H4amA2AEIBLcOkdDfxF4EqBJ3HquHnQ13rbQLqTXzMbQFmp5oeZPom_EzX0gYk6hue2GZCf74EWQQ_BJ9Gj2hYndFlpDyIu8IPgQZlzwezFhuV9n65jfHZpPKp35qve7ubfApj72tZCFVz7COirmXTBWG8ymCzTsvb9bjiLHT4wIZcpGbaK-luEnU1-D1vF0E65EAITWg-23EJRpQglbi_FW1Bl-7_-mZ6XNePE5pu3ieb-exsc80IK-nw4bv0XgmH4eHbOmXIHxU3aY4Z76n7lSihcTNL_t1aCLInE3SYCH9CEEjpsF3nf_QWIcVOGZDLm0AjNGPJRzCmeRTh4Rpix4jvYRvxJHzBv_Yo_aChyHWUzNdG-eDBchqkccIOqF-qVvAM68SA2s4mxt6P8JSbmZo5Rgle7dnxv-qQTFXQa6UwT_5yKVGV_fCPb01Rd0u9mc1n9uSrGuPstrKyBNakDZkqXOwAF09gz0qYsXh9m4ly3WY96VzOCbMrssZKl6sMZvVEoZI4bUA9UEkkw_FoXFaVn_1obeCwaCmQpkIbqogJ-kFUUFsT9wzwJxF2NafPWapvxrRkx2iQMYYknFmez5EESdsD8QkCjI_vnj6E03beLftH0MIEFK4dqntYh6n74iVr6JYTSb99C2HaOh8F3iUisDpMz2qssb1bLRKvFduwNMllbdI9S03yMrgAL4gLIO5oMnH63JKp_t0BUVpJZTai0s_tQo4VJaksf_NcS5WxGJV7ENWLrFdqEhiYf9WprT0DoXZX5AZxH3WjcqQLguOIyR1vHFIEYd7zWfWp3QLmye-Hpnc8LBvA6yWFIbiGShZJ6jeefBaQJvGZkJxIMYoPwIWH5zhZQkj1mtvCClfYxZfVO4lt-cHGxYd_jYjQp04SSk72rHyA7ajN659zGNA8BB91DA5EGVT_uBeXpv724OLiRbVrhWREasXx-9X-x3tmuvQvJgPxR1QhMM_xhrh-mH88jAdEsIMVwbwSNiHBHOcyzhtRIabTEmmQz-oteVGs1O0-Ri4U_O__-CWfX88YIgDZBIYHkAtdpyJGwAr2Gi3Xyq7MrwbVpAHk6AfQjW4oVe9jqUhFo6kWwKTM07Cievuc73eJ9Lon5yVUNpGRwrq0uytdheC-4tOEJtsxXT5LTnCmKB8g8YPN_xZfxQlEkCIBpVotpDIB4_SQspRi0ZnEZ6mEDLHGPZg07bxViDn3zU-C34cVZ7sfOcnjLmmSmhbOh1ncv3fILxUSSQd18Woef_PN3mUYYCxJ7OSMVcWWymD4_zvqt9UBBpsygVRw_6UYxstDeVsaXLvQOjBEdqs1ZPyI1t_AjtjvUWsygVQTmAol958-hYx4V_I4nEofaK2BPMtYuj1o3Ava38IQMg1-XlIZ5qFYkvBjEUgDzRRqjvTxVGTze-9wGwlX-3vg-umYv_DPawIStjymK_BXnlviev81Canb7NmtsckZGT_N6xRuFUZP5XrmUANQnQcSVuJ5X9Qo4_L5yPyIZLlMl-jLwodU8ToSTLuxiqWdAHx5Xf56IuUNn5Jfj70p6H7flFC9sED_t469-dx-oSPN_X6osGTp2RmP77APXpexLNG9fB3Ucc5s87XLo0xpLszmSVkJkkwu8bD1ZqkpEm49Z_yASpMdmleTWf7WfbNLSv302GpHlwECAIcP9gfuXWiXwfcys5VDA2nXYNncpezzOcnBd-OG3FxTDwpT36-qwO2UtgvAxpfo31o_6kGCg-7Y6o-O1ER6q8MIC4Xl62xuFDtXcaNvK2y_2MK5uXEGCiixefLj384o1oKG_kP12rpvlt6alxxvjMLZ_EsHXndwiD9dR1C783gBBYF7p5dQADbG9spDm0GVsUBhlnpTmSUu-mKPjwyOtsvm4_FHhG9vRj3HMPCvFW3pyO3-vn0CS7YBl28zLO3DcS1V0VwJcL59rbwgO3SLASW0z3GSxLJ-DUNXj-Y1Jt3Bdf_VIUGmV7NZ78CIG2x",
+          "summary": []
+        },
+        {
+          "id": "msg_0a414aca13cf762e006b1b063e858887d0b85e607c43ddb144",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 294,
+                  "start_index": 213,
+                  "title": "Specsavers Leeds - Albion Street Opticians & Hearing Centre",
+                  "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 539,
+                  "start_index": 427,
+                  "title": "Boots Opticians Leeds Albion Street",
+                  "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 794,
+                  "start_index": 694,
+                  "title": "Vision Express Opticians - Leeds - Trinity | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1230,
+                  "start_index": 1143,
+                  "title": "Your local opticians in Leeds | Specsavers UK",
+                  "url": "https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "Yes—these Leeds opticians do eye tests and sell prescription glasses, including glasses for reading:\n\n- **Specsavers, Albion Street** — Unit 3, Merton House, LS1 6AD. It offers eye tests and prescription glasses. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n- **Boots Opticians, Albion Street** — 87–91 Albion Street, LS1 6AG. You can book an eye test and browse prescription frames there. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126?utm_source=openai))\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT. It offers eye tests, including NHS-funded tests for eligible people, and sells glasses. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n\nIf you mean **prescription reading glasses**, tell the optician when you book or attend so they can check your near vision and advise on suitable lenses. They may need to make the glasses after your test, so they might not be ready the same day. Specsavers also has Leeds branches in Crossgates, Kirkstall, Headingley, Crown Point and White Rose. ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai))"
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 2
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 21175,
+        "input_tokens_details": {
+          "cache_write_tokens": 25,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 25
+          },
+          "cached_tokens": 4321
+        },
+        "output_tokens": 813,
+        "output_tokens_details": {
+          "reasoning_tokens": 538
+        },
+        "total_tokens": 21988
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "Yes—these Leeds opticians do eye tests and sell prescription glasses, including glasses for reading:\n\n- **Specsavers, Albion Street** — Unit 3, Merton House, LS1 6AD. It offers eye tests and prescription glasses. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n- **Boots Opticians, Albion Street** — 87–91 Albion Street, LS1 6AG. You can book an eye test and browse prescription frames there. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126?utm_source=openai))\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT. It offers eye tests, including NHS-funded tests for eligible people, and sells glasses. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n\nIf you mean **prescription reading glasses**, tell the optician when you book or attend so they can check your near vision and advise on suitable lenses. They may need to make the glasses after your test, so they might not be ready the same day. Specsavers also has Leeds branches in Crossgates, Kirkstall, Headingley, Crown Point and White Rose. ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai))"
+    }
+  }
+}

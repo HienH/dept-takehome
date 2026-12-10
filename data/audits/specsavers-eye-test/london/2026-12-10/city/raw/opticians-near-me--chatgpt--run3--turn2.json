@@ -1,0 +1,164 @@
+{
+  "answerId": "opticians-near-me--chatgpt--run3",
+  "questionId": "opticians-near-me",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:14:09+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**If I had to pick from that list, I’d choose Kensington Eye Centre**—assuming Kensington is reasonably convenient for you. It’s an independent practice, offers thorough eye examinations with an OCT retinal scan, and has its own lab, which can be useful if you’re also getting glasses. You can request an appointment online or call them. \n\nIf it’s a long journey, I’d choose the **nearest well-reviewed optician** instead; for a routine eye test, convenience matters too. Tell me your area or nearest station and I’ll make a more practical pick.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 21727,
+      "outputTokens": 394,
+      "reasoningTokens": 257,
+      "searchCalls": 0,
+      "costUsd": 0.002399555,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_02b0c8b5366855b2006b1af9fc57b487d0b837c6d2a3a8560b"
+    },
+    "raw": {
+      "id": "resp_02b0c8b5366855b2006b1af9fc57b487d0b837c6d2a3a8560b",
+      "object": "response",
+      "created_at": 1796930044,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796930048,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_02b0c8b5366855b2006b1af9fdc80087d086f4a332ee96e77e",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvoBLYjphAWJuQkr_giBR6sfj3EeaMvmIydIsxB2G4qSN3c9Qts_uvIZHd3Rk1dGSaN-wXC_tkireO9qg7xR3_QmGozrHV-WhT9WyuuwhnW_LBNauH_OEaQ76DbRxjqp9ADsf0qT_67RJxN9-M8rXsNPrNgVys4KFboI68T0T2kSYMWGZK9kmAiYrF6k3NdxUWUM1v6yfqbX9w2Vi_uj4LjRZu5IGCLLadNcimaQCznJ1LC82Sm_3u_f9bm55vy4VAdVb2c_aM3JvMGVMYkUHz385ScDzkQw-3c5cxywAEybZZAWyHANqM_LVmxZMpnRt60Igx5Vu5joIMuNSLRr6LsTtYuNhFfPbWbiF82XcCDYpIn13WYufUCUMk2x5k0oMn0gncG9UVmOzUVJ4pl1ljCQmDLpmgzILmWeMt5Af2ukyxorWWG5ZblTlCPpvCZRq5jSUc0WFoqYKhbBZ_arg43CQkxu9YA07A-i3N86gKXcyzSXzXRogTK9YQScOl4HqBm38RGtQYfY8BauHk4UDoj2ZHOuGz-0yQVgqnHM9WXuANTtnInD_xMJT-CBpjUhYq1Sw4zVIChi8rupc_71IM-PW79u99PO_b0b5w6JSMiprTtC2aiVf5YeWS12DWa-abhMtNLZmYdTRfu4P-jwcQA0pKhXp0roFizR5MKzdVFCaJP2ynUVX9_iT4m8OEh7ZtF2Kox_BrDJtoDtqwE2gFr5qsjoFVYElKvLCfeturG0-BTVulA0HAT8r5Ut2TAXMNLx15g53kmyMOU1JH-C5YTJlUfjI5lQeN6lEStapx430ARZSOEG4EngtBRI4o0xJE8mEJNYXEYHYGy2VMBcWPiWZDx-WUCAsacsITb5iWz9Rd4-Cu9h9JE2Y0_xBDLVqd-iF7LxyTjb2rrR7nuruf-Le2eJn727YthWJXZ-l3SgSYgNOtNsDkdOybxRNkvqu-QBWP53e3ioJFlm-i1khc8tYhhMnrG9TVMih8BppnNKeTKVedZ9klca9mbp4xPIskegwPc7SPQXANxmOv2Q1qYtERmK7yIPcBeliXDHIjo3BppKGHMY0VtU53dZV9JMKBwTgwjN7k85awe2vv7Ts6NBDEAUOm5TiXTAUXyfW1C3ZJk7ttpshCoxirhRPkFbubbYolrvR542_7ZhqgxvYRHaVCSf1hkG2xm0FUsfelkc_zfa-vjEiN-2phZvQIHxhQZhvZuojZBN_58wyqA04ZVU_cFSbB8K6Zj6JxT7OAktemgGjIvo1htpaXK4-382vnCDcpLr7Amt-xCCQzNFINIzE0S1DG6Pb4VqrKRZNuhrHehFObtmiEjvvhVkKAhxdbSIHwGsVXaZFRXEyKw7tzbzhJBDEdfsGH2iSvTgxl8cb-1vWBdfMVmQ--4zzpZLfSnOSxNlFqRCTpR04OBHSkTHDZxswvjPIEAA0-ubEaHNU7_T7GXWef11w2iejklEnZJaIoMldOdKogIUKmwgYnOwdBnWIgpm-Y9fqHkwdH_r25KdP1yPztBP7iyoYulNA7RhX1PwoUGjTVGa1mLFK_xaQBcSVSkUmjyUdOt8Roc6XICvkcxfZ8-uWjPZ3nj8eMgtI2CtZV3kkYOM8SIRTweh01mvw40y08WXZWSyiv23u2nlYdYleOC7phho8V9MjI2Yp_tqOPxBFpCbS2_8L3W9qvUB8iCdFuaFtCBYumefRMALANEk5nU6zM_7UnmIuQt-PI27BM7--weGobNksRKECdMv5wDNzWv7AsPRFmwqtb-y3FrOLrhUzI8V4ju-QUKGdxhCVTCt2MEt9RoCDWugGM8JnobbRAzv2YcyEq5SvFoxZNgLJHsBMhd-KnS1oHUnDRMXNCPZoWYZDgc8Oku5cRZRjGayQVmTttY706T8q7WjjPwSGOrFnzZDL8esix21FMrOzA4qwx3t7NfvxT-SJ9bm8ekoKQzBBD1pq5oTY8VCyEI26RInq2swN-z1AKfe359OX0ppXgwjPTFA0jRHPoJeunm830KwEf8HvgPBXe-FYf_h1RQVKFsBaH6--qZNZKFCaybFvjeIOzefWUgqFY-Us68eR2UYq0jHFRa9ESNiMTAqiOhyp9Jz3jgADQHgiiNatkI6cTmD3aEFVbNSudoAiXqgwYbRATrRGCYf7Qg3X3h8oX5t_u12dP9apqSQIutXW00uequ67u1HtcblQp4djjSgla7q-wwNWdyXdgeEcXo439sjW3ft3kQpTZHg5n2IdgctOepGE4DdJ3znlgN5tC33k4LzLWHjRaEdBZvxHck8u7t2RU4TFzso_8XINT1PQcUFaaDPQ4L5avSqT01vNQNB_-DarULfuBiRlWG0DB1s1cHGggZuBnkrK4tEZGxi1761FLKwywQ_T3z6z0T8KX_82P4XUy4ISJeaIugRzqvRq0NX0ruoSLzK9C2faNsE7mY6Eq7SYdzEGw9DaqveJs3h2m__P7GVaDVpT-0hA7EWsgfWipSzMQaKCZyjw_Za4UnMV4XLeJNoPCS1fWjUy-1BRjRoW0_KJaNTNtWJ-sM1MwIxhBxhV6mb_QqxdF_GK5dX0ehOWiEZh1rqmG0wctTknb9jSUXa64Jh0H84ZrftRgk6fu8AdeCWjLGKrdQysnaBcu8W8o6lJ9NfE8eTJUx0QB4TaS0U5RhKSBiaMQKAsgQQw1z-Oobinf7ZAj7gerP81H7EAfkqx07QrBn1mvEs2n0boT_HnTpxpTCpEDA5ru_GSYpmA9UGlE2VEI4NLdEwt6VvlNGPiQ0gzctvZeUShO99E52PxF7P8AW8PMlkVPGg02IDAtZlGA0lWaQt0IF3UYuzlkdqd-RCl6KlTo3fQVrTbcXLj3UJBmKM2Ya4PqfnPmyNJ-AxiODgyuumvV1Ww-HsAADcdtMn9Z587yN6mvaIOC2Ccc4C_waSIi_r4rPcEA13NMpoHA99yr1W15AbzpUPudt7wpyX7Neoo41o_8KnOiMokf8YyW9qvCt6MYnvl3iAwbXraQ7nUtDwMSGkdXC3Q0als2O5AATUxL2DD7Boq-Z6iChWX0EZP_9Xftn9bdLAsBhCUCK2uMneEirltoNvrXy49QYlf6Jp1-u6dtSL_V9Mz3lnfOeU6Ziz9lEKligaBChXSWKUp6BPlnEo2GhLvn06_z7g_wSoXVbjGeKNlDXlnsrSEyQNuTRKZEHykvCgmnVic8wmEkgOuWejCtWjJZwML4atJSxjYCnkED1LOikclFuCd31vmpgomvD6G5XT7cLBUZowEFCGHcY9xgQvi1IKPcq3FSPNP7h1cRjtzEEEb4gYsNb7KkGNXsrJnCXG9sBRjtztv6J_-H3YaDe-WtJ7mB0Qo9cLhdCUOe99yYgOHZ92kcGqm9YFYCWEOEO7xu1rvhmkkuGAg93v6JMuxTt6CGnkl3QlCjw3Q0X_gWxEHzhCJR5tOaPZR0CRZLeXLseiS4793PhjQXJGAiu6PqfwZtyMrUEDhyCKUWBJXsh5qEa6kdiW2qv-PJ8PQw-TQGXiDJJgZg_guiKZc-mWs_PUsT2dcAVnLIqe5EIA7fvDyFk6Zazo5UszroKA0i8MO8gAPINBuNsAJbQLWPYygJmv81CpDC0f2eJe47fof405Up8hx4MtnqjrhY1xPkvob9XePG1QZl8iovG5E8GJMSKFEBxbYEqKRhy_LWVsofdMEAl-cyaEhmx7bEAI6_3b5TkjZ7bl6DjE_78Hr5fpcty3NMHK88kyAOmxIVvTJanEEfe-eSDvzxCPoJuws1gd0lBDYybADapYsvFQJ6woXsm4glMkwciPxxTFyVz32NUOI8Q_9Fc-Qr9sP5wNDQ11c-WfD962rR0L9yTehTciVmMnzgLpdhJBtnZKIWjzn9pp0Nutj6s1UjH32VdH56wRMCKd8xmSiE7rzqy8faZwolBCPKxTDZS7oZDkVpcijzgNkpOQO1eADjcc5aQUc-jtIjht9WWfhPcQYxtbM5_JUDlNx9ZsfOPEe-aU0GOdGZTEqtC1_qJXXIs1_VChRS1sbo_f_Mg0lbV2dHPqkMAvwP4b5URDUdQWNItXewNb_W2Zq8zWGm-xvTJJrLW8THcj8Ec0dAUO8sVKZ-GSoeGdo6bINVTlVdfommmjoOr5SzpJBBxI1AEEXiWo40fQ0sR19KypHCkqC8zvjZNbiBg7udsmGh72AFyjEPljvFesN8QcCRDmzftvQQI7kN_fQv_aVUnOHpQvVhAfhqtugpgog7Diso9MrIgLCOkyb27U9BquOZODzdwQds2WT5H6q1leF4RNLeisKfXavQtJKVU3uCQw--0AT3Kq555lh9G_RMtkNCaMFwHSd9fhK9vGIWPVNC4Uugx_Q8j8qk0AuarHekAM5iBuWHIK0N3qEMJ2E9_rOoUutpLy-AmEnj1MGK-qdUVUoYq4FRm6ZuDL84m52ag2Dgc7N-MNwpzuo2qKPYZ6MxB7xfGDTI5p1uLjbtFN3xpbW5Y_E6IKxClASAPLyYVuyv6vWDujHq98bKhGniEfqClhAamsnXiohpiz8Nf7NtIc_6M7oc0icGvNiHWX_o3Er886PbzeLy5hDhlTBslC8vOO5Mr7Wu481C7tJslrbcUTx8lSjFagEDev02PHLDGKuViHwWCtbjSHj3szMsGx5urSxFKHo0Oqhc-F8riKnoenz7gaLHe1vWpXeKP0ZOmC2F8a6aEK5ONHheAObO9nMfLtY3AQFAYXKuEwzZDbuVREflrZ4vbLLmQ-uoN2OFofN_e2_uZlkY4AJa-9gXw8dMR1nW3h2OZ79k9w4bIRI13vStM3l697zNFKwNiSZAAkAeQ6ncuaFA1Kb0uMBg1TJIdAdHYu7rEVcMLKkXhHUWMLPBW3qIliFvyp34zJvBHmR4gt-UptFtshaRpV-To_ga2ZppqnGHCbNZwsgwMghsrWoCYX4_O-6y0nbo2_JEKAQQrSUUhCIzNnZIPOxQzNMQBY2GUnfg_l6Z6aGq7cJWqunfaVjcE5aCqIXUyzhWY4rX3r7vSb76ERw4gP8D7n5U7FDa4Lq8whO_lNmg4yyFoL0GH5wIZTVw1AmYjH6_G5RQVDEpzmoiKGD1T8wOYbjo4VrMtJc8g567AlhOGpyExpO7suO5KHPxy49T-aZodEBs4VV4K6f6OKRkGnS0kbVBJCAq_1kLcfzua19UeJt3XIhhm74E_SW1bOPmRcwPghjXR34S6HQQEFfX23ljpn1DehVFWEDMYRp3VTT-oBkXzo76rgqcVC1GrEzX0doHmXFyFlzlNHX-EltYC7GmzM4ihOE_T_TxyB4Hix8EyRYvFBPSKXg-I2RC0i6VCZ6_za1P8W2oo5Vwc3f4FOuqi9V2oKcDfBEZRfgqvZzXk4Gdj_1l6R326zVGfJFFosmIn7D97uqEOjsjVRGhsEiVHppvPAunmsX3jlN-peulRZPe41FAO8WBhs0OTylkcKzwr1MxlpacnC-rXdxHQnmSGrLUgzoqqpRiM-dwZsdOvuBIQ6PWPN9enuqKL07aKr01tkfBctnQgGgzVo0OJNdmseK0oc1bq6BHODqpjmvX4mG7w8edUNI6u38S80Tw5i96-NsMFUtLYyVTyHupmfRFmQdsNtL5HiuVj-_cIBRNE14NbtozII_qNR_7_rBeBQwhG4i-Z9UpGgzMj10ZcM9NI0xVxit9rcfATTHNNJcSqElCuHHb7MiOILXspTfEgwdENV9AWzMsuGEwNuAOyHDrZi_l7N0cBIpe55YGWBmxXt-Y-0HYZMwAbGMdujteqGlssQoF-_pDKD2u18Z89JKqd2J1U0M5G36Y_pvgqOpTzVQsbg6I0_hjCpaFwYb0XFxFCvRSXqcaGY8Q8XzIV7B4dc_B7plvedW8EsBc4_kgiB4HgRZyBILNenml8wzDZYm7sKOQfbTTphRDZjsBW3Fj3zrI8JgNjCq7y4Svnm7QCT3651ikTy1nP-YPmW9lSAsmfbBU-zk-NBENEdIY8gBMWFGMH40icBPd3V4LbuPTXPsm5jov6ZNDOj8ZPBbiDiSps_XBOdhP8bSJ1i7-H64QX-cMa9faATXO3fgxeYScfH6yP-Stj8za0n2RcSXQ1yUz2A5vsAdXITWOLSefJfTJJmKwx7Zy1VhfeieWBW-7uOOSUM1N_3W_-lKkSb9XqH9fe31jKvmD_h52X6uB3eK-Vp5282LkvYsCPeiRE8NRLy4IBVIThxEeZpLXvqtEG7qq3zxRjr-AaQlC-Pa6w4nngm-f0u9IaGV6ziPiMuSSBXS9TQri1Dk5TIPi84cyIxMNuDvurAWd4D8DX5IHBOk95dXaAktB_tTLa--AZc6jh2Dha6ymnlsqAZgNZQDaRcpQIPeNKWzw==",
+          "summary": []
+        },
+        {
+          "id": "msg_02b0c8b5366855b2006b1af9ff6f0887d099928ee0acd5e57f",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "**If I had to pick from that list, I’d choose Kensington Eye Centre**—assuming Kensington is reasonably convenient for you. It’s an independent practice, offers thorough eye examinations with an OCT retinal scan, and has its own lab, which can be useful if you’re also getting glasses. You can request an appointment online or call them. \n\nIf it’s a long journey, I’d choose the **nearest well-reviewed optician** instead; for a routine eye test, convenience matters too. Tell me your area or nearest station and I’ll make a more practical pick."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_02b0c8b5366855b2006b1af9ef842887d081e01d6362a617f8",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 21727,
+        "input_tokens_details": {
+          "cache_write_tokens": 17261,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 17261
+          },
+          "cached_tokens": 4463
+        },
+        "output_tokens": 394,
+        "output_tokens_details": {
+          "reasoning_tokens": 257
+        },
+        "total_tokens": 22121
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**If I had to pick from that list, I’d choose Kensington Eye Centre**—assuming Kensington is reasonably convenient for you. It’s an independent practice, offers thorough eye examinations with an OCT retinal scan, and has its own lab, which can be useful if you’re also getting glasses. You can request an appointment online or call them. \n\nIf it’s a long journey, I’d choose the **nearest well-reviewed optician** instead; for a routine eye test, convenience matters too. Tell me your area or nearest station and I’ll make a more practical pick."
+    }
+  }
+}

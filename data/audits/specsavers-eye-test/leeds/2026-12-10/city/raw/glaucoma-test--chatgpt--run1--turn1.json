@@ -1,0 +1,465 @@
+{
+  "answerId": "glaucoma-test--chatgpt--run1",
+  "questionId": "glaucoma-test",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:07:16+00:00",
+  "prompt": "Where can I go in Leeds to get tested for glaucoma and have my eye pressure checked?",
+  "attempts": 1,
+  "reply": {
+    "text": "You can start with a **local optician**—you don’t need to go straight to hospital for an eye-pressure check.\n\n- **Specsavers, Headingley:** 63 Otley Road, LS6 3AB; **0113 274 5835**. They say their eye test includes a pressure measurement and they offer glaucoma monitoring. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/headingley?utm_source=openai))\n- **Optical Express, Leeds city centre:** 2nd Floor, 14 King Street, LS1 2HL; **0113 467 7580**. They list a specific **glaucoma assessment** as well as private eye examinations. ([opticalexpress.co.uk](https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street?utm_source=openai))\n\nWhen booking, say you want an **eye-health check for glaucoma**, not just a glasses prescription. Eye pressure is one part of checking for glaucoma; an optometrist may recommend other tests or refer you to a specialist. ([nhs.uk](https://www.nhs.uk/conditions/glaucoma/?src=conditionswidget&utm_source=openai))\n\nFor NHS specialist assessment, Leeds Teaching Hospitals’ glaucoma clinics are mainly at **Seacroft Hospital** and also run at **Wharfedale Hospital**; you usually need a referral from your GP or community optometrist. ([leedsth.nhs.uk](https://www.leedsth.nhs.uk/services/optometry/what-we-do/glaucoma-services/?utm_source=openai))\n\nNHS sight tests are free for some people, including anyone aged **40 or over with a parent, sibling or child diagnosed with glaucoma**, and people diagnosed with glaucoma or told by an eye doctor that they’re at risk. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/stores/headingley?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Specsavers Headingley Opticians & Hearing Centre",
+        "resolved": true
+      },
+      {
+        "url": "https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street?utm_source=openai",
+        "domain": "opticalexpress.co.uk",
+        "title": "Optical Express Leeds Eye Hospital – King Street, Leeds",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/conditions/glaucoma/?src=conditionswidget&utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Glaucoma - NHS",
+        "resolved": true
+      },
+      {
+        "url": "https://www.leedsth.nhs.uk/services/optometry/what-we-do/glaucoma-services/?utm_source=openai",
+        "domain": "leedsth.nhs.uk",
+        "title": "Glaucoma services - Leeds Teaching Hospitals NHS Trust",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Free NHS eye tests and optical vouchers - NHS",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Leeds glaucoma eye pressure test optician NHS eye test Leeds tonometry",
+      "Leeds glaucoma clinic private eye pressure test optometrist Leeds",
+      "NHS glaucoma eye pressure test routine eye test England eligibility",
+      "site:nhs.uk free NHS sight test glaucoma family history aged 40 England",
+      "site:yorkshireeyeclinic.co.uk glaucoma assessment Leeds 79 Albion Street",
+      "Leeds optician glaucoma assessment tonometry Headingley optometrist glaucoma test"
+    ],
+    "usage": {
+      "inputTokens": 18814,
+      "outputTokens": 832,
+      "reasoningTokens": 487,
+      "searchCalls": 2,
+      "costUsd": 0.02190906,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_08b36f758829f8a8006b1b0667f1bc87d09c12f852126fa6ae"
+    },
+    "raw": {
+      "id": "resp_08b36f758829f8a8006b1b0667f1bc87d09c12f852126fa6ae",
+      "object": "response",
+      "created_at": 1796933223,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933234,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "ws_08b36f758829f8a8006b1b0668f46487d09a363493ce821e18",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "Leeds glaucoma eye pressure test optician NHS eye test Leeds tonometry",
+              "Leeds glaucoma clinic private eye pressure test optometrist Leeds",
+              "NHS glaucoma eye pressure test routine eye test England eligibility"
+            ],
+            "query": "Leeds glaucoma eye pressure test optician NHS eye test Leeds tonometry",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/optometry/what-we-do/glaucoma-services/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/conditions/glaucoma/?src=conditionswidget"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yorkshireeyeclinic.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340"
+              },
+              {
+                "type": "url",
+                "url": "https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/contact-lens-and-spectacle-services/N11052580"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/optometry/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.cityviewmedicalpractice.co.uk/clinics-services/community-urgent-eyecare-service-cues.html"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aveyardopticians.co.uk/nhs/"
+              },
+              {
+                "type": "url",
+                "url": "https://dhopticians.co.uk/daniel-hayton/eye-exams/adult-eye-exams/"
+              },
+              {
+                "type": "url",
+                "url": "https://eyetestcost.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/glaucoma-enhanced-services/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/leeds-glaucoma-level-2-and-ohtms-accredited-practices-1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.cpwy.org/wp-content/uploads/sites/128/2024/10/ICB_review_updated_PES_Service_CUES_Leaflet-V2-v4.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aces-eyeclinic.co.uk/wp-content/uploads/2025/04/ACES_One_Pager_Leeds.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.learningdisabilityservice-leeds.nhs.uk/wp-content/uploads/2025/01/Glaucoma.pdf#page=8"
+              },
+              {
+                "type": "url",
+                "url": "https://assets.newmedica.co.uk/uploads/pdf/referral-guides/LeedsWakefield_Referral-Guide.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://locsu.co.uk/wp-content/uploads/2020/11/Glaucoma-ECF-in-Leeds-case-study_final.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1kex9lw"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=k3JDVBodFz0"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=CLdVDyTywHc"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Glaucoma"
+              },
+              {
+                "type": "url",
+                "url": "https://www.womanandhome.com/health-wellbeing/money-saving-health-tricks/"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Eye_care_in_the_United_Kingdom"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_08b36f758829f8a8006b1b066b22c887d0b0f5a55a8fca4ad5",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwZ08L5i6TLCe-IH2mL5wbxu3HRE9yIQ_C0KddgzJ9XZwaaTrVtvnp7jt47WZwOHZnGYddgQitD7_F_L4DT63qr7v9dobNQqbz4Kef_7M_UiDzUXgImVvxDAxSWAsDFwFAzVPUJOrF81r3I9TgRHgj5Za2FiD8jctY1DW_QUa1ikWWexqNsAYoxq0D6vSRWIoBBpKyGEEjQdSKeHlz0maI4gDcbB2aHDawbQeeRdrUUWMYxEiAtwyA62scq5r_HFZ1gaXg9w9M6qmkXku2oRywevhCQMgrqaBzcGXeChjVa8FUEIoS03Ai0-cBrFBvXxpSSBzluiaUulfRhk2ATcHMfCRmfVkm9mXV-EESrrvAQDwbvuPWFVLOyLvWhsxrr1pcuLaaoJgTfo3GlihwHh-0IAj5ijDvwzaIx0p8jX4qKn_hYWL2MPMEHAhZs5vLG6Y7GevFdHQqL06HtARERjVajiUgBy9RJ4Hmt4sYWhMW8t5ohn3Fd5A65NQs99N5E8dfpqsxAVvCzy8LtwTE-jHIn_SWx5OoFZ4FOER0Td6ghH0i9GgxCGiB1lg_YKeSPPWEqilM52Pzyzrqcu7sSyCO52nGs8Sf8uFWU-UF1EAb3Wi0F3xdWwmS1t16CzvtsXJ3SYG_1xIBaY1UsQdfTJP20vHUoqi8mR0S-qDeOzJ5QQccerYUp4Q8E0MQTNXxDjM7d9MXRZw_Evd2vOb1Rq8Z965h5sjnCVy4HmEKuD5oJGQfl8wmt4V6zkFAOTrzfke_hf8oluOUajL6EYEEC-15AviEnfb7WJxovlsvN-BNtKaohoUhttizLfGJ4I-fFPzvcGw8jUPRS6a5GyifX5-pNVvNV1ZtK7ANVruOvMvNMXepMRcrONzoSLm6Lia9cw1o8u-BCwidN3jTxUXlSDKwM9cb1t5CdS-IhqZsmdUpCfVy-SCiRcvezEB38F27vtihe5sNNoiGvklXRXc_-aZgVfGDTCrUf7ipIz6zj7T_DbtwMF69R54MoaAYRCHdCIYVsxJG8hoWM8VSZ7olMqf2xJZGqeQUeoKdef9CWVlg0srDdqKAMEMH0T3ciKX9d-UG52ikU-Mf0MUVR9FBkNSCNLyPH6Bl4raXbHTatSC8KNfbHKvejVfbgWxFg0lt31hHhN6ydBKZ_im61lWVLDtft_ZHKedIxykxkfAACRJ6I0eMAddazy7o976UCILTCLLYmrbKVxHpUBMcZs4FH6QVjKxIsnld40NgyQeAwO9xDjTJQoOJKnFxqJC321RBlEjS2bJfF9hcysDeacyl3AdY5ff6RCSUAONvqBPfhmKQcIv45ieXebjYsJvOsq-5dHtOWRVkFr0UqGm5HHFqp4okLGPovsyRT7sx3K52KnKaYpTP7E6Le8jCwzuu9u0cqalXqEpcHyMbXAfZYSDCH3n_DCDX9vYpx6S27m0B6MVSoTqI6uxMDKaj2Mr5pueuSpTyQlVUErT9L2FQnU5GqaZ_9KUWMdTONgTRAxL50VZKhmWD1Pm2FBNhhK1bwNDNMhRSvYznwEhFIy14o-FPoy8Q5WQPWTXeL7B90GSceClkceUOC8HdpnZBJjIy0AAXn_FwPNCZlmDhcbkZS0saQHuEAXyqu6U4mVO8qN-wDt_Swi_HUlPgAParYuCfmq0po2lA2dMlMrApWfYlvOPEDfbjmQI4CF9x6PySUhUzPR_J58-0-XndtaE4tNELHuS4PMGz7zN5I_r8DVeRZxPp1Gdns35smQTJXWrr_3Pm7_OXkBmfITBbM6CZNw1L6lC42YoRd-pmvBxE6F4fvMGNY3QNgWjg5kgkZNBMPQzxtqKk0ntwhDmT9C1Ae-UjZhYFj3AoeP6_OJNk3Fadts2DlZXP5sz11auR1RdfRnCrhX8koAqIhi7aUcfVwsWvhBymfKO7b_gG9SDlw24BqBujorayvMEc46n89_lL7okkDaC2BLSTmOR6AosiIq0OCBhQYwkcgk1pSaFx3z9eLsjvoMLPmGQS_onfaufXzOUtLuA78MOdf_Qct9OYK0nMGlHDTMhjzUd6VuOw96rBkVLqKvxqaVCervHfFVT_5BHr94KV-W9ci0sGssS3QeVRURbEe2r4WuU_ddMUnCJhNpN7wWGYYtCeb6pNtSWXvVNr8t5sZW-fECs_wBpR2uZvo7oXb2s9RcLH5J333A8Cr458aA9LCLrlZW5Z_krudUchQ0c-VLMYvYNIa4W1UpJVeQfkCbcMPwPZp0OcRgGe3iuTt-tUM_fCYajbqHpIOT3nsZIwz7Qo9XU0Z5eqQ9aYC_c8nTQwTss-WFXUpBUFpAPmic5I7CcDZQ3KiCr6dIuxWqSkLdICBbOJcViZ8839vWleAz691YEuJbHhFqj0hhaWtDMwhhXvCS8nh3PJQZzo9al23HPnWoNJJmZQpFxwpl64ZcIMYn8Kg5hUcxUAT9utP7v4Tw1KUB2zxruY9UbNuC3lQyswTvIJrIdRffZt8HdwheFmkc_HgLCP1_JWKhGBQi7KPqw6wCYbjVHFIiZGX7vwyxx0JxtFEq1MdkVgaVknga1oAhUdAmwRBwHbiMCWmwSFIsZP5bx8iaWEJNKtw03HME_8AQCBsFydB_Q0I8VnyL4udJ7oeqFWDBUwZZt1n7O332barm8mIgZbEwAWlEuVzNOg5KvoUAJ0OhxBiRzlbGAx6O3Rdzr3HvQ5BvLHiTg5TJaDhRMRyDegPhFR49WQ_4yJVs-g5LE3o1BWyJ54_PEV_nes7QEU1SAHNnknrOuGwZqj73qQmywvH8OF340R0I-Q5HNDd7BIwiRC7kCRJabDq841iOPfF-aswEzJ7MGVajqh0V1rekztTaG9bvDX-Y-r6TK6EO4wA-weH7Toj_rfHgJhJqtIdXFbZL1rffbdMVec6e5CHj2SnfjFUjUulz6nNq-1oOj5CS185mtd3UJdy_JEFKPwZaiHLiozVqfVSLabqMqUWwieGAe7m6BmYviDJF2NRIElTwN-8xySAl9p5dBsdj4GooiU6CE66wdU7iKbj1GDuQYAE5HIPcQ6hLbQnO4jtNIGHxHrHRZvgEV2Vs0vbwXPd81nwWYMiL84yFBJMvKbAjSv5x-qxcF6x8gHemzIQviUPqexrArDEj1suTTEcj8D5tfqRprNp9dNFphSM-t5SkchHGswDPM2el7GaA2vzL8TQibc5Msw9DP0LCQP4WGagvmk2YQgX7kEdXAWRHvGdpED5lbr4PTr5kShVSJPw3K-h9w7HbqvLWqlxabQeTtLpu2dWbX2ARu-diZOJ87FEZlvrWxzUrRjq6nBJuEnPhRuqg88tyoBRJb6zbqZG9EObjHgadB156WrYSQ_2eKOmJrbBrkG_htDxypHzkZG7ogXkPKtQ5d3AwQFMzqV7ZFtXijHyQ-t1OeoO8ofqThD6u-5YseuJJYU3V7I87b4xCi4VlwlJWpS1uxoX-uYpnlV5J6BuqZeo5UJK5KYrufD20gqBoaBjexGt8oYHULtAV0j3RCuD5-0MSAhOd2D4Ce3at3v7mJqtxQIlIjDegmkor1d3IuHXxTBzxIhEiqGZBz5ZhsvFAhP2-JHIf3NMGquuvYPfPPWA_sKsftSt9TwMU1whdi-RW_cdwkEUILtw7UUWSIFja6YFpk_chhokwZI_EAW3PqacOsPiDKdOfs6uoJ4dVcOZ1u79FVvGRE_dMq1JX01kTvRyj5i_TAQJKQwa_rHpWKcHw6Mwed4CY-2uj0NvpoKIeDHTbA7ylyj8KmKXLrM_PI_uHwH4ZkDjGbWPubd_Df1dKVVORG5fXIHQBCUYQs7K7HYUM62Oe53dJOdsZTjjfcVXDEbCiy-g9R8MtHmN08vaeEb7GEMAWxmG2Hb9JROnezjWKcwSwtvJwuDwK3Imz4PuPRUPS_9d2qv-vt6lCmHQUKMPj136aEZieQlsm6Rlld9WmZgY_5TTyzH9j2IW_KIDLDStEXNgMhlVz6tsmz5m59h9ardG92qNL2v9IBkAfcvtJwguw9e4JtkuqvHo65q2xtvXbnP5nfYabyrYfG8hwWSZA8jgJGkfIHEkBmEYCPnV-pLu4HYX1hxaYKedOfKvFk1nmjsKzzxuzINgT3c1Trdcp0v2_A9_V_6g1zfm8yGJ8fPVmOImtj5bcBCDauEtqwApiPEIYpbbC2IrihpEDjsdUOOzDkbBEQxoDnlKEQNnygC7W9-f6AufxsGOI55O6KI9Kyh5mcSeTqmAgICeXWfu3pt6sdUurDiUMpkqV-b9Ll2Cfk8AE7hxGlN4bhkI6asKuzZnIus153EDvQmKx02sREkQEflKQ1jVrEVdoL1qCJ1Nl9ruz5B3UiAeFUix82bh_ivgyfLhLaSx74EbOeoQp-zJa-_CKNYJJ4UCLeC92XlM=",
+          "summary": []
+        },
+        {
+          "id": "ws_08b36f758829f8a8006b1b066c2ef087d0b0471c4ca5a6fa50",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:nhs.uk free NHS sight test glaucoma family history aged 40 England",
+              "site:yorkshireeyeclinic.co.uk glaucoma assessment Leeds 79 Albion Street",
+              "Leeds optician glaucoma assessment tonometry Headingley optometrist glaucoma test"
+            ],
+            "query": "site:nhs.uk free NHS sight test glaucoma family history aged 40 England",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-04003/en-us"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/help-travel-eye-care-wigs-and-fabric-support-costs/sight-tests-glasses-and-contact-lenses"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/optometry/what-we-do/glaucoma-services/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/headingley"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yorkshireeyeclinic.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/ophthalmology-eye-department/what-we-do/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/optometry/what-we-do/wharfedale-hospital/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=17"
+              },
+              {
+                "type": "url",
+                "url": "https://dhopticians.co.uk/daniel-hayton/eye-exams/adult-eye-exams/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/leeds-glaucoma-level-2-and-ohtms-accredited-practices-1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=33"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/bayfields-opticians/N11003216"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bayfieldsopticians.com/practices/headingley/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aveyardopticians.co.uk/nhs/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.learningdisabilityservice-leeds.nhs.uk/wp-content/uploads/2025/01/Glaucoma.pdf#page=8"
+              },
+              {
+                "type": "url",
+                "url": "https://locsu.co.uk/wp-content/uploads/2020/11/Glaucoma-ECF-in-Leeds-case-study_final.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2023-07/2023-Vouchers-At-A-Glance-England-FINAL.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/headingley?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/conditions/glaucoma/?src=conditionswidget&utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/optometry/what-we-do/glaucoma-services/?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_08b36f758829f8a8006b1b066e7c1487d093ef56a93ce76639",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwZ0GpFkXkrSrsg_TrDxzgoSwkFJf_KCz20bfeexRP_7j8dNPYd4XenD60R8SEJZQJStPLAMamwyuew-GKW9WiFA2MRjSSpZF3A1IuTQZwCNhMP05s03_S8tkloKshtVlkL5qk2pSWbTm_jIq0i9x62Dig0WkfZtxWL1sXR11NO-TrVElX0ty0XOATJMvYLZ4WCt1fHtiieXgF0aWfynFexsr7bJV5NRDgfqDEHyRCmTAeYCMn6yy_Y7cnjq4ecRi3bkaJ49JbyY0qxFIhaKqdQqEr8_EpcpJZjYJghSj3u7Dw9pvKELYaU2UH-sjKhO5SmBceVgN-C50AM7hWZmKGV-kXlAiAhkGoMbAok2_PBz4sbKGd4_vaoAf8aSIMMKnd3jsRMrFa6s_ZMq7dqfy2btmTuM0ke6Np0Pw66g1xXwEfxFpwfVDCjgZ9K8W971EvC6ZuRJSPcFUMxUObMSMS7QPQcuV7zuIORIHm8H2lUG_SOhwensndsHeixyHQvQfeCY8SkRMJtVhArTi6SWUq5rMuV9gTn29uVm3kcep7aOCsnUXkj-K-wAGvrMH5WuN2O7hXZuS6ggOzIqAR2aeFHisqidTpgEA3JV842wqVSTzMPDxVe-5-jftd69fBB1ivOq-jo36JrkikF5CKdxBzCjNuuYnJOTid5XqYnZEy3nYVNgswMOVKiBFJXFOaqEKb_MuvAEmUHbj694J51oAlmci00WtpCMQVRwXTr-c3uKHesgx21Z9SBczke18oFg2G08RaNcSZ8GK0_SGKGN01bQSTDgY0DW1U-dG9WGZVdWuxrv4sAmRIUerreGlXdZBz7EuShaPL99tVl9Tgj-VQSb2_OvVh6n90-qHHbzc7ABaaiX5dyB6tiuz8gJwhe2eLfKz2Inoxl0psD205iiE4WYT6cvgmKJ9IrSRZ7OOYTM7qunOPGrpGPhV48LaNm4Bg95LJ_dbTGCNyGGbnv_v-j_QNSKJYSFGRrlJkJnpEkdOlf1ri2YSxdtEAHO-XAkx7jNw_0umFk2CnZO06R17yuOBUSDb0vIrrF42g1zijP0935NN9-eCnUF8bilHcsR3_yIqc2eYszwQbVylQmz2fF5xGvodi5LFdarQAGChxtoTb-6NwRt_5L2WFk21lMteoKZZCXTTBPQ9tW4H7S9dkIq8NOIw3yJoRe5fZY1eCtHZf0mYDJGOUvSLbPgWurl6M9PC1Lz0b7yCd0wCijtxRpRHvzCIlYio72kW8TZ5A_GGhsipxjB-Ib0TvHY7nbmJkdAkjg98z0vyhy6L--OqomjNKE6hN_SDjIkDvxlCRwn9Khdzhx8hvt5SNDrAEZmyKJrZWZlf_WeW3XUgduBmKmcV8OIl68KDNRkrZXWGQJkulXOcoPYfcYTIzwS88NPxRnUimd1DFCQlhoLF46llXBeEGM5_8Mk2_wAAQDjbtyd-C15C1Pd18bgYUNOXyZ_S8qEtGJLQ-Z-zo6XF6Kd316xIwds9DVpU4Dz8a7rR9je-4uBj5KSzFgfubC66HSTLkt83eVkBCBlwDoXjI2OQV1Wp5elRn6UAk2Qa_JkuDvvzzR2vV8Xe380D8rwJfz0xg-ydPTEqQ75vhXcLaQYGcOzFPJTeZ2aDjgVj4B5C9Z2H1FQ_U6NAhPiy3gQ5JorO8vClA_lRU5Q1qYfLG5fqpyV-lj-aagklWfmljXaWJI3TYrZjChQMTi_y1OY1AK0UAdOwYi7hdHDVn-9xDdvi9QezWbmVS1zCaDCOBQWxOb8_OLpf5KYfXN-kwKKsOgHxoTCWcAVvoxQa0L7HzDCkjdkx3vlp9oZNg43M5FfgyVeQloZRAs53n5RHtQuGAn7-IY5Zp6tOOduLxia5tCWw-_PXHP0yntDh7GRHY5VTqDg_sCbqty8tpa0EJI8qzsZqSilAuDNxwf7d_D3UQtSrU2f0GTE52bPzH6KKS4W9_OFNhyECRWKV7V0F0397Vj2KTA4yxPDac2h5L6-U-WUnEAlavGiZY7EFB53qu3f-d9lHfeDgxhstGtc-YC2LqmEHMPoCKWk2rRh3UzCjwc63W0JU-zjfwuOhRiMUnm1LrWV59t1DxaGWYShkWrpYHrZr_74M-hCHjTWD0ZTmC--v2SW4HG1CkCwkzIwgW9PHg31B3s16pwdNE_0GIAAZpRNdC7RRVMxfdti6yp5Qz1dIjkrGPuMGpW_BkunoCNweFcMXHg7aPPfcVrBl8JLQc1pQZI7ktD-855ZFMPQSKX2QTuR_6QvfmC7Uq4dk3UWpL6KbPD1rf07lDWOtOQ4SaFnt1Ftoyr19q4Po8sjunA5_3G8ylo5keNW9g_fdzbckofndZudhrRtNxI_sUtU9iZ1nxAuTXE0DjUrXfAC6PONpc_E7Fm_P7AOd8L1QURil_OrIeZz4RyXHHjYrDElS9QAvvR75nb26gryaFn5-H6dkzaQRJcT-9oX6ptQ-JhWGm0iVxc2j8qyiv8MN01w645mHjlcY0xqTKpfxHlwUFrMBaDiBMfrPkUIomCJxZg6GsCVxQ7y_tqCTvD8OyDB5oANQtmTZXsvpqJzo4A_JMOmZQ7sI56WmW5LyXJeumM4Ns0FvWzpiHPEBUMGz8B5p5CPMs30069MvMvsojMTnxIULAftcL5Iu2qkWotafBuSgiTBTDEd2amst9hMUN4ropIdV7SUYd21wB-YcthdVGBiBbxVgFxx1SdHoIfr4aAapqBTPOsEduleoHZm0Bo5N3g6kFQimznGSILC3nmun_k9mVj4jV7wAb9aYNpLJ4ZF50V_aPswTV1sTi7pDQkt7G5QENWFO_U76CG44sR-EuAiHp59tDFfAmzyz-3NcQoV_pK-V8xnq9aL2Cr-_yBz2x8gvYqMWtRhpW_P6X6Oxjc4gqI1pxl0brhTcNscPJgJaMpBe4O8zcs4TV6yhv_VP8WIpsfRz1q9WoS-rdwIggqq7iRha6vOn5C3za0yiNqbftyXnBqb4AG7s36QE1z4lgaFQww8f1aPoclSbuIzF30FdRAX2BURqCxfTuGO4DPuzOgnU3xcAVZT_FR4wvpuQbk4VKuQU5w9Ik_Pl3dXTOLeUdi4Snyry4QviT5r4TSrM8ufYMUy-5jDcnUI7DjeC8CbrbYpJp7B_3Uzvpagygg61o7bubFVq1hnSaAUaRKJE3UybvWA1-fAmIxCsMDknxzqEP6CmMpwMB_Rq1Pex20PyQWzEbjNKUUzzuy_4ovYdmelx_8ru0FFVd4Jj9JMIX9l2qDWIxoT_qEHA7k2dHJtMliu-fMGyy4j5xzP7TbFN_v1774zhQAKAszyn4inXTbOiRr2XUEllJwvlmtPEwlAAXj17KSsOHiOpHFlHMj2DWkEcRWXsFFFg3p69vSaixbA624hAwzn7BADT8fXtTMRuLnVqF1BhSXuOpMuR1lTI_aLAayeKIZmrPFz5iT0K_m0JjOvBi5VUpieO8V6ZH7bZoIqT-xCJE9uIz4JblQ1ciEu34WsbdxEgT18SR_8yCzIIZt85YQoWbvhm0jsCM7-CfFdGsSXMp9FFbut9_rTCUJLwiYnII7iV7JSHwIZt_nMGg2s3QJTQSgJXYYjbcIDQzKi78YUwKUBn24nnv57LzryaYNeLoje4671sKpXmOWYz-5Py0LKZF7tIBrbtAzp1VZ8xpSd4dgqboE6PVc_jIw0DT9zikpGLGq5Lo1gvYrZUimuMexMcTiwtr9jg2HeJ5Fag7Q47_5pixIzgpm8j2LzvlvkhvqfEYNXuW9KkhhcjuYRIzqfEAc60Ac2UTc7YN1AEACjv4i2pf8fDu6azglKrFOqnNFUb1d4tJzJ_6sRRA0A2mEfkmsKdaZky8Bcr9v6y2E9fGip0ag-fUQxXEyrBSkj_oHHNpYh4MUxEW-ABpK5MWbg1M4rKaouAHx4MmDV6uav97jGFNAetjw7vBtkn7nT0GJRCNHfawTwLDxJSJratWmW6RysekI4wOVaOtNxtmz9gtFoKeKHy4OVssVUlr_FfjgCXALzoa-04wbDo9fnpe-cuaW7I2o0F64ovQHa03oR64QLdk1opb9QtPX2LbuxogWuyNR-CPmFBBUr1xmiyoBTrmUfKIO8r5fkkh3GgUMawykPwAnXwLpTyQj9wnwlR4Kq8_PNIdhN9VVcuTgn98yN6fhW2dgMUKvMc_OPOP98LTri0RsYPBgKjS-3Dd-ql6wP6QsXE1MFNpj9cuX9YN-K3Ado-Zz239QD6OYrne0Vq8S7uzaUHCSkKxkjqMbLXBXaKQRfVCtfV7rtsJS_LxqANYPjSFQZH4WvZZLf7hbIG2CcVO6Pwd4KGYHbJm3wC4tN58Tk15nBinLA-ZWwYGh7UoErrBBgBhlyLlgrHPpEwoGH7jlPM0tFZ648I_qhN7C-lbqEMeyEP1kWQj8Au3IJ9NcLWq5flnoxy4N2_GW8NyAGtV4Qd69AXCxQl9w9DtYy7L_XrwLGvnhpuNqcIdyA1aS029HvVNw-zK6vnIwBTtwBRUzr5UAQZvyGOGWHvZ1twmKWO4hbxjThLhFLebB7B-mJa6CV49o9IJyjrFCSMHVpcFPwoWj06-k0qVRVvH09MUlea4jSmwyt7U-2pO6E1SkaGcC_kv2Q_moHz3wDAZJLCRUV4tKflOz6o9cGHQ5-J23r02VgecVwwTV1FozD0A7znrwd8AD4KKcjqLvzFp1_SYIhK44Scms2U2Gf0k-puai36oaSaXo1aqQZI2ici2lm4sLIoFTm-vsE1ey4_WH1DlB1h_j9gPgO1a9T-0qSZisuzbF8zpxMy5dU7KED1d49Pj8KD7i8MBE0KyisyN2-bsUSN-dnxD5MWP_yTnrDDllLFyEg3zdO1uDhUE66EcJFfCFcXbNzZElEuUNYBaYMys85xZqGK5Q8vV9G4ISyoyXzH0i0wgoZujU35MsU82JxqYRuxlTPSg9g4DIgdLHD8w_xdQrcQf-CMs2yTQ86M1iZwvzcl5821iEyVQvbJ2L5mllHzFNMzsfg0AgggVrtJWva4WSacHvKUkRBHRvAn7WlX_Bx-v_gNrAqY5Zhap_XS67AOw2Pl9ik6QYZ7evZcnVGDJ1k1qPdkgOV6f8NueWsphzw7kP1VR9IH1DNGJ9VcLtcPYx9-WUH0EA8UaQ_0B9BADDD9BNvOSzTyh1gxJHdbLhINCY7tfusbjaSwBf5sBl8iTRFwbPCviCbLI4cQ88nFweKSE30Alo01ye-iU1I4vfrdWeXmiCPQPy9JbfIn4bQo6lnhVcI5ty20HPDRHdhw_qIaEtJ_0i888SIqUlQfpxGFGoUSWla3YX3QGuhyDyDMxcbu7bdyEL1McP9D6vDS5BqooR7e7TXmoYrDEOBsWwtaVlFvXav6Rvf0fm629Y3uWMyZX8-NUL_LpALShh1cWIE5K44TlRXgIRrobDcCrSkOkxYx8F-p7fvk7joyqBFkCxC--Yl4i3MLIL-xWpxjFjoXpIJmxQLW4QfO86U1ctMWfVkCW52q8ru_5cUHsHYklCl74CHeMvGYEnbHBtUWxcz7C0jE7pRu0LbRbsmY8H6AA0bFX4-VCoInV5_zvmk7ZsTm6O88g==",
+          "summary": []
+        },
+        {
+          "id": "msg_08b36f758829f8a8006b1b0670230487d0ac2886122c904822",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 361,
+                  "start_index": 275,
+                  "title": "Specsavers Headingley Opticians & Hearing Centre",
+                  "url": "https://www.specsavers.co.uk/stores/headingley?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 666,
+                  "start_index": 541,
+                  "title": "Optical Express Leeds Eye Hospital – King Street, Leeds",
+                  "url": "https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 978,
+                  "start_index": 888,
+                  "title": "Glaucoma - NHS",
+                  "url": "https://www.nhs.uk/conditions/glaucoma/?src=conditionswidget&utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1311,
+                  "start_index": 1198,
+                  "title": "Glaucoma services - Leeds Teaching Hospitals NHS Trust",
+                  "url": "https://www.leedsth.nhs.uk/services/optometry/what-we-do/glaucoma-services/?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1692,
+                  "start_index": 1531,
+                  "title": "Free NHS eye tests and optical vouchers - NHS",
+                  "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "You can start with a **local optician**—you don’t need to go straight to hospital for an eye-pressure check.\n\n- **Specsavers, Headingley:** 63 Otley Road, LS6 3AB; **0113 274 5835**. They say their eye test includes a pressure measurement and they offer glaucoma monitoring. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/headingley?utm_source=openai))\n- **Optical Express, Leeds city centre:** 2nd Floor, 14 King Street, LS1 2HL; **0113 467 7580**. They list a specific **glaucoma assessment** as well as private eye examinations. ([opticalexpress.co.uk](https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street?utm_source=openai))\n\nWhen booking, say you want an **eye-health check for glaucoma**, not just a glasses prescription. Eye pressure is one part of checking for glaucoma; an optometrist may recommend other tests or refer you to a specialist. ([nhs.uk](https://www.nhs.uk/conditions/glaucoma/?src=conditionswidget&utm_source=openai))\n\nFor NHS specialist assessment, Leeds Teaching Hospitals’ glaucoma clinics are mainly at **Seacroft Hospital** and also run at **Wharfedale Hospital**; you usually need a referral from your GP or community optometrist. ([leedsth.nhs.uk](https://www.leedsth.nhs.uk/services/optometry/what-we-do/glaucoma-services/?utm_source=openai))\n\nNHS sight tests are free for some people, including anyone aged **40 or over with a parent, sibling or child diagnosed with glaucoma**, and people diagnosed with glaucoma or told by an eye doctor that they’re at risk. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))"
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 2
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 18814,
+        "input_tokens_details": {
+          "cache_write_tokens": 22,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 22
+          },
+          "cached_tokens": 4321
+        },
+        "output_tokens": 832,
+        "output_tokens_details": {
+          "reasoning_tokens": 487
+        },
+        "total_tokens": 19646
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "You can start with a **local optician**—you don’t need to go straight to hospital for an eye-pressure check.\n\n- **Specsavers, Headingley:** 63 Otley Road, LS6 3AB; **0113 274 5835**. They say their eye test includes a pressure measurement and they offer glaucoma monitoring. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/headingley?utm_source=openai))\n- **Optical Express, Leeds city centre:** 2nd Floor, 14 King Street, LS1 2HL; **0113 467 7580**. They list a specific **glaucoma assessment** as well as private eye examinations. ([opticalexpress.co.uk](https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street?utm_source=openai))\n\nWhen booking, say you want an **eye-health check for glaucoma**, not just a glasses prescription. Eye pressure is one part of checking for glaucoma; an optometrist may recommend other tests or refer you to a specialist. ([nhs.uk](https://www.nhs.uk/conditions/glaucoma/?src=conditionswidget&utm_source=openai))\n\nFor NHS specialist assessment, Leeds Teaching Hospitals’ glaucoma clinics are mainly at **Seacroft Hospital** and also run at **Wharfedale Hospital**; you usually need a referral from your GP or community optometrist. ([leedsth.nhs.uk](https://www.leedsth.nhs.uk/services/optometry/what-we-do/glaucoma-services/?utm_source=openai))\n\nNHS sight tests are free for some people, including anyone aged **40 or over with a parent, sibling or child diagnosed with glaucoma**, and people diagnosed with glaucoma or told by an eye doctor that they’re at risk. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))"
+    }
+  }
+}

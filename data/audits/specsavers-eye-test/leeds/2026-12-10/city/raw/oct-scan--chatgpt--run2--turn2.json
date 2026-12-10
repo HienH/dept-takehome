@@ -1,0 +1,277 @@
+{
+  "answerId": "oct-scan--chatgpt--run2",
+  "questionId": "oct-scan",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:10:53+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**I’d pick M&S Opticians at White Rose** if you’re booking a routine private eye exam and getting there is convenient. It’s the clearest value: M&S lists its eye test at **£40 with OCT included at no extra cost**, and the Leeds White Rose branch offers eye tests and OCT. ([mandsopticians.com](https://mandsopticians.com/eye-care/help/?utm_source=openai))\n\nIf you’d rather stay in the **city centre**, choose **Vision Express at Trinity Leeds**: its appointment listing specifies an advanced eye test with OCT, and the store is close to Leeds station. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n\nI’d choose **Brosgill** instead if you specifically want both an OCT and an Optomap retinal scan—not just OCT—and are happy to check the price for its Advanced Eye Test first. \n\nOne caveat: if you’re eligible for a free NHS sight test, ask the branch whether OCT is included or costs extra before booking; the £40 M&S price is for its standard listed eye test.",
+    "citations": [
+      {
+        "url": "https://mandsopticians.com/eye-care/help/?utm_source=openai",
+        "domain": "mandsopticians.com",
+        "title": "Help - Eye Care | M&S Opticians",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Vision Express Opticians - Leeds - Trinity | Vision Express",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:mandsopticians.com/stores/stores/leeds-white-rose eye test OCT scan included price",
+      "site:brosgillopticians.com eye test price advanced OCT Leeds",
+      "site:bootsopticians.com/stores/leeds-trinity advanced eye test OCT price",
+      "site:visionexpress.com/opticians/leeds/leeds-trinity OCT eye test price"
+    ],
+    "usage": {
+      "inputTokens": 21765,
+      "outputTokens": 758,
+      "reasoningTokens": 502,
+      "searchCalls": 1,
+      "costUsd": 0.01237894,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_07e6223df4bfbe08006b1b0743aab887d0858e2e343af2826a"
+    },
+    "raw": {
+      "id": "resp_07e6223df4bfbe08006b1b0743aab887d0858e2e343af2826a",
+      "object": "response",
+      "created_at": 1796933444,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933451,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_07e6223df4bfbe08006b1b0744b41487d0b2bf294dcde192d9",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwdNjuvWeF3ZcBh3OhQO2ABy9Wqb9nNpDInEgsLbAukYdnhqiMhKLi0viCL08rloeeAbMx-nQngRjlBghKmWdTghKxjEmC7HZXMJ97J8xqPrjr7zBS_02oVikSb22_JRagRfhrEwpfp33mMUbxj_R92kMvwqdAzR2zzEclKzZGItTqX3TUQbRLinJRaHG-QsGy8Vw6spF-fYhBuUobfRsUrGOn3Yc5OHAfXYYb8_HJxRUHtOmq8B0TkaRAtaGLLta94iiz_PriOexFyEncl5EH0EmWNmAKGvqfqsLHWOQBIeguopLgOQiNKPShDj1l8HZF3taQ56bt4B5oBNzkw1CHY2dGMiMDerKOohXmah-ouACqO1pE5fSTUCavPepMIvYMe5NEPpwSEnwHSH9AnBndB1BMf2UyE8p3hp4RzDV4kKbKEzoP3eQw3GDm734QwDBHAABEzLKwk1Hwd3yRBG3Lt0um4jZoTT5Y1oIiUgGfpyiARrcqvVsWL2-wjbKNNOyO2xlXGBTs2j0a0o0YWgK0QWT_28G3iti0cOxAvPMmKRJLJdS3aPzFMUXdmK94JBAlDwNBfB1yNvGZjExmoiSXlD5vN_AwfkmiB6PnCVcln2NUIXIiz_upw5erlx-4z5CrJuarktjIrlBeaUeDvLYsQ7XzSlT72-fD-IVch53w1k7-iD1tXL4USz8614u6c6v4V6qdLnE-flb8zfWOmnEXvBvFrlth2L4A2wwLQLZNRPbf32uJSqG6iuhbqpjnNKJLbYNwA62UOg7nxk_LZlP2RR5Vc91pRgrd2SCL3x6So8pKIb4Z0-zjDm7ja9J1RQdvIW9PKoIhEAZPAIMJr5a5Qb43zvw2YOWtlWujuW67-4duFyMQOnrELN5eRLpCaQJP_YtGA6UchQwFKlrxCZ01qLhCk_0PcomvZabaN1XT_nEaURKQHzNyv8Me-9izN6FEcCI5spVzfH-JBC5nwONFCsLcM4RD79dMcPshsmDuU0vHXlkTildKI3LVFm30RwDAoBpBoBtMaCC3G9sDtmvvAYy-wSvnpMF6TIryF-KeDOxDN5-TZHHaetG88tkZhsnlidcspS9shiK1S-0cWmRPO0imVdIlRkojKOa0X7xh74E_lNRdghygUzokqvFE7Pl3A4hp19DTfXjxqbnEVz2cEZOAORrAI0SCjXh3jZS7NHTBuTV_4_FHrRpYNa1lhjBVhHRlIF_VKOC6M7HJRnVSlsqh83xn7V1CBD5ZzoGg3l3DQq5AMwtK9tQP-atY9mbOYgM8C9Js1tsdXKrs04HQtTMQOuK9_hrHo3LDoffUqPPWd0wOO9YCW9DIelA2xfiJhqAj06sJz4hI5RRGMxReohdlZM6dfFavA22DqZBWYkq0h72TVrccLufK1zslh5oA-tSRhxXOTr2eZ5VO1K-5DBtbw5dhLfxILzlPXiMKdEy6HC-zxBJrcYbnjCfFhZBeAcQoEdPKkzmaCsOpBNVqt0xDj1dOzwPmpTqIchxl_EypgIiiIxuPryuMCgcZY5Ta7XcFWCdwj5KfUkPibgylU1OJyofp9_dRBgUbX3Je_rcIWiAZJlJXuZsyzXjr-5rVzwjKY_8bhvwZQVCWIqb_O4NinALIDkfMreEgPxXKu-vHPfvvCIe9rEdnu4WYOL3uZIzNQ3voN2IcuuXWrlpg-zhYP3yFiabhgsYv1dwZP61DAbMvXUaOGhJagwAo1EqF5yzn4pZe3TaTEMfmc5L3x1pnX0yh4YBSp4Aw5Lkf-UEPNx0CkF8ZtUr7P6Ri1NAFC6ywAWV6UnpKI3Aed9DUhGp9nSWxlFKtKxQ68ZX5gx-s0lSIGUvd-QAvl_J4YmiJGCdjJq-SME3hxTx2xkClIljc5ODWAcItJTheXzyDU8kqQbOf2fX5Pv-bUOXYWPwGCP5yos3IXloTk8TJKyj-XVxA0EvPZyUdzRjLbLsw5MruTpAxfP9bNoPaNUFTlYQTmZU6ohBD_MFbbLY_f9z28YQwPEdAdiJUkBnL1U9vOkTbGpdmquHE9Np01kPoWWFH4udbBax-0KEzPwKXA6oh1Bo5Gx6spOeRXVZe0LsuMKdNG5brZilCS9Htn4J5UuUSYOG292REH9XAZ4Yx4fPWC8lP0PnC5pX5CXlojkj4ePm1Ozb3wzS1p8RxQ60uGk_Mq3nk8t__hrn--g2pFxqhKRTxv9PqOC_bIpfLWsGoxVobdrTjkfZ87nZcmPdIluTPvcD4mEh9X-Okdi3vv2ee8MGsfmQI9GDvLxBSrdOGpDYArVQJKhSqeDiv6yLUivTxcYPFu-LbkwM_hnkLpqH5rEGaBgMRlO59PQqld9YLUbJQE1cUfuFughaWqN89Wi7_eqy-pCkoCA6Kx_dlomuFfvAy2ACEqWDUKk0MviCuNgzrd0XSWf7w35inRP1cf_NzwlliKfhTOzEMm-jGVodGANS8frYA2kyvIYVdKzszyhATa6ncZ1E4sk-_8UHqAUIIgRt_mXNembuBpRBC2IL72NxFYcEl6UUfPjHcZDCIAhJayAKzQbpxuB0yLBm5B9cK9WwxxhveTV70tfCEDJUH5pipDdHsRdCX-M1rlli87p2evVVNZckig3vrSWKroMFJ6FDoCUO1REvpW_1bCEnsiYhKeK5y0pVzCe24HXDiiZ0DHtIlzeeW5rWhVOw9UukWS0Lz-83HdPJ7t8VS2JInZYtSSkniLLVDrVYljvKEdOGtSBoQs2hjEdtUy_kzaCipeOD4-CYsr54aVR_T39OApC6ISUPwsifLPGTZ3zWjkjDHvhgxXwdb4hZkvPO36_0YaqdQcl1FkvN-juxTnGQpOWihNgXl6Vr4Lm_-kL0qARRRh_EHxyvZhSmglGf5cxDytyffUeKuDxD4ZvllI9C08uhy9qreA4AwIRCGzmLJO5ixiuF7err2DsAF2TAFMOf0iMuOOzW927UZAI01rIDVljXEzgWPcJIVYQrvmSyyXa0xexuIkvGFfM5VR7hbF6OYkSVRgbJfMo4cnR3-l6nZGL-Dbz268uFLaLQrS95W2vgWZdy-vm95ACSw4Cvug1IEuj-iQQookfGQwau5BBeDfw6VFigGj2pEKjtemP3eNyw5RGKDadoBAUWHKCkFpGMebrJjc5lQtXGYOteF8rzJ91cGK3ggXlsnaSNxMmWRjMt4V2qH0f0oJ37r5yMeerJ4uhceDIAZvpHLd3LoHFrGyyjhWEpGa11qP6W2iOZLwKcpSZH5wLGEx9J_bzC1RnCz1xWII01zO2fWFJERUaiHVMZicY5S87BbSyG95WxKsSmvEQ3pGVqq53jR4MfxZ6RNlZpJtzjl2u71yG3ek0BqEUwA1074iYEDiXJzlhEeXZk8BJSXZsB_ga5sMB1CuG7DPhN8NdDg8J8I9hiuS0hTtZoleXfqgNQU3BDtwX9DAt2-eGlvc-plzRFyKCpTtiaUfuMcjwknPfZ8N_WtR11eTs-x9IW-Ose8gT_a9JGFpS7QOsS47gCbIRPn7jUM8tY8QpT2EGTdU7WPy4NtPkfgySOscbOYKgIAFxct0faeXpgyHXHhGLEopt2hueCkRI7jyyWF7SDB3ygmq4CjcDZ_f2nkFi9CqhxrlZ4Z9AMnHigI8Bu88VxUIT2t0KkRdDcbrTw9_9q5PL9fg-uXuRpGpCYhKKotWK6NLZp1CoW0ke_YbLzp0OivBXHP615JZetnGl5Zixpi2MIgn9yK5oawmPipX09lFzF9C4XuwQrqEkakNhWv-F-KDr5Pw_1rWkwif8IhJJI4SwlLgQ3N0QjleVHXObDs42UndfidoL_6gRuEVrXP48Sgs6x00eST6XwHezD4WqSrwGqvMIVSm3UOkiE9bQeES3Z-GnD5-x2KjAWz3A4xjGx-miMBh4EyYIuyA1nyIemz_jEZqo8Ole0Q7vsOSwKB_9F8mhEHC8smxzXCG6wJpt5Mb5nNiNx_GmV-f5usWI4Sx4SSNr8k1CsrRvi8HoHjlAwmjqsVSiDgoqkZWzs1cDzhq_q7wIl0IJPwjHCbGISH7eqobxtOSwn576bPfwW9KdfcX1rkULDj7-vxl4ucdf-0b4FH-WWdLGf1BtkXvgTc8vd6XYvdBioi3L1R3hL3kBSYfXIrcGlYtqCgohziBrvehRib_qFgW74YGy6KNrPV92HRKda28sV7Q2WPSVuvY3wy3lvPN3h4DQTtWqFEqliykX6PdeJlvKk2rGrEgV_ET-kRmYeI-D25WMpf7-xyC01pOLBOOITU6BVC5-BOUA0VWzFIzDax5atgKqjFo_Qo_r7q7yV8jaYKPFFUbQ-nU6gz69k6zfvIhDuXae3LGnQuSLuaLzwsPkiISAaTk3d7Dgc2Y2mQbljrxQXg35UhV3U0Ef06Qs9bNydNNjqbw0z07yT6_ieY9xCo5v8M9R0GWVUhQIKnezpfdE9sa-QSidKVvLDKTFg9mQEMjQY5vTBrPudooQgEDNWlYGZtV3V6odpY8_jBaWMpw5E2d-YOKmZFMEdicSnvKSxBc20MGhZ_mBye9xVidbJs0TbsjoMQ99u3iq2mfzrf8h1HxnUgpqyFU1ger7JLH7kDdtbNC7PyTepr6pMYAbwRbWXJMpmDC4gbYtnaSdq-A2DmKmJP06AGWPV2ecXsxY0ZzFEVCwa_38OLNUUC9XPlrkwB6DTUiaYDD87pNV-k0GqNX-gsHqUHcWn5PEhyogZ69m9Xm0zckCTnER0WwgZgGX",
+          "summary": []
+        },
+        {
+          "id": "ws_07e6223df4bfbe08006b1b0745c26087d0a6b562543a594bd8",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:mandsopticians.com/stores/stores/leeds-white-rose eye test OCT scan included price",
+              "site:brosgillopticians.com eye test price advanced OCT Leeds",
+              "site:bootsopticians.com/stores/leeds-trinity advanced eye test OCT price",
+              "site:visionexpress.com/opticians/leeds/leeds-trinity OCT eye test price"
+            ],
+            "query": "site:mandsopticians.com/stores/stores/leeds-white-rose eye test OCT scan included price",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://mandsopticians.com/stores/stores/leeds-white-rose"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/book-appointment/what?storeId=165"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://mandsopticians.com/eye-care/help/"
+              },
+              {
+                "type": "url",
+                "url": "https://mandsopticians.com/eye-care/eye-care-at-ms-opticians/your-ms-eye-test/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/help/faqs/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/advanced/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/help/terms-and-conditions/"
+              },
+              {
+                "type": "url",
+                "url": "https://mandsopticians.com/stores/?store_id=626"
+              },
+              {
+                "type": "url",
+                "url": "https://mandsopticians.com/eye-care/help/?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_07e6223df4bfbe08006b1b0747d5f487d0b0fed6b1ee9f182d",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwdNI49__xbvuLyMH7ACmK9siNbcY9hH5jqicVTEqG05miFnKEimYwqKPUj051132yiMQsi40A8DDXpQjDrqTptVZqiVHUyYZ9333v78w1-xF1hvhUtRttFz4CODeeEkZU-WwmfpCCVQhREjom8i8CZaOpelLXwPLdMII0ne_ftDrGJYlSfX6tmcVv2jj6ckMjM66dezHuJyiHrv3Jq-KWstvd74sZbNMHuuokiaYlYSg2CZlj8qvdduTLYjHTowSFSLudWudt3umUS3mZnDpTHyYyroe9q53tvY5mtDg9fP0h201zzer7RDA_xhLytHYi-dLE1YjsnidLvCdsu8G5McLp-EMQpUR2aKQrLdMreCAxafNwSeU9-e4Db0Xqg65GgTJGXvRlatHFisAqsiRj17XMcqDVWob9YQOnMOnWGNgMva_hpR8trScmntu4Qy9T6l0gO6ZO-lnUGhtgIgpJa6cqE_eWB9Yb86s3O36lZXCs88-QPttzDyhzO9MK6Uoeb1gFivDTfjDtBSKNJRVxJUH0J89QykW27yZOUn14Rx2-wOw9tU06B6WCoEgSBPcqYvXFWU_bX8QJc59qKuQ4acyXRAnWxLcs9EQTmuhzzr6qkSbe7ODhpVDGHbr9rn1qHsaNR_JHkDbsjLg5hOqa76EYyl5klvsZR-juuAuFbAKgiQFJRBGnUs7nuO96sj3RDa_2jlIHBHEd27e1MrhwW-86FYgk_nkAp_pwJuxuy4KPnSorw9IyBNtyQRdyyLSJ3ktVeBh5igp6Eo0tjr6BCBNlfS4xXDihXvi6EeR0kmnf1woSmm5ydijikfWqpNKt_QZky5muJ-SZjjAOiRYo3CSOebQKDde4oo9ATNy4EyKIqELzF9UZ9jDWk-uo-BtsSbSuvTZ291RMugbOGTEjRr-PQ-OlfMq9PyR7a7hcQ4I_JACATppdnlTxowI7UBn3QlkcY2nYZ-btbnfCgQakfvffJ_R9VeCBKu3KPn_W_xUqMhGV-VNB2UEojzT2bsqeKuUXHu2NWBMmGw4CJdizYZfQPBnODDFbT86XJucrIooi7TfnL5fX_jka0OxtVQHnoaMH51Myp7gBzi9n02jvXxd8sO5YkVTnNXd_jOK053zqynKSZs437jcmSq_Az4hZLz6R1aXxDXLleBdD-GKm6PGR2m2LPEVeMZ2SelfbH69Lh0MlRcsfInb_rME6Zy8FO6PXptbECwVq_0MDn1SUIP67gt0aE_nxwoAufndRvQPKB0sSHSbwPv_f1N2k1UvCcXZRw-CmOI3M_JvsDyYWgSXJBzt2FIESTRAHXmFp6gmMxhnFVuKGJJk54_3YWOZsihmwymASCWqB9vqDpCAIIwt4N4eu2JTz9xj00v_YFB5SocrxUyofi-kCxCtu23BZck9kOH3PDDGpn-RnEroHpjCijnafwNToR5MvRmWI7qnukrL5_DsZ1peYm9ktWwY_cUsUSKgA9og8YjnsizuDmk3klmtpV-KfsV4dbzvrW1PSGmmmfbhxT3pFv2xFuxLpGrEd_CYehYD-OKZ1RqqzbgYyvVI7Qbcg9FX-qRz9iQhRZnYHvuy6OkP4m05MRW49npEKRDayF5Nd8NGihMAAK-jgJsvKt2_w3S85jKp8XHzFK5UjfqlhBeCqRaFQIBq1CqIiMTNp318Vy_cVMa16Mpfi1qAB3BXKjri09ZKpW_WZiFONvVT__Xiy-S73l_WunNl64KSmgUO64jRqwAxqgPLXPclhijOUSGguIhMEN7paY9jHw186muIHGl1X3idgEeX6nJqCF-lbSsBGzShqFuU4VdLfPHrhYMBeGhi-ab6vw5hE4o6h8eLnDmXa_NHl0wujx2HCsIMFQT3lBqwbT_OtR2y9nw3doi43ONltQf94WhPLfwP4RmAX8TZbZJAaO6r3Vryp-HACUZ2kH5DkV38pFEuidHyZNd1dmTGUnOTSAbbG0twx0YvNTfnoDFvtgBPd7sb5CZelhAwnhkZEVWdvyVdB8Xid5hf_lhRvkLbuzVbKXN_4hb4pSbYpd12DufxtTd1jvrweZqc3-vPNC8_6Lgc6pgK4d_7YMYs6YSg0ZuwC84PHDw_p6f0du0ZS47Do4jQUJpv4C5aqDCpK6SWWNyYGOmxS6mGtHnX7YafY5GXdF-WhO96ryCpbS7Y7ozOTQXQ1k2uYCgsZI8weGQgtdXsSElu0nePrEUD6vqDC-Yy8_rarL-fPunERgTbcHznziI3FTeLTga0uzlAFy3OwZjjBPFH2HVAI2NzduYo4xSrOvjDLZPdH0CR7h9iNAJ6ZEp9-8QkFlHcx6-JsLTIsPFUQfF5oTQ7jGKdB8Rj-WYZAu8LqKX8t5WSh7yY9dANe9RbFuk9NvnGkCScjK5coBS5oIgjEFdXsjnYZfYo2vi9e_R03fHdbYYe7Gl5vS8HCfqBtpKXMlhjNBeFVrpzll3A3-fj0qCVW-OkeKGkXqNXpx5nXGdyeNvff0dcId38ocIb7HpDiH_YWKxQikkRGdUlzh6IVguwSPCfiOKoZ9Ca_BgvXihym3259rzzR64FEMMBkSvFeuMB3BFbugdpXhvOdFtOV0x-U03FPf48YewoK6kCZh78BJHxXsbrnhmIdwqRSPSLsWJS6WJFIf5ATN1nBfPmx7TtiWs-J_hp8hWOaMoQR6KIUcVlktz-eyv465RvSFzHfMYhzbW82KzBycXyb9s_vza9J9lfB-u1WbA9Xl-tJk3oxZN8Lo9lH1AoWmzWQEuZtHU_kTJqYAHN00TNO9yQra3xiTIjZzmz1Ip2LIQ-67mrpK-II3L3t8rFXivtBjQ9PNNue-7k0A7YUf5rpOND1bOSW5mfllTdlWe7yrsCh6cZCiqPJWo1C8viUWN67I428XqCPcJ6tfXaoWNZef_mwJgnCTImM91edNZYT6QV_a7MQdw2-RmpyWoRHtGGcdr01-4RJQjUn6CnvnJYBVhF_BDozHkOrJa5kk_qJ6BuxxEEBbSiM5PhfWQIFORXI9y8MMLDjOjCYb4pztSNv1SFButpAVorwAzbo6aOZFeWsOb9hhgsP8yuddrE5FwWCsfbe_uI_sEmRJ2Jtyo9CvK8sSQ1A0gv96i_rsRyYSEbeAIi7zfnrmhd_rz9Jn6vI-ZqFZ1iqla8NyUW6tnIuSnXU_Z_4-BlWdUOQJCwtvoMQdkHIVAQotecbowdkyVhG8rOYYJhspsSBvIduNxRWIdzDoWdY2JIiU3MbmqFihHYdbbQRvqhW0rXizm3jquM4uZsQZCknSt06PWmJsqBACZ57pXunbCq8Xj4zxkn0L-qOdLsxP2qtnRmDEhTjxCO1OrUHpA908peezB_t_C319f791q9OVn1TBbAseK6IYRAfPPyStA-3uu9WKZG-1qcZpqu_lbgAp0uCIEWkFQjo-y6OIWGLs1JDC_lS_cknwQMWB0pBU9hhc-OCIOp2Kk0H3Q2cFoCex1QYC633wgQYKxRllbNNvcbChETQGsaa4exlhnz-PBfBqs8oaY5uw24dU8skOUnP_pwT30ueM0-PrzA1cCOCLkGNrOM18UQRmOGQ0VdrPDQkDfBUuOYJHiio5lsZdSi5zCnZZCbcXOjWQcw5cB1XnYr2fXhYmWPCxey7RqsMVeaobt9LYeYg3jtnJoddOiMxnLdaFekgEtvfz0u55QHK8WYoAxvgzNrU4sFOLLCAPx3YoVeN2fjVWgqSz9xSZESBFGM32aFoQoVUVCfd-B1pJnC43rrMlsT4GkbQKRa-3T0ldIuS1nhOxomxDQ68rzKtpgXrt5iU__ozXK6tPihwgMErxiKVucUT-xPAFwQqgJ05fptGBz1fvJBigxSjETCXNJuBjw3vkpWMEXTOpixGeXkwAl6sljC2ptrGSE3sU4RA71EZeC6a25v-f9OFv_jmKTKjz69Lwb8BJzyK-iCAByY2ZgGi-W7wU25aPX7WNQtYBhvqvsSOwe_bbTpPRgVzUhlu1CfXASzo74fKeflcn275icnMIFVDBIYEHmUZGm5ArqBD10eWjMLICGCXF5mK644hum-2-7GyLdOMT48fwBkkn_FS5wec6gnT-V1L5yYNo57wAfNn0RIHMxCbwaINxOu8NH95h20_t4yFf3rd4m3BUDbe37lzG5LcpCBw5IVTA7iw5WzXKxnjN7Vm_Gyc9JZnFBPvcTh4Bckzy4zUJHM6MDztueCZqFip120ThYE2EKC2qOjqLkHHqWbHzyBwDHGktxgSWGtS87QuYOti6PovW3z-Bk2E-rizNGLXG4NeMSHU2YQZ3IK-PULPNdjMlRz5k_l-D_6UUfyp4sdLh2Vit4bVNqXeK3mWwaueInDQFumk6GkqUzplDL8ESJqQ1rYyuGoZmfQdkSRKNkP76SkHVVsSAieHCwSaQB4N4forliJsQvI-BTJEPUiy0S6txwtaKmxaFkWRPUh1Jt1hwUI1Uz5Tvje5KBnzsaINo6jcRwhfZfnNveuuhsj5sta3Ggo7r2eT44B5DoHY_TdVr5VRU09bHE5Xw4odGu6g5LykxgsM1xvEWbU9sEqYdcI4J-cgi7txK03rfTlTGm8_CQo0X1mSo8nNKwCW6dA2gBRHtjztFyW9CsupY3-clhKM9ER6vo3i6BO-AX5EPad424cQDuO0kzIj9q8d6i0Co81kEO3wPxMUfKQHersvnh4iNzdk1ORvlRA_tagBVyAFHtLak6rPCG5SBiy1ZGE8LhdnLyr7n55q7IzBCPmWxL_T2udt2sij7WPp2smo5Aw5e5x4vWuZw4OxZN5QlT4Trcwu8i30xq4Y9tA68TJ0uM1SDOo_04-1qBsxGyZJZ7Ri1spsacg7T_w9NACXNibOtjDrnrzbi9fpl0ELAbRF1K2ekmoDss96nRsq4nusKg2FSlHX-9FKUkv-lL2t953fjHCF7IXvfAapKUDLd3CFwu7H8a5OmBVPuc-fx_gjOcYuFJYkNoy8LOdXjphQ_39ALI4A1ybA30ypc0gW9JUx_7Z1CtWX3JWxy_h4KMdDgo83lgKHLJqNLO-h0QecWbfXK0QmgZ_xAObrn9c_nmexITxnqAjROdRR8EgO9ynZVoqQNY01_wXTGats7ZfS2RJ8REQ5olVqv6UeJi3EOXhmIiuwOUNLNy2ASUeq4wIcQrprHPiB9tv1q_Ut5HLDV6IKV_Ry24gVK0Y9VAU-vLZFkSFXfK9c_vAwRgFQmiaVDuTP_3jlswLtrIH6nD1U8HPB-RGFmdXHhMug0c0dDIfjBEoXkgieGDF4swCHVMh4KeMhh_sx6VWpiys9RRZZD4nDDvGcaR2sTTLEKIlou-G_YD2yjIXK5utSZdDBIRvOKEI-BHh8O6h0sLWhXjarRiJH_7OVNlzPnOlV_7-h6PHqBEt2XW1tTun7lAFt5d5fBW_1vfprk71gbi3G8h3cKPNrUEEq7YJ_WucazV6z8glb03DVWktQ1tGhh2_QT8jYHgncdEBjyzgTo7QGZvGj6VZDDxHKo2H6HzTIAuq18kmbCGM3DMlw85lWscPxzi2XFeUrS_nX-4dsfRgryOB7zLwH_588JIUku8N0WPqfjBsGqPLSDxDAP99DJkwaZnF5Xyl6eUM5lUSty6nvQMX_4EgAdezyAL9cdfuMdVsP9Cy-NeTZjw0dGwOvaN9VO9PKMXBEsTVh4WRrU-ofBFsKMF8AoadvGpV_x0hYnG1JYdb1dqeJ5VyrXToyaw7RyTbmZdBjN011BRD0L_6nEmpIwbF27LUDkqmayZbbosXhrvaBYkwAzsZ3jiGsiE2g8UvcG8npIk9l8zkCcFZUYXIbEbG49TS_uvulirh4MeHvaZY1Dz5urJKHWGzU7FxsMvvBoqO3hmrevWEW7muWGUeZcWsV-E-8iQzm3Mya0drsp8FNgrDdBMJkzv1RZy72DO2FFDStDkpQiBMasLUXYAPk8doIfrbg3JcpobBDl4xv8U_FxyjfuKE4cW6fLAcD4tVxkWhx_5epFUWy8fti4MyZWeUlv6_QBkw5ZLucKsNEcEMLM772KA20DiJEIPAiGQNj1gpMxjCrNRaPpKAiUvEUQ6M9wN7TmDp71B8rvvi5u0gw0iVDGQ2QU9iDtQk5qRQ7-Ha5LTy6rGuoc=",
+          "summary": []
+        },
+        {
+          "id": "msg_07e6223df4bfbe08006b1b0749bd6887d0bd7606b9a31f6f29",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 355,
+                  "start_index": 272,
+                  "title": "Help - Eye Care | M&S Opticians",
+                  "url": "https://mandsopticians.com/eye-care/help/?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 652,
+                  "start_index": 552,
+                  "title": "Vision Express Opticians - Leeds - Trinity | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "**I’d pick M&S Opticians at White Rose** if you’re booking a routine private eye exam and getting there is convenient. It’s the clearest value: M&S lists its eye test at **£40 with OCT included at no extra cost**, and the Leeds White Rose branch offers eye tests and OCT. ([mandsopticians.com](https://mandsopticians.com/eye-care/help/?utm_source=openai))\n\nIf you’d rather stay in the **city centre**, choose **Vision Express at Trinity Leeds**: its appointment listing specifies an advanced eye test with OCT, and the store is close to Leeds station. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n\nI’d choose **Brosgill** instead if you specifically want both an OCT and an Optomap retinal scan—not just OCT—and are happy to check the price for its Advanced Eye Test first. \n\nOne caveat: if you’re eligible for a free NHS sight test, ask the branch whether OCT is included or costs extra before booking; the £40 M&S price is for its standard listed eye test."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_07e6223df4bfbe08006b1b073b846087d0b7437958781c43bf",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 21765,
+        "input_tokens_details": {
+          "cache_write_tokens": 9008,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 9008
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 758,
+        "output_tokens_details": {
+          "reasoning_tokens": 502
+        },
+        "total_tokens": 22523
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**I’d pick M&S Opticians at White Rose** if you’re booking a routine private eye exam and getting there is convenient. It’s the clearest value: M&S lists its eye test at **£40 with OCT included at no extra cost**, and the Leeds White Rose branch offers eye tests and OCT. ([mandsopticians.com](https://mandsopticians.com/eye-care/help/?utm_source=openai))\n\nIf you’d rather stay in the **city centre**, choose **Vision Express at Trinity Leeds**: its appointment listing specifies an advanced eye test with OCT, and the store is close to Leeds station. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n\nI’d choose **Brosgill** instead if you specifically want both an OCT and an Optomap retinal scan—not just OCT—and are happy to check the price for its Advanced Eye Test first. \n\nOne caveat: if you’re eligible for a free NHS sight test, ask the branch whether OCT is included or costs extra before booking; the £40 M&S price is for its standard listed eye test."
+    }
+  }
+}

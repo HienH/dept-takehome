@@ -1,0 +1,153 @@
+{
+  "answerId": "oct-scan--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:18:30+00:00",
+  "usage": {
+    "inputTokens": 3836,
+    "outputTokens": 2117,
+    "reasoningTokens": 1083,
+    "searchCalls": 0,
+    "costUsd": 0.028842,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Vision Express",
+        "Specsavers",
+        "Boots Opticians",
+        "M&S Opticians",
+        "David H Myers Opticians",
+        "Bayfields Opticians & Audiologists",
+        "Simon Falk Eyecare",
+        "Brosgill Opticians",
+        "Premier Vision Opticians",
+        "Middleton Opticians",
+        "The LivingCare Group",
+        "Spire Leeds Hospital"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "OCT 3D scan typically included in their £30 private eye test",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "NHS tests also available",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "OCT is an optional add-on—usually up to £10 extra on top of a £25 private or free NHS sight test",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Offers an \"Advanced Eye Test\" with OCT from £54.95 / £25 extra",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "an \"Ultimate Eye Test\" combining OCT and Optomap retinal imaging from £79.95 / £50 extra",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "their standalone ground-floor store offers both OCT and Optomap scans",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Private eye test is £40 with an OCT scan included at no extra charge",
+          "kind": "price",
+          "business": "M&S Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "NHS tests also available",
+          "kind": "service",
+          "business": "M&S Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers advanced eye exams with OCT scans",
+          "kind": "service",
+          "business": "David H Myers Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers an Advanced Eye Test with 3D OCT (around £64 private, with NHS test options available)",
+          "kind": "price",
+          "business": "Bayfields Opticians & Audiologists",
+          "aboutBrand": false
+        },
+        {
+          "text": "uses Zeiss Cirrus HD-OCT scanners and Optomap imaging",
+          "kind": "service",
+          "business": "Simon Falk Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "provides OCT eye tests and Optomap retinal scans",
+          "kind": "service",
+          "business": "Brosgill Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "includes OCT in private digital eye exams (or as a £20 upgrade for NHS patients)",
+          "kind": "price",
+          "business": "Premier Vision Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "operates by appointment",
+          "kind": "hours",
+          "business": "Premier Vision Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers 3D OCT eye scans",
+          "kind": "service",
+          "business": "Middleton Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers private OCT eye scanning with no GP referral required",
+          "kind": "service",
+          "business": "The LivingCare Group",
+          "aboutBrand": false
+        },
+        {
+          "text": "provides ophthalmology and OCT imaging services",
+          "kind": "service",
+          "business": "Spire Leeds Hospital",
+          "aboutBrand": false
+        },
+        {
+          "text": "If you qualify for a free NHS-funded eye test, the standard sight test is covered, though most opticians still charge an optional upgrade fee for the OCT scan itself.",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "answerId": "eye-test-appointment--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:44+00:00",
+  "usage": {
+    "inputTokens": 1759,
+    "outputTokens": 521,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.008728,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers, Unit 3 Merton House, LS1 6AD",
+        "Vision Express, Trinity Leeds, LS1 5AT",
+        "Boots Opticians, 87–91 Albion Street, LS1 6AG",
+        "Vision Express at White Rose"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Listed as open until 7:30pm today",
+          "kind": "hours",
+          "business": "Specsavers, Unit 3 Merton House, LS1 6AD",
+          "aboutBrand": true
+        },
+        {
+          "text": "its official page has a \"Book appointment\" option",
+          "kind": "service",
+          "business": "Specsavers, Unit 3 Merton House, LS1 6AD",
+          "aboutBrand": true
+        },
+        {
+          "text": "Open until 6pm today",
+          "kind": "hours",
+          "business": "Vision Express, Trinity Leeds, LS1 5AT",
+          "aboutBrand": false
+        },
+        {
+          "text": "book online or call the store",
+          "kind": "service",
+          "business": "Vision Express, Trinity Leeds, LS1 5AT",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open until 5pm today",
+          "kind": "hours",
+          "business": "Boots Opticians, 87–91 Albion Street, LS1 6AG",
+          "aboutBrand": false
+        },
+        {
+          "text": "its store page has an eye-test booking option",
+          "kind": "service",
+          "business": "Boots Opticians, 87–91 Albion Street, LS1 6AG",
+          "aboutBrand": false
+        },
+        {
+          "text": "Vision Express at White Rose is listed open until 8pm today",
+          "kind": "hours",
+          "business": "Vision Express at White Rose",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers on Albion Street",
+      "pickIsBrand": true,
+      "reasons": [
+        "central location",
+        "listed open until 7:30pm, the longest window today among the city-centre options"
+      ]
+    }
+  }
+}

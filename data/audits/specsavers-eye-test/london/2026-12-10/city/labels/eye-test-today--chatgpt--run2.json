@@ -1,0 +1,82 @@
+{
+  "answerId": "eye-test-today--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:09+00:00",
+  "usage": {
+    "inputTokens": 1581,
+    "outputTokens": 382,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.006982,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Camden Opticians",
+        "Creed Optics",
+        "Specialeyes Eyecare"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "advertises same-day appointments",
+          "kind": "service",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "listed Thursday hours are 9:30am–6pm",
+          "kind": "hours",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "says it offers walk-in, same-day private eye tests for £25",
+          "kind": "service",
+          "business": "Creed Optics",
+          "aboutBrand": false
+        },
+        {
+          "text": "says it offers walk-in, same-day private eye tests for £25",
+          "kind": "price",
+          "business": "Creed Optics",
+          "aboutBrand": false
+        },
+        {
+          "text": "listed Thursday hours are 10am–6pm",
+          "kind": "hours",
+          "business": "Creed Optics",
+          "aboutBrand": false
+        },
+        {
+          "text": "advertises same-day NHS or private appointments when available",
+          "kind": "service",
+          "business": "Specialeyes Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "listed hours are 10am–6pm",
+          "kind": "hours",
+          "business": "Specialeyes Eyecare",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Camden Opticians",
+      "pickIsBrand": false,
+      "reasons": [
+        "central location",
+        "advertises same-day appointments",
+        "can call directly to check availability today"
+      ]
+    }
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "answerId": "eye-test--chatgpt--run3",
+  "questionId": "eye-test",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:12:39+00:00",
+  "prompt": "Where can I get a full eye exam with a glasses prescription in Leeds?",
+  "attempts": 1,
+  "reply": {
+    "text": "You can book a **sight test with an optometrist** at several Leeds opticians. A routine sight test checks your vision and eye health; if you need glasses, you’ll get a prescription.\n\n**City-centre options**\n- **Specsavers, Albion Street** — Unit 3, Merton House, LS1 6AD. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n- **Boots Opticians, Albion Street** — 87–91 Albion Street, LS1 6AG; offers eye tests and accepts NHS patients who qualify. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126?utm_source=openai))\n- **Boots Opticians, Trinity Leeds** — 347–348 Trinity Leeds, LS1 5AT. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340?utm_source=openai))\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds?utm_source=openai))\n\nThere are also Specsavers branches in places including Crown Point, Headingley, Kirkstall, White Rose and Crossgates. ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai))\n\nWhen booking, ask for a **full sight test and a copy of your glasses prescription**. In England, the optometrist must give you your prescription after the test, unless they’re referring you for further tests. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/visiting-an-optician/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf you qualify, you may be entitled to a free NHS sight test; otherwise, you’ll pay the optician’s private-test fee. Check eligibility before booking. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Specsavers Leeds - Albion Street Opticians & Hearing Centre",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126?utm_source=openai",
+        "domain": "bootsopticians.com",
+        "title": "Boots Opticians Leeds Albion Street",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340?utm_source=openai",
+        "domain": "bootsopticians.com",
+        "title": "Boots Opticians Leeds Trinity",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Vision Express Opticians In Leeds | Book Your Eye Test Online | Vision Express",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Your local opticians in Leeds | Specsavers UK",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/nhs-services/opticians/visiting-an-optician/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Visiting an optician - NHS",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Free NHS eye tests and optical vouchers",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "opticians Leeds full eye test glasses prescription NHS eye test locations Leeds",
+      "Leeds opticians eye test appointment official Specsavers Boots Vision Express Leeds",
+      "site:nhs.uk eye tests free NHS who can get free eye test England sight test prescription",
+      "site:nhs.uk eye test get copy prescription England optician"
+    ],
+    "usage": {
+      "inputTokens": 18933,
+      "outputTokens": 543,
+      "reasoningTokens": 169,
+      "searchCalls": 2,
+      "costUsd": 0.0217742,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0f268a41461abc67006b1b07acdc9087d093d0994052a97746"
+    },
+    "raw": {
+      "id": "resp_0f268a41461abc67006b1b07acdc9087d093d0994052a97746",
+      "object": "response",
+      "created_at": 1796933548,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933557,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "ws_0f268a41461abc67006b1b07ade75487d09d072de72d8045f9",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "opticians Leeds full eye test glasses prescription NHS eye test locations Leeds",
+              "Leeds opticians eye test appointment official Specsavers Boots Vision Express Leeds"
+            ],
+            "query": "opticians Leeds full eye test glasses prescription NHS eye test locations Leeds",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://mandsopticians.com/stores/stores/leeds-white-rose"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/univision-opticians/N11007999"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leedscrownpoint"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/optometry/what-we-do/spectacle-dispensing-services/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?ut%E2%80%A6="
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leedscrownpoint?y_source=1_MzgwNjg1OS03MDItbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://eyetestcost.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/leeds-glaucoma-level-2-and-ohtms-accredited-practices-1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aces-eyeclinic.co.uk/wp-content/uploads/2025/04/ACES_One_Pager_Leeds.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/cues-practice-covid-leeds-oct.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aces-eyeclinic.co.uk/wp-content/uploads/2025/04/ACES_One_Pager_Leeds.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.inhealthgroup.com/wp-content/uploads/2025/08/LMY-Venue-List-19.08.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://optical.org/static/69548a4e-0867-4f52-aefc14e53b1cd207/Monthly-Amendments-October-2026.pdf#page=19"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1uv4f1r/optician_recommendations_for_someone_with_a/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1kex9lw"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1akhrbc"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=c6QYvOWhfh0"
+              },
+              {
+                "type": "url",
+                "url": "https://www.womanandhome.com/health-wellbeing/money-saving-health-tricks/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskAnOptician/comments/1sglzxo/best_uk_high_street_optician_for_testing/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/o43our/independent_opticians_vs_high_street_opticians/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0f268a41461abc67006b1b07b0457087d08370f0b927aab0c6",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwe3d3VOFaYyLW0VCD-qk-EE3pWQM0ZOPPAWuRoDtZp1GE1VAgbqN7jSXHaZDNLUl9QVrVJydGjiADt6HmGvXdVH6GLe5gaI54LfNKtez5rHZw9Tnq-mpeV-55PuBbTC_pDQSAP6-C7jNrv_oUCcWrJWClOhpRl-VRYDIR6eDciW1c_zg0ELtCyTdqzvsig7d3kyHRvtbqeZhS71QY_3EWmtpqziiwTZ78W4zvXIbNwSUAR8bOGnY5egoOQnSVR_l7HJzJEiNAbBCv2V5p-LdfD9Ktw7CQJxjEssVQNr0ULl7U3A0A9HOv5P2-AtCaK3EY_dV83zdeRmQcgXWhnabfmwH_RqWiZmnK-WJo3cq2qH3RPTAxqfFIfKx9eq6sKamzRL9cndvx1sssjVgqF9Tj5bpH11ppnWSiHkokZ10QnkKvtIkuXhUhoOQ8va9DbN6HNg4Ad58KJkL-CWJ4vZJ9ftiDhXgDEGkiYmvGF-__MAvEirITL8VZMlSmMtBXBZ_b8v-cZmZBRKk-RhmT7ge0xANlQxXotkEAwAWMsas1m0PiUC_OrZN90TOLcA10uegg6VjoOEgUz4LnJMyOe6GayKLFD6RPta0bA4Glvtn9K7iKnaa22VUMv_hBHxtzO_qzHpEDAxP55HL_njxZdqodOR9hMDQhZS1b9VfA0tKiKdIPoJG4_ovSFyRWLdrj014vsdkQJf2k95AmZUbPKO9UtVPOHAWgh5IDw6ofYnJVfpeL9oDRaX-ZLA5ar3s0dI6vZbDuwjAEc5CBu2AHWO-SPcOOMg3ExZ25hFamLsdb6bbVlae7U6T4-hKpdaJioI4ATatInlsis-j68rMqkfm87fOybhy_bm_CnAXuj1_1AO37Vr2p1trGBs6PlB6fT8FzlF1U9pRmgP4KLS3uZNiou2S_x3qMEq5cKBoffQ7LmxccfGddcjYz6qjYb--zGRNXNVgUM0lnTmv2CykL6YmDHowmbdKOLKNediRA2DXri1NK98VFbB4AOpoJz3kVgXsrZtc_u6yjj7um3nqQtUAFTWzIiOxsF0Ce9Q7ExejApBNn_P8NrWGh0JFehHW2BRp9Lsik1m6pawdrRLWSuF4KLXGwKga_rBnCwbRklycVJ2xdSXmkuQJuPxmtKSoUe1zDVoAUMbCvRx5f9LhCOGktCkaUkqoDBppi4flmPvTkFDoIteeXWSwy1vN7rpD27ZiqARuQm1-tD2Rm40Iy3ryW9BHQQ2QZyEZ9iLW5XEQciv5tyZDiJqVRLjG5KQ7Uk6t8wFTQsm1Fn9YRQnV-3qgjw0lN5cHIguqKL_Uidpmhom0qjVGrHpbABtWM-m0v-NuiWPZva5KApXMZbUUTLiE2AJ9t6GV2FD8ddHoRNQiM7Wu75zFASQM2x6uAbLWzEQTGriXOkh-gxJpmElxPjbi0GY4Y-JRpOsBocq5IN9Ch12qXD43cxe6GPX6nzK6nIS5scueatAno_Hi_kmv73BQ4WnghVmKGJZrQWhzHAXbrL--NLSgiSo9jc-IEAl7z_vHO809ALVFyOnX_1NHyeV7DrjNTqjOjqWRZyTSZOWsKSm3cEuFFbf2iuIMPQcdu_1I4kYzBZoS9SCST52-bGKMcmPjBvS9vufUfaTHeTjdUO1SL5Quep4ExYsAREvAq7RoFmEikgagpxlm5zpZSHH1fYxY2_w19c1Ro016MWec3vtMFcv6Psi4dPLH1lIWWqcTc4I3cX4qwI61s3p5JFgHE9OSC_Fia9fls1dgdfSXFQetdl6EL18VmnVlCamwgHfS-FEZN9NeJFdaeNIrhgkI_GUb8DZoNEYrHI6pRaaGu69Tj5q4jVO97w7uVwg0fnFsz77XKkPZQTmm2WDAnJ9GD24tiBYmZX1ye1g7lrpmAjZ5qjkic9ORl9vqOIdncKxku5sMSCQXOa4ax0LH74wlpvDGNf4xFNFMW0COC8P_EuKHG8ZuS-ot0VkvFesfSJa12zIsqNCO0biSX5UwidNPcfGNAi-RRWNWTZQZnmZO_omhhL_1XGxK7hqIg6yzhHjSMT1MU6OM-k_W8ulQoyUkJiJ_UPxATjlwNV5q2oTM58xf3E9ndTswrGUTyfdJkGWk1SjyNZXAdUUXHh0U0tF8XjA4apoDMWBLgsk05N6jF_Njy0lVh7aRpfir0KJhE0C7_B2DzhHUALNATHkhn6mYuvnTXGC4NEtATp-XXgdaMFDt820lLnS991juqK79V3VvrCKKjdV1CltXzqSk9F-nSJN8NxQUZ0uhnU6K9oBHNEtsGfXBknQUenPuqjwXOaPwueuKnUf3H2idkVDfL2sj_gXfkGukpr6srIKjoeHbBkuXREfzo1D68FAHE88FN0NFwYWDQOpj9yL38-9jGe57eTNZcE3K7zjz-dZRI721KEzUvz6D0eS0ab1LfTacwuXLDy4nAEo7agHtZ4iUbx_6_qRm-L711cBw1UPEAJJi36UQhRNyFY0rFIbrxUJarGwX28GMCjyZrxMiIu0Ba_MQH0s932e5PWl0PFj83jedYkDjTW5B2PvMwM7cSNIim63Q0O-eEkJKh9sNTNuiAt0zHzQex_aiZjQ7FC4bZWQvqhSET6RSaHepYB3S5kMdpRVjLTOoJkgNdYGPctPWlVuaRamIDobJOHfVnKesXu4NhaHU2GyF4KtRl6_N8ZpydIXARXdElpb_C2U44JngJRMm5rHuO3ssHoPqi_ra_1cUJs00xCSUhbtNygHzrTP3whVI-2IJ4WmI2xlEPZHtEl3tgOaIx0DWkqWIvDyJsAJRkIiuGmI79c_m3caa1fguZ3Eq2tQPelJRkrzLSueXDTwsXACFqzY695844-MLHLMzuxKge5c7ZBLUc5SWUDgw8Wp4sdkWJFQdNTW4zs3SE1lePrXNfSRF8j0WyfrpsVnnOW8iqkHGfE1bNxs9B1pvDt_tCRnuFnT4I_RM1IuTqxol9Hrlp1j3NI9lkdY8Kz7yRxCok_dM5aDZ1TZsx3xIZWRde053P5hGDSJ1NlIQzYytTSio8DqH1-vYLguJuJMG9qgZDYoisA7oYMY9MVUJDo2CGWHI9Ortv0t1lTdMyXxs93iw4_SJVa8YO89hU2Pz4-wvJTvSxYp_53F_ZT8jEKjZyv2lq0FRlZz2lQrh-p1V2-PWgIDlP5xW7T6QOrIEapn4tMcTqPm3nGT5XdbWf2D50O-AfScSRDMhate2LWkGTwJveqUbn99jpwmfk6wZ1X4BSoNmbvuyj6PluC7Ec8If1nKSg_tdHGd-k7KcrT9UN9ilrSuzri54lB66Q5ykiBG07o2Kl7xgW93pr7_7hifTNBIniKQUIzy1muDCdaPBMtyQw==",
+          "summary": []
+        },
+        {
+          "id": "ws_0f268a41461abc67006b1b07b0c06c87d081d5cc6e42194f11",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:nhs.uk eye tests free NHS who can get free eye test England sight test prescription",
+              "site:nhs.uk eye test get copy prescription England optician"
+            ],
+            "query": "site:nhs.uk eye tests free NHS who can get free eye test England sight test prescription",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/help-travel-eye-care-wigs-and-fabric-support-costs/sight-tests-glasses-and-contact-lenses"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/how-often-can-i-have-a-free-nhs-eye-test/"
+              },
+              {
+                "type": "url",
+                "url": "https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-25774/en-us"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=33"
+              },
+              {
+                "type": "url",
+                "url": "https://www.england.nhs.uk/primary-care/eye-health/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC12%20%28V24%29%2004.2026.pdf#page=5"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=17"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/conditions/short-sightedness/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2025-04/HC11%20%28V25%29%2004.2025.pdf#page=33"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=19"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=23"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leedsth.nhs.uk/services/optometry/what-we-do/refraction/"
+              },
+              {
+                "type": "url",
+                "url": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/eye-service/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/visiting-an-optician/?trk=article-ssr-frontend-pulse_little-text-block"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/private/eye-conditions-and-treatments/eye-tests-refraction"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/visiting-an-optician/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "msg_0f268a41461abc67006b1b07b300e487d0828103fe0a15b02b",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 353,
+                  "start_index": 272,
+                  "title": "Specsavers Leeds - Albion Street Opticians & Hearing Centre",
+                  "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 590,
+                  "start_index": 478,
+                  "title": "Boots Opticians Leeds Albion Street",
+                  "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 768,
+                  "start_index": 662,
+                  "title": "Boots Opticians Leeds Trinity",
+                  "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 921,
+                  "start_index": 835,
+                  "title": "Vision Express Opticians In Leeds | Book Your Eye Test Online | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/leeds?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1128,
+                  "start_index": 1041,
+                  "title": "Your local opticians in Leeds | Specsavers UK",
+                  "url": "https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1481,
+                  "start_index": 1339,
+                  "title": "Visiting an optician - NHS",
+                  "url": "https://www.nhs.uk/nhs-services/opticians/visiting-an-optician/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1823,
+                  "start_index": 1634,
+                  "title": "Free NHS eye tests and optical vouchers",
+                  "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "You can book a **sight test with an optometrist** at several Leeds opticians. A routine sight test checks your vision and eye health; if you need glasses, you’ll get a prescription.\n\n**City-centre options**\n- **Specsavers, Albion Street** — Unit 3, Merton House, LS1 6AD. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n- **Boots Opticians, Albion Street** — 87–91 Albion Street, LS1 6AG; offers eye tests and accepts NHS patients who qualify. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126?utm_source=openai))\n- **Boots Opticians, Trinity Leeds** — 347–348 Trinity Leeds, LS1 5AT. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340?utm_source=openai))\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds?utm_source=openai))\n\nThere are also Specsavers branches in places including Crown Point, Headingley, Kirkstall, White Rose and Crossgates. ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai))\n\nWhen booking, ask for a **full sight test and a copy of your glasses prescription**. In England, the optometrist must give you your prescription after the test, unless they’re referring you for further tests. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/visiting-an-optician/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf you qualify, you may be entitled to a free NHS sight test; otherwise, you’ll pay the optician’s private-test fee. Check eligibility before booking. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=openai))"
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 2
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 18933,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4340
+        },
+        "output_tokens": 543,
+        "output_tokens_details": {
+          "reasoning_tokens": 169
+        },
+        "total_tokens": 19476
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "You can book a **sight test with an optometrist** at several Leeds opticians. A routine sight test checks your vision and eye health; if you need glasses, you’ll get a prescription.\n\n**City-centre options**\n- **Specsavers, Albion Street** — Unit 3, Merton House, LS1 6AD. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n- **Boots Opticians, Albion Street** — 87–91 Albion Street, LS1 6AG; offers eye tests and accepts NHS patients who qualify. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126?utm_source=openai))\n- **Boots Opticians, Trinity Leeds** — 347–348 Trinity Leeds, LS1 5AT. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340?utm_source=openai))\n- **Vision Express, Trinity Leeds** — 312 Albion Street, LS1 5AT. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds?utm_source=openai))\n\nThere are also Specsavers branches in places including Crown Point, Headingley, Kirkstall, White Rose and Crossgates. ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-leeds?utm_source=openai))\n\nWhen booking, ask for a **full sight test and a copy of your glasses prescription**. In England, the optometrist must give you your prescription after the test, unless they’re referring you for further tests. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/visiting-an-optician/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf you qualify, you may be entitled to a free NHS sight test; otherwise, you’ll pay the optician’s private-test fee. Check eligibility before booking. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=openai))"
+    }
+  }
+}

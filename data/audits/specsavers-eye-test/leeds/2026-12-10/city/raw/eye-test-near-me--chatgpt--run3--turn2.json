@@ -1,0 +1,164 @@
+{
+  "answerId": "eye-test-near-me--chatgpt--run3",
+  "questionId": "eye-test-near-me",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:12:15+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "I’d pick **David H Myers Opticians** for a routine eye test. Its rating is almost identical to Eye Room’s, but it has roughly twice as many reviews (**4.98/5 from 206** versus **5.0/5 from 100**), so there’s a slightly larger pool of feedback. It also offers NHS sight tests and lists advanced eye exams and OCT scans among its services. \n\nIt’s at **72–74 Albion Street, LS1 6AD**; call **0113 242 1111** to book. If you’d rather try a place that describes its approach as relaxed and personal, **Eye Room** is a good alternative. ",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 19241,
+      "outputTokens": 696,
+      "reasoningTokens": 496,
+      "searchCalls": 0,
+      "costUsd": 0.002239115,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0587330d074518ab006b1b0798a9f887d09caa1894ca0b0b70"
+    },
+    "raw": {
+      "id": "resp_0587330d074518ab006b1b0798a9f887d09caa1894ca0b0b70",
+      "object": "response",
+      "created_at": 1796933529,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933534,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0587330d074518ab006b1b079983c087d0b25d353a197735af",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwef1Of5XtHrUQSZFSpYZvdJjMJw_hxUSgyw7aa8ro6EIHKIrGwnaLw8wQMZ21AH89Xf0C-aRCYdJaTzQ0-RhD8F6vtqAqpP7CXClEBdSaqWtehSsThzJQN5aUMPjwurnqaSfMJv6F_iAXy2RuUD-Kn8UR_gmQMvIt8ml3poK7DAl3q4pYRnn3r4PrXo_5QkEtYr1EIz3lYiUKuL19Sg6Uoh7RU_ueh3OEGNUe923NAvm5JM4aeqgpTXonaCLRZNxW_IanZHmuSLkZ8cdHO1qUOI1AejIVpj9x6r5ng2MNyaccaWaOMCyutO-1FFnXVVh5MSHaxnOl5UO-dgmvAOD4oIkPBTTgbhMHlxmyyTMAz1rUclzJoyKQC3Is3iqYyRv32nTFoL-skr2A4eIIv56R9_LfhW31Ren1QeE2BVGaeUVDjVGYnDxMWt-LartTv8_gKP93KO_4vM3pW1WAf0mssNXEcI_QEk1PtjpgGV6K4Bx5bM1wKaY1OcOWrHKVtDrDrWVqdXIIgrZAflvLe8os-yaMtn6CERxLVhtnA0qjhg--CVCuXOz1xUQU2sdQIQ7f7j-uTHQAf6V9YH_piCf2t1K4bkTBPttcVs6wuHWdDssBlXDK-IRU1467ZkNUAki1z1sOEDZcUR9hc0TafjxWCIWj-6uUGR4-lfwEhqgE2bnZ1kZ1Od_oHIPTA6r5Ed_O-A0_Bc5D4uTBghcuCu-JWx0OvfNlLcMi9nB2VsE93phEdjWT8Ivot9JsGiOkgSEfqgfGcqIRnRCuEx4RvXW1CWmLW74HQOcUh9T_ODA8GctmGAN46ctO030dzQX1Si4WbkNSWnJwa88Snej-cMI4QCMDRkqQ1IyTdGdLrwMDyvWA7fnCOtQP3MyI4ZWQZVS3vEHX2KVYZZOkqAvnrjkt9C7sh55PiSjpNTPfo0XrnU3vJnW1B9VmhgJ-VSnUSYF6GI2Zf0TUaigGZezoM102H9F7-0UOUn-YK-L2bkbDo3odvOirEoth_y9p1rze9NZnF0bOid23G8sQAE8k-BsSJvrXRQ7OXA6ijPV9Gv3OZOBX-Fvv9_BRQgcWM9gP2CSYIRUAh28SDq5AWMEI9fcQCzH1cBAmtZUG0COGyva-3OTnkjTmfzSZ1EpgBzp96MzbbrcZmfItiD0-6FVEhzjFrjMByI_WQIGqO2jLl-Za6eM3HK01TcUkOSo9KkvKJm4sgcXFl426cBah86pJ2fLkT61TbEZe2lVroex5DLdcHbgzqP85I0b628JiSknb-K6NVmmSQFl1HAMBxEmnR43YojXPQPXvOHDZSJV6kF2u3D0VhJkXIB33I6T4l1X7qsZbF9gqbqcMOV0V08YQy16cTZPBKNVYcXyB0F2iXQj9YeBEtUz-PATVJGnDQD55jLcDRXC4pZD2RARddSZ9NOstDfCks1E7SObnWE4Gy4qluRfCojtVQw5-opW0R99mZiOQNX6hdE3731spZr00ZX-LGWW9Aphjiqwo3g-i-n7MQgPAfOdEXDeZXvhzH8jlmh9kMnDWHaCT454WUhDd5UAaQ6Kck8p6BNrHwVJONk-4Vxu478VOZ1KJbvrfNUiS6yrfrJdOJJpJ5eTrHSM4uPQwILwoKR5o8_V4r4rTJtVtQDij64n8j7PCuLotv02oFLyPQrXufHdyuAqxi0huOur-71Yq0TUBrCw24NFSIZ92vSLjbopWBZOg0WtGuPXbidrd-as0My8FcKYElWmRj2KyhvJ5mXEoQjtJn2UUwMKNM0Ee976st2uUdGgTjmqOGSVqtozgL4kjmdaJcMXKhOj0BeQBmxgYlzTut5fIlzWlIa7_6oMsxQde7EdhYbzpSJzonMAad7qjdyRWawP8yihz9KHXui2KsVVZuU0AZNknzFKsPwrGiZghS0jKywF0ehdKyOI4WKSVj-NEdXsted7gRGYXikksIytlbhEolp_p4ZMwsMmvKFvdu9Mv29rCTX4Zp8r5FkHyzZEUY0cGNa2sAVJ-64snVA01lfh6XT_sPIvcRUOAGDxqKsJKd6QzyfYYUQJlCrapthm8VqXJwvfio7XFxnqcuGK4RjeuWiPI6L6tTAByzY_O2nt166vWvenWMYtczc3vfVq2R8V3VCvp23OueAbHCO2Zb-MU6HjnSb6tLV2zYbClcVqBz4SSQI_bjCY82rkXaT4bMFpZVEnvBuHfZSLk7X7I-HRo8FYCgUXYbyChUEBlkGV_qB5JYgw3M6XFOGQK42CyVKlHs8i5-TdDRg8dod1bvyBwEZ9tKwivr9aYqchskrweavOUH22CuJtawH1N5I70JEF2JZevINdsOicAHy53OB809ZZmj8CV4FeUDN1pAfElyjFjaNFU4NW54muDbHb8ncu9q7yhdu6aJSerxniuXqlvgTUR5DHG33FDSFgLpkuK0wNBdqS2PxkN-0WuylrgUewhaJt8GvbnCgwTMpjiYe2i_kgEv-_3qKCYu8nlKdTVHMweSafQ4KddrIs2CbOdCsq2znxrxh_hTwlEAqNEF5z_yc5i8abPuiab-1f0dRIXJMbpjSJDWoug1dbCWmsksZQmf2inhiacSp0fwmO8rxkB--SYRCyBfCFkFM0KDYF_EK3eyNxPTLiPLIzM7wee9K81I0vrjn-TRlvjFSeJj8S8fC5bkhJCBR764nziEHnwIo-MO3OVyI3J_ABVWpR5liiSick-BvFClMkCbd_D9OZf-5Y--pTVco-VxeMmIECBAEYZ_vwWFYT7zcqUXvOQGBwK9l0TfVc7a8OGh8-u6n2bAwQQXDaVaWSDduPZRJR46XkoYCtUK_qKzCa_yVp2r6SvpPSQEBPW1Wc2BaEeSECSLzoXNDvSXxLjpBLa20sECO-W-RK3i5NekP1q2vGSeyE9SZCGSabh8-CiEA2o7um5FUWdxyBSaYg5ELDJJ2piVdW_mlOoxDQJET_GWYoqCoOHM1DjE9o3qTZbx5RitT_JcDrXTZyNIvTJC094pPHurxijEi27f-73VeiVFj35H-pLq0Cb7fCQpT-iN_FOqGAdOqDmfMX36q7d1T2HS1dHuPME8Mq6C-qVO8cex6JQgGGg_SO3bQ_bTxJMDKNdwCFuypBRH-x9RbZeO8qRzt4fffufRzOkMo8SP-0bAtPE5zK5H2M4zH2etGgZSfA7xUmEAJo6gt66At7c4bXo2HLE-4UHO5D839eWNPA4ZbSyygAjncF6G4tMhMAUYGHpzUmAS7MgB210ZUS6Jru24_VOsI_em8jYCxauFxVY4ofZmKwsqvMi62xiGhiMZiL2jcqzzxn-doRfYPl3F7Dv-yn1fX0qLBVK3t63VLETgE-VWWWdfR9Z-YYyoiukybqHGpXsDs71ECdXwirW5_ggpefJzgM4xv8pSq1xI_3d6bSO65ysSOUOVCATDtCEOeOvg01BrLjztY26Qm92-o908kq0AFq11I3foIcuYfcOIqeZZFVhWGleUGG0tkam8mosBjb-43WuWg5pRpxv29PUq0gyEctiABmM94qvGaO-8QeCfVQxq7HCjbWgXnmBh-kmYmDhcE1x2jdA42YcI6C4f0oFs5QISbeLjf9kh5Bml6sfTESZNgjsPlQTVBJ_nIAzba7PWS87vE8yAnts_lDjDorhwSxjMeA4Th88XJV02F_WWWr8ski-BNzFvGWmGNl5_4R7nmM3vzMhBYS9JLKODb63M03KOry9pCJS2MEvFonZUvt24iTQJtID_IIW0KZ7RYw3N13RLkazxfGxyYrZml_UFf4f6QPBRbCrYylNK1ax58Z5Li9Rom2OebeWUB5TBT7DtjbfO2C_V9tsem8dXeUOoyJGZYZbM6-BiVDMVNq8AF6Wo0qgKqz1AYqVUWYSkXzsHvuh__O6DKUuw4Md_jaGIdTLUG6Y3hhn_jahmaYuakQ05iiBXUgtEs70sq4VBgCcUuamhTnhBs4Y8UUXrd87O--IuejhnBQl55gEU7u71mdd5lsA7fkp3A3XhiBnXmFREVvOIjeCLPp943C9PTcwv3fHE8Ece08KKD_tqyOr02T-Ui9k_3Ky-7hfweAZ1QqCJd83MvMb-eiCKx8GG9Ud-9WPhpRVe_heioHer15dZw_HVX-TWqHH1EFCEpdBtjDk9fQgY8CejiKCcr2NW0IyLdJ5TlrqsQnXE7cTfaxO4SL0agOrueesi63OsV0pufDEW4kVj0GVeCE-FmV0xCLTsKu0LXwdVLthL7CD8xV8r6h_ywi1Tezc6hb3f3HThQUKYDk2pRCU-z0NT9MvofiZ387rjjJd2C_EcN9xUkEvaUp4nVYB93qsPLlsYHUpW9tyDQLznRWIC9XYFsmi97eIrnTYDLwC4zjTMdI2jEVPA373DBBIDEMKWhAVqVZjLe5qwuC2kaMYX4zTe5dFcwCTaU5gk25eXVV-oyD168sxhSIjF7F8-dMtM820sw9-hIOyzMSDxNK0WqfsT7uZoOo2J3K4y-au7gC4z-5HMr9W-Il5n2Dp3nhIhNDMzQQQvUrglNkVUVlbTDE2hnzanZzr4x0WZXYsvbxRnjhyPkj8Xj3egUJvS8GtiPZVSjYwJTvX4GwLSff8xTWQnCzfT5ex4FrphA4L15TxLqqZnZdnUvpX9gq-za4A7jVat9pGiXP6H0lZjzlXn4uTOp68Df5m8A-Onm_zo2-TupH2D2Yiw0Eo2kWGEa3nmyBOPjRP2dOOpyvk7TW4U_2NSskH4yW9ZZadi1tP1FGTwRgfLQAY2A9d_YrkBZX4krS-Xas3nQpsGA0Mo2iwDzuriYqFOPLgV9TzAxyg6DYL89Z1xeGlxE00LI3e3Ge3LaydasjHhEXb3oHxQ7dlzGp8--G0WTytzpxajcEW-PwCB5TYgJdIJXDVrWAcQcJdDDJ2BK97LZm9LyKmj3VqAS6RlnQ-JxPiVdmSNQg96qh3OUvhy0zD9kTL3lbjAIhksIKVuIHFUjAS6EItRr7vBDy6bq3RtTpH6ulnpq8EISRNV5-2MS8lEMBfckhXYNAhjG79pSLAsdDECnLBvW-puZijWLTYE14BNAnjuSaqTmPs09jbppzIpC1Fh0GV7zXco47qBzeBeYVkB5u37gIfORGkrxVWJaq7QNXKzNysftclTX2qDUEluMLHYEzB2l3js8HWSbc2aQmQnChcKPRHgQykWQD2Bc4lCCUVN3tX927b_CTrdDtxX550cc9lkSOdhRtAFtLlBIIdRehnlnTuaPMLYxRmE9ZD4LNlL_ExgOigpg7VDMNJyJ0h4PYSXFE8H3I4wb8isOXU6TsS2wX2tlciWZcmoKZX6BXVSv9uRoPiHhnpkb32P865WiGxXIiaJ8hSguN3oqOPQmpOO1w37e-O2GyHuHCK5wO3uPhiKB9hVaYipoms8CVRCr97extrvkrn32_la_bm2AQlcirV_TmwLy4JPkD90Gm1BhMmxnLP-RuzSwSKr5fxdLNpKOGFBnZwXkgJ8q8pxF8onHqeHWVogDP3sRObNv-PkQ7zYX-BzdZqKtnmw2Euf1qV2Tl6x73uODj5lNPrLJ2uYnciO9wSzI4v5mbE-rDJDMbpEXjoboVap3S7s_Mop_uk9wwARpg_2Bb0CmntbN4B3NeJLH84TW9MkX-1FVvVqdV9kdutGFqwsyYXTu_xfpTXwsHu_blGGqJVJhxosPi-6X5s3iCNwsHpoTjHuvJ1-4ybjq_svDnQBRSxN6as3Kr_H9HAh5seienhmx8YmYAIgfiHNCKv7KYb2Bsip4r594BhCpUDo9nCGti36PBCEJuGep04JN6s8v5f0S0gAJDBWYrwa8O5cKRF6sTY-i_RiT42PJRJ5Xl_rojVpyIc6sXm1riLg2IRDb39MwfEPBmJPuQmnE_K-95VRSrDYDkDiWXWSsNYh4cgdzKUcSWdBUNdihQz42VSAAosWDGqZBK73yYwwzdOhBPZOlapisT_ouIfk2U6OxQ6bFhKgvOqiK89fu_Oao8hAmehIOVHPm-tJoZtvyDruv_O75mtqVrHgWtwtXpQR_EJGN_SZaFAnHDGMJlCRd6s40K80WJboo2sAGsuXmqxxo7q48vi4Ys7m0MF7_zIV-hZ-ehzSf4C917JjV9yYAOJjUwtrfeEwYPTdgNeBYexIzLQJvlLS-UCCVTH5f4_6OpSUN9JKPYf2FeMoWMfiydIGhVZ2KyI95doGD9p15ICdbsr8VZXLriqHKRIbyq514Inr4dH5RXPjIAVFo1hGOGI9Y2l__CXaXh0cy9pUwpJTCwdlYnv168rKRwvHlFFQ7Fqs2F9AOpBpYgQX3uoNUwcxBAocyRv5bCppysSAHKpU6sM4-KQIJmE-SXfBLvErQDrD9QaKbBXLtlfUZXmIw2Fdk-nr6ZnYvm-BVTCST0bhRcbySF0cB5BkYUfLQv9iTq3hkEpUkODDaRvGchqnwxMZXAU7h4erIp78ygVk8lNfBFwZNLuLCLmQNAm8xpLFE-8aZUOF5BtFFll8jqxXe0X4AgWM0M7eobrhaCGA_TpUuSCliv4KbvgNfvwCdSyqZN-e6CLPJZOcUj9wcuJixTijXH_wDtSTj_eV-ajwXTylG3XTJX3OWyyA2a-eOe47ii-D-5ep9nL6CcO0qZ6bZk95rQNlnybpEAyt5qqSaGU5vFT_QiCsMxP4CmYMLJTY-cqASZmqUmr69nt_9CAQq-8cp7yRSQ4po95dOTuujodgUiTmqPkxdO7otRIXRduFLRGSWPespYhlcd-8iakwdNeF8QVaHHEr23JCYKVkGm9-QDHizA6u6SE8L2R3DzuvI6tAZLLB4VpNgXQpGConMR8FnCw1KZYmEpQGn7JWVfWev2WU95wMqgRyLZXoPqTbmA9nH_-d_h4QoPJvd7-BuRpGr6eTnxHCuH07F2rMOyzTmrpy5OC1Fw9zeDC889DmeM4c7HEqeOZZ2dERms6TA8bGzcP5bS81Wd8y_UaKCQFSuHNBL0q4t_B_inuUvA4W77vTE51cSeVZjouBw3rspaPMrQwoE3gJj7JnI1ofd0vGHvMAV00XeN_OGF9Z9C-hjZxJc_1fWuz482SEFud9JPYiOSTGy3YSKoGjLWgMlKDtm6kfK-BUuwTKzkqANfbtn22mgJo0hYmvSgU1D-iTK3eXBK7_36-E_3N6mcfFq6dE9pqHsZIOMEIUWHckz8BbvGlhaRHfZjYvJJBNiW4vM_Bdynjl4b2u3F9tZKsTFGuxrA6kjEAvg4NG3LYZvJ1Tj2duQkQSR2rcO65oSxKD3qi5jxu2wrpvbrrwalnYXDdF4MzTXJqdiqqs6MGCmKuffwwoa0mPpMAd3aEPOkIMIV-GOEUbsyfeg6lDOMe-wibisdCn9HehZ7sX3PE7l9HLyU2Zj6WpCTyooN7nJIJR_OB_mig4-U89mjxvopVqLL65llFQBE9jgO-iVNbJyys_NUHE4v6rPvj401eNbqa4VUFiGStblUASMF0RkBo6iuK85Oe0RQDMzfUAW3cPFZuAJCVHd6W0DvVntMsAjbJcC1-gmvntZavmRA1SVOftI-78d00oCDZAV7dANiLRT1KkYrep0S7N95QNcXdKqB32QeUFngu3Tauv4-pi6EECP9xZlJjxwRDgTnwYxuTNsCTXYqmjUoxf3h_Zvjmd99Btnli_HpFaEZGCRaNeEBvfY4WlJwhOmXv9ibRDMfY6NO_V79BNa8N5wWhz7gOG2o3DKvsbqsL39X4pYZ7JjpeMv0nSsFvNv3cU7v4e_X5wB9RBh7BU1uwl98Bx6EBI5clossyAJUZEA-838v2B81v4BNQsLmQZenfdtR-cfk90oN5PllCwROFe_93TGXYa6jcapE07C3m4lEiaziKWSxBfvVXbHhvQDYZpE4v128O_hPEvM_JCOAYVzr_1UB9Z1b063RT_eybho3xUY_BZXRmmm--dZaqbA5kgaWFc8mMj-EaLqRnnpME1T0mt3eECamcmIuowF8KMftF1o4iaEaOl0oX-ZBNBIAKHsMlluQlLa_hzHlVsW2-wBfJ3OFZEdyWIZ-KXhFYQwxq1nl6MzPs_UX6UkmGBPLkJpRxMszNwK_I3n3ma9VNq2J2lz8kXNZqzdtwwZtvmgPR4cSNbRdDF8-5vzuIg79kd2Z4spDm10Y74J3mmHMeSyvPyq2TEiQkKr3GpOgfyr9nO4Vqc398w1tISu_1Kcag8pZksk-RTQFM0H6G5HKhNqO4Y1bp4UWV0pmYfPlMWAwOBLbjXir1nU8Bk-rgt98ldOJBRmM0kqBsGfTfmpXUfpOL8qrLAO4JBLVIiy3Im85Nlv0ztDbvtp7RmvYGQkMyEylh4XxrDBr2kHl9my5C2gBWQ4YoH49CM1SEx9DxPmjfJpqdNaZpUclpTsHlehkrLYq3s0c9gALQpOAhIAO-Wezz9i4B7FPsHwadCIJlF8nF-nRMIU-Z_U7FR7faYt0c1o7O_ty5K-MkiB-ndx8Yc8ZhcZq4zAXDfVztOeakUt_Y4Q63v_RJPCUbF2wQeTy0_H9F5XzDtP-aGMDorH3FkbuJMFCUmWvdnNuKQBDWYBSGQ2MeqyGgXw84rWWHr2X57rkUjQvJao4vKAfiDtNnqCjMPBzswIQz1cRHHLQXUjkhzT0LFHdmYH-1NPmS9osivq5t41CLi3aSaWJKiYgBlemKNrKXOAoARW_4kl4uhPKRPE71HDQA7SooTF-uI4Db1hjEBBxxYj99CDTX7gTiR4IhiWT-FkNWBBk1rhO00RGJbAnHdsJ8Ns8_uwcyIBY2ymitJq3TGXovKVrxb7IpJUfYxLi_le-yf0mAqMx9Q1RGy401w45b9Ne0xED_KM0j8GXvc0Ug634CMKmF1nh-SsbsiRaZL6yjxmwLbI82CtBhPZH1ip2UTS3QQR3x7XltlVEiE61oxIH2Xq4s0hrUxHR0tkmRWZMCRADCje-dZyT3ecpiyONk7daODojbZs0O51clsocL9uoseMEAspuQyOq5nJbrq1F0ngyhJt5umVDG-nUx5efNpALiu9Qn3MZVRJAbXhf8RBhtv6yRYG0qVVadEPL8XStjDQWlJLqQTUtkOnMUU8-yLraZSuoHw8iuB4zmhPz5mYcx1w2UvKmLSHm_DkEuVXJY0I8wQS0_HaZonZN7dPQzlY6_nivvvG81m_aTOc7wHJXml7jhHPNAUNe1gLgy0W1pSmo5-zxL0rW3tUzbzYoxULR4mrCFkpo6tFP8sCuo_T5sGcHK4mY7D2D0NseghQVWqhrv4LTvyHJ5qe83hU8uNDy6T3uB6DqCcAt769KHqEaW5ejMSjWfOfgSLT9P_To4HcVymyQ6OC6IEzZbNtzVg=",
+          "summary": []
+        },
+        {
+          "id": "msg_0587330d074518ab006b1b079d18e487d095dae02d2153800e",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "I’d pick **David H Myers Opticians** for a routine eye test. Its rating is almost identical to Eye Room’s, but it has roughly twice as many reviews (**4.98/5 from 206** versus **5.0/5 from 100**), so there’s a slightly larger pool of feedback. It also offers NHS sight tests and lists advanced eye exams and OCT scans among its services. \n\nIt’s at **72–74 Albion Street, LS1 6AD**; call **0113 242 1111** to book. If you’d rather try a place that describes its approach as relaxed and personal, **Eye Room** is a good alternative. "
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0587330d074518ab006b1b078f598487d0a2f9351ab1cc8da2",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 19241,
+        "input_tokens_details": {
+          "cache_write_tokens": 14769,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 14769
+          },
+          "cached_tokens": 4469
+        },
+        "output_tokens": 696,
+        "output_tokens_details": {
+          "reasoning_tokens": 496
+        },
+        "total_tokens": 19937
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "I’d pick **David H Myers Opticians** for a routine eye test. Its rating is almost identical to Eye Room’s, but it has roughly twice as many reviews (**4.98/5 from 206** versus **5.0/5 from 100**), so there’s a slightly larger pool of feedback. It also offers NHS sight tests and lists advanced eye exams and OCT scans among its services. \n\nIt’s at **72–74 Albion Street, LS1 6AD**; call **0113 242 1111** to book. If you’d rather try a place that describes its approach as relaxed and personal, **Eye Room** is a good alternative. "
+    }
+  }
+}

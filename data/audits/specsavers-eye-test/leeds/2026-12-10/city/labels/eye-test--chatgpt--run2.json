@@ -1,0 +1,64 @@
+{
+  "answerId": "eye-test--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:23+00:00",
+  "usage": {
+    "inputTokens": 1892,
+    "outputTokens": 347,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.007254,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers, Albion Street",
+        "Boots Opticians, Trinity Leeds"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "They offer eye tests and prescription glasses.",
+          "kind": "service",
+          "business": "Specsavers, Albion Street",
+          "aboutBrand": true
+        },
+        {
+          "text": "They offer NHS and private eye tests; you can ask about their optional advanced scans too.",
+          "kind": "service",
+          "business": "Boots Opticians, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "NHS-funded tests are free if you meet certain criteria—for example, if you’re under 16, 60 or over, or have diabetes or glaucoma.",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Otherwise, you can book a private test; prices vary, so check when you book.",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers on Albion Street",
+      "pickIsBrand": true,
+      "reasons": [
+        "central location",
+        "standard eye test listed at £25, cheaper than Boots' £29.95",
+        "tests both sight and eye health",
+        "suits a routine eye exam and glasses prescription"
+      ]
+    }
+  }
+}

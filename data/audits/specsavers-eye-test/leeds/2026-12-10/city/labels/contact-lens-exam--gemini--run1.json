@@ -1,0 +1,128 @@
+{
+  "answerId": "contact-lens-exam--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:16:37+00:00",
+  "usage": {
+    "inputTokens": 3726,
+    "outputTokens": 1907,
+    "reasoningTokens": 980,
+    "searchCalls": 0,
+    "costUsd": 0.026522,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "Optical Express",
+        "Eye Room",
+        "Yorkshire Eye Clinic",
+        "David H Myers Opticians",
+        "Simon Falk Eyecare",
+        "Bayfields Opticians & Audiologists",
+        "Daniel Hayton Opticians",
+        "Leeds Teaching Hospitals NHS Trust"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "High street chains are ideal if you want quick online booking, free lens trials, or monthly direct-debit plans that cover regular check-ups",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers contact lens consultations, free trials, and ongoing aftercare checks.",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Offers contact lens assessments, free trials, and follow-up aftercare.",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Provides contact lens fittings, free trials, and care plans with regular check-ups.",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers contact lens fittings and aftercare appointments in the city centre.",
+          "kind": "service",
+          "business": "Optical Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "offering comprehensive eye exams, bespoke contact lens fittings, and follow-up check-ups",
+          "kind": "service",
+          "business": "Eye Room",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can book online without paying upfront",
+          "kind": "price",
+          "business": "Eye Room",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers full eye screenings alongside dedicated contact lens check-up appointments",
+          "kind": "service",
+          "business": "Yorkshire Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "with evening and weekend hours",
+          "kind": "hours",
+          "business": "Yorkshire Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent city-centre practice offering advanced eye exams and contact lens fittings.",
+          "kind": "service",
+          "business": "David H Myers Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Features a dedicated contact lens specialist. Great for standard fittings as well as complex prescriptions (multifocals, scleral lenses, keratoconus, and overnight Ortho-K lenses).",
+          "kind": "service",
+          "business": "Simon Falk Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers longer 40–45 minute eye exams, contact lens trials/fittings, and specialist Ortho-K lenses.",
+          "kind": "service",
+          "business": "Bayfields Opticians & Audiologists",
+          "aboutBrand": false
+        },
+        {
+          "text": "Family-run independent practice providing eye exams and contact lens services.",
+          "kind": "service",
+          "business": "Daniel Hayton Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "runs a specialist Contact Lens Clinic, though this requires a hospital referral",
+          "kind": "service",
+          "business": "Leeds Teaching Hospitals NHS Trust",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

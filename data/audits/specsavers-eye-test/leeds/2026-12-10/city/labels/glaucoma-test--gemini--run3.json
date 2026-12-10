@@ -1,0 +1,121 @@
+{
+  "answerId": "glaucoma-test--gemini--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:18:17+00:00",
+  "usage": {
+    "inputTokens": 3740,
+    "outputTokens": 2011,
+    "reasoningTokens": 905,
+    "searchCalls": 0,
+    "costUsd": 0.02759,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "Yorkshire Eye Clinic",
+        "Eye Room",
+        "Bayfields Opticians",
+        "Brosgill Opticians",
+        "Leeds Teaching Hospitals NHS Trust",
+        "Seacroft Hospital Eye Clinic",
+        "Wharfedale General Hospital",
+        "St James's University Hospital",
+        "Newmedica Leeds",
+        "Spire Leeds Hospital",
+        "Nuffield Health Leeds Hospital",
+        "Yorkshire Glaucoma Clinic",
+        "St James Laser Vision Clinic"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "A standard sight test at any registered optician includes an eye pressure check (tonometry) and an optic nerve examination.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Many practices also offer an OCT scan (a 3D scan of the back of the eye) and visual field testing for a small extra fee",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "You are entitled to a free NHS sight test in England if you are aged 60 or over, have been diagnosed with diabetes or glaucoma, receive certain income-related benefits, or are aged 40 or over with an immediate family member (parent, sibling, or child) who has glaucoma.",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers standard, Optomap, and OCT eye examinations.",
+          "kind": "service",
+          "business": "Brosgill Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "specialist NHS glaucoma clinics run primarily at the Seacroft Hospital Eye Clinic and Wharfedale General Hospital, alongside the main ophthalmology department at St James's University Hospital (Gledhow Wing, Level 4)",
+          "kind": "service",
+          "business": "Leeds Teaching Hospitals NHS Trust",
+          "aboutBrand": false
+        },
+        {
+          "text": "Newmedica provides NHS-funded glaucoma assessments and ocular hypertension monitoring upon referral from your GP or optician.",
+          "kind": "service",
+          "business": "Newmedica Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "accepts private self-referrals",
+          "kind": "service",
+          "business": "Newmedica Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can book privately at: Spire Leeds Hospital",
+          "kind": "service",
+          "business": "Spire Leeds Hospital",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can book privately at: Nuffield Health Leeds Hospital",
+          "kind": "service",
+          "business": "Nuffield Health Leeds Hospital",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent consultant clinics such as the Yorkshire Glaucoma Clinic and St James Laser Vision Clinic also offer private glaucoma consultations in Leeds.",
+          "kind": "service",
+          "business": "Yorkshire Glaucoma Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent consultant clinics such as the Yorkshire Glaucoma Clinic and St James Laser Vision Clinic also offer private glaucoma consultations in Leeds.",
+          "kind": "service",
+          "business": "St James Laser Vision Clinic",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "straightforward, affordable and quick check-up",
+        "standard private sight test around £25, free if eligible on the NHS",
+        "OCT scan can be added for up to £10",
+        "eye pressure check, optic nerve inspection and 3D retina scan for £35 or less",
+        "multiple Leeds branches with plenty of appointment times"
+      ]
+    }
+  }
+}

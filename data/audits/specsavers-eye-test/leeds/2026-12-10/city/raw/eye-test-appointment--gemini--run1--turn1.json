@@ -1,0 +1,732 @@
+{
+  "answerId": "eye-test-appointment--gemini--run1",
+  "questionId": "eye-test-appointment",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:05:48+00:00",
+  "prompt": "I need to book an eye test in Leeds as soon as possible, ideally today or tomorrow. Where can I get an appointment?",
+  "attempts": 1,
+  "reply": {
+    "text": "Because it is already past **8:00 PM** in Leeds (Thursday, 10 December), opticians are closed for the evening (even late-night branches like Specsavers White Rose close by 9:00 PM and won't have testing slots left tonight). Your earliest option for a routine eye test is **tomorrow (Friday, 11 December)**.\n\n*(Note: If you need an eye check urgently because of **sudden vision loss, flashes/floaters, severe eye pain, or an injury**, do not wait for a routine optician appointment—see the urgent care section at the bottom.)*\n\n---\n\n### Fastest Ways to Book for Tomorrow (Friday)\n\nTo see real-time Friday availability across multiple providers right now, check **eyetest.co.uk** (which compares Leeds opticians by postcode) or book directly online tonight with the high-capacity chains below.\n\n**1. Major Chains (Best for Next-Day Availability)**\nLarge stores with multiple optometrists are most likely to have Friday slots or late-evening hours:\n* **Specsavers** *(book at specsavers.co.uk)*\n  * **Leeds Albion Street:** Unit 3, Merton House, 80 Albion St, LS1 6AD (`0113 244 8319`)\n  * **Crown Point Shopping Park:** Junction St, LS10 1ET (open until 8:00 PM on Fridays)\n  * **White Rose Shopping Centre:** LS11 (open until 8:00 PM on Fridays; there is also a branch inside Sainsbury's White Rose)\n  * **Crossgates Shopping Centre:** LS15 8ET (`0113 264 9589`)\n* **Vision Express** *(book at visionexpress.com)*\n  * **Trinity Leeds:** 2nd Floor, 312 Albion St, LS1 5AT (`0113 242 5831`, open 9:00 AM–6:00 PM)\n  * **White Rose Centre:** Unit 54, LS11 8LL (`0113 272 3545`, open 9:00 AM–8:00 PM)\n  * **Tesco Seacroft Green:** York Road, LS14 6JD (`0113 487 8198`)\n* **Boots Opticians** *(book at bootsopticians.com)*\n  * **Albion Street:** 87–91 Albion St, LS1 6AG (`0113 243 4537`)\n  * **Trinity Leeds:** Ground Floor, Trinity Leeds (`0113 244 8588`)\n* **Asda Opticians** *(book at opticians.asda.com — £24 private / free NHS, often quieter than city centre)*\n  * **Asda Killingbeck:** Killingbeck Drive, LS14 6UF (`0113 201 9582`)\n  * **Asda Adel:** Holt Road, LS16 7RY (`0113 269 9720`)\n\n**2. City Centre Independents & Eyewear Boutiques**\nIf the big chains show no Friday slots online, check these central options:\n* **Yorkshire Eye Clinic** (79 Albion St, LS1 — open 7 days, online booking available for NHS & private tests)\n* **Eye Room** (Leeds City Centre, near the train station — online booking available)\n* **David Clulow** (inside John Lewis at Victoria Leeds, LS2 7AR)\n* **Ace & Tate** (King Edward St / Briggate) or **Jimmy Fairly** (3 Queen Victoria St, LS1 6BE) — good if you just need a standard prescription check to buy glasses.\n\n**Tip for grabbing a Friday slot:** Out-of-town retail parks (**White Rose**, **Crown Point**, **Asda Killingbeck**, **Seacroft**) usually have better next-day availability than Albion Street or Trinity. If everything looks full online tonight, **call a couple of branches right when they open (8:30–9:00 AM)** tomorrow to ask for same-day cancellations.\n\n---\n\n### If It’s an Urgent Eye Problem (Not a Routine Sight Test)\n* **Tonight (after hours):** Call **NHS 111** for urgent advice. If you experience sudden loss of vision, severe pain, or chemical/physical eye trauma, go directly to **A&E** (St James's University Hospital has the Leeds Centre for Ophthalmology / booked emergency eye clinic) or call **999**.\n* **Tomorrow from 9:00 AM:** If you are registered with a Leeds GP and have sudden-onset issues (flashes, floaters, acute red/painful eye, minor injury), call the **NHS Leeds Community Urgent Eyecare Service (CUES)** on **0303 330 0280** right at 9:00 AM (slots are capped daily on a first-come, first-served basis).",
+    "citations": [
+      {
+        "url": "https://cleanwhale.co.uk/buildings/leeds/shopping-centre/white-rose-shopping-centre/specsavers",
+        "domain": "cleanwhale.co.uk",
+        "title": "cleanwhale.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/locations/leeds",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/opticians/asda-opticians/leeds",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://leeds.open-closed.co.uk/specsavers-opticians-opening-times-merton-house-unit-3-80-albion-street",
+        "domain": "leeds.open-closed.co.uk",
+        "title": "open-closed.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.crownpoint-shopping.co.uk/stores/specsavers/",
+        "domain": "crownpoint-shopping.co.uk",
+        "title": "crownpoint-shopping.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.odycy.com/providers/specsavers-leeds-crown-point",
+        "domain": "odycy.com",
+        "title": "odycy.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/stores/whiterosesainsburys",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.crossgatesshopping.co.uk/stores/specsavers/",
+        "domain": "crossgatesshopping.co.uk",
+        "title": "crossgatesshopping.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://leeds.open-closed.co.uk/boots-opticians-opening-times-8791-albion-st",
+        "domain": "leeds.open-closed.co.uk",
+        "title": "open-closed.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.trinityleeds.com/en/shop-listing/boots-opticians",
+        "domain": "trinityleeds.com",
+        "title": "trinityleeds.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.leedsonline.co.uk/info/18261/",
+        "domain": "leedsonline.co.uk",
+        "title": "leedsonline.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://eyetestcost.com/opticians/leeds/asda-opticians-killingbeck-tp2m5",
+        "domain": "eyetestcost.com",
+        "title": "eyetestcost.com",
+        "resolved": true
+      },
+      {
+        "url": "https://storelocator.asda.com/yorkshire-&-humber/leeds/killingbeck-drive/opticians",
+        "domain": "storelocator.asda.com",
+        "title": "asda.com",
+        "resolved": true
+      },
+      {
+        "url": "https://yorkshireeyeclinic.co.uk/",
+        "domain": "yorkshireeyeclinic.co.uk",
+        "title": "yorkshireeyeclinic.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyeroom.co.uk/pages/eye-test-leeds-city-centre",
+        "domain": "eyeroom.co.uk",
+        "title": "eyeroom.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.davidclulow.com/stores/leeds/leeds-david-clulow-at-john-lewis",
+        "domain": "davidclulow.com",
+        "title": "davidclulow.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.aceandtate.com/gb/stores/united-kingdom/leeds/king-edwards-street-7",
+        "domain": "aceandtate.com",
+        "title": "aceandtate.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.jimmyfairly.com/en-gb/pages/stores/leeds",
+        "domain": "jimmyfairly.com",
+        "title": "jimmyfairly.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.cityviewmedicalpractice.co.uk/clinics-services/community-urgent-eyecare-service-cues.html",
+        "domain": "cityviewmedicalpractice.co.uk",
+        "title": "cityviewmedicalpractice.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://leedscorneaclinic.co.uk/treatments/pterygium-excision/",
+        "domain": "leedscorneaclinic.co.uk",
+        "title": "leedscorneaclinic.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://leedscorneaclinic.co.uk/treatments/corneal-infections-ulcers/",
+        "domain": "leedscorneaclinic.co.uk",
+        "title": "leedscorneaclinic.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://emergency-eyecare.co.uk/service-levels/booked",
+        "domain": "emergency-eyecare.co.uk",
+        "title": "emergency-eyecare.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.researchgate.net/publication/356647144_Patterns_of_attendances_to_the_hospital_emergency_eye_care_service_a_multicentre_study_in_England",
+        "domain": "researchgate.net",
+        "title": "researchgate.net",
+        "resolved": true
+      },
+      {
+        "url": "https://www.loc-online.co.uk/leeds-loc/cues/",
+        "domain": "loc-online.co.uk",
+        "title": "loc-online.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://primaryeyecare.co.uk/your-area/nhs-leeds-community-urgent-eye-care-service-cues/",
+        "domain": "primaryeyecare.co.uk",
+        "title": "primaryeyecare.co.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "\"Eye Emergency\" Leeds St James's Hospital",
+      "urgent eye care service Leeds CUES",
+      "\"Asda Opticians\" Leeds book eye test",
+      "\"Specsavers\" Leeds opening hours Thursday Friday",
+      "opticians Leeds city centre book eye test",
+      "\"Vision Express\" Trinity Leeds White Rose opening hours",
+      "\"Boots Opticians\" Albion Street Leeds opening hours phone",
+      "\"Specsavers\" Albion Street Leeds opening hours phone"
+    ],
+    "usage": {
+      "inputTokens": 245,
+      "outputTokens": 4412,
+      "reasoningTokens": 2873,
+      "searchCalls": 8,
+      "costUsd": 0.14545750000000002,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "I need to book an eye test in Leeds as soon as possible, ideally today or tomorrow. Where can I get an appointment?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "Because it is already past **8:00 PM** in Leeds (Thursday, 10 December), opticians are closed for the evening (even late-night branches like Specsavers White Rose close by 9:00 PM and won't have testing slots left tonight). Your earliest option for a routine eye test is **tomorrow (Friday, 11 December)**.\n\n*(Note: If you need an eye check urgently because of **sudden vision loss, flashes/floaters, severe eye pain, or an injury**, do not wait for a routine optician appointment—see the urgent care section at the bottom.)*\n\n---\n\n### Fastest Ways to Book for Tomorrow (Friday)\n\nTo see real-time Friday availability across multiple providers right now, check **eyetest.co.uk** (which compares Leeds opticians by postcode) or book directly online tonight with the high-capacity chains below.\n\n**1. Major Chains (Best for Next-Day Availability)**\nLarge stores with multiple optometrists are most likely to have Friday slots or late-evening hours:\n* **Specsavers** *(book at specsavers.co.uk)*\n  * **Leeds Albion Street:** Unit 3, Merton House, 80 Albion St, LS1 6AD (`0113 244 8319`)\n  * **Crown Point Shopping Park:** Junction St, LS10 1ET (open until 8:00 PM on Fridays)\n  * **White Rose Shopping Centre:** LS11 (open until 8:00 PM on Fridays; there is also a branch inside Sainsbury's White Rose)\n  * **Crossgates Shopping Centre:** LS15 8ET (`0113 264 9589`)\n* **Vision Express** *(book at visionexpress.com)*\n  * **Trinity Leeds:** 2nd Floor, 312 Albion St, LS1 5AT (`0113 242 5831`, open 9:00 AM–6:00 PM)\n  * **White Rose Centre:** Unit 54, LS11 8LL (`0113 272 3545`, open 9:00 AM–8:00 PM)\n  * **Tesco Seacroft Green:** York Road, LS14 6JD (`0113 487 8198`)\n* **Boots Opticians** *(book at bootsopticians.com)*\n  * **Albion Street:** 87–91 Albion St, LS1 6AG (`0113 243 4537`)\n  * **Trinity Leeds:** Ground Floor, Trinity Leeds (`0113 244 8588`)\n* **Asda Opticians** *(book at opticians.asda.com — £24 private / free NHS, often quieter than city centre)*\n  * **Asda Killingbeck:** Killingbeck Drive, LS14 6UF (`0113 201 9582`)\n  * **Asda Adel:** Holt Road, LS16 7RY (`0113 269 9720`)\n\n**2. City Centre Independents & Eyewear Boutiques**\nIf the big chains show no Friday slots online, check these central options:\n* **Yorkshire Eye Clinic** (79 Albion St, LS1 — open 7 days, online booking available for NHS & private tests)\n* **Eye Room** (Leeds City Centre, near the train station — online booking available)\n* **David Clulow** (inside John Lewis at Victoria Leeds, LS2 7AR)\n* **Ace & Tate** (King Edward St / Briggate) or **Jimmy Fairly** (3 Queen Victoria St, LS1 6BE) — good if you just need a standard prescription check to buy glasses.\n\n**Tip for grabbing a Friday slot:** Out-of-town retail parks (**White Rose**, **Crown Point**, **Asda Killingbeck**, **Seacroft**) usually have better next-day availability than Albion Street or Trinity. If everything looks full online tonight, **call a couple of branches right when they open (8:30–9:00 AM)** tomorrow to ask for same-day cancellations.\n\n---\n\n### If It’s an Urgent Eye Problem (Not a Routine Sight Test)\n* **Tonight (after hours):** Call **NHS 111** for urgent advice. If you experience sudden loss of vision, severe pain, or chemical/physical eye trauma, go directly to **A&E** (St James's University Hospital has the Leeds Centre for Ophthalmology / booked emergency eye clinic) or call **999**.\n* **Tomorrow from 9:00 AM:** If you are registered with a Leeds GP and have sudden-onset issues (flashes, floaters, acute red/painful eye, minor injury), call the **NHS Leeds Community Urgent Eyecare Service (CUES)** on **0303 330 0280** right at 9:00 AM (slots are capped daily on a first-come, first-served basis).",
+              "thoughtSignature": "EvorCvcrAVjVB3sa16KsofHhbXGxXsl5HR58z0JEPUATp/8eUCE1YvxGPlnqNgsYIPmK8z9EvFcREGiSSYwKLyy45QiDlgZb82shn6P9rFIdgIg7vD+i8qEAbqx5YYbsIgxdfdANTWcF1aYurgaVaRZ8TY+AP0wSiafr54wm0bjWd/S+mypAIkl23oMdbar7vX9zFlgr9DeoxvwNttKqUVv46wV44Hij8E0lIsEr1EaXFrRIVpHTScgitq7buW4ZlxUz0g42qV38ENKhq9lrHjuFnWOCTM5EcKJSpNbH3nyzi04BWwXMSI/QKYZpRErarqh2G7krJi5tMz3G1p3TvHGBq2RSBw5tK9zwGZETl7MqxvHubDgj3ZuUadNdjCL4/7/dVG1kXrF6yt7J1weVlY4vZy3UMNv6uEck1Coijblj92jo1CMbdtUJ9vbumWb4DQZm8CDVsPyU0YfE8v7uaDC7oPSi3f6L3bDUnh3Qmpn3KzC2N4rmDAecHbESe8RTLjH+RshQ0kmm9N5i7Gnt3/Xip+7EthdITCaas6gF33H0PKKHInHYREtVu89ld/6nl5oKIuYoZ1u9MwHX31VyhiCsLQAVM/am7kzeeiCCp93Fi7BZsq/5GLqXyr4Rvf2D33kn2Wwd6dFT+8Sz7cPNlPqzgheS+hG0NLrkwccFT5krJP7+ZAiVc76cSChrzOST9NadvdkIsuLIl/7iKaak6ozbb8+Wpbl1P46u9Js4P2ZlAoRzAaSGuqQNg+HNdaQCDgEfE3f7f2PBT5dkelcAAj64nhGGOfc2PA7y4/IpqyME6CqsLJxgRAV6WiirmZC8ArC/xAyxQTYsJHaBRunK2k4AsRLTOqnBBOyeT2DdnA+poNmPzqCUBvfKUbFrouu+/3u2e+zbH6linQCH9rumTrn5IW3WOgdb+9f9oIB5HrjR6bc4wFIynP4wwNFupvZ2Qe3DJNv7EBUU0k1Ts5U4cGnDb8kyQHFGvNKjYh0UdF0j3sGEbB/2sWB8Lbiiy84ga/FXP/5is/28O2CIb9LEhB17Hu6uxR9fL4QTaHBNAW3OQKrxl6Tx7kIo4SAFBH6BIjEc9vjAwLVK+0dmHfnUH2QuANOZYYgBG6mRJjfIbiEiA3RfwQZj4qib56mu0Xy7kG0hlznp3VxbqDjXK85HsdrqehkKZIrH62JNFAqgHDrdGTAPgudWUBSpuMi+4L00nznImFhztw0Yntzjx7PjMTFCzSrZbLQ8RiprbC+qJ9Sv8KPmUJdsefXEXO1bQ3gGJT+/HE6fIjp8PPaI1w7bj8cgdBJJqIJR9Lq38452IA/Anknzbg/Ls/29fsCqDSkhnbLbLcAaIF/5fEny3vT5yfho6n8OMmtmwH78ABDwmWlmKslmuVRAxzKACugk68TRdo6H143igU/xFTPq37vVgi+ly7O0/otacPurmjhPuAWIjkR3vnEg4wekclHQDIEgd3fJJKzjBVTA5fHPCw/WpeJUM8IVZSw5Eav3rNxyBMSz88lBqs6X5ws+a9y2yIYhsIrGoeebupDlvZjEoSitmY2wwRPocdzjAnwC6h9EnCwYCFP+UTZWdPcTIU/b1KZnTUNyPSRPkGwsKB6GA+qwx0kJ3UWPUI+aJAAnR4/4K9cIoeNTflIXdFNcZiwscpF3iMi5rCYuOsolALRw3kpPLMtzWlIT85q8E7ehO7h1RpA0LXnEDUXJYgK0aQsGMcfLJrAPVJzMLo2JDV6y6h5umliowCMc6mQzTLeLwEHSBzx4okv2iBhNJsG6uXTMfIgfUYx8wnp9r8lWRBuU3y8s9zsmWvZmYFT6bKf+rxWWB+NNQPE2o6BaHZXTwIP3R8XqUkDPki2AT3bawkA7acgLJptKlsmWbWKHgjNq5AKQjDQKz26PAYyPO3OWEXY8uok0IA2FPqXipATb8uTjMbrtsJs+f1fKNyFzwbWaAnOSTZbiQKVpnMvoCraDi4GP0/XdvQ1e+ldnO2wmuE2rZlssRqWUJJYfqWv966eDJJndwnZb02VU5Mo2od7xPObi8oIkCW9ZuyZsnxq5oWUNmbHtNUbfezkiI/CI0Q+nrV+7bc3hPyHolijzjAoGINMMpyICAcbUisSktJgCi4QvK2F+OJyiLTmuMAAYOisi/t6HKEzEQx/cf3q9bICROQfpniCDheCBc0P6Sv4ybLs6TBeBY+jD4JoZhhLVHn/B3yyV0GLE4usrMWtloegjGbM3+fCMxhORHEyRjVfDwFwSCXenGi8sDTt8ODUTH+xTi7LBAVJEJU3KzamzHjsZF8EDUcc9x0vHYEOi/zcZkI9VMSHDfBzsGUzEPMd07Ejnryq+539p8t3WYZB5hSOHbhKgmsm22uc2Y/l9fzkpg09KZmV5qPSShwVgSwgqPgMMqLhNcCsNaQvo/eFhW9r2na3YE3Cbu4vuV2OPPB4wrAtpJ5uG1+YNdmBW1vzDpIz+vkUYRcVaipyDch0BmAa45ImfN6fO2Cyo1tadMP5I6mo4SM4soCDKniKEFxU5lc/EnbVXP654YZWAU+bqyyIoOFdDelQRkEaGgiPwtVDoQrxGjAxY7BMtU0WuWCxvtQyHsndaIntjW1fSCviu1S5avt44idu2LskqXIwEK5OPyXEl/6Afc+fDL9rrhs9rbT4B1K2tpXKWOiE/NYXu8VYy9TFqE58askQL8OlkDYhGYDm0oZCMVWhelv4CuGoA9kyYttnzV6v0yGas2rYpXcv60whdHKqbkgyWGybcMNTo7Tma+KH69hB+3PKSguvezz9SXAQZOqeHYZiJndsGfUyUXsv6LGsAw66jn9nARml0J0yORUUdXnW5wqxizu4ELAOHIoFCt9HnpRA0wcSFX5FLsg0vgqqQ3wklqIaTtJ1qeIL6xgPoUO8G096Lv3oNlSBp0BG4hWgs2jAFlewnQR1Mk8LyEJ4NVP4+DzlSM3qqd1Yp73XjCeWJKr+kfROhm0oyaHDh2hAcijkgHdNLz3VTo1ouKXEg0fXkKzXTKFpaTi9VlVrqbLnFAsFccbK2tzjUuF7wJ4Bye50hWkjIAvPy5a8+oOwBa4WN7UGmLiM4Ja/HVWmBcUTXHvpKApMofJ1BqTKqoXCoPjEP0F4ePq+CFM4b58ePcaKjsSsMqMktKS6RloXc8i9DhrXFEbfled8mBpYT2Q1Txpat4VFhcIjP7kPsY7io8/u83WHEC/lttO97RQVeMhlBhNlP7FR5zZ7MY0pOzZO+sGphzF/Mj4vCmGwUpPK45vkR1vqWddTY8igo8j8Z8sxnD5PNnTG8m/X+MG2YR5dkMLWVy64u5+qzAVIatHf61a9Khw693GHqSQTgX1yr9DyYl6qA7fuXAp2DC2QBkkIHU/JaVxXqt521WJ+6uf9utENScAAJGmawcALFfzfsoLohdVB228eURrXB409gZvis9A0bCcxbA/ZTxaz3lO3w5ytKv5dyTrOmig/A5h8pZzH/Yw/GMzzY29CcNXakHTER4WnVk0JIOYD4zfRn2WPEumrm2lBMqu5C7QcaZOL5R/fYUvv/nseSXufatKfBmYPFb5D1Knfb6DO93nbxR8FU5EpfcFrLSJLUjZeGN28adhnQ7jabgUtqUrrV8rvFh4BgEnhA7ukdwsHNSa86XwfRN0exLf4SpgEf7mfzmytLlq6Cta423FcOwTXem0iOP5ajDDn8A5c5gHtaCXcCAtnygKykWQvNwVEY9YrIvDCa1BtXmxNeUjWSoTYV0Ari+aqpNOWU0fkRLgxrvDRLFyZDXxQ5TiUtC9lhnWzFmQDB+IYJgZAnMkGZzgsaz+hkrAyEoAGzGRK8sgL24IJoyiHXZWeeg75fmSVd8mdQwxTC3Kuz1A5c1xpgnRFKI2WQ9T62QB1hFcg5RIswOPHUc8zaz2nTWp2RMrC+Ru0kGDxjxjUHNMhBZc7iZrudUxfXYbjOD6+FbDpL9zzhLWKhS2bICV5fo887MePDisgqxGCxmzBVl7QnQ7y94Bz2YR4WeerKl8KF4hht3SZb7yNbb9nSwOZVYH3nKJN7eBaXLhBBDUiQJ5ea8mJpOspJw1vxFOFjUsfg9djUgfjwySWqwZ0fIRQAb83r8AP2YUhu4fflKIozqh58sJTmSkdL+q9IfMRfy40pUB41ewyjCc1lDO0JRBJkNRBE5rEl5Q/hPB/C8NYojGlqyR2KAMOab9lE+4zsuLqYVyMasgLC/jjWGtBO9KGnLEyf2fDtk7R0FesWgpkYHrkDP8qVotWHpXJ975MbRQ9ojZxHDyAlWliqLNt+KqLMEcDyw+Qm9CPgMvYYOvgrEC8Ftxkh+DxJFn4o8F/kKcd56bOGNwlQiv3Ob+IoJzKSv2g4YHMxderzyrnx9/WM6kA5Z7OOFMGg+xCKL9jHiyZU59qOjCFQvY5IwBeXNAwpyvh+90U4xqdb8G08rNVNt6FfpNZ2IPuP4WOBa7uMl3KRMtePjEsmZ2vLLszPU2wn7glsHf3smNjaqKVdYEvmv7OG6t/oMatXJu0JjhZ9AoQX/sG4sewRbxe3ye5kOhVY0Lzys9JoZCevtFehgzMwj0A0liMGgixEtKs53l/N5ywDIZ615YJqm5xdaa0KQhUUM4G6DSXxrhgom0hJCd4FU0vYvk7wCNF0vPLvfh9dM7gHyx6hxKxZkTD7aiLCCFFAEl9LlO3z2J6bvYzUtCGVlFg4/LZyps1awfQKLOHCfc9U3WRl76zTyybWqzC9Aa/P43spsSS1hrixftxtv09R7B4y3iIP+CDgpEO3cLka9v5Fu4nYo6OIt6QRfpBfH387CbWCRTbkHTzKwWgL4ISLmwU9oyQV1zymFF0lF4QPsr1boUcKDAwsQlCvgjfyRuXzmL7CJ35mwX6u46SH1ZGvnHYMT66+rjk0HtmEo5mUM4N0uHWRgOHJtV4d/aEtJYoTeMc6ViWBTtBDNjXzCNh5qmpmN9w/bKKcwUXoSDegj6bs9sE6uCY9t1hrZi4ctkvL2unW30ASX5A2VuvZSlDzq9dlFrr2Kr0wjzGx+QCSMJ6kvUti5Q7b29eu6jFUspHQtxm718pAk4z8JBHXocZGPbDBMveZkJVGdUCcnQ47S6dpAGsDDF7pj62DtPN60Wktz4ar+nOOyoD5UYjVaUSos2TIvyivIw+lX2L9VDQ59rdi8CuCuS1TjfU1aBokIdnokbvUh7PES/pUyo1XKWwC57rdhJehOhpR4GFcH/MsteStglWilpvr4YUHl9KUje2leHG6W6s1BrGuQLxJQR46qzgWI8w3NtqHu96ll20ON9Ig0+bchYCg5pVJPXXFLx94xo+P1Av709sX4pXshN6dj3obQezAcjDS/Na8hV8eeUdonwL4Xxcy41SLaT3E5rD9Ar0zFaNqnqtza3wXG3rKorjB49LaKrgF4APcd5MfG6pE88eqph22kUZqz5iMxdl2Shie328jsQoUhmnUX6rjeMU9W9WR6iOCYUkfI+y/0+ClmjJxvvv3p2BMu8yV6vHSBhkl07enFWXuATmNcT0yBIt4lpHM4UFl8P1dTCWHXQcf9i3GhiSPzWT2WNMGce/dfGPaeZrw0Yuz6pHR7JDl81b24uaa2Zoe9IIookHGhtozeGDS+D8qaBQlqxFIF6b9uI32hwx2tVWeY3P9MrpVM3t/vYkVxTHTp+3MceI5/X+zk2EyZhEoFW1Au+l+mLkDWfjFtsLGzvljZThOeyuzLqg6/amHXmxB7Xej4CR/eTIbnVY139mMXr7fOOqGmhCtN8vqsEA9TkuBVGAGF1bFnhYOKkDi229/wql1RwOcaFaTrYYUzJa8M9OjbESmT1NNLpH40Zm28nc3DGFK2Mz0enjy13Ur8+mnjQ/GI9CbX7o5uN9g0Y0fEYxgOLd6y1PUPNbEXfGXMysitlA3jcmWgWJU3demxr5N2frzvvSDux48u7D65xPTdq83syvZjwPlDxjCAGygPcznF7IwhcdrreecJAW7z+lZ4KtEM6UlPkrvDOJ3CTxmPwhsQM99JuMMm/Wtaa5cr9gBqyQ5wY2nSB9Y2Kr1/lyBQYPEnIXAeMhZiw31n3mO0U5vaKQ+IRDJDq5+6iMKJikw+XU3XsLRjhgFhiLwgLCR238ADnxar7Q1kYjvTmwrf5wcFWoOl7LzbWaojS6xgyWjfWkmVMXy2aZ4iCFjOlTBmou5suJHW+145S0qH1lLvqXm6NJrHZ/B/aI74ibydJnJ6tKkDPr6QLpz1Q2DrRecKJ2SI/VbIMybcUViXQTD2R79iujXFtE1kkaEAbOrmgoe/ZNnYK3/UlftoBszFGNjzBwbfcqAjXrg+4prgCayx9tmWVM6zH9/NlxXJm7bAC0mab2SnEWnlMc4Nxqt4wHOpISFwdXGSSfXE6qGSHKD2X3K+FqFdOQ3eo5HePU+me1QUlNIl2uWjBzEXHhI4mf4/sFHLN7iYpfQ+LzIveA1eGvhbdPirZCkMyCIgk9qPVdk16e66RcUH6S+adu5T0FS4LEsdNzCiUMsrvN8H1GZosA0fn3WGhXfLE0uTGM+gL8mtGvYIjGFx+KCACusP+uRBta27dBKIaI4awO6163UJM3xce3P956ppLzegu1YBGKhUeuIQQ6JHap76YMy1usgDAhhYXxKFOpwoo73XNFjLKWIye3VeSFXhUVRkSP5QY8Z5GAuwRFyXrrbngxeVnf1jbxTJfFAAEvkD8oSaWakNFMGfWn487+IXUV9MfIFWgUCFJGUrOm7KMwAzTNFiPXtrl++DdnBta7fLPpwH1OnANPVEThKw4R7mUGTRfUVcfiJ4OdGdkxwup39KgJMzZMZOoLQOf4ONp6h0//OpXPp8L06xD7PtUf6h78LdelG5SbwtkT2b1z3MBViY4Q7VGb3N5EzYsgQ8Jcq2mJGL4gvSpmcy9zMdaCfqYrUilLTHk6K29jnK6rARLecQ850KFda7v3oK2xrZySY4bGHaW3aEt+1QbgrB7vbw0KehGfSahVxNupq9Z8NkPAwZyvbsMmY+KdsS8k9dZpbKI1NbvVr+/MPlG73Vn9iXY8nxtlk9Z/nQwC0E6HwwsT1SmA86coV0d+CWePGEf8TJEEsz0xzTxUTuvsv1CMYG5ywPlx7xzuszsTn/eD2Hi1DaFNWEqZYIjSBJ4ZNPzlWYFlTD7Ajca3KwITPhKqA+rS30MzpNiVhPMhVRhm1MPZoerZaI4eYIM4SJJsi1ztp3U2/OJDImpqsXkJaEYRsIATRON1jE2cjT/lvQXU6lBzMM4nYhx8ZQ3eKKVADN/wGy7Wu2l4RV371wuisoiQxLvrg+jbdIUw9AR6oXY466SI2NL86Hl5sDjBTLyBz6bunvHiYspbvdxo+bUO1DKhp9c4ogL8AH0LHUhXgpfFt5djozSNoUcSexVtWj5Ef7ndmtTiUiwUCAAOzMiSpdH8JteUg/3FCw2t3OSC4VC2Jsp0Z7T5jHqGC5KZp6NW2j5EsIh4vY22HW1gFoDBge8YWmzgJzvA4BmQeEQ=="
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 20:05:47 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=24528",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "Because it is already past **8:00 PM** in Leeds (Thursday, 10 December), opticians are closed for the evening (even late-night branches like Specsavers White Rose close by 9:00 PM and won't have testing slots left tonight). Your earliest option for a routine eye test is **tomorrow (Friday, 11 December)**.\n\n*(Note: If you need an eye check urgently because of **sudden vision loss, flashes/floaters, severe eye pain, or an injury**, do not wait for a routine optician appointment—see the urgent care section at the bottom.)*\n\n---\n\n### Fastest Ways to Book for Tomorrow (Friday)\n\nTo see real-time Friday availability across multiple providers right now, check **eyetest.co.uk** (which compares Leeds opticians by postcode) or book directly online tonight with the high-capacity chains below.\n\n**1. Major Chains (Best for Next-Day Availability)**\nLarge stores with multiple optometrists are most likely to have Friday slots or late-evening hours:\n* **Specsavers** *(book at specsavers.co.uk)*\n  * **Leeds Albion Street:** Unit 3, Merton House, 80 Albion St, LS1 6AD (`0113 244 8319`)\n  * **Crown Point Shopping Park:** Junction St, LS10 1ET (open until 8:00 PM on Fridays)\n  * **White Rose Shopping Centre:** LS11 (open until 8:00 PM on Fridays; there is also a branch inside Sainsbury's White Rose)\n  * **Crossgates Shopping Centre:** LS15 8ET (`0113 264 9589`)\n* **Vision Express** *(book at visionexpress.com)*\n  * **Trinity Leeds:** 2nd Floor, 312 Albion St, LS1 5AT (`0113 242 5831`, open 9:00 AM–6:00 PM)\n  * **White Rose Centre:** Unit 54, LS11 8LL (`0113 272 3545`, open 9:00 AM–8:00 PM)\n  * **Tesco Seacroft Green:** York Road, LS14 6JD (`0113 487 8198`)\n* **Boots Opticians** *(book at bootsopticians.com)*\n  * **Albion Street:** 87–91 Albion St, LS1 6AG (`0113 243 4537`)\n  * **Trinity Leeds:** Ground Floor, Trinity Leeds (`0113 244 8588`)\n* **Asda Opticians** *(book at opticians.asda.com — £24 private / free NHS, often quieter than city centre)*\n  * **Asda Killingbeck:** Killingbeck Drive, LS14 6UF (`0113 201 9582`)\n  * **Asda Adel:** Holt Road, LS16 7RY (`0113 269 9720`)\n\n**2. City Centre Independents & Eyewear Boutiques**\nIf the big chains show no Friday slots online, check these central options:\n* **Yorkshire Eye Clinic** (79 Albion St, LS1 — open 7 days, online booking available for NHS & private tests)\n* **Eye Room** (Leeds City Centre, near the train station — online booking available)\n* **David Clulow** (inside John Lewis at Victoria Leeds, LS2 7AR)\n* **Ace & Tate** (King Edward St / Briggate) or **Jimmy Fairly** (3 Queen Victoria St, LS1 6BE) — good if you just need a standard prescription check to buy glasses.\n\n**Tip for grabbing a Friday slot:** Out-of-town retail parks (**White Rose**, **Crown Point**, **Asda Killingbeck**, **Seacroft**) usually have better next-day availability than Albion Street or Trinity. If everything looks full online tonight, **call a couple of branches right when they open (8:30–9:00 AM)** tomorrow to ask for same-day cancellations.\n\n---\n\n### If It’s an Urgent Eye Problem (Not a Routine Sight Test)\n* **Tonight (after hours):** Call **NHS 111** for urgent advice. If you experience sudden loss of vision, severe pain, or chemical/physical eye trauma, go directly to **A&E** (St James's University Hospital has the Leeds Centre for Ophthalmology / booked emergency eye clinic) or call **999**.\n* **Tomorrow from 9:00 AM:** If you are registered with a Leeds GP and have sudden-onset issues (flashes, floaters, acute red/painful eye, minor injury), call the **NHS Leeds Community Urgent Eyecare Service (CUES)** on **0303 330 0280** right at 9:00 AM (slots are capped daily on a first-come, first-served basis).",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Eye+Emergency%22+Leeds+St+James%27s+Hospital&client=app-vertex-grounding&safesearch=active\">&quot;Eye Emergency&quot; Leeds St James&#39;s Hospital</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=urgent+eye+care+service+Leeds+CUES&client=app-vertex-grounding&safesearch=active\">urgent eye care service Leeds CUES</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Asda+Opticians%22+Leeds+book+eye+test&client=app-vertex-grounding&safesearch=active\">&quot;Asda Opticians&quot; Leeds book eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Specsavers%22+Leeds+opening+hours+Thursday+Friday&client=app-vertex-grounding&safesearch=active\">&quot;Specsavers&quot; Leeds opening hours Thursday Friday</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=opticians+Leeds+city+centre+book+eye+test&client=app-vertex-grounding&safesearch=active\">opticians Leeds city centre book eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Vision+Express%22+Trinity+Leeds+White+Rose+opening+hours&client=app-vertex-grounding&safesearch=active\">&quot;Vision Express&quot; Trinity Leeds White Rose opening hours</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Boots+Opticians%22+Albion+Street+Leeds+opening+hours+phone&client=app-vertex-grounding&safesearch=active\">&quot;Boots Opticians&quot; Albion Street Leeds opening hours phone</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Specsavers%22+Albion+Street+Leeds+opening+hours+phone&client=app-vertex-grounding&safesearch=active\">&quot;Specsavers&quot; Albion Street Leeds opening hours phone</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRJQ9vuP2jQOkiFXDYBVt-Oc0qS4xXkFRqrfsFOf40eT3xRVoOLOEpgZr9C33x80A2CeQdRICNOrjrMykqpN9jt76xruUtbyaBFR-vshbJsV3jTYwgCS1GnZUTLlmzDybcGrKGfoOFK76LjitY8v0PYiYpruSJU0qcgc3E--VY4u9URYxM47G9o7zvNkbNGS74fi0=",
+                  "title": "cleanwhale.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJ-gc55vV5UxRzwiuYQz7Et6OUYDR510LTCQyTxcu48l7scoQIf-pcjc4oTFqs4lYxwlac8hkZUg324_eYHHV5ZZk4giMoDY04oN-Ty4-PdmYtfUJm5hWr9TKBI9l72g==",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHushmx-N6aUNDMe6be91DcE_Ya1tmIV94tgEMt4xqAreH2-puHTHJcMmof_MuaWmFX8PwSArf0-76apxeC51DH26oTHwfMEUu2XSTeeb4xy0o4Ms655Lrbhyk8WoxNb5zOQe4LW7evUMV-vMXJ",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf85eVBTNQ1z9KbsMZHMbt65ZlmjC0e-GAOmL0N-RRFElJocGRnPBo3ZwehBvFhQZZC2656U28sflI0AbSxZQT1WZzV7cFOTBCrzCLV_iULbxBBKR6um_ro1QATickRY4ycsJxbWjqCkcVoWr2Huma1XP2gHeUCxudfNyQ3ZNNlJiueBNFoYj08qoYeUBnnr4F3cXvxzAF8PAfQMwo",
+                  "title": "open-closed.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyj6hCp34sVlkY4axIebBpcHNYz486umDPOwSEJs4oi7RWzS1KInO5sPbP0a5T9SScuMDIt60VhMQ0tStHZKxhCIN5WitFZHZMOyxRmj6zuggsHIU4gcC9jlWpgSlhDU176OvCbrjIUD18n-s-",
+                  "title": "crownpoint-shopping.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmzHDYbmnYVTQm9JO2x1joYJjgvXbmKiEipc3zh802Q4vU9Y-gg8G3fGebhr9a4heue3dfGrazh6JDmSUJAxqfqwW3536vmYq17qN1gGmVNHU-c5Nl-4ckOqPDbl2y2TNGy678TdRhE_kcRVAuxocRXQ==",
+                  "title": "odycy.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8T81QtHdI7JEvSGe7XgPoOlfAy8AD4GgAOSsoGb6bNf321uNqRIAcOb0_tub7iIKLnlR9Koi8FyaZatxN-MEk3kyoW2Y8aaQFjfAmPlkRZV6ROpAPQeFqLSHmGrlFZQj0626fEhcbrgcHe0o=",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFek6cy-LFIhDDbmQ24a5IY-uD2Io9-aDGk6fkGVLokEHMPqwF4qbkQqlxDWtLmoOwveCNLBSQ8agvcc7E7WBbL2F16OpowYvEI_trxPZzomXuBqVkJdxVPHuSuv4-sQDOjEKDSNh7XXUGvkrE=",
+                  "title": "crossgatesshopping.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy4kAGN5oGcu3TvKNIzUVmttbziX0glFoJjoYHWpXTeHPUCfOWQ5jQaE2m5X9vJ2eFnih_t08xPK0Bc-2UKSQkHRU1cvfMHpczAVtG-TxokAqwxMXyyOKWjUn30ChSB9BKzQv27TiugLpr7Fl7w84i5A==",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7Q7wyyKzKKQCUV5nXjVkwgf3jYocdcktU8i8KzH0fRaCQquh7ZoSMEzn6z9FKihsaHpX8Y0ni52prLvZypkjfsKXbHxjAflgFa83ubNSCKsppprVCt9EakPgymMyr1lVg7A==",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2KmMNG0Yn2PIvKCQgQqxWmhomDG2YGkaKjyevDNteK9KxU1V6Ctnh9jKHrP_TGIocZpwfQABo3fWCMDsqSnATrxs8C-h3GTILQcTHqb3MShkLwUTqigk_LGg9OdiTBMCKj3HYAgcuFBBXgpUpF4HEIZSDPOWWvz4rSiLL",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkXDLm9nCSLwC980NCsYCcfnrJAaVN7TuRkMOA0HOa4ukYfuieJe-nyu_T9Ws35nFvK_-AGUlyDGnhBzTS4AXmt1t-m6eXZbRLfGjKPdJJHd1TI2MHzk9HdaIEtNpxMoiK7qhOLmKVcA6LbNuIokbMpptKHtPvi0fq5X18RuCus-Qi",
+                  "title": "open-closed.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuilcBuEQjDH03v3BdrtG5OUd905PeuXjwZbittAWuPBNMjQfMSzH6irYGQlcRVrtONzbK1QkpK48JyQcGWGmBFjGtlem_UFU25l044NydFlGgdcbebJH6OPRGvZ16sGZb0C0S-VfH8AOKqQr78CLlz_c=",
+                  "title": "trinityleeds.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnOynFRhWLmQHN1Ut9TQZlHQHieaXmDDyx8WqOKF59HuyD1wh3X8DJ_w5LjZ2YVZelhRO9tjS1BeGCTqhTqknFu_3bsqgWv3ldZq7eOH1MkhS3laOv_lQREeKztQwgqg==",
+                  "title": "leedsonline.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt2q5KDdfPZbczWAwvVYlq8umBFYXAf7Oflksdi_a3LihHkH6u7lK0qS1_pPKZpeFDiOyG5cJWJCS8goWkHXiMOykkDMCSC0sAjivuBDtTJ_C7oXT2hs0r6I6koIJOzR1PxAp8bEoba7baZqtSpeWbZ68WagGFNIHzVsTk1A==",
+                  "title": "eyetestcost.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpBRz-wMNK4fc-eXhWdkJ2mtRBJMFvKcERKu4wS7-UqQjMkYMiHEQ_IXk5IWLCgQa9O1hQVf3G86dO7g2nflGjoh4fn6tB8eFxEC1Ak0pdiR95K6zkRSZ0mQiSiofUvw-tuE16Z96JVJKdTdZlRhcktIif-IGE-Hs4F6rtwzFqdFXBPdz7mkE=",
+                  "title": "asda.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMFbCQPKjcatSk-KEB-3GOb7_kL4hze7mEDInaXEdW5wX2BVfDjIIrtrufckUsRiHsre27U8f7_rYyrey1TPsfpkIhlYR0r4Xz5fT4oSBs2ZBXcQ4ApdU=",
+                  "title": "yorkshireeyeclinic.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFW_2hUnpOfhnEA7gEuz8OSc713ruETZis-9cicfMf8URrVA7U0OcxIQa0OmWc_P8lGcnXi2tYfqw6lCGMPZ8JfEZZCbd0kA3mibemqS720oPAfViMmUJR3T3j9AVnAA7aVAOLEn4aDeS2rOyjtHxj1",
+                  "title": "eyeroom.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-l8RMAAbfvWxUNBPqDZHwflbZn49wADKHLAn6HqMaLFDon5miHRsDAYGC48iU3_DBIFpBYRW8znhQIETyB8uYmVXiMDEdHxilFA57nRqGR7kk9UHWoyv5I25nHVjBXGBi95SqO_dj2904m0bbON_WEoiqNECf2rZSN3bmmjzh",
+                  "title": "davidclulow.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhDMPmUvBEVvnVGy41jDNmQIE4g0Okt3SR83Fam-5UAh3UW_vN2pzJH0APq4EWbUITyuJfVr1H0H9P8wpY6vAeqNEyfPa7gu2u7_CEHM4zHBARAqRDG0s5D6Y-ac1H5iYV9uNY1jWX4UKFzo6SpNQ5sHZcTDSOsCuLgcHIB2LAV8TONEpY",
+                  "title": "aceandtate.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZtZkxJRdV_WFx3TmuO2DM5F9AwPEz0o8rBMN3qO8FB7e9SYthszl6LNkeMPIbmZeekQEj4h4v6RtXqDlSCKDKnjuWQjNKEIuuy33CzJ33z_4JpZqWUNFnNmNv8L3Rr3Nth6TvU1Ucu_hE",
+                  "title": "jimmyfairly.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMpF0BPEeT1Z4IBHngTJ6Lmkt6mBaKH8p-GSxFB81hIurdFpeRE6i_1o52zK3bgYoAGkkddRsUnVdYNt9nJzi-HC0TXFaVyHRFjcXd1M7J0RmgbVvSbJrCw28Ak4AOia45NJ-XLrs2LHjZsJtpvTmjmaStIF_MwTYodRgTSc0DJr-C7S_LQlEgSmqSUhtyZgp7g7Yn0IpQefY66g==",
+                  "title": "cityviewmedicalpractice.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyu_9t2ljuHDQCO-7K-kxlyxieWWxOpL72gQoEBEjav5JPsRbUs7FFGqXNYkd79etE7zRRwpRDpISQdLhVctRbo4f0Dk8oitI81RmWnqaieuaPBpJ3b3YCbiG-e5GK_roESdEazpzImHa3iouERPxHFHE_",
+                  "title": "leedscorneaclinic.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY7z8BgCLT3wdmnpxbFC3iw75vVsUDrfvUOPzZOL3pZxVAypEfv2tXlQED9GHL_6ZSdLonuIvuMo3v_PShJpjeHP2LllGVadSVP-y2zC0I6NF6BCPj8mJbC0If75YPKnNOgi6FZh12eadLLROx6rVF0puE0x_iDvV0RQ==",
+                  "title": "leedscorneaclinic.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5MsSYbRUZYhwOoXKWhI0uA10ZJUDwyBVAmgf8hC-XyRh3iQLcjSNbPXTUo7nXNHSqFWxiex41MOo-Jhf3KvfQ3VWxVYnuRDfX2NF3S-lHzPBr4WPHku2jzU5GdMna7jJ4h9ZSwHP2jpVC",
+                  "title": "emergency-eyecare.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGik789GQCLaKDkYygxUL1a1u4BGocmzkTks9xUsl9P94rgBQXdCaK8c5B9FHtMI6sUIN-XlQWNsU19JJvEXFFmO_w3yz7xDBxNcY1wgu2GcmiTxOokIopDVAybgPFCq9FT1KjWpSUx2ERsSNnapep-QVQyzO-KhdPGDUDL0om-14MP2OEeIp6Gegrd9h_wCyJB4wgvZfue_dlFmNA3r0rre41phWk2X0DObDsSbeRIJI0p-N4uXhk3yKtFd_B_Mw40qaQSqAjULLqa",
+                  "title": "researchgate.net"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpXzaohxqr_BBbfl5Qr-lJdXieREs41dr42SF-cbR0WWUBt6zJZ4KhNyvw-mfIt5YVHN_WNhY3gHrO4OxR6TClCpUIzQLTlWioOZElAjkivEZFj7_4k-8r_k0A2M4Rwnp--g==",
+                  "title": "loc-online.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfGmNkKnZFmUKFol8IrPiNwaSfzpkyJQrpfpCFswG4T-89H6Eqh-PQDeNDENN1y2-HpqfPn-k9ReSG81s479Si5BHKPgO-DUrpnvGaY-j4qIjotnWB4IY4C4n-F7F5PWagYVl8qc0rAg-fTOVDb0GTm1hNyDeGHiXmHV_K0Q2CMUoAvpQSouqfIe31L8yN",
+                  "title": "primaryeyecare.co.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "endIndex": 179,
+                  "text": "Because it is already past **8:00 PM** in Leeds (Thursday, 10 December), opticians are closed for the evening (even late-night branches like Specsavers White Rose close by 9:00 PM"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 582,
+                  "endIndex": 724,
+                  "text": "To see real-time Friday availability across multiple providers right now, check **eyetest.co.uk** (which compares Leeds opticians by postcode)"
+                },
+                "groundingChunkIndices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 998,
+                  "endIndex": 1084,
+                  "text": "**Leeds Albion Street:** Unit 3, Merton House, 80 Albion St, LS1 6AD (`0113 244 8319`)"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1089,
+                  "endIndex": 1173,
+                  "text": "**Crown Point Shopping Park:** Junction St, LS10 1ET (open until 8:00 PM on Fridays)"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1178,
+                  "endIndex": 1300,
+                  "text": "**White Rose Shopping Centre:** LS11 (open until 8:00 PM on Fridays; there is also a branch inside Sainsbury's White Rose)"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1305,
+                  "endIndex": 1363,
+                  "text": "**Crossgates Shopping Centre:** LS15 8ET (`0113 264 9589`)"
+                },
+                "groundingChunkIndices": [
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1419,
+                  "endIndex": 1513,
+                  "text": "**Trinity Leeds:** 2nd Floor, 312 Albion St, LS1 5AT (`0113 242 5831`, open 9:00 AM–6:00 PM)"
+                },
+                "groundingChunkIndices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1518,
+                  "endIndex": 1600,
+                  "text": "**White Rose Centre:** Unit 54, LS11 8LL (`0113 272 3545`, open 9:00 AM–8:00 PM)"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1605,
+                  "endIndex": 1668,
+                  "text": "**Tesco Seacroft Green:** York Road, LS14 6JD (`0113 487 8198`)"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1726,
+                  "endIndex": 1789,
+                  "text": "**Albion Street:** 87–91 Albion St, LS1 6AG (`0113 243 4537`)"
+                },
+                "groundingChunkIndices": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1794,
+                  "endIndex": 1858,
+                  "text": "**Trinity Leeds:** Ground Floor, Trinity Leeds (`0113 244 8588`)"
+                },
+                "groundingChunkIndices": [
+                  12,
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1861,
+                  "endIndex": 1970,
+                  "text": "**Asda Opticians** *(book at opticians.asda.com — £24 private / free NHS, often quieter than city centre)*"
+                },
+                "groundingChunkIndices": [
+                  2,
+                  14
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1975,
+                  "endIndex": 2042,
+                  "text": "**Asda Killingbeck:** Killingbeck Drive, LS14 6UF (`0113 201 9582`)"
+                },
+                "groundingChunkIndices": [
+                  2,
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2047,
+                  "endIndex": 2099,
+                  "text": "**Asda Adel:** Holt Road, LS16 7RY (`0113 269 9720`)"
+                },
+                "groundingChunkIndices": [
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2231,
+                  "endIndex": 2341,
+                  "text": "**Yorkshire Eye Clinic** (79 Albion St, LS1 — open 7 days, online booking available for NHS & private tests)"
+                },
+                "groundingChunkIndices": [
+                  16
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2344,
+                  "endIndex": 2429,
+                  "text": "**Eye Room** (Leeds City Centre, near the train station — online booking available)"
+                },
+                "groundingChunkIndices": [
+                  17
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2432,
+                  "endIndex": 2495,
+                  "text": "**David Clulow** (inside John Lewis at Victoria Leeds, LS2 7AR)"
+                },
+                "groundingChunkIndices": [
+                  18
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2498,
+                  "endIndex": 2540,
+                  "text": "**Ace & Tate** (King Edward St / Briggate)"
+                },
+                "groundingChunkIndices": [
+                  19
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2498,
+                  "endIndex": 2591,
+                  "text": "**Ace & Tate** (King Edward St / Briggate) or **Jimmy Fairly** (3 Queen Victoria St, LS1 6BE)"
+                },
+                "groundingChunkIndices": [
+                  20
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2498,
+                  "endIndex": 2662,
+                  "text": "**Ace & Tate** (King Edward St / Briggate) or **Jimmy Fairly** (3 Queen Victoria St, LS1 6BE) — good if you just need a standard prescription check to buy glasses"
+                },
+                "groundingChunkIndices": [
+                  20,
+                  19
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3093,
+                  "endIndex": 3154,
+                  "text": "**Tonight (after hours):** Call **NHS 111** for urgent advice"
+                },
+                "groundingChunkIndices": [
+                  21,
+                  22
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3156,
+                  "endIndex": 3367,
+                  "text": "If you experience sudden loss of vision, severe pain, or chemical/physical eye trauma, go directly to **A&E** (St James's University Hospital has the Leeds Centre for Ophthalmology / booked emergency eye clinic)"
+                },
+                "groundingChunkIndices": [
+                  23,
+                  24,
+                  25
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3156,
+                  "endIndex": 3383,
+                  "text": "If you experience sudden loss of vision, severe pain, or chemical/physical eye trauma, go directly to **A&E** (St James's University Hospital has the Leeds Centre for Ophthalmology / booked emergency eye clinic) or call **999**"
+                },
+                "groundingChunkIndices": [
+                  23,
+                  22
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3387,
+                  "endIndex": 3639,
+                  "text": "**Tomorrow from 9:00 AM:** If you are registered with a Leeds GP and have sudden-onset issues (flashes, floaters, acute red/painful eye, minor injury), call the **NHS Leeds Community Urgent Eyecare Service (CUES)** on **0303 330 0280** right at 9:00 AM"
+                },
+                "groundingChunkIndices": [
+                  21,
+                  26
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3387,
+                  "endIndex": 3699,
+                  "text": "**Tomorrow from 9:00 AM:** If you are registered with a Leeds GP and have sudden-onset issues (flashes, floaters, acute red/painful eye, minor injury), call the **NHS Leeds Community Urgent Eyecare Service (CUES)** on **0303 330 0280** right at 9:00 AM (slots are capped daily on a first-come, first-served basis"
+                },
+                "groundingChunkIndices": [
+                  27,
+                  26
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "\"Eye Emergency\" Leeds St James's Hospital",
+              "urgent eye care service Leeds CUES",
+              "\"Asda Opticians\" Leeds book eye test",
+              "\"Specsavers\" Leeds opening hours Thursday Friday",
+              "opticians Leeds city centre book eye test",
+              "\"Vision Express\" Trinity Leeds White Rose opening hours",
+              "\"Boots Opticians\" Albion Street Leeds opening hours phone",
+              "\"Specsavers\" Albion Street Leeds opening hours phone"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "AwYba42fIM614t4PtOHHkQQ",
+      "usageMetadata": {
+        "promptTokenCount": 245,
+        "candidatesTokenCount": 1539,
+        "totalTokenCount": 4657,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 245
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1539
+          }
+        ],
+        "thoughtsTokenCount": 2873,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

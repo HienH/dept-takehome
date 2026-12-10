@@ -1,0 +1,763 @@
+{
+  "answerId": "opticians-near-me--gemini--run3",
+  "questionId": "opticians-near-me",
+  "engine": "gemini",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:14:17+00:00",
+  "prompt": "What are some good opticians in London where I can book an appointment?",
+  "attempts": 1,
+  "reply": {
+    "text": "The best optician in London depends on whether you are looking for in-depth clinical care, stylish boutique frames, or convenient high-street pricing. Below are reliable, well-reviewed options across London where you can book an appointment online or by phone:\n\n---\n\n### 1. Clinical & Independent Specialists\n*Best if you want thorough appointments, advanced diagnostic tech, complex prescriptions, or specialist care (like dry eye or custom contact lenses).*\n\n* **Safarian & Simon Opticians** *(St John’s Wood, NW8)*\n  An award-winning independent clinic offering comprehensive 40-minute eye exams, advanced imaging (such as Optomap retinal scans), dry eye treatments, and same-day express glazing. They also offer NHS-funded sight tests.\n* **Zacks Eye Clinic** *(Fitzrovia / Warren Street, W1T)*\n  Known for handling complex prescriptions, specialist contact lenses (including orthokeratology), myopia management, and dry eye treatment, backed by an in-house optical laboratory.\n* **Whitby & Co. Optician** *(Fleet Street, EC4)*\n  A well-regarded independent practice near Temple Station offering eye exams with 3D OCT retinal scans, contact lens checks, emergency appointments, and designer frames like Lindberg, Tom Ford, and MOSCOT.\n* **OPTIX Opticians** *(Broadgate / Liverpool Street, EC2M)*\n  One of the largest independent practices in the City of London, convenient for commuters. They offer comprehensive eye exams, contact lens fittings, and designer eyewear.\n* **Unia Opticians** *(St James’s Park / Victoria, SW1)*\n  A long-standing independent optician known for personalized service, quality lens options, and straightforward online booking.\n* **Karen Lockyer Optometrists** *(Battersea / Clapham Junction, SW11)*\n  A trusted South London independent practice offering advanced 4D scans, myopia control, and designer frames.\n\n---\n\n### 2. Design-Led & Boutique Opticians\n*Best if you want a modern retail experience, curated or in-house frames, and quick online booking.*\n\n* **Cubitts** *(Soho, Covent Garden, Coal Drops Yard, City, & more)*\n  Famous for handcrafted British spectacles and bespoke frame services. Their testing rooms offer standard and OCT eye exams (for ages 16+; note that they do not offer NHS tests or contact lens checks).\n* **Ace & Tate** *(Soho, Covent Garden, Notting Hill, Islington, Clapham, Borough Yards, & more)*\n  Offers trendy frames and 20–25 minute eye tests across multiple London neighborhoods. Tests are typically free if you buy glasses (or £25 reimbursed as a gift code; ages 16+).\n* **Bloobloom** *(Covent Garden, Marylebone, Carnaby, Canary Wharf, Spitalfields, King’s Road, & more)*\n  An ethical eyewear brand offering free eye tests for glasses (note: they do not currently offer contact lens exams) and easy online booking.\n* **David Clulow** *(Covent Garden, Wigmore Street, King’s Road, Battersea, & inside select John Lewis stores)*\n  A mid-to-luxury chain stocking major designer brands alongside standard eye tests, contact lens fittings, and OCT retinal screening.\n\n---\n\n### 3. Major High-Street Chains\n*Best for widespread branch availability, affordable pricing, and straightforward NHS appointments.*\n\n* **Specsavers** *(Dozens of locations across London)*\n  Standard private eye tests cost £25 (or free if eligible for an NHS test), with 3D OCT scans available as an inexpensive add-on.\n* **Vision Express** *(Dozens of locations across London)*\n  Private eye tests (~£30) typically include an OCT scan, and they also handle NHS sight tests and contact lens checks.\n* **Boots Opticians** *(Dozens of locations across London)*\n  Private tests start from around £29.95 (including a dry eye evaluation), with upgrades available for OCT or Optomap retinal imaging, plus NHS appointments.\n\n---\n\n### Quick Tips Before You Book\n* **NHS Eligibility:** If you qualify for a free NHS-funded eye test (e.g., you are 60+, under 16, receive qualifying benefits, or have certain medical conditions like diabetes or glaucoma history), stick to high-street chains or traditional independents (like Safarian & Simon or Drury Porter)—many boutique chains like Cubitts and Bloobloom only do private exams.\n* **Glasses vs. Contact Lenses:** If you wear contact lenses and need your lens prescription renewed, verify when booking that the clinic offers **contact lens aftercare/fittings**, as some boutiques only test for glasses.\n* **Ask for an OCT Scan:** If you haven't had an eye check in a while, booking an appointment that includes an **OCT (3D retinal) scan** is worthwhile for spotting underlying eye conditions early.\n\nIf you have a specific London neighborhood or postcode in mind, let me know and I can narrow down the best spots closest to you!",
+    "citations": [
+      {
+        "url": "https://www.londonjourney.co.uk/best-optometrist-london/",
+        "domain": "londonjourney.co.uk",
+        "title": "londonjourney.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://safarianandsimon.co.uk/services/",
+        "domain": "safarianandsimon.co.uk",
+        "title": "safarianandsimon.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.zackseyes.co.uk/zacks-eye-clinic-awards/",
+        "domain": "zackseyes.co.uk",
+        "title": "zackseyes.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.zackseyes.co.uk/",
+        "domain": "zackseyes.co.uk",
+        "title": "zackseyes.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://whitbyandco.com/",
+        "domain": "whitbyandco.com",
+        "title": "whitbyandco.com",
+        "resolved": true
+      },
+      {
+        "url": "https://booking.whitbyandco.com/eye_care_at_whitby_and_co_optician",
+        "domain": "booking.whitbyandco.com",
+        "title": "whitbyandco.com",
+        "resolved": true
+      },
+      {
+        "url": "https://fleetstreetclinic.com/services/optician/",
+        "domain": "fleetstreetclinic.com",
+        "title": "fleetstreetclinic.com",
+        "resolved": true
+      },
+      {
+        "url": "https://optixopticians.com/",
+        "domain": "optixopticians.com",
+        "title": "optixopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://optixopticians.com/request-an-appointment/",
+        "domain": "optixopticians.com",
+        "title": "optixopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.reddit.com/r/london/comments/w8jivs/good_london_optician_recommendation/",
+        "domain": "reddit.com",
+        "title": "reddit.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.uniaopticians.co.uk/book-an-appointment/",
+        "domain": "uniaopticians.co.uk",
+        "title": "uniaopticians.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.uniaopticians.co.uk/",
+        "domain": "uniaopticians.co.uk",
+        "title": "uniaopticians.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://karenlockyer.com/",
+        "domain": "karenlockyer.com",
+        "title": "karenlockyer.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.opticiansup.co.uk/london",
+        "domain": "opticiansup.co.uk",
+        "title": "opticiansup.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://cubitts.com/",
+        "domain": "cubitts.com",
+        "title": "cubitts.com",
+        "resolved": true
+      },
+      {
+        "url": "https://cubitts.com/blogs/stores/coaldrops",
+        "domain": "cubitts.com",
+        "title": "cubitts.com",
+        "resolved": true
+      },
+      {
+        "url": "https://londontheinside.com/cubitts-opens-in-the-city/",
+        "domain": "londontheinside.com",
+        "title": "londontheinside.com",
+        "resolved": true
+      },
+      {
+        "url": "https://cubitts.com/pages/eye-exam",
+        "domain": "cubitts.com",
+        "title": "cubitts.com",
+        "resolved": true
+      },
+      {
+        "url": "https://cubitts.com/blogs/stores/soho",
+        "domain": "cubitts.com",
+        "title": "cubitts.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.aceandtate.com/gb/book-appointment",
+        "domain": "aceandtate.com",
+        "title": "aceandtate.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.aceandtate.com/de-en/book-appointment/london-portobello-road",
+        "domain": "aceandtate.com",
+        "title": "aceandtate.com",
+        "resolved": true
+      },
+      {
+        "url": "https://app.acuityscheduling.com/schedule.php?owner=12987972",
+        "domain": "app.acuityscheduling.com",
+        "title": "acuityscheduling.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/opticians/ace-and-tate/london",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://bloobloom.com/stores/book-appointment/carnaby",
+        "domain": "bloobloom.com",
+        "title": "bloobloom.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.coventgarden.london/brand-directory/bloobloom",
+        "domain": "coventgarden.london",
+        "title": "coventgarden.london",
+        "resolved": true
+      },
+      {
+        "url": "https://www.davidclulow.com/",
+        "domain": "davidclulow.com",
+        "title": "davidclulow.com",
+        "resolved": true
+      },
+      {
+        "url": "https://batterseapowerstation.co.uk/retailers/david-clulow/",
+        "domain": "batterseapowerstation.co.uk",
+        "title": "batterseapowerstation.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.coventgarden.london/brand-directory/david-clulow",
+        "domain": "coventgarden.london",
+        "title": "coventgarden.london",
+        "resolved": true
+      },
+      {
+        "url": "https://www.johnlewis.com/our-services/opticians",
+        "domain": "johnlewis.com",
+        "title": "johnlewis.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/locations/london",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/opticians/ace-and-tate/fulham",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.londonjourney.co.uk/best-optometrist-london/",
+        "domain": "londonjourney.co.uk",
+        "title": "londonjourney.co.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "best independent opticians London book appointment",
+      "\"Unia Opticians\" OR \"Zacks Eye Clinic\" London book appointment",
+      "top rated opticians London",
+      "\"Safarian & Simon\" OR \"Whitby & Co\" OR \"OPTIX Opticians\" London book appointment",
+      "\"Bloobloom\" OR \"Ace & Tate\" London book eye test",
+      "\"Cubitts\" London opticians book eye test",
+      "\"David Clulow\" London book eye test",
+      "\"Boots Opticians\" OR \"Specsavers\" OR \"Vision Express\" London book eye test"
+    ],
+    "usage": {
+      "inputTokens": 234,
+      "outputTokens": 2957,
+      "reasoningTokens": 1398,
+      "searchCalls": 8,
+      "costUsd": 0.1345285,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "What are some good opticians in London where I can book an appointment?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "The best optician in London depends on whether you are looking for in-depth clinical care, stylish boutique frames, or convenient high-street pricing. Below are reliable, well-reviewed options across London where you can book an appointment online or by phone:\n\n---\n\n### 1. Clinical & Independent Specialists\n*Best if you want thorough appointments, advanced diagnostic tech, complex prescriptions, or specialist care (like dry eye or custom contact lenses).*\n\n* **Safarian & Simon Opticians** *(St John’s Wood, NW8)*\n  An award-winning independent clinic offering comprehensive 40-minute eye exams, advanced imaging (such as Optomap retinal scans), dry eye treatments, and same-day express glazing. They also offer NHS-funded sight tests.\n* **Zacks Eye Clinic** *(Fitzrovia / Warren Street, W1T)*\n  Known for handling complex prescriptions, specialist contact lenses (including orthokeratology), myopia management, and dry eye treatment, backed by an in-house optical laboratory.\n* **Whitby & Co. Optician** *(Fleet Street, EC4)*\n  A well-regarded independent practice near Temple Station offering eye exams with 3D OCT retinal scans, contact lens checks, emergency appointments, and designer frames like Lindberg, Tom Ford, and MOSCOT.\n* **OPTIX Opticians** *(Broadgate / Liverpool Street, EC2M)*\n  One of the largest independent practices in the City of London, convenient for commuters. They offer comprehensive eye exams, contact lens fittings, and designer eyewear.\n* **Unia Opticians** *(St James’s Park / Victoria, SW1)*\n  A long-standing independent optician known for personalized service, quality lens options, and straightforward online booking.\n* **Karen Lockyer Optometrists** *(Battersea / Clapham Junction, SW11)*\n  A trusted South London independent practice offering advanced 4D scans, myopia control, and designer frames.\n\n---\n\n### 2. Design-Led & Boutique Opticians\n*Best if you want a modern retail experience, curated or in-house frames, and quick online booking.*\n\n* **Cubitts** *(Soho, Covent Garden, Coal Drops Yard, City, & more)*\n  Famous for handcrafted British spectacles and bespoke frame services. Their testing rooms offer standard and OCT eye exams (for ages 16+; note that they do not offer NHS tests or contact lens checks).\n* **Ace & Tate** *(Soho, Covent Garden, Notting Hill, Islington, Clapham, Borough Yards, & more)*\n  Offers trendy frames and 20–25 minute eye tests across multiple London neighborhoods. Tests are typically free if you buy glasses (or £25 reimbursed as a gift code; ages 16+).\n* **Bloobloom** *(Covent Garden, Marylebone, Carnaby, Canary Wharf, Spitalfields, King’s Road, & more)*\n  An ethical eyewear brand offering free eye tests for glasses (note: they do not currently offer contact lens exams) and easy online booking.\n* **David Clulow** *(Covent Garden, Wigmore Street, King’s Road, Battersea, & inside select John Lewis stores)*\n  A mid-to-luxury chain stocking major designer brands alongside standard eye tests, contact lens fittings, and OCT retinal screening.\n\n---\n\n### 3. Major High-Street Chains\n*Best for widespread branch availability, affordable pricing, and straightforward NHS appointments.*\n\n* **Specsavers** *(Dozens of locations across London)*\n  Standard private eye tests cost £25 (or free if eligible for an NHS test), with 3D OCT scans available as an inexpensive add-on.\n* **Vision Express** *(Dozens of locations across London)*\n  Private eye tests (~£30) typically include an OCT scan, and they also handle NHS sight tests and contact lens checks.\n* **Boots Opticians** *(Dozens of locations across London)*\n  Private tests start from around £29.95 (including a dry eye evaluation), with upgrades available for OCT or Optomap retinal imaging, plus NHS appointments.\n\n---\n\n### Quick Tips Before You Book\n* **NHS Eligibility:** If you qualify for a free NHS-funded eye test (e.g., you are 60+, under 16, receive qualifying benefits, or have certain medical conditions like diabetes or glaucoma history), stick to high-street chains or traditional independents (like Safarian & Simon or Drury Porter)—many boutique chains like Cubitts and Bloobloom only do private exams.\n* **Glasses vs. Contact Lenses:** If you wear contact lenses and need your lens prescription renewed, verify when booking that the clinic offers **contact lens aftercare/fittings**, as some boutiques only test for glasses.\n* **Ask for an OCT Scan:** If you haven't had an eye check in a while, booking an appointment that includes an **OCT (3D retinal) scan** is worthwhile for spotting underlying eye conditions early.\n\nIf you have a specific London neighborhood or postcode in mind, let me know and I can narrow down the best spots closest to you!",
+              "thoughtSignature": "EtwjCtkjAVjVB3uenmqZ5OmdSBcicPuNIhkGzP1zG+0Uq+8AoTyyGsJheWXykxbFhKfAID28F16rB8to9xeWn70RwT4sSXg5VVcSvfx4UVDKgT3DUd52CC0Og3nOvTkO1cVL/oTqJm/zcJDMcXkKLUeR2ZwkU/WfLMqLgQGQ5yS6I4V3cQb5SzK2KmRykeT5/AlXwDMafdcKJcoS8sP1jadmPSkoy27yL38UZ7fY+VK0BZRRfiU6hGOEt6QX8rwHPZGAAMimaPVtaZOszJZl3ByigmxIyzknE45Uo9F/P45jlFTToQKqXHoNJhkvd4Mvsc3gsq85+99kuaYYEPwLFyyqwDxiRqr5Q9ivAOqtdKig+tnvlEDM4KHx0RpfXn6mdpWV71YEAQhn/2+FYp8Mz5YYTtufwlXqAhAdDwGKeBxwP7nWJvQqbyHe4Hfyla5FoZGvkprkqeRiYGahuLp7oqds3njhN1TVyQx0BdiBOZvqaJ3rdGroUxm+y1HXPjafksTlwGbZv+6yGj7j5z1rMNl2tX5V5iK/ETFZdW5//Ghxr+Rz1Q2bUUZqRObAMLg05PTwZtyngzPcZZAEo/25uguvp9xp11CIF+k0Gy6SekvuV1klFf05A7JpyEq8ypUkcX0z5/Xq+pJ5PAo3lLRIRreRsJ/v0ow9WJEjQrGD2z38KVwq2ydRytgMIGPmcaH7nYR/CkE71mY0BE2LokB6B7uCkYzlX+uLDTLE042hXmj5cXw+g2EaYqwS41eDhxtpQFHNx3b2Gzu3ZdRzLHIC5V9DdLKbZrR1pCxvB68UpyteYBdN/sSLIlnlRHx1OdPxwDliSGfe8FNWcTrCPti/Tsaal+7slsLiUFmZWANCRz1KPs9oarJx+dFXpwsZiTXaJk/VZ1KYvinjEaYN64k8ST3AL8J/9q3M1Sj4BoIhiD+jtIs0Z9o5egNK/BfLx8/OPq3LDSsVklTFi9RKUyuEqqreceS/0GW604reohDiyujBg4IDcnmfH8lEX+UqqIhhOj0qmq+sdiQuCzvh5Qf6zIlEwNL57PIBHldrvdjLGypg3kDWwFuR/SkOG9OAa1eY8CIXP+4O5hfapnbtwwePSFs1i2cCDF/f8d9Jmu1xqLAu89tQ4CgvV2ajMRyCLJy1p4Vgjo9Lc2FuTyJHxpcmd63mFTRzH03pe6rnqssxhAmCoVFHsnvkrALIV5s79kOHDqRV6K9eiA9Up7Lxz1XdOimysaF3wj2tWXjbZz/+FD/Pw5WYmGtsVa5kOOcA20sKbRZaDz4E9TMH3mNlaOKdFCtBcBt0sYJXH9JyHOdxvfUWLZPG7yEVO6SgdHJfLQjH5lhe9MC5GhgzZyFnjNeb9Zbnx9y7KvgOkLvSGh6H6/Ugg9/6OwGf7bmYBlqmXu7FvOXpabuARXoxVuSNp/kHhEMUWin3NW4jdsd7sUcDY5+7CiXR8428TBe8wF8GnRpdidEU/Or0MEA+8hCgdRV1EZAMqj0fpgeh1tdk7jte8NS0Pdaa5Kc/5E8t4PegLlBkM43jMdsZMYsbUcdlZZwOZmgQZ+c5upaUECYgR1ZHkbJsxGjMwR1RHP/jlJAUyCcdltMTOO/YEL+kCc2ancJ6wMD0+d2pNuofpRo/2rNIPsJbhi8nga4fpWf+vdMziQwbsy4YE3sZuKgYG9yvczGXoMGx7GZk2kB/VglpxD2fJjxtuGI5MOYNmDQywaDDK2I5AqJwwY+rnarJ6W+q5bsiMQ1xhHfFuMEKu13eSSvmmHDpQm1z1Ob872OcztTJZw5dTHL7IFssZIwhqNL15JNeORU9KzG/F+/0pxANfP48IYI2E8doyT1Wl62xSeuUWtjHwsBCLQ5h64Wa+zXdUNd6Qo36hjStpY9exZH2pv/P/ztB7/BFN5FKL/YOy35iCnQkkhDNhyNZhYbHLWm+XAtUx80otoKj0YlUgLWJbOTQS8cSlekwDcel+DLqlHV0skAg/buMu/v07bzW8cdo4BZrVINGQj8ovvej6ZwuU1JtcCsxoHjxnbOcxLL77O4qKcHla9DqVWfTgqAzgmLDNHJ03XIbVbT968ICW+YicqUHFTm522nxHz53lBT/s9/MceYgcJQYtnMz/6GGOwtnjZrpRri7zSgodAWgn3FzUbj1sOViUtLD2eQQOa5s2HmYmqPUFyUki2aG26684/wxNtEjYyqTCRUshVstX5E2OoDlEPPG8PY2gCuWALIb9AEHu6T/dDv2v7mRLEG+TSH2BbFVG41YcL+ZK6BwY+pcFXkArabSNVzDDIobXC+rMjaQMNqqg+MZBG1bnE6GKdQ0O2OKcmLIqKt2p98Z0vTgV53HlLiqDTpTNxv5yYBo0RcDeD2hMZMVa/Lwr6mMPOiMkxruX5GpYqHVwO3gC1ELIHXoKEhjPwe4MaDwoXR7CCccwrFZExL26oK1fOY7zW029XRlch++42RvCF8oWtce145GBGUoBwW8YcGrFImhZBxgt7aiB1zVwuz+mqY7G6ZtzlOhFk2RItRxMDMOc1dHhYxeV3J8i0XGIlRHQLq6VNZCv9ybgJSCAiT6xWTatN3L0rdeM9rt9+/c0tujBgSM06ZiCuKG6UL/uttGF+qidAg4aMza3wtqa8o6/1OiibbZlwEJJ1YjNktioYGfAhk1ovhW6dlCnl8BIVFX5bLHGofO8zgzduQXg2PPJLRsfhVJS1HuzOqTN27oSO+Ag7MJwoshCkmatNrENmDeX57Ymg0/jKIPxGwvnScd3FPkzy9IvMb9cXN/oaul+kersugMqOhozSxBiQI2fTkpm/i/cEpw3bmhhOJcVTbOHlFKgJvpiuOHu3YaSEtOu7LXjId1lKNza/QtgL4eV8KJ6KQoJySACoxDwD0XfiG1er4zzO1bSNpgdDCrhvJbpPpITL60u67WC/04I6VDEB8dFXICLi+bFSqO9qd1CI9qteVbxH6/KiP4OJaXyna6eBXEqLJWhD8CZTQcFmGEbNoBxkLj29xWjMabfE432z6Ct9RkT6PGmeDY3rCqz6+8UiDaONzDxVkTUVpjH0WUWejtv1Ljd5j/h12NhEWJP8bpTdd+ctbXNLvb/gzpl73nJTLYTxRiJ64IloGXjJck4li98zssfb9+yX/yH+iPOZJffAIpcmLQmwcnyMorSol5qFH0CI8GhzEynhqpKKbPGD3o+cMEQVEdcXI8Q0Caif/RUmzAj4dKWkOpUjzu7za6O67Xc8C1cTddRFug64f9SIB6+QRBCn/0Mkyf06/7ReQaXGj5B9mkkD7AZrO0ex8huCFowItU65gx1mt9EgsdOCZ/cGjcRCC7lFora0gwupqfEgxEEPedmfBipSWrw9A2VxbE8flc54N6ohkJ5cKbfJLIFDCFJmYtCqZ9p1R470hdfy7VFPwYTBduTqCjFOBKd0xzfB+OSgbQ3RRyJJe2GhNDnxaIH6ua00QLFyZOxHa+XZffnAY3jZJ0Y0qmRkXXAttFNzyn9BypDDD3INdCnjvYvBfk0IllfPnlTwB6da7U5mCx7ZX+72bMy+0ssdLWPX+C9lI+hJMpDw3GCKVzPc1UeufCuDAc3YPhqktpTZIXSlJCthFVUisttu7URrazVo0L93Yg4gOXwxSp0rMt3hPDwZV8QvBfSd7gm96ScUJU90N5ttMSFKuXlT17lTHKnr0fSrLmOROq8wvaTXnWXVdChmi0A6MdtPHIXIoWKyAxyvUS4dUWVthGVFhdw+KoFl7vPrkphDTSPFxNJ9Zsf9aM8/GypXPE8MdllrnDsG5tMXmu96IU8N+MTXjq00wiu21seB65dhrY0sqg+FAUPdfIWML/VdmoZ8+CaFmx11dBA6DhkWrs5MALc0WGkxepj7DXpb1Q0UZQRmXPtdZOMPHqOLi8MvEHFOMLrliXafOPNBI7gewi0ZNTGTspmWTTDyhJBMolGP7wrwntoTCYrRgV5LbkXwl2uW8C2fFVvhB1ZI81JZu3kmLRwZBERSda64NuR/vyDoSutrIidRFKs7MFSrlZT9NZrXmUyl1Iddk/V1v2B7wcb1qbveDZGb5kC8Vzz7S5znNPe8uuO2sZB/ghuymaea3Ptm5Sh/rcxOgKfV/S+y09ijjWTsW183dLB5JI3NQU0zbTbKlg6pYAZFcWyIkUVU022alxCbPJmOL8YGm6VjjNV1HDdZKF1ZkPhGUfVDJgnlLNR3GcWcW5Ia9QL9Q1fvsKAoYgITzW8etbcPc7ckq3lmk9HSe+jCSURZtJl8FFzeIXA7umy7kCT+rJ1YejQ5yS3WXMZdzbXPTmHr0rHEMi2qSt7wttGN46deNS4jrw/Ia45MKdUU5UmANBpixUUS2RKvn39Hglr4RN8SwvH1jblJ41y32LpRfGgx+R8aldDJ4fGQS2y6CvWtMZPOE+yWakVLPwGHRyQqxTlN9adqogb/ofsVBJL+ks5k3duKYbPTPY3zzOiEcZt2CDFeunXtkCnBc0ycZJ7erVFSLsN2B80cgPywzlab4K74sbufG+PQvujICKjcYMkOriz53IApkBgthlt2HuGfYW0FVwfdJ28/V3jPL8uR6njG4PMYKZJDOZ+b2EL2TBVe8XszXLsvqmwuFQQrJhglN7I0BRQmi9K3oAtNff2AiAuUyVZqfHQBh2MXlHSuutyPzO7LdHdcncC2P/4izOx03OjaV0Y6inKGnKHkK/C7ivvNhtjjfmO6hS0Dm0sID7Iex90OfM1VYUbsm+ZFA29ZQbWJc3h7GsI9moox4tp/7gCtlMQ7W6JjWAfh0RDTPwoAhcBtQ0FH9PzeGAhlrZ44WB0DeFf6ESm5tdx8c/JV3WX6SzTLoM1K0xoOIkIRixGMynls58rtCe6MEzZ8ms8JQtJ/yrIuM6f98EmoUSKuJULNUYBC624+SoO5sc2JxhjVUny/zlbf5OLaSMsdN8EkjfTdWFSSmC3etDywzDUBXmcZLbGUYIRrvv0kloufbhd7RCF8BUqFCDR8z7+fYBpZhB2mo7RlQNVMEUsIGZUSklP9JduIXY6NJB/F+lZOB6TBsOFger3z3mb7Z46H9bUtYNPpSOei//BgqHlj6qVpPZFsV70h2ksJFg8kEviCjFdVdlC5sJuEikCKvj7qKduGOwYpSIKC35PejqGedUcluIRbZRd5dSFuYgzkcllYlsaTgHoRb1Bn4uyKDRtE28Xhf+Ib+oacFZiwmhaw8+XGTzonPfth07ZnCj2GlttbTrFoQK94vxfsQ7bdXhR+MYkHhCvJJq6s9mcnQOR88Ix/cY36kN8WSzkES3J9RQUM0thAJJ3mUvLmomoT2t3wiO1Mm2iD1cshf3uJfiGQXa8lF9wjoY9h1D2lQsCE0NBj4IL0trWnSV1+xHqzMHLKU8Phd7jb5NBySFbslXiZcrGXK4Dhcqa3hiApHAN+1MONUFlkVLsaGZWTgA/zFVtJOYfh8S7caEmNVa4SkcdJNX0zVfMDvwq2TxL1mu2BimvroXQzp54rn3k7lhrJ9wG+V267GI0hgv1lSm4ovz5icMBSR1/H6pvXBqLD4nDmHKDdhHbUBkPg82t9fYjIp8v9l1ahzTC5SaMZmJDjl8gz2dF2aVel8waKSMDoyrqK+gBCuEfx7L8KmbnqWufUQ1XIkg7kqYi+uEKGdddOrpqjX0Ydn5UBg5cA5qKU4r+9MdYzpncRaQnEXAeRZFCN456/XsCM5iYAfwW5euYABUktP7Sf8WsKD8AIJ+OIwVOvqlDKXpba43VDA39QpfIpM5Eplh/y/UcNqGAoCPjOp+7V2665jO577VbEZ+xk92w77JlQ+T7W3XF3r150EAUID/HJTIrMIOQeqMNbjnMdpnyiyj9+2wSDYAgXQOLUEC+Q0VAIBLo2ij+K+cOaUZZAmJPtAyMgWPYVe01fDhKEZfW+BafWv1TgO96AJ/LgqUJYPGuscCFV2u80xQLi/NPJ3l/ZMDJVUNsrKvCt7h3g0XTaU5lLgqIGAYsnUhAdgKhjmd5/l1Sfh47FVRr1jQF9758tHVTznDD/wDPTwv9feLtbHn0raX5gnECiiSh+O3yrtRZ/EilH1p1U50xkZtUK3sA57DncWfRo30vtl3RR2K"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:14:16 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=18102",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "The best optician in London depends on whether you are looking for in-depth clinical care, stylish boutique frames, or convenient high-street pricing. Below are reliable, well-reviewed options across London where you can book an appointment online or by phone:\n\n---\n\n### 1. Clinical & Independent Specialists\n*Best if you want thorough appointments, advanced diagnostic tech, complex prescriptions, or specialist care (like dry eye or custom contact lenses).*\n\n* **Safarian & Simon Opticians** *(St John’s Wood, NW8)*\n  An award-winning independent clinic offering comprehensive 40-minute eye exams, advanced imaging (such as Optomap retinal scans), dry eye treatments, and same-day express glazing. They also offer NHS-funded sight tests.\n* **Zacks Eye Clinic** *(Fitzrovia / Warren Street, W1T)*\n  Known for handling complex prescriptions, specialist contact lenses (including orthokeratology), myopia management, and dry eye treatment, backed by an in-house optical laboratory.\n* **Whitby & Co. Optician** *(Fleet Street, EC4)*\n  A well-regarded independent practice near Temple Station offering eye exams with 3D OCT retinal scans, contact lens checks, emergency appointments, and designer frames like Lindberg, Tom Ford, and MOSCOT.\n* **OPTIX Opticians** *(Broadgate / Liverpool Street, EC2M)*\n  One of the largest independent practices in the City of London, convenient for commuters. They offer comprehensive eye exams, contact lens fittings, and designer eyewear.\n* **Unia Opticians** *(St James’s Park / Victoria, SW1)*\n  A long-standing independent optician known for personalized service, quality lens options, and straightforward online booking.\n* **Karen Lockyer Optometrists** *(Battersea / Clapham Junction, SW11)*\n  A trusted South London independent practice offering advanced 4D scans, myopia control, and designer frames.\n\n---\n\n### 2. Design-Led & Boutique Opticians\n*Best if you want a modern retail experience, curated or in-house frames, and quick online booking.*\n\n* **Cubitts** *(Soho, Covent Garden, Coal Drops Yard, City, & more)*\n  Famous for handcrafted British spectacles and bespoke frame services. Their testing rooms offer standard and OCT eye exams (for ages 16+; note that they do not offer NHS tests or contact lens checks).\n* **Ace & Tate** *(Soho, Covent Garden, Notting Hill, Islington, Clapham, Borough Yards, & more)*\n  Offers trendy frames and 20–25 minute eye tests across multiple London neighborhoods. Tests are typically free if you buy glasses (or £25 reimbursed as a gift code; ages 16+).\n* **Bloobloom** *(Covent Garden, Marylebone, Carnaby, Canary Wharf, Spitalfields, King’s Road, & more)*\n  An ethical eyewear brand offering free eye tests for glasses (note: they do not currently offer contact lens exams) and easy online booking.\n* **David Clulow** *(Covent Garden, Wigmore Street, King’s Road, Battersea, & inside select John Lewis stores)*\n  A mid-to-luxury chain stocking major designer brands alongside standard eye tests, contact lens fittings, and OCT retinal screening.\n\n---\n\n### 3. Major High-Street Chains\n*Best for widespread branch availability, affordable pricing, and straightforward NHS appointments.*\n\n* **Specsavers** *(Dozens of locations across London)*\n  Standard private eye tests cost £25 (or free if eligible for an NHS test), with 3D OCT scans available as an inexpensive add-on.\n* **Vision Express** *(Dozens of locations across London)*\n  Private eye tests (~£30) typically include an OCT scan, and they also handle NHS sight tests and contact lens checks.\n* **Boots Opticians** *(Dozens of locations across London)*\n  Private tests start from around £29.95 (including a dry eye evaluation), with upgrades available for OCT or Optomap retinal imaging, plus NHS appointments.\n\n---\n\n### Quick Tips Before You Book\n* **NHS Eligibility:** If you qualify for a free NHS-funded eye test (e.g., you are 60+, under 16, receive qualifying benefits, or have certain medical conditions like diabetes or glaucoma history), stick to high-street chains or traditional independents (like Safarian & Simon or Drury Porter)—many boutique chains like Cubitts and Bloobloom only do private exams.\n* **Glasses vs. Contact Lenses:** If you wear contact lenses and need your lens prescription renewed, verify when booking that the clinic offers **contact lens aftercare/fittings**, as some boutiques only test for glasses.\n* **Ask for an OCT Scan:** If you haven't had an eye check in a while, booking an appointment that includes an **OCT (3D retinal) scan** is worthwhile for spotting underlying eye conditions early.\n\nIf you have a specific London neighborhood or postcode in mind, let me know and I can narrow down the best spots closest to you!",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=best+independent+opticians+London+book+appointment&client=app-vertex-grounding&safesearch=active\">best independent opticians London book appointment</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Unia+Opticians%22+OR+%22Zacks+Eye+Clinic%22+London+book+appointment&client=app-vertex-grounding&safesearch=active\">&quot;Unia Opticians&quot; OR &quot;Zacks Eye Clinic&quot; London book appointment</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=top+rated+opticians+London&client=app-vertex-grounding&safesearch=active\">top rated opticians London</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Safarian+%26+Simon%22+OR+%22Whitby+%26+Co%22+OR+%22OPTIX+Opticians%22+London+book+appointment&client=app-vertex-grounding&safesearch=active\">&quot;Safarian &amp; Simon&quot; OR &quot;Whitby &amp; Co&quot; OR &quot;OPTIX Opticians&quot; London book appointment</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Bloobloom%22+OR+%22Ace+%26+Tate%22+London+book+eye+test&client=app-vertex-grounding&safesearch=active\">&quot;Bloobloom&quot; OR &quot;Ace &amp; Tate&quot; London book eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Cubitts%22+London+opticians+book+eye+test&client=app-vertex-grounding&safesearch=active\">&quot;Cubitts&quot; London opticians book eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22David+Clulow%22+London+book+eye+test&client=app-vertex-grounding&safesearch=active\">&quot;David Clulow&quot; London book eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Boots+Opticians%22+OR+%22Specsavers%22+OR+%22Vision+Express%22+London+book+eye+test&client=app-vertex-grounding&safesearch=active\">&quot;Boots Opticians&quot; OR &quot;Specsavers&quot; OR &quot;Vision Express&quot; London book eye test</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe0g0XUhX4Jvw9sub1Jnu3EVFMpDg7NKn8d7JipeOzlEnmVxircL-KlclaaKR5jXf4Zo_mbiuGcDkr-u-0M8kSdEf2sjaIA2XE2j4dRM-fKMU_yVDLhiOMk3Wv4qqXSWvP5iVJ-rwofwLfO6cuTw==",
+                  "title": "londonjourney.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKSM4qWZHkIxzAJt_-jKS7azUkyKkcnbE20A_afbqG17FqeAomi281eo9PDvrdKlxlJXxh0IZOiBOjXFW66gwi9Epagc0lKsFu2nXQgieKCpoVyleSfz-t5Ta91-dB",
+                  "title": "safarianandsimon.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnLPHW2l9xptLETUWR4Rwa66hFfs2GoxuQLFRiQtJjO-NRjwaY2-bAP5iBB_qY_zzSceaDQxn_M7j38df2iDE7uLBU0tIwVgmKDUDSUPpzfrdRBroP7Myb6c2GHIr5cCD5GYlXAmu3ObxD",
+                  "title": "zackseyes.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENBpc0S_W374TC654ox58LBUzZ1qSQ6cU9wnspSp2Zjqbxl73dmL_8vzRbCUMIOSZkfjgig2jac_6ARleV3QHpdlk5s0Kdaj5IUOqGANOCDja9",
+                  "title": "zackseyes.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR8-nBfuPFJvPSv0RjmEveIqdN4j5VOfzRK9jvhweeko1CgVcLVal4cLDv3Yx1K0dJrYaBKgpwzDduumtNIerBy6NuodUpOt34NY7Ub4Y=",
+                  "title": "whitbyandco.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAGU63b9rTgw3qgNSiqpwNjvvNDoDNFyQ_85sutLhnHeADdISF8QzIoYdrHgmKDncCl7YTyW8D2PS89QzZsrzTORiI35_Cqm5AGRZZSbjRja3wrzP-wfxmO4xGT74zIiKpNxZKjMu9MXoHFpEvfSfNa5VPmy3qb0Q=",
+                  "title": "whitbyandco.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFc7394NBW1HCsDLAWf8znnUagPjrXy2mU-_u4DrAM9A705mfZnlIyVChgnEcEgU2BKeRUKN1RevyH4Hzu4Sc4c9WNtbahAL_4UF7PbmPYcWI6NV9Uhn1yhSzyIpgXm-IP-eHq60hs=",
+                  "title": "fleetstreetclinic.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFW-me6Q32sJ-3l7lixscOncDs82bxyvzepk8rvuUaRILzzQMf1nL1QnURcXVf9qJpfAqekxYnOGHzXqAD-iZ3cl-RtPZUwHD1U6Gh0WtRY0Y=",
+                  "title": "optixopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ2IVJywroBKXKOpeRLQPpvsipuW6putdymg3WvBCD-QIorbvhGriLTYHIxNXqWBS7fojCRQOZUc8h8brPb46zTjUwoQfP1LaeO6AQjE1ad7wNmwO2FvSe0hcp9QuCdXzLaFsOF5A0Vg==",
+                  "title": "optixopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvOEzk-rgeD61O34DcdF5zKnhNiDiyBIBiHRqKHXHz2-S0cJnaRp5a1BRL5g841wFhVdOTP6MoHY47wyvvMe50GvBJiZ_b7aFnCHYAxfZ-q8IGMNTlUATOMwtzsuThNmd07pDqUxkfiXSQZEVwERf_R2HHxsKbiPAorXXmvz_ZfSA3ePtTb90aUsk=",
+                  "title": "reddit.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFazDBE7zBC8FqR3luYeCv7HsnTmHQLsPPItqVed-Jaiws6alIaULDKG4fr6xEOA_9tkjH-gB90bWfK9BvWKKR7FyXuIcRzKD5YHlJFUc4sPG3Iv9YZeXJIVOR84SCPToYatuy-JoIJ94VC",
+                  "title": "uniaopticians.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOJcWFxND3-KTjrcC9HbZXzBW5elRwT893_1W2cTlT4F--0X3pX-KJUtk5WZEFZP8xVA8P7r8-kQA6xA55V1tmc5R7RhmsXZ2g_AdzhC3qQaXVRiTPKw==",
+                  "title": "uniaopticians.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1iNtcPEHpP024DdUs6NwKETfJLo5BkvnLKxPrnenrewwRxIEK3J022QL5i9rbcUcCnu2ut1H1CS0HwuSEesS_R_RmxxmURqlGxEzrucBt",
+                  "title": "karenlockyer.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFSkh8bBDj7YRB7yaR_AE9EQVm-ypwWSXIRa60tGF-psw7wWEvGqKH3Jv8885fzEum7w309j4EC3wImhqCHe5dZx40ceNKt-p_UVevyD9y-bmo7-jjTB_sRRU=",
+                  "title": "opticiansup.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe8Yn8ShmNQOOeQAjKG0cxnjynQkJAkap-562ppJmpljByhUIttOs6-9wE6FisMwOpg86NRfyYJ1BYuz-6IPNSW180znlybOy5Fg==",
+                  "title": "cubitts.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlXcQr62_Ht2oVy4iBBqh-GK7LMuC5GS-tu-QyQsBKMIGdYwGT0lzsBJc2z31PfwQQXJYzzYcgLZbgH8ztejlnOXPUfdp93GOnwKDlGK7X5DxXSei0AhECFDlD0EBRWbE=",
+                  "title": "cubitts.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOBZB4wHr877alJApZq88uFGllzSbnXDVRXNopvIairgVDiwhqWm7_yowoOh4-a58OM6ax4MsOOWNTheA6w0H-_PP5c7ZoVoKIJKBxsVsUsgsVlsrJDL6M3czMIb6Fl8JN0C-arsXLUEAJRIw=",
+                  "title": "londontheinside.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmoZGfbTZpVCMVo1WYcSPUfpPKF_qpmSGLQfGqszXxSv7tEVIlf_DNyET808gjHLUC_iRyUI8U9Et-3xr-tMrQqMNWZl0t6Z4VV__tUR7gDbGIRUysCl_I",
+                  "title": "cubitts.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-z03LKe3bHmPavcE_TyWopkh1daA2KWZH5DhlRT73I2xdIGfrPKZOsgJe2BZ1MCpgLaeJhatbvdjoaUC6Lyx5t-GvfhiCv6zkoIPr90WsUENTsbPn5zYfL5RQ",
+                  "title": "cubitts.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKP7IZNYW5FiWc0rgcQELZ8_VEfqJ4aKds4dvd08J4YjsWl55e-xEXrfvwhEMpjiO_dksmbMGwF7v1BdKP0mgLo2gq0BTJUCg9WdiQzWnPvtQredUJu9QvVrUYzQA_EiqSLQOi",
+                  "title": "aceandtate.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyBcHBwU5BBXOaYxDFhdKkJefjbUHRPhw6TBMA0YSZNbwtAphq3-wCyFkrbAk5XEchjIqJGlr-cLE8k3rRp8717QBcOduhDBdYvtW9nEQGNyW0dAqqBWEih5Zq8u-20CwQZFtFAkLiyaMRJ-dzgVhZ7P45kUS75wi3HeFXhpQ=",
+                  "title": "aceandtate.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr-JA3dSQF0ulDvAnsQsj2Y73DACMac-vL_GElaCeE_N8m5Tz4fngMLT1gOHyYUp1uaz7O53ATdVKo3ZPKnBeSKKUCr7DRYedYkHVMumM93kTiPll9Q-oRlZ5u_WgetyMjEcvdcib9aGaFu7wZ_jY5mXk=",
+                  "title": "acuityscheduling.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpyTq8BeBs4PGdfP1oo7wFpzL0hYoYlifL6XKDNgZzFFpbJvxT1qTukc_s9jJ2hdI2ru5TNOgLzoJ1JKIhU1ymD6SI7tLPc1W3Ul-MMYEZlWAbulmPW2kXeC3xjMXfQuXYgthWsrZ8WWsZlOax",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJSRxdToicssFlM25Bn6IKsxk1K_URy9uJglRpWQ2ZWmQGoVSEX89OKDXFpo_gJ39aVs7foFJg52k92t2nBImiNyUCRr8ACwRGKCetV9b9ZQHdCTk5T3RCqoCx_2HdeQz-8x5U4zYuePEsQA==",
+                  "title": "bloobloom.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnXZAOhmOsIuNtfk_YusUYAqn2BL0aefKR7ndLyMc-S71Rhj4cQg46SpebkrsSv27CPYgkUW_bZadsIphFo3IdYdNry7al-nCmN7cGE_rQWxmtJ7sI1dSdb5LAUrogWeRthK-bnQdreAmg_i8HJFU=",
+                  "title": "coventgarden.london"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM4O-LbEVL063K24qhwQgBpKcURW-Xe1WD8lbcL-gyb3a4pv_NWj0ABOmrw54AAnWwn0vuGSB56NX4yp-_NTUP-wihorjqL_s6XqCe_dt2bXs=",
+                  "title": "davidclulow.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIAqFvE_A7E2xrOxbgiNDzjfjyDj9yPgRFbMoNckz3MfRffro6_EUKOBs1Rfj-u8bvA8oK4mWqpcU54apH7h7HtuCbOi7u11C1HouMnIUmLZBP8QULGZ2QrbsLHBUTRcj2BwtTq9m42LzpkBq5bKAh",
+                  "title": "batterseapowerstation.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOONfFkzyuK2TOc3OShXnmPbqJs3-W7BJRgNGBzLFQR0O_1uG0pCs0x90oIS2pGED8OZuLHGl9HtOH7Qv6psaBg_fty-W8RujCIksH5nErWdWZD8TxbyHPOpvmfK-HO7-AT2a8rE1XUwhN7IhBCBHIpQ==",
+                  "title": "coventgarden.london"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNp4IfddP4P5jr1a0vOrfSo_kKZX56W8h7ms5bAMpzXV9HlMaMdPX0Qx_qxPq_KOb14lmBtYV0gIvRf7_aKlOkHhm_JgLJ2zB-EIrbV4Q3j8F1dRpeRaXDW1nW3c1zO3ZxrekVkQ==",
+                  "title": "johnlewis.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENxeRM-V6mPx8FjjjBRjptpyHyJfwsjHRvQhnQG2sqCizrFcBmBw0MKSL9bVFx_Cz-MV1avSzhiDVb09IxjAu8X-lU2QI8waE_JJV2DYQxDeyk1ZeRllkQ7SM=",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkqXcV5u8PXKTfvaAOjXzPd4dT0C1lTv9_BzRFowR2V7aDztYF4h58J2kVgnv0ChFHHK76-HRx0lzBYqRmLCWGBWbfL20MbdZ6To96jkFRtZbekWMBWT4B6GHj76S9yw==",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqQGhfu8ubObbwEqmqJcue1ztq8LCuGlW5Ue-faQwXuBDF4sad4v37eV9637XQfdSJwgv7tROa7_TZpK6S_7oHTDWfd3EEOPvhaN-1y4kuZLvWzFc4DbFQJV3GLGnm6v4ENqdKJpgPeQQ0RGzo",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe0g0XUhX4Jvw9sub1Jnu3EVFMpDg7NKn8d7JipeOzlEnmVxircL-KlclaaKR5jXf4Zo_mbiuGcDkr-u-0M8kSdEf2sjaIA2XE2j4dRM-fKMU_yVDLhiOMk3Wv4qqXSWvP5iVJ-rwofwLfO6cuTw==",
+                  "title": "londonjourney.co.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 522,
+                  "endIndex": 700,
+                  "text": "An award-winning independent clinic offering comprehensive 40-minute eye exams, advanced imaging (such as Optomap retinal scans), dry eye treatments, and same-day express glazing"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 702,
+                  "endIndex": 740,
+                  "text": "They also offer NHS-funded sight tests"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 802,
+                  "endIndex": 981,
+                  "text": "Known for handling complex prescriptions, specialist contact lenses (including orthokeratology), myopia management, and dry eye treatment, backed by an in-house optical laboratory"
+                },
+                "groundingChunkIndices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1035,
+                  "endIndex": 1238,
+                  "text": "A well-regarded independent practice near Temple Station offering eye exams with 3D OCT retinal scans, contact lens checks, emergency appointments, and designer frames like Lindberg, Tom Ford, and MOSCOT"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1303,
+                  "endIndex": 1391,
+                  "text": "One of the largest independent practices in the City of London, convenient for commuters"
+                },
+                "groundingChunkIndices": [
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1393,
+                  "endIndex": 1472,
+                  "text": "They offer comprehensive eye exams, contact lens fittings, and designer eyewear"
+                },
+                "groundingChunkIndices": [
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1535,
+                  "endIndex": 1660,
+                  "text": "A long-standing independent optician known for personalized service, quality lens options, and straightforward online booking"
+                },
+                "groundingChunkIndices": [
+                  9,
+                  10,
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1736,
+                  "endIndex": 1843,
+                  "text": "A trusted South London independent practice offering advanced 4D scans, myopia control, and designer frames"
+                },
+                "groundingChunkIndices": [
+                  12,
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2063,
+                  "endIndex": 2131,
+                  "text": "Famous for handcrafted British spectacles and bespoke frame services"
+                },
+                "groundingChunkIndices": [
+                  14,
+                  15,
+                  16
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2133,
+                  "endIndex": 2262,
+                  "text": "Their testing rooms offer standard and OCT eye exams (for ages 16+; note that they do not offer NHS tests or contact lens checks)"
+                },
+                "groundingChunkIndices": [
+                  17,
+                  18,
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2364,
+                  "endIndex": 2450,
+                  "text": "Offers trendy frames and 20–25 minute eye tests across multiple London neighborhoods"
+                },
+                "groundingChunkIndices": [
+                  19,
+                  20,
+                  21
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2452,
+                  "endIndex": 2541,
+                  "text": "Tests are typically free if you buy glasses (or £25 reimbursed as a gift code; ages 16+)"
+                },
+                "groundingChunkIndices": [
+                  20,
+                  22
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2651,
+                  "endIndex": 2790,
+                  "text": "An ethical eyewear brand offering free eye tests for glasses (note: they do not currently offer contact lens exams) and easy online booking"
+                },
+                "groundingChunkIndices": [
+                  23,
+                  24
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2908,
+                  "endIndex": 3039,
+                  "text": "A mid-to-luxury chain stocking major designer brands alongside standard eye tests, contact lens fittings, and OCT retinal screening"
+                },
+                "groundingChunkIndices": [
+                  25,
+                  26,
+                  27,
+                  28
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3238,
+                  "endIndex": 3366,
+                  "text": "Standard private eye tests cost £25 (or free if eligible for an NHS test), with 3D OCT scans available as an inexpensive add-on"
+                },
+                "groundingChunkIndices": [
+                  29,
+                  30
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3429,
+                  "endIndex": 3546,
+                  "text": "Private eye tests (~£30) typically include an OCT scan, and they also handle NHS sight tests and contact lens checks"
+                },
+                "groundingChunkIndices": [
+                  31,
+                  30
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3610,
+                  "endIndex": 3765,
+                  "text": "Private tests start from around £29.95 (including a dry eye evaluation), with upgrades available for OCT or Optomap retinal imaging, plus NHS appointments"
+                },
+                "groundingChunkIndices": [
+                  30
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3806,
+                  "endIndex": 4098,
+                  "text": "**NHS Eligibility:** If you qualify for a free NHS-funded eye test (e.g., you are 60+, under 16, receive qualifying benefits, or have certain medical conditions like diabetes or glaucoma history), stick to high-street chains or traditional independents (like Safarian & Simon or Drury Porter)"
+                },
+                "groundingChunkIndices": [
+                  32,
+                  0,
+                  30
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3806,
+                  "endIndex": 4170,
+                  "text": "**NHS Eligibility:** If you qualify for a free NHS-funded eye test (e.g., you are 60+, under 16, receive qualifying benefits, or have certain medical conditions like diabetes or glaucoma history), stick to high-street chains or traditional independents (like Safarian & Simon or Drury Porter)—many boutique chains like Cubitts and Bloobloom only do private exams"
+                },
+                "groundingChunkIndices": [
+                  18,
+                  23
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 4174,
+                  "endIndex": 4393,
+                  "text": "**Glasses vs. Contact Lenses:** If you wear contact lenses and need your lens prescription renewed, verify when booking that the clinic offers **contact lens aftercare/fittings**, as some boutiques only test for glasses"
+                },
+                "groundingChunkIndices": [
+                  18,
+                  23
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 4397,
+                  "endIndex": 4590,
+                  "text": "**Ask for an OCT Scan:** If you haven't had an eye check in a while, booking an appointment that includes an **OCT (3D retinal) scan** is worthwhile for spotting underlying eye conditions early"
+                },
+                "groundingChunkIndices": [
+                  32,
+                  28
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "best independent opticians London book appointment",
+              "\"Unia Opticians\" OR \"Zacks Eye Clinic\" London book appointment",
+              "top rated opticians London",
+              "\"Safarian & Simon\" OR \"Whitby & Co\" OR \"OPTIX Opticians\" London book appointment",
+              "\"Bloobloom\" OR \"Ace & Tate\" London book eye test",
+              "\"Cubitts\" London opticians book eye test",
+              "\"David Clulow\" London book eye test",
+              "\"Boots Opticians\" OR \"Specsavers\" OR \"Vision Express\" London book eye test"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "9vkaa7SQMIr0694PwOOh2Qw",
+      "usageMetadata": {
+        "promptTokenCount": 234,
+        "candidatesTokenCount": 1559,
+        "totalTokenCount": 3191,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 234
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1559
+          }
+        ],
+        "thoughtsTokenCount": 1398,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

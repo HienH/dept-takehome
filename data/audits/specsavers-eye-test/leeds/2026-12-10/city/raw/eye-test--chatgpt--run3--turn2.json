@@ -1,0 +1,299 @@
+{
+  "answerId": "eye-test--chatgpt--run3",
+  "questionId": "eye-test",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:12:48+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**I’d pick Specsavers on Albion Street** for a straightforward glasses prescription: it’s central, and it’s the best-value option I found. Its Leeds page currently advertises **50% off the £25 sight test**—so £12.50—through **7 January 2027**. That offer excludes OCT scans and people who qualify for a free NHS test. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n\nA standard sight test checks your vision and eye health and gives you a prescription if you need glasses. If you specifically want an **OCT scan** as well, consider **Vision Express at Trinity Leeds**, which lists OCT with its advanced eye test. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n\nWhen booking, ask for a **sight test and a copy of your glasses prescription**.",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Specsavers Leeds - Albion Street Opticians & Hearing Centre",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Vision Express Opticians - Leeds - Trinity | Vision Express",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:bootsopticians.com/stores/leeds-albion-street eye test price Leeds Albion Street",
+      "site:specsavers.co.uk/stores/leeds eye test price Leeds 50% discount January 2027",
+      "site:visionexpress.com/opticians/leeds eye test price Leeds Trinity eye test"
+    ],
+    "usage": {
+      "inputTokens": 25771,
+      "outputTokens": 695,
+      "reasoningTokens": 511,
+      "searchCalls": 1,
+      "costUsd": 0.012898305,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0f268a41461abc67006b1b07b7828887d0b08ec94a6e4d42cf"
+    },
+    "raw": {
+      "id": "resp_0f268a41461abc67006b1b07b7828887d0b08ec94a6e4d42cf",
+      "object": "response",
+      "created_at": 1796933559,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933567,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0f268a41461abc67006b1b07b877c487d08be050fe35185b3f",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwfAWUXeBmEhf_ocj5l8IHjsmB7Zh8ItQZ3lEjpu98oHUEIcUyTaVe1SxQsMWGTiOh0zeouD-wuqIhnPxjWi7Ep1wRvq8nDdVxYzu1chvY8QcKbv4walv97uq06BOP85Eaxr295Q6ApMUe54ef3fuU6OKcQEXEfjPfIQA7Sokf3dpFuIM6wrvXvYPMMfddTOYH2Nwy4BHor7xQvdQBfyydHsQRO_YHq4nKjRV-ahVsYL42oV2NV7Bd-hqz-gQejlrJNEXcA72zAAhEOk0yaCPkIdmctq_x1WD8kyu0yLDutp_qPRY_4tyFv5xDYvoDr2Ot17B9UjO6G0M7ytHx_ncWhXoJScNxG2jorjB3bwg74LnMuMqxmA0oWKoaMfFWH7fZb946h54EL6L-33CJEhAHG0Wcnlj3rpAZFMzFN6JE-slHlQOm18r1DAN0pQMk-PX36twuRM_DmSxJOAohQItH_Ca9vJxepnFtKpolVm4MsQiSSSY6xDioY-PCY17BNDN8LS22E9-jSviYfPKrK0cOhUesTBaz8FnRKSxdOgMcg-L1f_5u6OR38-M4zfyyMM4bOxo5YxRzv6Wavtw0Kwx8lKvHUjg2bZ7NyZAVCAPqKE42DPRSQX6Kg30yg5q9w8Qn2_WuvCiVpPvTei9AIXXjhO0A2jCEnsxmOe1cHhwgJeMIrWpCi5eTijW1iJPHBlCHHmohSsDvjYz7YC-bW0niOopvdyPMeN9KnmP6qerDt0WESHhiR45lA-HSMTWQlJDusF7lC139ayNy7F7Ty5nGfyKHC_ZeYR07B9ALwM4XCUWEi8yZNtZu7ZpjL-5jDSCrgtV_O8jAgBG2jAth4a3SqRqU2kBkGJKHED1T0t3w_JHT3mK30VG1MYxVCVtVm-K4CPn50Qei0wyuZWrS4m4i00BuGDAHB2EIfgTJFfNm17pKpjBN1GIxGT2R7Uus7RbuhLDBaG0_8Urs1bNASMs9R8wTIBInjs37rSrM2dCMSRqRWW6jNGBfSZN5DXDkLzf09IFolIpngRTU5H0WLCuYeuOx0lRn2fFWUOl6wJl6GAWOJljv3lxSb0MRT5eITPcVgbYlGItzn1IAiB_FFvsaJjvSja4UGhshDpWBxUU9UWbEdFC_hUxFny4zw-gPVZwjPpuvORfmrJpiC9ZnqXuJE1IaLeb9kfMaBLwuFAPpm58HiVZfW6jHaeTihowU9nCoatNe1xZLJIh6N1ApWa3E-QaTYSzvEGMsaptftWCd058DYB0KSKLt3Xwx-b5MU7TmbD1eT8Vowp8N5uL69MPCXqmvvjm_gvfxuF_Zfpdmtp1cCxN_dw3OeoOLUJIubu5H17DotU3RG72LutTqSXtSCyGSBULBffkGY5_ZK81mlKRRFVxgONCOOUDKobVXACA1fkde-KV6BLfFZuBCKzyZVMCtATnY9WvPGEABOGbjr83eoLjXUgJi9RL75I_Hv8pmA6Kk4l5NgV_4xE3i8sNvZ7zQl4FvIL5J-jerNqC1rDq1ssxuInFQHTwjAov_6nmM-5zjeG-TDYT8rFXnD50hygkpmAi17_QYC2xQ1p8TVhTM_C2lof76dWpWr67ZuN2NEiCSgZ3i8-7UdnWugQ7Vcd2TLXVm8C2-X2t1lsGhtc8h511gkAKz5rlV27LJsqnuGTw0ciNV3AV-nkb_J8lUEaqnq7RGCLUACB4QjSUldKcu7P4QX2kLAez-XTZu9fbj5jKWkU5p0WqJnO_0uz2avZ_sQHJlg4UkxD32TbjEw_C0vdSZPgz6FVrtETd-IDVeZksqIP0IBF5D95FK0M5Iba_l15CG_thNP7yMHgVPT0EODWeVjgCTNSBLV2fYPY27zDGEYunv2eiR252XgeM1jMrFvWQn4pV-B6z0LOP5sGW93xoYB3RgqN0xeh-BX3N-4s6ibmrF-o3BWOtefBO4vV7iy-oK-tjsUmreQWc7c3pF1s02Br1y-JT3MF5gojMkRU3osPuldbA-PqLkkLYMHvGKbrsu71CeZha6OnOc2cGGSBF_vnc6Or-9czeOVPKZlTX_uWpk7nJcgBQeQmgvJQRd-YWG_8uIYy_LBgjxzUqDevtypfRMcDHXOhGaf5uUONKY5tVqk5euDbyRszyslQ3HleGZsw6XX9UHtxrHvoKp-sdXxihC5x2a9xa_vD5l4JgwRYhYOYT3XxeSmQ5DEZjZ-YJiF28qlQqEw-woGAylJzRmmHd8s_rnmRtUepbWdjUfrvv2XThw_oB8b6B5Qk7-0Q-lIWLN7Z3AvR8NtGSEXtg_5Z70tyAjfYGo7lC3EftfOAYPjVcqVwjp6xhw3aoRNrEQso23RFZq6G4_ahmN0K8ku5WK204v9KbkFIh55j3nTVcZiUEJDlN_kjkSeLehDGn96yxP9UpcapyY0TM8ej2-wwpDVr8wWkYqo--0VV8B5wo5dXA7VaCiu-7tAPdNI8H_Z82xS9RQpRWvKHYRWe6XlNWR_5hylgqV7xTjVp85VOAFbV44QPsYwYRJ4SBhII3-QzGiq1zAVeVhU0EuGDSMmgM49ZwPiom8LqH8q92xh3-EkPft1FbWgFgnU80q1rR5-w-AKHWTiXYBIcwiwyFDSl9PTU78FwOnGGz6gmG1rmAmw4w4jH4xBFRZKDThgs0tlgMbYUgwO2d-RxELuwz2T807yNscDIdWi8Vhx25OeBMoILOmdEacAjrRk8cFm4LtsHCeBXNC5ENeTrjjYJujenazLz2LmPNUVGq5Py24j5set21WZRz3kzUzDtqcUgt9iYrZPMTrBoTYnoPaeuaQO8y4lBMg5IPoIoxe5taswXAX98yu24dp2IFN0n0lA-nNuATM3KqCjyusvFXathtyfJWxcKB90FXcvMOAEDWcu-jwYuenABV6ydEvxy63aaRUtOPIVJIJrFcRYu0rgHImQ2eHUsqI3yv7iOQpRms-ZTQIkK9la1QrSwLjgtprFvNiWyGM6VRkNZxla6vALZaPBOk7etRm0YLrJ4ndhG72iBlGS7JwnBUJGdyI5epWgWAzvWFH9OJ-dwTarP0nxxpFQactSTMyFCfNkLmVLZPf__8ocssg_HG8OIaAxLD1otq0K_aU78Xjpggr6oySaUkKbUvFHfcWCjNKD3246lERoWrm7qzKcj7eRdf2u7BBIw0Gm2QgBiO16f9TD6hPYphzmdwf4vZYFRLtL7ZElVZbeYTOLSsxLgi88-vvGb_HOVzn0fGqeOPNQhO3ZaAQRx0HDcZUD5nBG1RcfREih2tIoa5d2aNoEMSfUo8QHeUdqgRVJEsuRtAwHu-84T06Sh_T59zWn3Eoxtah-oY_0hWxkrFWpq27mMrsuiDJhPwK3hHVdXjMltt0UBIfXNOJ7AYZv6oppr2Bd-w-cX-y0Sntwk5r1UTTkugLlG__MxmyhuozBHpuBq8rS3Dg5EGJmtAm0ZJyg-fQ713KtHuYc25Sq_8yJQB5LnfQONbjeZnYJG-3LNnbRSUBi5qwy6usbLLpN7PWVjG2bXDM6Atanw0y1v60GNiE1eaLMTvuKewB358Na6i9SiSB56ZhTb9JSTQv79235d6JHyBPVYS1m39rNE5t0wgjr2Ul1BgHKrSBP4KLggug2QjLYJF-5oceDMmdK-dDW9lMjn-91R5nYVDPhpx3qUBN7YolEkA8TO7rOySaZedydQmPYxl8lboOscenli_pajpdHKkUANY-NbGfTmjlABred1qJhcQ8srIwu0VL0n9Yzae0LyrefiAY-817lFaHX-fYzldF-VfMhGqI6ARbNrDcqD7-nJLSSz6aQEgGW6DV0qBXCQGFOfJmirXz9Jc5LYflrH7RL3XVpVmLU5Uh7XNwtLixNg9ecuKSSU7pwG2rMqMElBG5L7Vi8JtO3ONlHBHyeIw1h_NShcmxYo0iNg1MkM9C_ZfVY7h4thDoVSf1Iwi_cYxkGXvZ6AusFyfr9vqM-UjsYLcCvzAJsUw_SE2zJNjzuc49g2nCvsM5NmsipsL2ccWQ8-uW5bsAoNHCDgnd9MOg8EWfKivZIPx0ivlsVvH6Ws83yjP0ZzkRKUBhpMJdQ-rAKEFj_VH_7ufDf3vd1KUTiBGvhhn5QBpleZlgGeIJ30K7ZnSMlz108N8ajJi48jCRwC4HCQAHuk4zGhPaQ5iAbAoXsVBYnqDjfxWCohl26pxxMZIPr3Zso5GxeIqa-WWF_piLKjsNp4TtDdffkxGHYudtOAnJgXWZywSzGA-s85D7NrGxualLE_hp-9ydxxbMHSdIr7xTiooDxugv4zAZUTc62RCNHMwUyoP1_ngujW55KwRc6irAKL5iNSHWzUBu6HkISQXT7KX0sXqj9Aub5HNlvCkTQkGXPBEdszTjHTNprCWuQZsOazbem_DQOiW7E2CDS0DDtp_pi9jwILfpfaDed_zXYc5xf_OnjCflm-3HX-i7VlFfmwTlgUAS8oNkPCb_ySTIT4DgAAhb2PKrll6pEch2brrkYgPbDPDvElgaZfZSFAaVjsnTgXbys5nb-iLDXtEgSegETyHxaNwRk2NfgyPIm7Bbnm4yKf41omioFoBAyBfE7on8WJfbxgcqgioycVGYHdSisezkRnLn0hy4g6Bxj6C4hMRQTfR-euWIx7prB7IECFEPq51Qaaz5fw5mSSHyxdkebsukRi-r05h72EUHG5U7C3XFcg9UTsHNcsvLWWV8HSIZWm4PL_cFb3JrXnRCH2L-_xVX42Y4YDuGnPXZ4tOA28yuvF8AMiZMlMapdtorWIVQH95AIei1e_S4qd067N1eiFEkK9vfksshaJjSsvvXu50a4fidwgKNeS_cu7j86JoFPNS35Uf593jyzx_uA_OKmOEPSGWhX000k-cKIMllgZlvg_CWc1HcCgVsX-11-ZCBqmpVQuIrk02RUZmWaD4PBq4pYodPpbgVP3wcyxVhMWkSE8-w50Hjw7N8AtioHUspNrHaOIIXkVUy1WCHA4nAuj1du9gBPaNWMC72DSZWBeRcQzcPNEreixuQPOpIvKlJb7YPuW8B2GvQXeULzJhLfmQdY_306rcsbpSvuIc0VBdzOGLumBVdCQBUR2VcSuhEvL57p2caLT60PM_-E1TOkrCyw9NMcjnlzFbPBw6uKaJPTrtutmAW-o--MGJw78TB0A1RZAyZ_8TC2CfhQHjK3CskQrbf_D46sOgSTmoqa8yRyA8ZNrp1sCyZbh9XxmYXtG8hRpn_FHoyhHXsHyS5_dqtgW6I9M0CQsLDCiKV5G4pO_bA6DrHc9nSZVwAmBO814dhW38x7Q_guTrc2ZWtwUAVFWJoljQbMmLlvgKh7ZcZzHDLnMmAZCI6_fkQ50Oq9h_ctepItAm8elZVJwMekVDPywihwyNpx-",
+          "summary": []
+        },
+        {
+          "id": "ws_0f268a41461abc67006b1b07ba0ea487d0a6d2b03500604459",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:bootsopticians.com/stores/leeds-albion-street eye test price Leeds Albion Street",
+              "site:specsavers.co.uk/stores/leeds eye test price Leeds 50% discount January 2027",
+              "site:visionexpress.com/opticians/leeds eye test price Leeds Trinity eye test"
+            ],
+            "query": "site:bootsopticians.com/stores/leeds-albion-street eye test price Leeds Albion Street",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/book-appointment/what?storeId=165"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/help/faqs/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-health/advice/your-eye-test-explained/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/ultimate/optomap-stores-list/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/essential/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/eye-test/eye-test-explained"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/driving_eyesight_poster_booklet_feb_2015.pdf?srsltid=AfmBOorI70t6oMvVyIjEquu2U2ffzOl28-8cM0aV8KCCGfdQCZV7DfT9#page=10"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/Corporate-Eyecare-Brochure-UK.pdf#page=12"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/specsavers_corporate_eyecare_brochure_uk_2020.pdf#page=11"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/Premium-Club-Poster-1_0.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/specsavers-corporate-eyecare-uk-brochure-june-2020.pdf#page=6"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/specsavers-corporate-eyecare-uk-brochure-june-2020.pdf?srsltid=AfmBOoorysHSp2Sf-9T2qia6D1XdchJHcoj2nag-oNm-8degtaUzZgL3#page=6"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0f268a41461abc67006b1b07bcc9d487d08bd0850d7e638f83",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwfAy6d6NUfDuqeLkd2JraTgsS-CvE5gTqo0DNAUS11jT7Ai6wJPdWr28vvroWU4hWz9giVxJPY0gAoYMpkiqJ-KtcQ9iJzMxiXAKVRgw8aG6kF8Cy1i9cr96KTBmvF0dEJG1-hgqbRAeCqiYx0kE_2MNeaPAWv6_33HxxULaC0Nxdt_Aze1zjSUGYPZbUA7W0LICfo_WSlzvPtq8rVemqYOtLQB-7QgNcRUSsw2iaWhspdYhSweABsRrT7npP-9lRV4cSZ00cHahuKzRAHzWktsnowNuFe_sxOJUAK3o7ZhfIG0nDyuk5fz1xtr_015KYJ9pifhgqkKRRj4j-J8DlH37LFnWQUXOwt3tVB4vCD450r822D3nLnFEwvD5q_5Q-rD-8SIunYCP0Pz0Wq-xqvw10tboZsXJH6pY5smJqPTXqmh5B_5523N8yjNPRdL6ltt8lNSvJOnSjFfE8JiYYZaAYfu1RdECx9YFNRCseg9vex8SMquL0fi_vzOwWkrMW45xZuhjLDjae5B7MuXtD8rqK9oTfYFbqK_JT-fJfZ4wRCM5nJ2o4g75Tr2RUwBmcmzEPcc7Dwyc4ZOUBf1k0QZ6kwR0OjgmIu3VsLKHcz09h20jRq3gGIgwV0tjtAX6kF_OWEUWw13rhTIFsnTvcZML1tMy93dOxL3GjzyzsgIf44Cxr8zLCcz9r0oH5G0Y1ROfX-Rh6DFOB7ofFHK6QsmQyPkHHtbhAi_AO1rIVN85Wv2k1mcvUYbEEZR19Kj0OSuqBIU7gR9vxSzh1h1oYB9vsgJi93L5id6Nj8w9RwrOz-u0yC2beBxwmpCSMKzPuLHCrWXzjGtZJ1ecn6JmaJKdPaKgQ6avs2rDj0HDCp1LidWuARwypYO2cP_WSEl_Teq938NwGOIH15bNfY_HIaw1sbfbmOAftfMv9aVwdx3oYD_sVvggmSvoIOB7v08NurEDMAnoJV5XymZcoA47h02_b1ZLoavWjhfDyie3Jj0Onu5P6I3fF9QPmCqxO2XHfUpBs9s12aD_y_i5QkJc-6zufaGuX4eVKosni0HHmotyWeNKOzxWz0WDmnsZ8DAOpoBirSKfnNu44CdA34lZCISuOSlV4MwHzDRPeT1kNc5nPaW3-cGKLYA9VIFPbPln4Rq7FPejzxW6VyIAL9VmXHKAw-IdTY3Wnrx-rvPUhTyS6rEvywu_d_jPi03ISCSx4TVbzocvQgzcoj9kS5xwFiKNc9GLED6TInETcXaQkZ8SVUedRIJIw4EHV1xrSK-vvbzBRr4rab1bPF5BHd3dv-SRqWDxeT9_JwFPSfCYIj7VGtZkTVSAXp1uoJ_Sa5AEm0KbNVgIPNwivnnRVE_aL98-Kt4ntqzH_IkhOkSQKnQPkOrXhtWfG90ZleFV7EEOmJxuvKwDtIABJ6Iz7KRP72r68rJMCsKVgPeSo1Kw2kRLLQEH-Ftgh22-4i9zQcWUEqu1SfGnPZ3SPl50Fb5_I9rmalgf1DVqN4SSCOazbSHfQFuxZpAzZeZmWopwsOMB4M9w1MffVcrsX5URoWpK0CnmEvD4jX2Wk2kXRB9_S3W-0u0NwjOpY1gETgZo8q-WrMFMk-uVIvVWlgB8US-4FOQ-aVSzgMpbUjsVp-j0VZI_kGmwVz-Hl1CZxBQ6C-CtLbhKbBlf4P5DRbHV5lIUXD8kLO25cpl-ntdUxE6IifxQ86khI2jM_rrKeilk_ZDmElb6IkcpuhFIPIgNNu9VRVfNiSW5KiPKfEFPXXHYTIBDM7yTU88LMZp4ACs4_6DoOnjodwtcSes79Pae5m4x-ZdrN278GnhYixcx_CeSEEm9hBbSScObfb7dzByGVbLv45SbYAC9k5itWPhUXZKV0-W9APxm7TG2VVWE2bCubzT_H-tPjEIHmeZ752ZJvylj7dMODwi0VQ6OVTv8TxYP-rkbldMR5acnlCqNDC8BjGD-2txUO67eNBatbooRWXjIbr94ECxL3Pqmt814BzRk-J6BE0ekTkLUxJ5bahcMv5UdlxZmDtg8UbH_-QJGxRO2DWbxc5-DudEXYzSBmh6UfKhGnXsvU3XgrkrT7R_FRY8eWobnayj1BSLvh57WkGTUFn_puRw-ZkYlAvINBy7ax4hYKspH62Noeey-5F7XX9TrPP9H7GpisRECveNUA5uedCeYy7Alt7_Kwl-GzAryvQyxb0HFr8-RIl9FkwTPVy-Fbg6u9lAmcYUK2BxikMCap05ba8dGv8Tj5xHYacbkyw1HpKxihCu8ZWWZZkY8Kfzou7y9FyzqfRyonsTxWSnBUfy5ggSIbpF7-0Lgbv20SpmLmWSa2tprE2YBOgP9xXFo6RGfr779mqVnGuHhJ7ps6_0usoqbaHbfmzWnqgFp8049CgZcVqeOZEiQUdVg8tShzeTRTabq-VxixGi-rlFKKd8L_dZXptY3fArr4CNEXvhonmsOkK9PwrQ5TrK8dWHdgPVwC0vnoe5WFouzuPWhS48-NaYbsyHWj85TORo47CNN511qU5jB-tOAD5dXonzRlQM4zQ8DpQtFYCo5GY-zfjwkOrGbf_ElsieA83NpYjoWp4DMiqUb4MsZ1BQe32Jt59nWhC1s6RpL8LJUCgRwzJ4oXFkPbtqRxjvHuaKb4jcCXVAQM-GrZGyTE5YSTe8_s89ihusOjs3ChXcDwBs5V1At6t7zrq7mw8VF7NHlT4gsNZU7apXPO-6EkpftexztWvMjGcpg-s7o0V9vpeyx1gVpu5JPzRdPUfSHS61tr71XlabR05PlTbHHOuEr5vo9VKuS4NC3356S6KoHgeeIwJPINoEKRXw21GDAJ48GkGn-XV85sP_Te8LEaPxqgh1TOwvuekHcZIJH6Y7ATfEg4qXIgZnsGY6s-uRb1C-OKiWHMImlyy5gVYaKwX_cyhKxMenvUo4NNx7rRs6AnPE6pzUNfQZ05DtaeQdLOHqtHMuIlpf6X-y1nukyvevb8N4c0tP9ty_TvicbIyV4aQt5ys-uPf8rsVONK7PtiiANtd4ILFaNX_VQoLy_3KgLbemtr2iyI1Wh6QqLMybDbZ1FjscjE5Y5184dOhhci1mXR7VRTfFtPujBL-U5_7dBcQ_UrntuUg0iGnNMqifaFbIBbKVOdn7_5RpkqjD5EnMVJAFM4-gPbWW-0RBij4f5n76m6zqeZ9d15zF2O9eFo77jDmyQk0kqRv7Y2wUlw4J_1nK6P266ZjJCzQIFHUg6DbSrY9ho5LhIgq4U_Gz4q2NQHv6XEaj3hNvXOiMEU9rRrIkfq1gFZPmM7PcoX3njsMocA8KeD6z49gQ5m4Cp0xql_SWy0tmwZ_GyD_FC3WhWYer1zkki6a4Rd0rPmPd_BroRkYtttGZVE4G3D5JzzkteUNjr0p-OjmD3xn245J07fSCC5BVxj40rZ7ZAGNrKixf31QC3D6jS9ujeCfviacRlZonJyIHE3b_afW5D9l3oXlRIHyG_1aSgYbg3wjfvc1RBmcC0-aqCXKQesijeV18J0J-A5OmKYTnU96p_wWv7wii389A5NNjiWwqzDRLLBNVqSiKVT9ANmxBii9R9mXvgbsEZfhKo5xgU8leluxMzuWwE2TkK65csBCn-jRy3fRB-BWDsClnu0SrYke9CEa58hVSoXjTJjwsNBVwHdXSP7yvP9IvCwXqe1Wkp9yygc3FRDkYEnGucA82D9IT1IMX8XT9hMb4c3z8f2EXWfFdk8uewmBEK2vZQlUkmX6s_kVg36fe4NWtCHbQRU8-xNCb4yqNOKzVfNwQYXJqFaZGzSP4KBRwXxRIDmCOFKmUMUebiOzPP9czW-jwjAkXkLaxxQyB17oNGmOC5Br1SUkf7mUoyRk1oD1fRdMBP27IpMX3CTOKeg6_KaM0Qkl28somKTBbyaREwuWDDtkzes7H65EN0qp7p0H1AsdLLUYa0ETujaGBGIq2HMP0cIyvS3H4QiKQnEEF4EiF763WMI16yiEZZAuI_vSoGg7XgIeZMLX5sTQB_4y25FkVDRxD37OWdEbUGxAvsg9v-o_2Dz9K1IcCnjzkVVX22o_6DDkEXAXWfxXVwgvSw87iilHdaHDbro0BguX1v0PJ18sOfl0b5qKBRGC-5nmo4HYZ_yoRdF8-Pdhum3UGyEvOEDTy8f4lzXPdWKJn4xz8DM7AcANTbNwJ6DM_kX9ck1R8TR2Fb47n_-taHkSU_8sUIkYIv2B4WGCJs2GmuQVTPZmf4fAawHh9E9-Ulsf8PI107oxPXD2EdUl-mDa38uown4Y9sYPJbuwRag2ml83ImWNH59VAJ80ozlDq3_Vhj4d5T3_Jt203ogBT9czpKDZxefRU3ciuxqks2JiABKJplCDdoAB4k-OM-8pxxXFPbK3UI_TwwbhLsHfeQ38T_NmuTT9FqFvx6hjfx2vgBDlJgB3lK85jcr9Nu4qjtptpOiY9dxb3WW_1BIESy4QtUgFaUDJV3wMnOWwe7KDyb-NwumP71LmDtE-jEplUumxefaRWzIrs4WBqdIpOrtYFrNtCuwvMMUumPn8uPN3Lh5_8qjxcCr4elzB2MCkq_zLmbISKtQGX1t4F2OKRmAu0ogY1QBMU6eb_2NQonWi6n7dllByR2jtqIizvLsF-R4DcwFs5sZhvWBtTbA16xpMaGs_RkgBqNFKC-fZ7CzwBiRn0Ivhm5vuoSejc4fZ5Pbau3luuRDvNSQQOdK6aE2icvWL081F38JqLfwWtZg681FS5B1I_SK-g28q1qpoejh9Zcbx4HZpF3BbyHvHlqq_XMWgPKdabDLVmAI_lbKorgoJM2GOVSyZejrIiVNYy7pOaPxnMn8tnpK00JwDVCya4mUBhf7dMWqS4wUvX11n9qCp5LEk2QF0610vXvtQdpU30E9qEfom6LL2GvTq3Rtn_9y-6SWBrbiRQUGL5jMkb85KeHQEs_y3y466sOzgOhRRJnCrvESxuy2jnqQoqcS7EOx3Pe7qz2DbtZOqhyk0VRYm9XHEkWAkNegOsnr24Hilddme8QfKzvjAJislc7hkVdYEdo6EfweiabfKQP1mT2E8t6JhgopnC8_6TEy-2QZK-I1A3Eu8YeHRLW-tsjdN-iSg_mI3xxXA6eLOZMNKFwsOG3NdM4ByY32jpaZhMnCH2rEFAaGeD7rtt31mXUDqNaTHQPCFci2nFOjHeFGlEbgfPUSoaWLsqK06xAmoq_M3ejTg0iEplxPi_kSHynVMOM1_fybH8zgspQKrmxKMgndAI6oQedVFKeqwMz8PghZ-6Dw_VzwZ_QYIEePQu26ChukOHETjf7DhyA5h41ph9iycx9NT7K2dcTsIkkpZVQzZD5hGrn39BTPcxEq17YpVhQdT9BmBGgFs34-KxvMVpJntFEHcT04qnK_LXccKclrjhYbUO-ryqrdMdbhf8LylypF6dDxn7zl0ns6EcSwUAv5HBjh31LfSW0hn_Yx8VlZ1IW0tcf9_GaB7i6pc5aMXJewt-wfPjyICVc4bPTC3aXdjjKPGCK-rP_AcbnXU6ePPFFYMUkNgVwy2Q2yfubOX6R1N4EsLedAYxHXcsMdHwDa8zwLsYCHWs7pnPBPhYWleulTuFWOcgKdP_4vvoy_-bRIkwc5evVcoIblHhN0Hy5Xr051EpVW2e40CCEiQtYkXGuPNtL-LL1vrimnygpKRF4sSgdek1nOH-1lghWN2bFlQOsA8Z9pK3If-KCzN_l0h3ILlBhvxAeY3Eoc_qU0dYIldXslFYwy2lmkQeC4UvxLEQwEFS5fyXAtaLGcjEWxSbWF6b8g4GXjg_tFTuu2Uyv80mzoIPYM2f7cI9fdVTHMHnvPKsnKnY5EL7RA==",
+          "summary": []
+        },
+        {
+          "id": "msg_0f268a41461abc67006b1b07be28fc87d0ba5081a1f0b06ad9",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 399,
+                  "start_index": 318,
+                  "title": "Specsavers Leeds - Albion Street Opticians & Hearing Centre",
+                  "url": "https://www.specsavers.co.uk/stores/leeds?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 747,
+                  "start_index": 647,
+                  "title": "Vision Express Opticians - Leeds - Trinity | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "**I’d pick Specsavers on Albion Street** for a straightforward glasses prescription: it’s central, and it’s the best-value option I found. Its Leeds page currently advertises **50% off the £25 sight test**—so £12.50—through **7 January 2027**. That offer excludes OCT scans and people who qualify for a free NHS test. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n\nA standard sight test checks your vision and eye health and gives you a prescription if you need glasses. If you specifically want an **OCT scan** as well, consider **Vision Express at Trinity Leeds**, which lists OCT with its advanced eye test. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n\nWhen booking, ask for a **sight test and a copy of your glasses prescription**."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0f268a41461abc67006b1b07acdc9087d093d0994052a97746",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 25771,
+        "input_tokens_details": {
+          "cache_write_tokens": 15015,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 15015
+          },
+          "cached_tokens": 4463
+        },
+        "output_tokens": 695,
+        "output_tokens_details": {
+          "reasoning_tokens": 511
+        },
+        "total_tokens": 26466
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**I’d pick Specsavers on Albion Street** for a straightforward glasses prescription: it’s central, and it’s the best-value option I found. Its Leeds page currently advertises **50% off the £25 sight test**—so £12.50—through **7 January 2027**. That offer excludes OCT scans and people who qualify for a free NHS test. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leeds?utm_source=openai))\n\nA standard sight test checks your vision and eye health and gives you a prescription if you need glasses. If you specifically want an **OCT scan** as well, consider **Vision Express at Trinity Leeds**, which lists OCT with its advanced eye test. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n\nWhen booking, ask for a **sight test and a copy of your glasses prescription**."
+    }
+  }
+}

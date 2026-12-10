@@ -1,0 +1,331 @@
+{
+  "answerId": "glaucoma-test--gemini--run3",
+  "questionId": "glaucoma-test",
+  "engine": "gemini",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:15:23+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "For most people, the smartest choice is to **book a sight test at a local optician (either a high-street chain or an independent) and ask to include an OCT scan.** \n\nIn the UK, all optometrists are regulated to the same clinical standards, so you don’t need to pay for a private hospital specialist just to get screened. If an optician finds anything unusual, they will refer you directly into the NHS glaucoma pathway in Leeds for free.\n\nHere is how to decide which specific option fits your situation best:\n\n### 1. Best for Value & Convenience: **Specsavers (or Boots)**\n* **Pick this if:** You just want a straightforward, affordable, and quick check-up with plenty of appointment times across Leeds.\n* **Why:** A standard private sight test at Specsavers costs around **£25** (or **free** if you qualify on the NHS), and you can usually add a hospital-grade **OCT scan for up to £10**. That gives you an eye pressure check, optic nerve inspection, and a 3D scan beneath the surface of the retina for £35 or less. Because they have multiple branches (Albion Street, Headingley, White Rose, Crossgates, etc.), it is very easy to get an appointment quickly.\n\n### 2. Best if You Want More Time & Continuity: **An Independent (e.g., Bayfields, Yorkshire Eye Clinic, or Eye Room)**\n* **Pick this if:** You have a family history of glaucoma, feel anxious about your eyes, or dislike feeling rushed in busy high-street shops.\n* **Why:** Busy chains typically run **20–25 minute** appointments, whereas independents like **Bayfields** (Headingley, Horsforth, Garforth, Yeadon) schedule **at least 40 minutes** as standard and often use wider-angle imaging alongside OCT scans. Seeing the same optometrist at an independent practice year after year also makes it easier for them to spot subtle changes in your optic nerve over time. (Most independents, including Yorkshire Eye Clinic and Eye Room, also accept **free NHS eye tests** if you are eligible.)\n\n### 3. Best for Existing Concerns or Fast Treatment: **Newmedica Leeds (Private) or Spire / Nuffield**\n* **Pick this if:** You have *already* been told you have raised eye pressure or glaucoma elsewhere, want a second opinion from a consultant ophthalmologist, or have private health insurance and want to bypass NHS hospital waiting lists.\n* **Why:** Clinics like **Newmedica Leeds** (Chapeltown Road) give you direct access to consultant eye surgeons who can prescribe drops or perform specialist treatments like SLT laser. However, if you have no prior diagnosis and just want a routine check, paying consultant fees here is usually unnecessary.\n\n### *(Why you can’t pick the NHS Hospitals directly)*\nYou can't book yourself straight into **Seacroft**, **Wharfedale**, or **St James’s** eye clinics—they require a formal referral from an optician or GP first.\n\n---\n\n### Two Practical Tips Before You Book\n1. **Ask for the OCT scan:** Eye pressure alone isn't enough—some people develop glaucoma even when their eye pressure measures in the \"normal\" range. An OCT scan checks the actual nerve fibres at the back of your eye, making it much more reliable than a standalone pressure puff.\n2. **Mention family history:** If you are **40 or over** and have a parent, sibling, or child with glaucoma, tell the optician when booking—your standard eye test will be **free on the NHS** at both chains and independents.",
+    "citations": [
+      {
+        "url": "https://www.eyetest.co.uk/opticians/specsavers/leeds",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/help-and-faqs/how-much-is-an-eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.bayfieldsopticians.com/location/headingley?page=2",
+        "domain": "trustpilot.com",
+        "title": "trustpilot.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bayfieldsopticians.com/practices/harrogate/",
+        "domain": "bayfieldsopticians.com",
+        "title": "bayfieldsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://yorkshireeyeclinic.co.uk/",
+        "domain": "yorkshireeyeclinic.co.uk",
+        "title": "yorkshireeyeclinic.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyeroom.co.uk/products/nhs-funded-eye-examination",
+        "domain": "eyeroom.co.uk",
+        "title": "eyeroom.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.newmedica.co.uk/news/2018/05/new-nhs-fast-track-cataracts-service-opens-in-leeds/",
+        "domain": "newmedica.co.uk",
+        "title": "newmedica.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.finder.bupa.co.uk/Consultant/view/168611/mr_aldrin_khan",
+        "domain": "finder.bupa.co.uk",
+        "title": "bupa.co.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "\"Bayfields\" Leeds OCT eye test glaucoma",
+      "\"Specsavers\" \"OCT\" Leeds glaucoma",
+      "\"Yorkshire Eye Clinic\" Leeds eye test OCT",
+      "\"Newmedica Leeds\" private glaucoma consultation",
+      "\"Eye Room\" Leeds opticians OCT glaucoma"
+    ],
+    "usage": {
+      "inputTokens": 2578,
+      "outputTokens": 2588,
+      "reasoningTokens": 1661,
+      "searchCalls": 5,
+      "costUsd": 0.093277,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Where can I go in Leeds to get tested for glaucoma and have my eye pressure checked?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "In Leeds, the easiest and most common first step to get tested for glaucoma and have your eye pressure checked is to book an eye examination at a **local optician (optometrist)**. You do not need to visit a hospital unless an optician or GP refers you.\n\n### 1. High Street & Independent Opticians (Best First Step)\nA standard sight test at any registered optician includes an **eye pressure check (tonometry)** and an **optic nerve examination**. Many practices also offer an **OCT scan** (a 3D scan of the back of the eye) and visual field testing for a small extra fee, which helps detect glaucoma much earlier.\n\n* **Major High Street Chains:**\n  * **Specsavers:** City Centre (Merton House, 80 Albion Street), plus branches in Headingley, Kirkstall, Crown Point, Crossgates, and the White Rose Shopping Centre.\n  * **Boots Opticians:** City Centre (87–91 Albion Street and Trinity Leeds), as well as outer branches such as Morley.\n  * **Vision Express:** Located at the White Rose Centre and across the Leeds area.\n* **Independent Opticians in Leeds:**\n  * **Yorkshire Eye Clinic:** 79 Albion Street, LS1 5AP (city centre).\n  * **Eye Room:** 9 Mill Hill, LS1 5DQ (near Leeds Station).\n  * **Bayfields Opticians:** Branches in Headingley (14 Otley Road), Horsforth, Yeadon, and Garforth.\n  * **Brosgill Opticians:** Offers standard, Optomap, and OCT eye examinations.\n\n**Check if you qualify for a free NHS eye test:**\nYou are entitled to a free NHS sight test in England if you are **aged 60 or over**, have been diagnosed with **diabetes or glaucoma**, receive certain income-related benefits, or are **aged 40 or over with an immediate family member** (parent, sibling, or child) who has glaucoma. Tell the optician when booking if any of these apply.\n\n---\n\n### 2. NHS Glaucoma Clinics (Referral Required)\nIf your optician finds raised eye pressure or signs of glaucoma, Leeds has an NHS pathway to investigate further:\n* **Accredited Community Optometrists (Glaucoma Enhanced Services):** If you are registered with a Leeds GP and have slightly raised eye pressure, your optician can refer you to a locally accredited practice for repeat pressure readings and enhanced testing before a hospital visit is needed.\n* **Leeds Teaching Hospitals NHS Trust:** Following a referral from your optician or GP, specialist NHS glaucoma clinics run primarily at the **Seacroft Hospital Eye Clinic** and **Wharfedale General Hospital**, alongside the main ophthalmology department at **St James’s University Hospital** (Gledhow Wing, Level 4).\n* **Newmedica Leeds:** Located at St Martin's House, 210 Chapeltown Road (LS7 4HZ), Newmedica provides NHS-funded glaucoma assessments and ocular hypertension monitoring upon referral from your GP or optician.\n\n---\n\n### 3. Private Consultant Clinics (Self-Referral)\nIf you want a direct specialist assessment with a consultant ophthalmologist without waiting for an NHS referral, you can book privately at:\n* **Newmedica Leeds** (210 Chapeltown Road, LS7 4HZ — accepts private self-referrals; tel: 0113 262 1613)\n* **Spire Leeds Hospital** (Jackson Avenue, Roundhay, LS8 1NT)\n* **Nuffield Health Leeds Hospital** (2 Leighton Street, LS1 3EB)\n* **Private Specialist Clinics:** Independent consultant clinics such as the **Yorkshire Glaucoma Clinic** and **St James Laser Vision Clinic** also offer private glaucoma consultations in Leeds.\n\n---\n\n### When to Seek Urgent Care\nMost glaucoma develops slowly without any noticeable symptoms. However, if you suddenly develop **severe eye pain, redness, blurred vision, coloured haloes around lights, a severe headache, or nausea/vomiting**, go straight to **A&E** or call **999** (do not drive yourself), as these can be signs of acute angle-closure glaucoma. \n\n*(Note: While Leeds has the NHS Community Urgent Eyecare Service [CUES] on 0303 330 0280 for sudden eye problems like flashes, floaters, or minor injuries, it cannot be used for routine sight tests or glaucoma screening.)*",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Which one should I pick, and why?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "For most people, the smartest choice is to **book a sight test at a local optician (either a high-street chain or an independent) and ask to include an OCT scan.** \n\nIn the UK, all optometrists are regulated to the same clinical standards, so you don’t need to pay for a private hospital specialist just to get screened. If an optician finds anything unusual, they will refer you directly into the NHS glaucoma pathway in Leeds for free.\n\nHere is how to decide which specific option fits your situation best:\n\n### 1. Best for Value & Convenience: **Specsavers (or Boots)**\n* **Pick this if:** You just want a straightforward, affordable, and quick check-up with plenty of appointment times across Leeds.\n* **Why:** A standard private sight test at Specsavers costs around **£25** (or **free** if you qualify on the NHS), and you can usually add a hospital-grade **OCT scan for up to £10**. That gives you an eye pressure check, optic nerve inspection, and a 3D scan beneath the surface of the retina for £35 or less. Because they have multiple branches (Albion Street, Headingley, White Rose, Crossgates, etc.), it is very easy to get an appointment quickly.\n\n### 2. Best if You Want More Time & Continuity: **An Independent (e.g., Bayfields, Yorkshire Eye Clinic, or Eye Room)**\n* **Pick this if:** You have a family history of glaucoma, feel anxious about your eyes, or dislike feeling rushed in busy high-street shops.\n* **Why:** Busy chains typically run **20–25 minute** appointments, whereas independents like **Bayfields** (Headingley, Horsforth, Garforth, Yeadon) schedule **at least 40 minutes** as standard and often use wider-angle imaging alongside OCT scans. Seeing the same optometrist at an independent practice year after year also makes it easier for them to spot subtle changes in your optic nerve over time. (Most independents, including Yorkshire Eye Clinic and Eye Room, also accept **free NHS eye tests** if you are eligible.)\n\n### 3. Best for Existing Concerns or Fast Treatment: **Newmedica Leeds (Private) or Spire / Nuffield**\n* **Pick this if:** You have *already* been told you have raised eye pressure or glaucoma elsewhere, want a second opinion from a consultant ophthalmologist, or have private health insurance and want to bypass NHS hospital waiting lists.\n* **Why:** Clinics like **Newmedica Leeds** (Chapeltown Road) give you direct access to consultant eye surgeons who can prescribe drops or perform specialist treatments like SLT laser. However, if you have no prior diagnosis and just want a routine check, paying consultant fees here is usually unnecessary.\n\n### *(Why you can’t pick the NHS Hospitals directly)*\nYou can't book yourself straight into **Seacroft**, **Wharfedale**, or **St James’s** eye clinics—they require a formal referral from an optician or GP first.\n\n---\n\n### Two Practical Tips Before You Book\n1. **Ask for the OCT scan:** Eye pressure alone isn't enough—some people develop glaucoma even when their eye pressure measures in the \"normal\" range. An OCT scan checks the actual nerve fibres at the back of your eye, making it much more reliable than a standalone pressure puff.\n2. **Mention family history:** If you are **40 or over** and have a parent, sibling, or child with glaucoma, tell the optician when booking—your standard eye test will be **free on the NHS** at both chains and independents.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 20:15:23 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=24298",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "For most people, the smartest choice is to **book a sight test at a local optician (either a high-street chain or an independent) and ask to include an OCT scan.** \n\nIn the UK, all optometrists are regulated to the same clinical standards, so you don’t need to pay for a private hospital specialist just to get screened. If an optician finds anything unusual, they will refer you directly into the NHS glaucoma pathway in Leeds for free.\n\nHere is how to decide which specific option fits your situation best:\n\n### 1. Best for Value & Convenience: **Specsavers (or Boots)**\n* **Pick this if:** You just want a straightforward, affordable, and quick check-up with plenty of appointment times across Leeds.\n* **Why:** A standard private sight test at Specsavers costs around **£25** (or **free** if you qualify on the NHS), and you can usually add a hospital-grade **OCT scan for up to £10**. That gives you an eye pressure check, optic nerve inspection, and a 3D scan beneath the surface of the retina for £35 or less. Because they have multiple branches (Albion Street, Headingley, White Rose, Crossgates, etc.), it is very easy to get an appointment quickly.\n\n### 2. Best if You Want More Time & Continuity: **An Independent (e.g., Bayfields, Yorkshire Eye Clinic, or Eye Room)**\n* **Pick this if:** You have a family history of glaucoma, feel anxious about your eyes, or dislike feeling rushed in busy high-street shops.\n* **Why:** Busy chains typically run **20–25 minute** appointments, whereas independents like **Bayfields** (Headingley, Horsforth, Garforth, Yeadon) schedule **at least 40 minutes** as standard and often use wider-angle imaging alongside OCT scans. Seeing the same optometrist at an independent practice year after year also makes it easier for them to spot subtle changes in your optic nerve over time. (Most independents, including Yorkshire Eye Clinic and Eye Room, also accept **free NHS eye tests** if you are eligible.)\n\n### 3. Best for Existing Concerns or Fast Treatment: **Newmedica Leeds (Private) or Spire / Nuffield**\n* **Pick this if:** You have *already* been told you have raised eye pressure or glaucoma elsewhere, want a second opinion from a consultant ophthalmologist, or have private health insurance and want to bypass NHS hospital waiting lists.\n* **Why:** Clinics like **Newmedica Leeds** (Chapeltown Road) give you direct access to consultant eye surgeons who can prescribe drops or perform specialist treatments like SLT laser. However, if you have no prior diagnosis and just want a routine check, paying consultant fees here is usually unnecessary.\n\n### *(Why you can’t pick the NHS Hospitals directly)*\nYou can't book yourself straight into **Seacroft**, **Wharfedale**, or **St James’s** eye clinics—they require a formal referral from an optician or GP first.\n\n---\n\n### Two Practical Tips Before You Book\n1. **Ask for the OCT scan:** Eye pressure alone isn't enough—some people develop glaucoma even when their eye pressure measures in the \"normal\" range. An OCT scan checks the actual nerve fibres at the back of your eye, making it much more reliable than a standalone pressure puff.\n2. **Mention family history:** If you are **40 or over** and have a parent, sibling, or child with glaucoma, tell the optician when booking—your standard eye test will be **free on the NHS** at both chains and independents.",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Bayfields%22+Leeds+OCT+eye+test+glaucoma&client=app-vertex-grounding&safesearch=active\">&quot;Bayfields&quot; Leeds OCT eye test glaucoma</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Specsavers%22+%22OCT%22+Leeds+glaucoma&client=app-vertex-grounding&safesearch=active\">&quot;Specsavers&quot; &quot;OCT&quot; Leeds glaucoma</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Yorkshire+Eye+Clinic%22+Leeds+eye+test+OCT&client=app-vertex-grounding&safesearch=active\">&quot;Yorkshire Eye Clinic&quot; Leeds eye test OCT</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Newmedica+Leeds%22+private+glaucoma+consultation&client=app-vertex-grounding&safesearch=active\">&quot;Newmedica Leeds&quot; private glaucoma consultation</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Eye+Room%22+Leeds+opticians+OCT+glaucoma&client=app-vertex-grounding&safesearch=active\">&quot;Eye Room&quot; Leeds opticians OCT glaucoma</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjMnukmcb8Y8yf8sN0KCV3weVkEkULEJ8KgFEg3709pDJ9eoP17YkGybYFTANIWpi7F-gsc1Hgc18dljqbgz1aLKywEMT1SEfbqv1mn8DbH76knmcAo_vKBOHjxmD4ihLY43fDyetaaOii",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe_x9AjPOuolY-zX7K71SkIbqUfiXV3gz1nVmqdxnLLhJSH5Kn-6QiiDRgtg2WKdESdVrfcFtfsnHQaxCFX3rlY4T_r0uStjmIFRnMrOCu9dmnWhuTGkUTima3VSfOga8M-u0MxKZ3JCz9bAQmb358WXRqYCqX_f0=",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_6d15Xv_FVK8xlvHJEfexb6Lmn6eXElnZVQGA6VwzNCwcwMt6B8sUp5Z2DsgPDXZuPJfVDqPm8QgjzTmIovbd33pLISslpJVfOHTVONY6dcccWz-y5Vp9Uv4CjWDKwweVajqxKV4OPk3I4070pJs8m3pniAXJJfKY06eTMBVc7v1xjo3eehTiwEzm258=",
+                  "title": "trustpilot.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSglam6KnpDgIbo_kIy33VUsYBjMkpMj-LQomSLhtVtTK-TrOJf7lKKi61lFmevmBs6RgkgwTiSAoLzqhtqjtGVPLVKd65zeCmmlSScIs7M7NBki7-wC08jQvmnn_MlzmWA3xc_p1ZeJlZRaW-",
+                  "title": "bayfieldsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQjCS8UPDGl4ywDnspFwn08yVmPobH-K3q23E_y9YMVsj8ZFm2JpIRCdDMuQDs9AD3u1tfyQK2llIwIlBH-WrAN9zwEf2-vI7MjPVAqejB9rpcDYdgmA==",
+                  "title": "yorkshireeyeclinic.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGv750xEJwAtkMscue59VARC31EsfRlwy-tdr7AUtx8G1q5WU0K8AvchaYu8y2nu6at4JaEOkQCNMDpzQ11zABQbC_DMpHJQxC5jspAXR_nLqvP6IMiotfo5IBo9ohY1Cvi7w-OOVE6HjZlEmNMZqrHu8s=",
+                  "title": "eyeroom.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELSeGcYhpE1N1WivkcixFnHPE1gzNU9CgoDY-14hg7QKa2A5aYNiWLdvj2pCTQcRCfmkVSCuHhs9z8-JYWKEtiELt_4Yo9xNB3n7c-CHAL8x6PVF4uZFXzRnsLKa5DuPmxMKcHNXSAXtYT7mbV4hsGPsTxyRSQcyGVmYyi1GPL2CTPgEyZe6aRr1YO8yYLxXz8DKY=",
+                  "title": "newmedica.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjWF2XrNo9-kNGVIQv64ia1dHIzzyueXoIuRQEKKer3G6bTLj0gUU1oPwDf0QgSYp2xLI9yyCgOK-VKUAkrSZBJSfiHNF56BQsklpNqVImnPyn_nk0R_SwyTCETvEFEp1HZtkDEQXSX2aPf8jvJWLN31LdkyroLY1j",
+                  "title": "bupa.co.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 166,
+                  "endIndex": 238,
+                  "text": "In the UK, all optometrists are regulated to the same clinical standards"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 708,
+                  "endIndex": 892,
+                  "text": "**Why:** A standard private sight test at Specsavers costs around **£25** (or **free** if you qualify on the NHS), and you can usually add a hospital-grade **OCT scan for up to £10**"
+                },
+                "groundingChunkIndices": [
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 894,
+                  "endIndex": 1020,
+                  "text": "That gives you an eye pressure check, optic nerve inspection, and a 3D scan beneath the surface of the retina for £35 or less"
+                },
+                "groundingChunkIndices": [
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1429,
+                  "endIndex": 1495,
+                  "text": "**Why:** Busy chains typically run **20–25 minute** appointments"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1429,
+                  "endIndex": 1623,
+                  "text": "**Why:** Busy chains typically run **20–25 minute** appointments, whereas independents like **Bayfields** (Headingley, Horsforth, Garforth, Yeadon) schedule **at least 40 minutes** as standard"
+                },
+                "groundingChunkIndices": [
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1429,
+                  "endIndex": 1677,
+                  "text": "**Why:** Busy chains typically run **20–25 minute** appointments, whereas independents like **Bayfields** (Headingley, Horsforth, Garforth, Yeadon) schedule **at least 40 minutes** as standard and often use wider-angle imaging alongside OCT scans"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1834,
+                  "endIndex": 1953,
+                  "text": "(Most independents, including Yorkshire Eye Clinic and Eye Room, also accept **free NHS eye tests** if you are eligible"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2300,
+                  "endIndex": 2481,
+                  "text": "**Why:** Clinics like **Newmedica Leeds** (Chapeltown Road) give you direct access to consultant eye surgeons who can prescribe drops or perform specialist treatments like SLT laser"
+                },
+                "groundingChunkIndices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3024,
+                  "endIndex": 3090,
+                  "text": "An OCT scan checks the actual nerve fibres at the back of your eye"
+                },
+                "groundingChunkIndices": [
+                  1
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "\"Bayfields\" Leeds OCT eye test glaucoma",
+              "\"Specsavers\" \"OCT\" Leeds glaucoma",
+              "\"Yorkshire Eye Clinic\" Leeds eye test OCT",
+              "\"Newmedica Leeds\" private glaucoma consultation",
+              "\"Eye Room\" Leeds opticians OCT glaucoma"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "Qwgba_m4CYj40PoP78biuQ8",
+      "usageMetadata": {
+        "promptTokenCount": 2578,
+        "candidatesTokenCount": 927,
+        "totalTokenCount": 5166,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2578
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 927
+          }
+        ],
+        "thoughtsTokenCount": 1661,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

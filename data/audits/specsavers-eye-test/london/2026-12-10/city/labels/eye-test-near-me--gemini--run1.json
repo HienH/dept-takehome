@@ -1,0 +1,48 @@
+{
+  "answerId": "eye-test-near-me--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:44+00:00",
+  "usage": {
+    "inputTokens": 2430,
+    "outputTokens": 521,
+    "reasoningTokens": 353,
+    "searchCalls": 0,
+    "costUsd": 0.01007,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "search by postcode for local practices, including those offering free NHS-funded sight tests if you're eligible",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "usually the cheapest high-street option",
+        "most London branches",
+        "standard private eye test typically £25",
+        "frequent 2-for-1 glasses deals",
+        "straightforward, affordable check-up"
+      ]
+    }
+  }
+}

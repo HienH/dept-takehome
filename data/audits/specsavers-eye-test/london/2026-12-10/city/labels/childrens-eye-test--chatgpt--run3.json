@@ -1,0 +1,60 @@
+{
+  "answerId": "childrens-eye-test--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:14:56+00:00",
+  "usage": {
+    "inputTokens": 1586,
+    "outputTokens": 252,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.005692,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Eye Emporium"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Specsavers offers online booking for children’s tests",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "you can also book at a local Boots Opticians",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Eye Emporium advertises children’s tests at branches including Acton, Bethnal Green, Stratford and Wandsworth",
+          "kind": "service",
+          "business": "Eye Emporium",
+          "aboutBrand": false
+        },
+        {
+          "text": "NHS sight tests are free for children under 16, and for 16–18-year-olds in full-time education",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

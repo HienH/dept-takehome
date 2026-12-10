@@ -1,0 +1,91 @@
+{
+  "answerId": "eye-test-appointment--chatgpt--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:40+00:00",
+  "usage": {
+    "inputTokens": 1745,
+    "outputTokens": 1021,
+    "reasoningTokens": 549,
+    "searchCalls": 0,
+    "costUsd": 0.0137,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers, Albion Street",
+        "Boots Opticians, Trinity Leeds",
+        "Yorkshire Eye Clinic",
+        "Vision Express, Trinity Leeds",
+        "Vision Express at White Rose"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Open until 7:30pm today",
+          "kind": "hours",
+          "business": "Specsavers, Albion Street",
+          "aboutBrand": true
+        },
+        {
+          "text": "online booking is available",
+          "kind": "service",
+          "business": "Specsavers, Albion Street",
+          "aboutBrand": true
+        },
+        {
+          "text": "Open until 7pm today",
+          "kind": "hours",
+          "business": "Boots Opticians, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "with online booking",
+          "kind": "service",
+          "business": "Boots Opticians, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "It takes NHS and private patients",
+          "kind": "service",
+          "business": "Yorkshire Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "has an online booking form",
+          "kind": "service",
+          "business": "Yorkshire Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Online booking is available",
+          "kind": "service",
+          "business": "Vision Express, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "is listed as open until 8pm today",
+          "kind": "hours",
+          "business": "Vision Express at White Rose",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers on Albion Street",
+      "pickIsBrand": true,
+      "reasons": [
+        "central location",
+        "takes bookings by phone",
+        "open until 7:30pm today, later than nearby Boots and Vision Express branches",
+        "practical first try for a same-day slot"
+      ]
+    }
+  }
+}

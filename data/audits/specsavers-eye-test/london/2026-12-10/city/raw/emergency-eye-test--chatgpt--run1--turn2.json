@@ -1,0 +1,164 @@
+{
+  "answerId": "emergency-eye-test--chatgpt--run1",
+  "questionId": "emergency-eye-test",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:07:48+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**Pick Moorfields Eye Hospital A&E now**—it’s a 24-hour service specifically for eye emergencies, so it’s the most direct option for sudden soreness and blurred vision. Go to **162 City Road, EC1V 2PD**; call **020 7253 3411** if you need directions or to check the best route, but don’t delay getting help. \n\nIf you’ve suddenly lost vision, have severe pain, or can’t travel safely, **call 999**. Don’t drive yourself. ",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 13552,
+      "outputTokens": 290,
+      "reasoningTokens": 137,
+      "searchCalls": 0,
+      "costUsd": 0.001324645,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_02243b6c238cd3a5006b1af8803a8087d09a9697e934bab6ad"
+    },
+    "raw": {
+      "id": "resp_02243b6c238cd3a5006b1af8803a8087d09a9697e934bab6ad",
+      "object": "response",
+      "created_at": 1796929664,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929667,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_02243b6c238cd3a5006b1af8815a7887d093a95cb783adef78",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGviEjQu60IQs30JHCRO_qc8aGdiOpeTVvAfsRt-4YXF242yIHKNFnEBuoSJHvB9IM13jJXeQZ5x0rqL3stMkBwCSN686veXUk_iR0ycvSxrWaY3nDCEXtpSLyKCqI7-98iN3Xsyw6qCFTJ48xNbIYYMydPBOCAwmlXCl3x4udKI5LCTLikXe3XeBYwcDQ1yzrxKJYWOHNT0bYlxPVZWBhj65yzv8-sKNhBbuC0Rcn3PQnYAq0ap-ntIrfB3bVW7TfRU6J-NvDRbURXW6cXNUwpTJRnTt_fGfgat2eSJZuKYxDPTIZr0tYA3CXZmj9-ce_2wnAxY3Yf5UVFU7MrlVgsbJthUAmScps15FhmBqIF-i49lG51oBWtXZNEACCyPwmaIuGyyXM_oARwUJbRUTv9fB4Sc4MW_KXWt3_uGhyBKvvMbvISYXsfXye3elVbfBE8qPJs_65xDE1H04_SKF0a-MTF5VHonPzgLAzz0DnDfDzIE4-CoPUw8495jl4633UtmJgb6aw0icl9pDK9BrZvyWA3mktJEbf0desjxrVgCN3c07fuOO2ZHdFxe_gXx6V01C9ffOzcdMYhQRi0La-aLhBkkm9qvuuH7lXKBNo0p8SJ_7SVapdqg1oBZF2qPK9j1cMRkojXPFzAdryR0Jkw23aLgIzICwx-227SadsvneXDM3e6vPABOhO8esoQVMDLhUnNidXAH2kMAfuEMYcO5CmAU_2uvhMd5wAtQSmfm4Ty5vhXYuuZangd5ANEso3Tvs1mnTd0_phDbCdfx_DGFaztbgyKFBaYZFkGOSQJfwdWT8o6UalHEAs6dkME-kJh3Z4CfylHMmanR5RXBrwBoOFw7rPfPQA6tWA88u49sCQ5bl08y68FCDoaaIz5NzUX92ebEG6oBz91xy1b_byzxE8lT97D2dLDz8qETxvV6YNg2eT0GDD24OMVlL4uC_GNfbSzcvD472M_fdzouLXTC8ThyM2tl06oiTWCD943qBQ2HsmBed5eGjEfBk3K2B7wBXbrTJe4kVijM4IgM-Uwqucjb3sbpUULjtoLQ0bWZvvPeed5KVDevF4Jf0kwd3cwC_1L6ng-HMQgaXkDec0Z_TT30RJ3Iq_0jiBZmmgdi-TimIc_9lzN1wBdJGV0BfZm7Aqv5NxpyERRp-3BskfspyH0S-GiCVVlMnt66XjUUiWUB0rUNU5rr-TX_HorT3fXJ1XCorAFsVbEc4QH4oDjgUXmKsUxIVcnTHLLf_H5byuaKHpTub8ShJpNfO_Ut00plGWqW7wzR1x4Whc3eYgLLZUeFE5qF40E-sOotL9nVzoHJ7jnheAK9fEz1lrfZQUjtuWriYypM6vFGexHCmh6OrWyioR7iqH_RSRhmziYmxS9IjI1O2xIEp0YNKO2uIrs9kUN7hxPTYS6sOBOkiiu1X5dNnPq6xI0DdNte6T6qvnACbLvJHUbXsw8qXK8Bf-osWwPlAtKhSS50EIjT7h9uKDoBHiMzf4KBXzcRqBkUJA77yQqgxtbtqAEDPcR26t2muxFZfMjBGo-y5RjDXFAg4WPpmbd2YlBLCAXI56CNRfTQQ6taJtNufKs3aAbHqok0FVeQx5CFrDESZ3KTkWAEkcvdhk8NCn06fTHckPuEt9HMxQQenbbt7nhqT-ZLKV6vWPHhneDaje-O56BuOJWhZtT3qNYzsLDv82ESwEba53WJY1VWKNVVL7sDuXnL816xv8pwquiBzh-5bV2Lk3CU4dqkl6hvns5KrxnptPxKSfjxy8L6LIw6_FWwz0WxB5_JxvfHY3C5LUNEVf6CCvShVrWO-k1OXEe-eVlq7sLYN3di1t5w4OuL50RLTY0lm0OCcIuVDquxu8HZb33bCeY6qWIrseTEz_hPL6yn5L_45jjGnfpXMxljDQPqsP9T51Hn7ia1Towk4UTq6ncmu_oWyULFDmMbuUtJOB7wF0EB8MytYBXXt3niAezmbeOfJfTGtpGCJrK-FwAIHHcYYtfX-CD3IVjBGvBcXXdi3CVztqaDleTMOgu3XsPBCVIHWKCV-dJKZPIAwgOCmXyKM6ajqpdelkU-vCQiT688Pt4UZ1fXgQpEsqK5tAhd-Qb2F2LogmyJpwncRIWoY6P1HLiBaxC83XIFwKcUrdfRZPZFlQSzWdRlh7HF56WfTwU1OVdTD9Nm4mZcAQthqISvBKhNFSRxnV9_afw09rQcqN3DuL9KP71wcO00bNI5kpdYG6NUJa1FpR_5Mwtmeqm2X1InEIr9UnNjWEUa83VgxsdPRrZe0h4JMZwvzj9GWr-xshc570lpXfUfxFuanGih7ZuG9CeMvCdlvYdM2CGOICf8jC9YEOaD_t4qEkRrj-HZU0mSR5V8-7B-FuUi06-GjVPfw21705-9Y59Pa1_qMtGvUKHk3suAyy5RaHsj4rrWPjaP9HL8mkoJB4D_7deWmEgbt4BtS6-LJvhw1Yj6eWBxfGF2dxTAL_NOYOy8cPOcXMOFm0eiBiu-XPd5j0AjlUcwiUwrsKCSXLWeFbJUVgSbgKdCzT_X7D-nobdS4K9ispwjllYkRuy1o-E2vBX3OoznTDbKl00RW-zr2c93uvvSK22rCtqo5mmFK0uLkrhQWe8fwgBUF1MUHy7sYg_zqo79PJyBnC7gtVEvPAJ68VRcYAeGMMzU2A82HjvuKbojyTAc5H3QE-fOWWiLHt7NBk5_121RwYitmHMXVVNmn-GI3wEMYjixJPNjF1nvG8s-F-vx3OkZliRdsljzGPFfTLjPUxFgKDskJrw2mxOa8Oo8pmF9tr2_AmGRoNyP_EjD4htlvAeHZ8sX_LPiNUI66XCLYmMxxagYo6mciJJQQ4UU6PdUQssFTA3SdHSk4z8D9xJQZBoM7IpCOqFRMyvr4eVxhfQaIzKgeBv0DVUxuauMXWyS-kBtGR26chuYhOZh5S2ot-Y2RJtsiGPrhnpPE-E3v2v24XHHJJcPMSgESqSOYzIdULZuWmhEtk3hk2AcQ7Hlejg4tgVKuRCuHrev3G89xKNiMBiiu8zgMd2LD59Tyi1PZRypMv8sxfvXXe2MgdmJjsv98nGS5T31dadUtcna6ctBZHxhMMzYZewwGFoL8-DsEl6H_RgrJa3-ZQE1l7ofZcp1hyWDdWvHES7Q5cf-fKJTOxFlfS3-jsqzzrGeVdqfcgTWpVWMssLR9wGI7qA8GeMsZjslAC8kHCIRBzMRf284sFgdmcdXWW12Wd4Ov4pB3NNx9VH22h98th7ARVtHwpxoZZq1wm6vUk5UwAoZEFRPQtPPA63BZTHyKLq6bn65O3BSXQrZdqJeZJJZp8N5Y61pAwwgK6e7S9iUiP1x0rOmff9t8YUojNmuk743M2VtsDVYVt6eBXWB68ixb3Iu7witMq8mqY7Hc86WyfkFgXV_nttwh5oAAJDUE2AExv3glgzePTq9Q2Uu_t_C-HAeGWfOZqTnvexnfwHoeTsOXrdhsGH8nTORalEy6t8vH9v4gFElbU-7FNnQRbC3TpnUnRtHDAZM5jAp4qEWqZz1a0fIWntXFuPMGogxGGFtkpxFONpra7lyFvYcmSklaRq8m0VEvTgZ7a0lr_4vw3tpcUdaY16Bl76LJEpraflBmoB3wCvujmllUvL89QYkIkV8KtwGYvCGK5IkiyRSbHcmK3aGE3jldMrs0_X2IrmO83lpqKT2OFhT2ttXIoLk_RJjJ3fd0aJqOln-Q6MHJQ5pNJJzhVY9z_st4W-3sknXL0lQ8popRCvBtPHL1aFYDgJc_4wSMBL4LvUW0E-EUd7L0I3-F499OVB4SmRDSiBtPMSs9ayV9k9O57JvedNRLxljV3Nne49ej8pe4_QG69puoFg-7gDt4mZGQMqHZp6051Q3PXMgfiO1kVe30UG6MIJPDXW0L0Bc_aOVJgse4Ael7Q1t5t-PQ2OAp6cb7_Ayw-2Fk2m_V8TMftGuyK07JKaYaA_47E6Dhv2knqjhi8aa2Dg86-stzBYg7YzCGxMbkET-VF3HLrbbNzsEwYJwsODaRNpB-sCHFTNiHWHzZSb7mZ8nhwWf-0R-PsCbzrW8TdO1E2t442oKXRAxLcCJ8PFqasQQDvpdW3hZDBqMwyMqYl7wcBA22xerElyj3w9hCJ5u3DMUhyhN_UC0sq8--2wxdwLX835fO1Y3FpvaeOtiUyrbPmFGzpSnbgE2a3YUvFZBjQiF0lznc1J3kkZs_YSUhhBgJFzllTuYbdUlcEidXK8Y5MZY98_JkixSyomAcragEzY7Bi5Vo7GHQNSpM6f8S2ThJopgq_JMyu_1zYf-9IBorJA8fvNfUXQYi2_EA49edJmco4pwOvoMbSvlDJ0Ski4JV1nNw0w88g3O2rfrqxNmbV-v_7X0niA7i4wpFS_RhnpdIyVTLW1vksFb-HYRbxMLzMFxCRMBZbXvBsma0X7PhKevAIeM4fxntBnI3SkqsFlyeUqWsbxE6v5eEhnTUtLEsp1mustBMOWEZJJMT4g==",
+          "summary": []
+        },
+        {
+          "id": "msg_02243b6c238cd3a5006b1af882277087d091b614a92f56ccb8",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "**Pick Moorfields Eye Hospital A&E now**—it’s a 24-hour service specifically for eye emergencies, so it’s the most direct option for sudden soreness and blurred vision. Go to **162 City Road, EC1V 2PD**; call **020 7253 3411** if you need directions or to check the best route, but don’t delay getting help. \n\nIf you’ve suddenly lost vision, have severe pain, or can’t travel safely, **call 999**. Don’t drive yourself. "
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_02243b6c238cd3a5006b1af87763b087d0b421cc2e5df057a6",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 13552,
+        "input_tokens_details": {
+          "cache_write_tokens": 9077,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 9077
+          },
+          "cached_tokens": 4472
+        },
+        "output_tokens": 290,
+        "output_tokens_details": {
+          "reasoning_tokens": 137
+        },
+        "total_tokens": 13842
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**Pick Moorfields Eye Hospital A&E now**—it’s a 24-hour service specifically for eye emergencies, so it’s the most direct option for sudden soreness and blurred vision. Go to **162 City Road, EC1V 2PD**; call **020 7253 3411** if you need directions or to check the best route, but don’t delay getting help. \n\nIf you’ve suddenly lost vision, have severe pain, or can’t travel safely, **call 999**. Don’t drive yourself. "
+    }
+  }
+}

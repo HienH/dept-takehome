@@ -1,0 +1,71 @@
+{
+  "answerId": "childrens-eye-test--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:14:55+00:00",
+  "usage": {
+    "inputTokens": 1821,
+    "outputTokens": 347,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.007112,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "The Sight Centre",
+        "Eyes London",
+        "Sight Care"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "In England, sight tests are free on the NHS for children under 16, and for 16–18-year-olds in full-time education.",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Book online with Specsavers; it offers children's appointments at its local stores.",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "NHS-listed examples include The Sight Centre, Deptford (020 8691 5500)",
+          "kind": "service",
+          "business": "The Sight Centre",
+          "aboutBrand": false
+        },
+        {
+          "text": "Eyes London, Roman Road (020 8980 3872)",
+          "kind": "service",
+          "business": "Eyes London",
+          "aboutBrand": false
+        },
+        {
+          "text": "Sight Care, Oxford Street (020 7434 2385)",
+          "kind": "service",
+          "business": "Sight Care",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "easy default",
+        "lets you book children's tests online",
+        "convenience recommendation, not claimed to be clinically better than other opticians"
+      ]
+    }
+  }
+}

@@ -1,0 +1,830 @@
+{
+  "answerId": "contact-lens-exam--gemini--run1",
+  "questionId": "contact-lens-exam",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:06:35+00:00",
+  "prompt": "Where can I book a contact lens exam in Leeds that includes a fitting and check-up?",
+  "attempts": 1,
+  "reply": {
+    "text": "In Leeds, you can book a contact lens exam (which includes a fitting and follow-up check-up) at both major high street chains and independent opticians. \n\n### Before You Book: How UK Appointments Work\nIn the UK, a **routine eye test (sight test)** and a **contact lens fitting/check-up** are typically booked as two separate appointments (though most practices can schedule them back-to-back):\n* **If you haven't had an eye test in the last 2 years:** Book both an eye exam and a contact lens assessment/fitting.\n* **If you have a recent glasses prescription:** You only need a contact lens fitting/check-up (bring a copy of your recent prescription with you).\n* **When booking**, specify whether you are a **first-time wearer** (which includes lens measurements, trial lenses, insertion/removal training, and a follow-up check) or an **existing wearer** needing an updated fit and health check.\n\n---\n\n### High Street Opticians (Easy Online Booking & Trial Schemes)\nHigh street chains are ideal if you want quick online booking, free lens trials, or monthly direct-debit plans that cover regular check-ups:\n\n* **Specsavers** – Offers contact lens consultations, free trials, and ongoing aftercare checks.\n  * *City Centre:* Unit 3, Merton House, 80 Albion Street, LS1 6AD\n  * *Other Leeds locations:* Headingley (Otley Road), Crown Point, Kirkstall, White Rose Shopping Centre, and Crossgates.\n* **Boots Opticians** – Offers contact lens assessments, free trials, and follow-up aftercare.\n  * *City Centre:* 87–91 Albion Street, LS1 6AG, and Trinity Leeds (347–348 Albion Arcade, LS1 5AT).\n* **Vision Express** – Provides contact lens fittings, free trials, and care plans with regular check-ups.\n  * *City Centre:* Trinity Leeds Shopping Centre (2nd Floor, 312 Albion Street), plus branches at White Rose Centre and Tesco Seacroft.\n* **Optical Express** – Offers contact lens fittings and aftercare appointments in the city centre.\n  * *City Centre:* King Street (near City Square and the train station).\n\n---\n\n### Independent & Specialist Opticians (Longer Appointments & Complex Prescriptions)\nIf you prefer more personalised appointment times, niche lens brands, or need specialist fittings (such as multifocals, toric lenses for high astigmatism, or Ortho-K), consider an independent Leeds practice:\n\n* **Eye Room** *(City Centre – 9 Mill Hill, LS1 5DQ)*: A well-regarded independent practice right near Leeds railway station offering comprehensive eye exams, bespoke contact lens fittings, and follow-up check-ups (you can book online without paying upfront).\n* **Yorkshire Eye Clinic** *(City Centre – 79 Albion Street, LS1 5AP)*: Offers full eye screenings alongside dedicated contact lens check-up appointments, with evening and weekend hours.\n* **David H Myers Opticians** *(City Centre – 72–74 Albion Street, LS1 6AD)*: Independent city-centre practice offering advanced eye exams and contact lens fittings.\n* **Simon Falk Eyecare** *(Oakwood – 456 Roundhay Road, LS8 2HU)*: Features a dedicated contact lens specialist. Great for standard fittings as well as complex prescriptions (multifocals, scleral lenses, keratoconus, and overnight Ortho-K lenses).\n* **Bayfields Opticians & Audiologists** *(Headingley – 14 Otley Road, LS6 2AD; and Horsforth – 123 New Road Side, LS18 4QD)*: Offers longer 40–45 minute eye exams, contact lens trials/fittings, and specialist Ortho-K lenses.\n* **Daniel Hayton Opticians** *(Headingley – 10 North Lane, LS6 3HE; and Horsforth – 31 Town Street, LS18 5LJ)*: Family-run independent practice providing eye exams and contact lens services.\n\n*(Note: If you require contact lenses for a medical eye condition like keratoconus rather than standard vision correction, **Leeds Teaching Hospitals NHS Trust** at St. James's University Hospital runs a specialist Contact Lens Clinic, though this requires a hospital referral.)*",
+    "citations": [
+      {
+        "url": "https://www.eyetest.co.uk/locations/leeds",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://bellalense.com/blogs/contact-lenses/ultimate-guide-to-contact-lens-eye-tests-for-beginner",
+        "domain": "bellalense.com",
+        "title": "bellalense.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/help-and-faqs/do-i-need-an-eye-test-if-ive-been-for-a-contact-lens-check-up",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.contactlenses.co.uk/education/How-much-is-an-eye-test",
+        "domain": "contactlenses.co.uk",
+        "title": "contactlenses.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/contact-lenses",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/offers/try-contact-lenses-free",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.yorkshire.com/leeds/services/opticians/specsavers-leeds",
+        "domain": "yorkshire.com",
+        "title": "yorkshire.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/opticians-in-leeds",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.boots-uk.com/newsroom/news-item/boots-opticians-store-in-nottingham-victoria-centre-receives-exciting-new-makeover/",
+        "domain": "boots-uk.com",
+        "title": "boots-uk.com",
+        "resolved": true
+      },
+      {
+        "url": "https://st-enoch.com/directory/boots-opticians",
+        "domain": "st-enoch.com",
+        "title": "st-enoch.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/leeds-albion-street-ls1-6ag-3126",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.opticalexpress.co.uk/clinic-finder/north-of-england/leeds-king-street",
+        "domain": "opticalexpress.co.uk",
+        "title": "opticalexpress.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.falkleeds.co.uk/services/contact-lenses",
+        "domain": "falkleeds.co.uk",
+        "title": "falkleeds.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bayfieldsopticians.com/practices/headingley/",
+        "domain": "bayfieldsopticians.com",
+        "title": "bayfieldsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://towncentre.app/leeds/eye-room",
+        "domain": "towncentre.app",
+        "title": "towncentre.app",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyeroom.co.uk/pages/eye-test-leeds-city-centre",
+        "domain": "eyeroom.co.uk",
+        "title": "eyeroom.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyeroom.co.uk/blogs/news/eye-room-leeds-independent-opticians-that-care-about-you",
+        "domain": "eyeroom.co.uk",
+        "title": "eyeroom.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://yorkshireeyeclinic.co.uk/",
+        "domain": "yorkshireeyeclinic.co.uk",
+        "title": "yorkshireeyeclinic.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://davidhmyers.com/branch/leeds/",
+        "domain": "davidhmyers.com",
+        "title": "davidhmyers.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/services/service-directory/simon-falk-eyecare/N11006940",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.falkleeds.co.uk/services/contact-lenses",
+        "domain": "falkleeds.co.uk",
+        "title": "falkleeds.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://northleeds.mumbler.co.uk/healthcare-services-north-leeds/family-opticians-in-north-leeds/",
+        "domain": "northleeds.mumbler.co.uk",
+        "title": "mumbler.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://locations.coopervision.co.uk/leeds/leeds/gb-d25298-200/",
+        "domain": "locations.coopervision.co.uk",
+        "title": "coopervision.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.bayfieldsopticians.com/location/headingley",
+        "domain": "trustpilot.com",
+        "title": "trustpilot.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.opticianuk.co.uk/228/bayfields-opticians",
+        "domain": "opticianuk.co.uk",
+        "title": "opticianuk.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.opticiansup.co.uk/leeds",
+        "domain": "opticiansup.co.uk",
+        "title": "opticiansup.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.leedsth.nhs.uk/services/optometry/what-we-do/contact-lens-services/",
+        "domain": "leedsth.nhs.uk",
+        "title": "leedsth.nhs.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "\"Simon Falk Eyecare\" Leeds address",
+      "\"Eye Room\" Leeds address opticians",
+      "\"Specsavers\" contact lens assessment fitting check up UK",
+      "book contact lens exam fitting check up Leeds",
+      "\"Boots Opticians\" contact lens assessment fitting check up",
+      "opticians contact lens fitting Leeds city centre",
+      "\"Bayfields\" opticians Leeds contact lens",
+      "\"Specsavers\" Albion Street Leeds address"
+    ],
+    "usage": {
+      "inputTokens": 238,
+      "outputTokens": 2731,
+      "reasoningTokens": 1321,
+      "searchCalls": 8,
+      "costUsd": 0.1328395,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Where can I book a contact lens exam in Leeds that includes a fitting and check-up?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "In Leeds, you can book a contact lens exam (which includes a fitting and follow-up check-up) at both major high street chains and independent opticians. \n\n### Before You Book: How UK Appointments Work\nIn the UK, a **routine eye test (sight test)** and a **contact lens fitting/check-up** are typically booked as two separate appointments (though most practices can schedule them back-to-back):\n* **If you haven't had an eye test in the last 2 years:** Book both an eye exam and a contact lens assessment/fitting.\n* **If you have a recent glasses prescription:** You only need a contact lens fitting/check-up (bring a copy of your recent prescription with you).\n* **When booking**, specify whether you are a **first-time wearer** (which includes lens measurements, trial lenses, insertion/removal training, and a follow-up check) or an **existing wearer** needing an updated fit and health check.\n\n---\n\n### High Street Opticians (Easy Online Booking & Trial Schemes)\nHigh street chains are ideal if you want quick online booking, free lens trials, or monthly direct-debit plans that cover regular check-ups:\n\n* **Specsavers** – Offers contact lens consultations, free trials, and ongoing aftercare checks.\n  * *City Centre:* Unit 3, Merton House, 80 Albion Street, LS1 6AD\n  * *Other Leeds locations:* Headingley (Otley Road), Crown Point, Kirkstall, White Rose Shopping Centre, and Crossgates.\n* **Boots Opticians** – Offers contact lens assessments, free trials, and follow-up aftercare.\n  * *City Centre:* 87–91 Albion Street, LS1 6AG, and Trinity Leeds (347–348 Albion Arcade, LS1 5AT).\n* **Vision Express** – Provides contact lens fittings, free trials, and care plans with regular check-ups.\n  * *City Centre:* Trinity Leeds Shopping Centre (2nd Floor, 312 Albion Street), plus branches at White Rose Centre and Tesco Seacroft.\n* **Optical Express** – Offers contact lens fittings and aftercare appointments in the city centre.\n  * *City Centre:* King Street (near City Square and the train station).\n\n---\n\n### Independent & Specialist Opticians (Longer Appointments & Complex Prescriptions)\nIf you prefer more personalised appointment times, niche lens brands, or need specialist fittings (such as multifocals, toric lenses for high astigmatism, or Ortho-K), consider an independent Leeds practice:\n\n* **Eye Room** *(City Centre – 9 Mill Hill, LS1 5DQ)*: A well-regarded independent practice right near Leeds railway station offering comprehensive eye exams, bespoke contact lens fittings, and follow-up check-ups (you can book online without paying upfront).\n* **Yorkshire Eye Clinic** *(City Centre – 79 Albion Street, LS1 5AP)*: Offers full eye screenings alongside dedicated contact lens check-up appointments, with evening and weekend hours.\n* **David H Myers Opticians** *(City Centre – 72–74 Albion Street, LS1 6AD)*: Independent city-centre practice offering advanced eye exams and contact lens fittings.\n* **Simon Falk Eyecare** *(Oakwood – 456 Roundhay Road, LS8 2HU)*: Features a dedicated contact lens specialist. Great for standard fittings as well as complex prescriptions (multifocals, scleral lenses, keratoconus, and overnight Ortho-K lenses).\n* **Bayfields Opticians & Audiologists** *(Headingley – 14 Otley Road, LS6 2AD; and Horsforth – 123 New Road Side, LS18 4QD)*: Offers longer 40–45 minute eye exams, contact lens trials/fittings, and specialist Ortho-K lenses.\n* **Daniel Hayton Opticians** *(Headingley – 10 North Lane, LS6 3HE; and Horsforth – 31 Town Street, LS18 5LJ)*: Family-run independent practice providing eye exams and contact lens services.\n\n*(Note: If you require contact lenses for a medical eye condition like keratoconus rather than standard vision correction, **Leeds Teaching Hospitals NHS Trust** at St. James's University Hospital runs a specialist Contact Lens Clinic, though this requires a hospital referral.)*",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 20:06:34 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=23588",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "In Leeds, you can book a contact lens exam (which includes a fitting and follow-up check-up) at both major high street chains and independent opticians. \n\n### Before You Book: How UK Appointments Work\nIn the UK, a **routine eye test (sight test)** and a **contact lens fitting/check-up** are typically booked as two separate appointments (though most practices can schedule them back-to-back):\n* **If you haven't had an eye test in the last 2 years:** Book both an eye exam and a contact lens assessment/fitting.\n* **If you have a recent glasses prescription:** You only need a contact lens fitting/check-up (bring a copy of your recent prescription with you).\n* **When booking**, specify whether you are a **first-time wearer** (which includes lens measurements, trial lenses, insertion/removal training, and a follow-up check) or an **existing wearer** needing an updated fit and health check.\n\n---\n\n### High Street Opticians (Easy Online Booking & Trial Schemes)\nHigh street chains are ideal if you want quick online booking, free lens trials, or monthly direct-debit plans that cover regular check-ups:\n\n* **Specsavers** – Offers contact lens consultations, free trials, and ongoing aftercare checks.\n  * *City Centre:* Unit 3, Merton House, 80 Albion Street, LS1 6AD\n  * *Other Leeds locations:* Headingley (Otley Road), Crown Point, Kirkstall, White Rose Shopping Centre, and Crossgates.\n* **Boots Opticians** – Offers contact lens assessments, free trials, and follow-up aftercare.\n  * *City Centre:* 87–91 Albion Street, LS1 6AG, and Trinity Leeds (347–348 Albion Arcade, LS1 5AT).\n* **Vision Express** – Provides contact lens fittings, free trials, and care plans with regular check-ups.\n  * *City Centre:* Trinity Leeds Shopping Centre (2nd Floor, 312 Albion Street), plus branches at White Rose Centre and Tesco Seacroft.\n* **Optical Express** – Offers contact lens fittings and aftercare appointments in the city centre.\n  * *City Centre:* King Street (near City Square and the train station).\n\n---\n\n### Independent & Specialist Opticians (Longer Appointments & Complex Prescriptions)\nIf you prefer more personalised appointment times, niche lens brands, or need specialist fittings (such as multifocals, toric lenses for high astigmatism, or Ortho-K), consider an independent Leeds practice:\n\n* **Eye Room** *(City Centre – 9 Mill Hill, LS1 5DQ)*: A well-regarded independent practice right near Leeds railway station offering comprehensive eye exams, bespoke contact lens fittings, and follow-up check-ups (you can book online without paying upfront).\n* **Yorkshire Eye Clinic** *(City Centre – 79 Albion Street, LS1 5AP)*: Offers full eye screenings alongside dedicated contact lens check-up appointments, with evening and weekend hours.\n* **David H Myers Opticians** *(City Centre – 72–74 Albion Street, LS1 6AD)*: Independent city-centre practice offering advanced eye exams and contact lens fittings.\n* **Simon Falk Eyecare** *(Oakwood – 456 Roundhay Road, LS8 2HU)*: Features a dedicated contact lens specialist. Great for standard fittings as well as complex prescriptions (multifocals, scleral lenses, keratoconus, and overnight Ortho-K lenses).\n* **Bayfields Opticians & Audiologists** *(Headingley – 14 Otley Road, LS6 2AD; and Horsforth – 123 New Road Side, LS18 4QD)*: Offers longer 40–45 minute eye exams, contact lens trials/fittings, and specialist Ortho-K lenses.\n* **Daniel Hayton Opticians** *(Headingley – 10 North Lane, LS6 3HE; and Horsforth – 31 Town Street, LS18 5LJ)*: Family-run independent practice providing eye exams and contact lens services.\n\n*(Note: If you require contact lenses for a medical eye condition like keratoconus rather than standard vision correction, **Leeds Teaching Hospitals NHS Trust** at St. James's University Hospital runs a specialist Contact Lens Clinic, though this requires a hospital referral.)*",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Simon+Falk+Eyecare%22+Leeds+address&client=app-vertex-grounding&safesearch=active\">&quot;Simon Falk Eyecare&quot; Leeds address</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Eye+Room%22+Leeds+address+opticians&client=app-vertex-grounding&safesearch=active\">&quot;Eye Room&quot; Leeds address opticians</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Specsavers%22+contact+lens+assessment+fitting+check+up+UK&client=app-vertex-grounding&safesearch=active\">&quot;Specsavers&quot; contact lens assessment fitting check up UK</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=book+contact+lens+exam+fitting+check+up+Leeds&client=app-vertex-grounding&safesearch=active\">book contact lens exam fitting check up Leeds</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Boots+Opticians%22+contact+lens+assessment+fitting+check+up&client=app-vertex-grounding&safesearch=active\">&quot;Boots Opticians&quot; contact lens assessment fitting check up</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=opticians+contact+lens+fitting+Leeds+city+centre&client=app-vertex-grounding&safesearch=active\">opticians contact lens fitting Leeds city centre</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Bayfields%22+opticians+Leeds+contact+lens&client=app-vertex-grounding&safesearch=active\">&quot;Bayfields&quot; opticians Leeds contact lens</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Specsavers%22+Albion+Street+Leeds+address&client=app-vertex-grounding&safesearch=active\">&quot;Specsavers&quot; Albion Street Leeds address</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk4VQgYda6RqLKYgTVhwFb-BqcUhkiR6FwEgTVctYTF0dUCh3j3M7Zxe3XwD97Q-zdht3MyCBWFJYas5FkR-fwW6_nA3e4Yr1CXCmdH0QCcrKaRnZ1rHy5fcxyiyJvNQ==",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLBe82_xXeEOZxPN4yup8wktRqgqZo1QrrvWgpE8cF1PaHqXQ_KrPkTL4JiBdQnQR27CLErLy8Cq7SFmCmDTQECxWKkvDLBqYZn6bRo40hAbdcbrLGeuXxbIi2ssX12p5eXebn9kOa7IVdQeCAgVYlTZBo5DUrtrL0peH_-6TMxosHePJXIt5ov39gXgt6e9hbU_GZUn5y",
+                  "title": "bellalense.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnf0uvlrGiueLPRU-PhffWvUxSpftuuHGbIb2ospfvZrrfnpC_iOAoQYREGzStv8HgsvO9YClUaBNWpIFNcgiDRvAcAYrSi0xTGPn8FN_bjP1hQoFEjeCS1s4CpAQp_yKN4QSQClD7BPTVVuHePhfIPP6ptAws5rEm_3otp84FBjmQOhUsMUNIr_C5UBuOsZgZ58W7Sa0bGJMu7Fi4og==",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrgOUhSw9CpNzXzuyP9VZfkjcWZZDjkR2DJH5bnfiw8FtD1FUtOdzyWiMaqUqcDmIpOV6ao5BB-PitJGsVuKpkySGATUwAd68ejduGVViZbrO_TYQ-aEFoKBX9Z01hxarb2ID46pAwpHUwEX51fBzEtHbGwfSb0w==",
+                  "title": "contactlenses.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdAke6OojiO0qsP-ibG6CGxkBWT_ZN0uI7NASE08L-dC8mlcZ6ozRrZccYnDzX0-0EyNUH2PWBxIw3-MicWEER2Oiae--96fwpQCzT7bqLFV7y43ZhRgDtKB2fufj9jBKmWMq2UuRBRBmztEWG-MaOdKIb54Rsj_oGaEUauenGAMU=",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGiX0R-4iMhQLOgpCcl0L7eLfVKShAxHXl5Y1i_6GOWVLvD6wchmxzb6q54QLr63MHU8_b7ELbbtYiid2aHDe5hYybKDpRGqxUxOsE-U_YNjZ1dSKDahThg5UNE-LT71Bi",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-8dqmaml-BT_1cOIyal5LBzq0d4fLwcv8Itja1Gbs0PW9Dxp1tPchlvv9k0L5yN6IJMaVP2GGJSPnkUnw8R_r_nhI52SX3d_7-mvsXW4EOacssg-YSoF5GAqOt1m5UX0rbMvqV92ArRsMxblD-gzbTgy7E6_k",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1e060x6UljxlFBoV5-j7WN5g3OlGN6LsD34zErkWVWN8vkWDRkn067OXDN9i8yenVHGBWPBlrqwjouZqLyS-Dz53On5G3Ia7Pd4KniKrc38QEhq_Ps44UiYG5ZezpEv1sFlcYly8eRiZjVWcHWPtUEQ==",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH56AWQRv6ZIhypEDEQMRrbGKwHKaGLbqmpAXsbxYtwdB0NQO38Bnk33QayuPA8wqpy65KCLGEd5uD6faWXgTdgXvff4bvzlqnosRmWZFxAlBHadnHHf_WyJNSIVE6EOHM_Tfow5_V4XSDs9Y16u-RSgKRZ8Ew6KQhP",
+                  "title": "yorkshire.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP6vL-26CZekWCw_5uIBrbBYlG_lWpcI_8cb7ke9J5Vd7DGPEHbLglPyxs9qENXuz6xZhxGtGFflnmDUmfgQfan-ymzwxSABGemDubl9gy6cXfrUjcUcRlv3MviY1NCMMikp3iGw==",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMk58EjbwUCo35kbxaJMWamUtcKWYDAP3-1XGTSl6lZ6m3yF0a7ghVALbNvu_VN6lTGPJQolOsUINUWKF6_bHRVHy0SO9nc3zZaN2__Pog0l_kc1bq_YQAVZpzM0wxtsSse8Hkm15LAoWoybTsJ6kMR_pi5_MFqssbnwyTqdoidEoyLhNn9yfQFPy4rWP8GDTxzPT_vfTGtf0GgqcwavNXOPhxKT1Bj2vvVLeTZyWDl6ENZLpM",
+                  "title": "boots-uk.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtYTo_zyvV70i-VnfeKzSL3IO1GLBUvJoCvhwgp3va63htYoqEM7Ub7Nqp_h3XxmGvT0D26wYTS6xfYxfHh03HgXCuZH6WzlU4DAutdg_F2xL87OLwiaJ_buL7WQaO3ORWzYgD",
+                  "title": "st-enoch.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF4WSKfgmx5knzXCt5126bsE3q0Cy1U7LXuzVFSTmKWebtCjnKxxRP6RtF7abDvVqlPm3Gx8LIjU5O93RBZ_ATw2DifoQafln-J7Yeu6cmosz0BUHdwYcj2_l_S3JoOqZ3fyQSfPucThqeuegc46bki0SPTe9cRMtOVjTI",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtVmPXnCBbWmlu3p4UWcQDIHElfA6AHODVoi7SkRAUua1GfbAPnkGkqnsI_Lbz1T9wbaiWRaDK_zQSLhLodJw24L4KDwwmazckhkk1qU3OPxFoV0m50VN2u_F--ThNbwouxAzW0VlnmAKC-x4WcaCyqg==",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG6r_4L_0XzYXkUjHXROJgTZFkxzEy4sORoWJLMy2yw2F0oSOAlcxfeuU4rSYWWKEje9Dhl_x1c_x37N5dZx9Pwa7Bp1ykMEka-ktf5ar8tytJNn4bZ1ajCBpTGxPslQX232OIUTDJcAIqZsIgw2G_EGg1SIcyXvwS_bzlyoEABD0jvodKiDY=",
+                  "title": "opticalexpress.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbg60id_Kg1Hc0DZ8S7wOCZJ1Kzi8utW2kl9JwRDoOQAyTO5SAfgoAQ7WTG27z2meHgxC5hyDQ8z9kPe73OP5YKDEXricFgm1Whuzx22wypwfRbVFwpxYY3nyPejSvU2BblwIET5DI2N8=",
+                  "title": "falkleeds.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtwhOA8zgR3-1_Babph1d8e6pRjkniV70uqopywuR92C1Eevw_Wn-i2hdkOCCzsamHxCle0Elfg_fY6sTOSs1XiQkxM1s3dQ4Tzwl0B26LMpPsULCV5pd1FNUN3-q8ZS38PJVsv1hScSdV6YffPw==",
+                  "title": "bayfieldsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaUw6b4Q-jHKdBWlHDapmHFYlCZPDtuP6zDDGDh-5eHy_E_m5caIiy53TTT-4DxFTto0J3ZUOi8EUcvY4zNZcwG2B2wrRGJlMH4HJPjn3htEczkH_Ah6rHQfeo",
+                  "title": "towncentre.app"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnvQQwxR79cIcZ37aWUz8DvFiL552Szf-DWJkLENZOxU9WKwHR0aQ9jKRY-2UkAPqb4qtf-qHGxSx0Oic9PEgK1JLt7FV0KEjg094jrzW5DniZLWRmvA6IKeRlPBtrkasQ0ELn_2ssQvJPuIMxEB-D",
+                  "title": "eyeroom.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9vt-Uh7r4vZ_-Om7hz8O1ZKzFvIPMpOalj-fvaosLLBURHmwon_2lI9h_gO5up-4UrbdLxZ4QnMfS8n0_RElNY-bCJp7CuiNmRynp5aHDzrrCEhDR3J9Q5d0phWZJmUoCxuQi54O34b6iVpx4NVlQWqB-QOeY2iggDVhPsu0SGwCKtSyZN7rWGUaSC5UaXVEqcgQ=",
+                  "title": "eyeroom.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtQHnpepEp2B14-KsIQIeFRxKn4D2i95p_cIxbmnqdR3Oshnlwv6ET2cRi0LBgG1Uo9T9mfO9_g7S13KvPXdS_cMvH44pU6Xz5JU_bE1sYlk5QuTkPjIU=",
+                  "title": "yorkshireeyeclinic.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExfqpdbwQkzZ2cBFRqdJVv1yuRAMXq5XvKgxfMThBDD6Xdx3i8l6uKFoKGBBwbFip5YEXMpMurdpEaO2pLWWIIQCDv1lYV_KjgIhkPvzABGcVmzrAHpMccmHI0",
+                  "title": "davidhmyers.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2bfPdrLcDE2Ph4VK2YaIPZ7N9NW3TehlHCXhA3lWSV0SL_KmI_A6ZJawmIlrACView-Csb7mi90wvlqFQ1RuYqifLGixaStUU44_7TsREQKJZ5R70XkBXeJfEDDNsGPuAzVv_KSV3W2d56ZKeYbnI90ioZ-RolbwoE1aFFM5nQw==",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbg60id_Kg1Hc0DZ8S7wOCZJ1Kzi8utW2kl9JwRDoOQAyTO5SAfgoAQ7WTG27z2meHgxC5hyDQ8z9kPe73OP5YKDEXricFgm1Whuzx22wypwfRbVFwpxYY3nyPejSvU2BblwIET5DI2N8=",
+                  "title": "falkleeds.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzqeNPuTojUXH1IwG_Z5e_niQDQvxKHZL1w6x3rIK2E7VWv4948z-qqy4OB3tvIiLrYWr0kyZDZBKFC_2BheJfwXyDWUKOCrhEIffrMxgxndgGhfLahhI9aC0AkIyF7ovTwYrwq3hqSFr5L5tS9nZYwCpvHjU182Xiu_-4G0L8ApaonlyM3ZloIO6an0440UGwrSXA_97V",
+                  "title": "mumbler.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe86D5QOsk2lj-07j8RWnf9bBunkvvIH4J0h3LHbf9pG0x5oJnXf_v02pZCdq-kRVcuS-bQRFjnexK0CWUfXKVZUZP__sLFJMBj3HrnCkSxJe5IZu6qh6_mP51XnwS3KeXm7GXbfDlZEZkZ5T_Nd2zXWJr-Us=",
+                  "title": "coopervision.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzSRjFSR6t3qnYMrkmzIUdeofyizXcwWSfOsH8uV40HxgeI2huQrkLsP8qtybSjJDTEXpb9lEYGw1SkW5qcCusLQ-SaF6aefQVHinHPxzThgt1JRfDvmbgMH6g3wgvlB5C0CR8UHv-wRhABBbjWo4dTE97d9RGqPS6pf_6zU5tfxbLFjXJbA==",
+                  "title": "trustpilot.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRTwrNd080DrKcNZu9535pJLHhA8VK2z4448u28a_TAMY9gNmJU5Uy1EO69FP0rDVIY87-Yc14EKnU9E0GbgrcLyYpktzhYQ6Q3zQpNQpjO62ZTtrl61k26InSSWLC-TrLYcdfxpBytjJw",
+                  "title": "opticianuk.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqOFEzVy8p3AFKOkzBzLrMVvBwZEU2E2kbwJLNOVq1Oi5iTJrDlTqHnOnrrC5lHurGm5BXUQ5gdKCH3MIGqmdLwXDKfeFxaA7D64VF05CywYY2zV_McASaug==",
+                  "title": "opticiansup.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0BSgcEffJwngONsk6pnX2HKJ391pW7PW3c01XMyDseAkkXIGFVuxSFLB2-RKNig2zjQuK55l_vVw0PZ4UGLVezP7zgv0LohD2eLkE7EJbtO6y0aAeHFqBTakreuT3Mts5WMPIJDIR2fI8WikGOXZmhTLfiXQOcNbOFvcKLmIgRUq3NU3O",
+                  "title": "leedsth.nhs.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "endIndex": 151,
+                  "text": "In Leeds, you can book a contact lens exam (which includes a fitting and follow-up check-up) at both major high street chains and independent opticians"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 201,
+                  "endIndex": 392,
+                  "text": "In the UK, a **routine eye test (sight test)** and a **contact lens fitting/check-up** are typically booked as two separate appointments (though most practices can schedule them back-to-back)"
+                },
+                "groundingChunkIndices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 396,
+                  "endIndex": 511,
+                  "text": "**If you haven't had an eye test in the last 2 years:** Book both an eye exam and a contact lens assessment/fitting"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 515,
+                  "endIndex": 659,
+                  "text": "**If you have a recent glasses prescription:** You only need a contact lens fitting/check-up (bring a copy of your recent prescription with you)"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 663,
+                  "endIndex": 894,
+                  "text": "**When booking**, specify whether you are a **first-time wearer** (which includes lens measurements, trial lenses, insertion/removal training, and a follow-up check) or an **existing wearer** needing an updated fit and health check"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 966,
+                  "endIndex": 1105,
+                  "text": "High street chains are ideal if you want quick online booking, free lens trials, or monthly direct-debit plans that cover regular check-ups"
+                },
+                "groundingChunkIndices": [
+                  6,
+                  5,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1110,
+                  "endIndex": 1205,
+                  "text": "**Specsavers** – Offers contact lens consultations, free trials, and ongoing aftercare checks"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1211,
+                  "endIndex": 1273,
+                  "text": "*City Centre:* Unit 3, Merton House, 80 Albion Street, LS1 6AD"
+                },
+                "groundingChunkIndices": [
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1278,
+                  "endIndex": 1394,
+                  "text": "*Other Leeds locations:* Headingley (Otley Road), Crown Point, Kirkstall, White Rose Shopping Centre, and Crossgates"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1398,
+                  "endIndex": 1491,
+                  "text": "**Boots Opticians** – Offers contact lens assessments, free trials, and follow-up aftercare"
+                },
+                "groundingChunkIndices": [
+                  6,
+                  10,
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1497,
+                  "endIndex": 1542,
+                  "text": "*City Centre:* 87–91 Albion Street, LS1 6AG"
+                },
+                "groundingChunkIndices": [
+                  12
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1497,
+                  "endIndex": 1596,
+                  "text": "*City Centre:* 87–91 Albion Street, LS1 6AG, and Trinity Leeds (347–348 Albion Arcade, LS1 5AT)"
+                },
+                "groundingChunkIndices": [
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1600,
+                  "endIndex": 1705,
+                  "text": "**Vision Express** – Provides contact lens fittings, free trials, and care plans with regular check-ups"
+                },
+                "groundingChunkIndices": [
+                  13,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1711,
+                  "endIndex": 1786,
+                  "text": "*City Centre:* Trinity Leeds Shopping Centre (2nd Floor, 312 Albion Street)"
+                },
+                "groundingChunkIndices": [
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1711,
+                  "endIndex": 1841,
+                  "text": "*City Centre:* Trinity Leeds Shopping Centre (2nd Floor, 312 Albion Street), plus branches at White Rose Centre and Tesco Seacroft"
+                },
+                "groundingChunkIndices": [
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1845,
+                  "endIndex": 1943,
+                  "text": "**Optical Express** – Offers contact lens fittings and aftercare appointments in the city centre"
+                },
+                "groundingChunkIndices": [
+                  14
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1949,
+                  "endIndex": 2016,
+                  "text": "*City Centre:* King Street (near City Square and the train station)"
+                },
+                "groundingChunkIndices": [
+                  14
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2109,
+                  "endIndex": 2315,
+                  "text": "If you prefer more personalised appointment times, niche lens brands, or need specialist fittings (such as multifocals, toric lenses for high astigmatism, or Ortho-K), consider an independent Leeds practice"
+                },
+                "groundingChunkIndices": [
+                  15,
+                  1,
+                  16
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2320,
+                  "endIndex": 2373,
+                  "text": "**Eye Room** *(City Centre – 9 Mill Hill, LS1 5DQ)*"
+                },
+                "groundingChunkIndices": [
+                  17
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2320,
+                  "endIndex": 2578,
+                  "text": "**Eye Room** *(City Centre – 9 Mill Hill, LS1 5DQ)*: A well-regarded independent practice right near Leeds railway station offering comprehensive eye exams, bespoke contact lens fittings, and follow-up check-ups (you can book online without paying upfront)"
+                },
+                "groundingChunkIndices": [
+                  18,
+                  19
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2582,
+                  "endIndex": 2652,
+                  "text": "**Yorkshire Eye Clinic** *(City Centre – 79 Albion Street, LS1 5AP)*"
+                },
+                "groundingChunkIndices": [
+                  20
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2582,
+                  "endIndex": 2767,
+                  "text": "**Yorkshire Eye Clinic** *(City Centre – 79 Albion Street, LS1 5AP)*: Offers full eye screenings alongside dedicated contact lens check-up appointments, with evening and weekend hours"
+                },
+                "groundingChunkIndices": [
+                  20
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2771,
+                  "endIndex": 2849,
+                  "text": "**David H Myers Opticians** *(City Centre – 72–74 Albion Street, LS1 6AD)*"
+                },
+                "groundingChunkIndices": [
+                  21
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2771,
+                  "endIndex": 2937,
+                  "text": "**David H Myers Opticians** *(City Centre – 72–74 Albion Street, LS1 6AD)*: Independent city-centre practice offering advanced eye exams and contact lens fittings"
+                },
+                "groundingChunkIndices": [
+                  21
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2941,
+                  "endIndex": 3006,
+                  "text": "**Simon Falk Eyecare** *(Oakwood – 456 Roundhay Road, LS8 2HU)*"
+                },
+                "groundingChunkIndices": [
+                  22
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2941,
+                  "endIndex": 3052,
+                  "text": "**Simon Falk Eyecare** *(Oakwood – 456 Roundhay Road, LS8 2HU)*: Features a dedicated contact lens specialist"
+                },
+                "groundingChunkIndices": [
+                  23
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3054,
+                  "endIndex": 3187,
+                  "text": "Great for standard fittings as well as complex prescriptions (multifocals, scleral lenses, keratoconus, and overnight Ortho-K lenses)"
+                },
+                "groundingChunkIndices": [
+                  23,
+                  15,
+                  24
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3191,
+                  "endIndex": 3318,
+                  "text": "**Bayfields Opticians & Audiologists** *(Headingley – 14 Otley Road, LS6 2AD; and Horsforth – 123 New Road Side, LS18 4QD)*"
+                },
+                "groundingChunkIndices": [
+                  25,
+                  26
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3191,
+                  "endIndex": 3419,
+                  "text": "**Bayfields Opticians & Audiologists** *(Headingley – 14 Otley Road, LS6 2AD; and Horsforth – 123 New Road Side, LS18 4QD)*: Offers longer 40–45 minute eye exams, contact lens trials/fittings, and specialist Ortho-K lenses"
+                },
+                "groundingChunkIndices": [
+                  16,
+                  27,
+                  24
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3423,
+                  "endIndex": 3536,
+                  "text": "**Daniel Hayton Opticians** *(Headingley – 10 North Lane, LS6 3HE; and Horsforth – 31 Town Street, LS18 5LJ)*"
+                },
+                "groundingChunkIndices": [
+                  24
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3423,
+                  "endIndex": 3615,
+                  "text": "**Daniel Hayton Opticians** *(Headingley – 10 North Lane, LS6 3HE; and Horsforth – 31 Town Street, LS18 5LJ)*: Family-run independent practice providing eye exams and contact lens services"
+                },
+                "groundingChunkIndices": [
+                  28
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3618,
+                  "endIndex": 3894,
+                  "text": "*(Note: If you require contact lenses for a medical eye condition like keratoconus rather than standard vision correction, **Leeds Teaching Hospitals NHS Trust** at St. James's University Hospital runs a specialist Contact Lens Clinic, though this requires a hospital referral"
+                },
+                "groundingChunkIndices": [
+                  29
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "\"Simon Falk Eyecare\" Leeds address",
+              "\"Eye Room\" Leeds address opticians",
+              "\"Specsavers\" contact lens assessment fitting check up UK",
+              "book contact lens exam fitting check up Leeds",
+              "\"Boots Opticians\" contact lens assessment fitting check up",
+              "opticians contact lens fitting Leeds city centre",
+              "\"Bayfields\" opticians Leeds contact lens",
+              "\"Specsavers\" Albion Street Leeds address"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "MwYba4LwGf7M694Ps6m5oAU",
+      "usageMetadata": {
+        "promptTokenCount": 238,
+        "candidatesTokenCount": 1410,
+        "totalTokenCount": 2969,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 238
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1410
+          }
+        ],
+        "thoughtsTokenCount": 1321,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

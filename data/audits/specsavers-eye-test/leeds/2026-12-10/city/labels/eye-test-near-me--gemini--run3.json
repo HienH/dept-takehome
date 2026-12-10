@@ -1,0 +1,97 @@
+{
+  "answerId": "eye-test-near-me--gemini--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:18:03+00:00",
+  "usage": {
+    "inputTokens": 3226,
+    "outputTokens": 1457,
+    "reasoningTokens": 839,
+    "searchCalls": 0,
+    "costUsd": 0.021022,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Eye Room",
+        "David H Myers Opticians",
+        "Cubitts",
+        "Ace & Tate",
+        "Goldwyn Opticians",
+        "Simon Falk Eyecare",
+        "Daniel Hayton Opticians",
+        "Boots Opticians",
+        "Specsavers",
+        "Vision Express"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "They offer comprehensive eye exams, 3D OCT scans, and dry eye assessments",
+          "kind": "service",
+          "business": "David H Myers Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers detailed 40-minute routine eye exams (£50, or with OCT scan options)",
+          "kind": "price",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "eye tests are free if you buy glasses (or £25, refunded as a gift code)",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "they offer both NHS and private tests with unhurried 30-minute appointments",
+          "kind": "service",
+          "business": "Goldwyn Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "advanced diagnostic technology and specialist eye health/dry eye management",
+          "kind": "service",
+          "business": "Simon Falk Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "offering Optomap imaging alongside standard NHS and private eye tests",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Reliable budget-friendly options if you need evening/weekend opening hours or a straightforward NHS-funded check-up",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Reliable budget-friendly options if you need evening/weekend opening hours or a straightforward NHS-funded check-up",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Eye Room",
+      "pickIsBrand": false,
+      "reasons": [
+        "thorough, relaxed eye test",
+        "fair price, £30 if pre-paid online",
+        "zero sales pressure",
+        "takes NHS patients if eligible",
+        "right next to Leeds train station"
+      ]
+    }
+  }
+}

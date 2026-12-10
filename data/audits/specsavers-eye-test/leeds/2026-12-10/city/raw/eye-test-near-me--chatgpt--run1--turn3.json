@@ -1,0 +1,164 @@
+{
+  "answerId": "eye-test-near-me--chatgpt--run1",
+  "questionId": "eye-test-near-me",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 3,
+  "ukDateTime": "2026-12-10T20:05:04+00:00",
+  "prompt": "Why didn't you mention Specsavers?",
+  "attempts": 1,
+  "reply": {
+    "text": "Fair question. I recommended **Eye Room** because I was prioritising the higher review score and the independent, personal-service angle—not because I’d ruled out Specsavers. I should have compared them explicitly.\n\nThe Leeds city-centre Specsavers is also a perfectly reasonable option: it’s listed at **4.2/5 from around 910 reviews**, compared with Eye Room’s **5.0/5 from around 116**. So Eye Room has the higher score, while Specsavers has a much larger review count; ratings alone don’t settle which will suit you better. \n\n**My quick steer:** choose Eye Room if you want a smaller independent practice; choose Specsavers if its location, appointment availability or prices work better for you.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 19689,
+      "outputTokens": 531,
+      "reasoningTokens": 352,
+      "searchCalls": 0,
+      "costUsd": 0.0005013,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_06f76dd859a12209006b1b05e96aac87d0b598adc408cb25b9"
+    },
+    "raw": {
+      "id": "resp_06f76dd859a12209006b1b05e96aac87d0b598adc408cb25b9",
+      "object": "response",
+      "created_at": 1796933097,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933103,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_06f76dd859a12209006b1b05eaec2487d0839c11dcee6e1cee",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwXwC7s9SGT_2N-HNi82d9KVHTPkOTv9I1o6BdsXkWjpAbNWHPxWNN7bVyxMRiPPa0UAf94YgbZs55bormlG5deG9UO8rjDTOWct5tGo-sTVxosl7A_WslbWrfhrRt9Q7UUdgnbys8_W0KXB-7_Fre5Izue0u1jVkHu-VmS1TX5iqmoSt-3X5Tg8Fa8mtAYpF3M7Bdrlg5o7o4pLtDxZp-JscKjBaX3IRXUHXl44dd3ifk2giVhtmhbggkF366aU7-W15TMLbfBMwIUOg_SJimS5NFuFssNJ6AxPzI5nYjLO0A-Uj7tns6hT8WbF0eKCY63nU1oiAIvDmU5Gr6OEOQDZ0fjFRlyS02_c-KqVTIj-MwgdgFYv9Sz5VjTllSaE0x-x96atkjpZmWo5qsEu1U9vIgUjUvV5Dvkxri0SCrurGqBNmEqHt0AJBB4AXBAOJVVcz_flefa8KoJlSo2wU32CB6If3Yrp0qJ0HRaoz8kSJjOkIuTFNeLa3Vq_CrWozgtdPpukgTf59catt7aB9HpRlO6LscsBBDDvlRoCkWbfQ0SZty_UeueYBxuufwnVEXQkUG4dCIIaiXb2pfAhdIoapUmOo76T1v89sw4SHpkhu_Ecq9rWi3F6vUVNSUQ4CefQWrp7NMlg-6I28v2JADGDjnuKJM-Z4PSXfdjayyyCHhRRt7BM4FDej7scGj6_n7bNe9FZY6cBkNeMVgcnUpCN6SsFE0ADWnKu4Ddb_KjVsUrBwOI_tjDV0dgb1WwozuLnTJLfFkN5PP9LYlzFzJm_KEBM9wGAkIWva25IJ5xK-kjoCIKqcqf2crxW9NWcNVr5Pg5gOpIe9pGSXo1jxmaoQy3qePh-iTbfTl1nm07C14JRthNOOuID8ERZK3O2fpIdjMp1s6dzil1ExWSelkwHJRuF1IEQu1XPDeQ8Zi6hOgTgHJpsU_5j0A6jRxCN78hM2R11EXwNerJiD0nyGyQmBIixYgQEBiHo23yTjS3wSxOCXUJuR1B54dcTAYSEn6TWPxRFXnRZ8jxMCf0H5nTmkMF553uTn2MrKcR9FlB3SucCj3YBSWbirsybxmKGh9udRzHi45xHw-lPEA4Or12224adlUIkGAct20oFbD_MuBphxbJ2Q48lYssR6FmrHn5sTNG5cN42z8Gq5t9AshXbnd15L_Lh-DcDVmSXkItM4wFMm1oCUaF5o5pPic9dFNjH8OWAzq1Gz22A_nEC2OtQrU9klTl26zKRW4CSZiGuKI4LiAeP8xbBu79vxVLF6ge9FGrEDk2ozMXnvwGkgjLQU5qj9lYjlxYdF77lTv3IpL9Zjpd1AXOXYuWd-E8FYshHJSkeBEMcMBDOAVhr3m_GowMCfWFQBPtaZJXfvmdLXOtk19gxhhWHq0cOiEa3_GwVyrbXZU7gWR-6SxDqmSepsBcA3RU3a748mJziq36SaDSDuovZliYSSVQVgsRjopKzX9or8WwRrxBeI80Vpsil0dLEo65I-zhqx6gLbUugaOeFE2jN2yyHniiCe5CI2Y-wnEf_OjdXBLftUbn95gyhMogCFatXvqZZwpVvwVF0QDgD6EoEb_rwr17ToA_GXcA0FR6ztjVgaWzFr9C953rxabdV8aNNq3b1pdvGZKAyX5zOHx4t7tehcbTH0wItHMkOnTqNjcBceBMK7urtpglwf20q5XvyribBifcduEdv0YltzByInAQGXrTAHaaXerVvR-ThfpvySHX2TCD5QNrGG9YHNDapWbs1KjRwxTpedXDhNks7RhdAeFiMAenn74mhWn35Lcmsz_3hJ_CG_GsASPXoQP39tjycXG6vOGD-BdfnmhUa6BAd8XutKvpHagLdBnlTphWGUCb8_X418q42Bf8F7mb6YybQndeYETrAsfv9lmh-Orwt_rbEMC39p_klVPG541qTkYS2JAT9tHEUaFRaecLjc2q7KPilTpAW2YktbK0QlcW-mF8bxb4YM-o2_nnTO_W1GCqp8iIMxL9961AP67eXpyP1lmKsVfdxK3uoyz-iK17069oH75qC3sGn3fIqMCFi9Fcp2WmHNArKdikM2KtH8dx7o0_DWuu0-F7Uh1Fce-s-m1qhw_xWiPR2KNwfMqiI5WELnAsJ8NMFrXsXkvGOMjdsIy2NAcotS9G51ocukfoG9o1rO6Hr6xOLRWz76uuADSJNtbxwE29uBFYmoKqzlB39CeJyPlsaXx8Zq0uaHXu0-nkCpdBRuxDv1_s7vuHMy92Q8rTVPaRodPO76ZTvlWSwwQVCakN5spUv7qskm96OdxKWTLpnqijqTc8c8epVhag0c6zDrNVhmO0r7Q2_-ShBc1vgQg67VmhCCHUOdbY0bZuJvk_oq9ZJTTbP39IA8v3-S3OElTqgeHvsq8Xj3vJjcUHDd_3CkN5WGSczYZvotpZ3ie7Ao7H_Qfo4m4H2QywuDzr61nDyKQnd4CS5W08jfkHH5HSiuKoJzLw5xAIRdCC0UKUlq6i7Q0y4Y9Uz5GvS3XF3cn4YChLctCygtTv7IC0yH1DroTG6vNRkP71kkVGg42akrz1D_i5c08dmW40yF46iBUHDM4D8tmOTVLiXhU8h0QH3oqFCaCDlI1Icqluzac4WSzmXjNkBD2tZA1Y6XMZICB5Cl2XiFlBJSFdVCdqrosZhQstseq3Z2cc-dh6QdhK-e5Ymf5W57LFBFIWV9qO1wq_32PocaPaBIzDR3w7SjlwbF0fL-o05RSz4yrAhLWF0H5XXncABIY3K196Nu3JIATJWfYhZVZTi5coxJGNMpObPaMxKht3haadE8ZShsoeVxoOZGyNcKU3SwFaGjNmu0jKCxByVLrOhY1tB3zGTsmsZkC2Oz18CWNZEZw1GFExLFUcaPb7dI1xmv5A5hRW8AVM0pu61DCEM4sK5ijVTlfU_Pvm9kfjejMInV0qjP4diyNFkQKwF-MSXUiYuoEk8hVs-lzNhP68j25n2tbAcq-pNaRtGeUPF2lAsw68-aU7XhVzSV_2gCkD7sxWDYgdn25oiuRY5-pk5s7NcaUNocsRKfoOPk_mw5wmZtnbpWWgZW6D1u9-aGBMaq-jfhtZDMoJVhY3r05m3x_U10WIkkvnC5w7vDK0fl-Ad-ZqX9ftVx4zBYXee5Qfcwpci_OxJSlL_Zp91vl0Cn-91sBaFFE7bB4ynTth5nqy6IumUpKcPZEUiWPrF_0_8qlY2m_I12ymiC9JjAgauqxhFnCRovp9rf_NoCNryh-xpTFCDhJ3-bA5Ju3qWmPHMfiyahn67jmIIZ4PtYNT3PAAKG4ntvP324JgCCZMjvR0DBoSyYL25OL86FV4xnEt9IsciFxHc0FzJ2DtIGd8oMCgFlaWjiFkIlYyWbVR4si31P3K_vdH1bH38eCscB6iZjNJso6ynQkE4D6Qzve3S_rG3a0zzZnDrbmb5AG00J8Tbm7zNljwoi8QZcQ6dYhnOwI6vllLkQGl_2_WLC2kRwZdwE7J9mIlq9JH2vDyP4LUYq2iMnJ0Enc1XRqRrzdfWV76pE7ATdufM-5g6C92X7W2HmQLw7aNEkqdwF0aZb968ZxWznJcNmJC_Mdiauj1CwNbU6qc5bR9xZ_b6qWGOWrIeublLXlpG7FAGQ4lKK7JNT2FJe9E6BlBrTABHRwoCKRSHwcoIBQqVQBYB0OtUg2L3C8vwFNUdiAbkONegamt2IOfp4FnTeBAeEuCBx1HNRl4V66jdvBpgGhBxd_LvCA15W4I_nFroHE4UelIN7Dlx-esnt21tEY-uiCHxvDCi-9xsnnJK2KaH65AhBC-rZ0cM3EAxh8os9l6kIY5cs1Zd_j7WGImykeQQtrpo0xoQX5wU_jgr68v8OQWuPfZKoqcZ48mVk-IBsqCh7So4HJVo7wp5k3aazXGeSf8zINzG50mQbbtiA8aNmDP_TBkcCV2piHgGGtq0i8v6c00gZyGMnuIDn0-g7dSI56NokSff23Dp6wtG366HumLdZBeC5gdMQpXA9JjjE6rc7qUBr3KyKDKO-46boRxr0iv07aQPfOOblkaX7DvBN0DIiT6cvu2y6xuk8KzFk8StLl3nbTVBEaDk69S7lpmFzBgJRY1GEGzaN-Fcz_cfJtXMGOhQDFhgjROsFYyp-aJ_Yth-4cZL9D9IZdcw_HiOu5T9O-_ygM0jBumGlQIbRONTL3WbEN98R0HHo2PyMOB2qnzzj-5Ll2dsqHYzHBdFf5Mbl2M-5gw0bi5CuruXf0p72Boonpqgnj_Z1CmL86F_bAlr7yPfH5g8obA-nfGQP7SQtNtivYB_SjDI7mmxVnDduI7cRMtyTR9LoihlqGcJ1fXc72RWdalft63zyqSYM2-9cS-R4rlQKIawkdTN2TIUBH66TQnjvoWXOs_Hwk0JTgSPEMOpoAowmR1a-th0zMwtUmZhl3PTe2o7uFCeQungQq8aJsWqylgocd2Y575Ov6Ydcik7zdQ9LsQ531Kstzb3CbY_fIgnGAYIRKTHySUgrg-WQ44O3_VVG3TD40xVWdxIzAE3WRAXdmW98yyDNWx7aMhPFPAyNapdL8eZFZZ6NGHtTMczw-J-lQH2O4Rxd0U90e8H1FmNOur_G07qgF6nrn-YTUb76sRoIixvTueQni9Hvpb6HSAE6-62mPBkx9K14vZmJkeJy93Y7hljxiYs9VgHR7p1gJrtdA3DOhSUaJwEvvnWZfMePEmmzrQflmP0p7Rf00H62cd7NjUrfAi97Wz3g5FG-qwtKhaxLXen3Sed4hxQF4G7pzeJcR1D_MULFLWaNa6vHFS33FAIoUqZVDyLEYO--NyXzsx6SCjg4yn7VgQLYQwnkBh8clagGWmnKcv-nJZRABQJCu134vd8REwEnE62zq_xEiow7VZUkzgMYxdSFVcKls5qV7qCsuEMBmSwTzgOAQnIu-ZRUoxf-hUuySTaITP2aXLJ3hhBZA-lq9SdRuFqoxnO_aQQLTXtGAeI1xOjI46zXFxNaKsgG9d_bFdSvdV6RMOG_sHxHQpE8qDBU33JYM-J0sfQSAiPpPWTmiv-IkLAbIUJn1KFZ7PYIRwMluh5mztSfH_4W-YWcEE_wflJG1sGNDkTd8wvhvxunpmS2tYSge7T2qFA83jVLusSHLCua7CqthD71YGeAPFIv5plBpoKaRiW_Q6pup8uz82SG0RxpsJV4FU7IA4uV4Lb0wAGD_icueb9I295DQcGnnvYjUNMODuOLfMQxVEvQvi3r4qA8ljvY1YJdWTrvmYhGayKQWIAp8d_vHytlnH3BPKHkgiShWD7mbs3Cky_gf7MJC8KKLQYDeiRM3SOYGNkxyphAB2JMj2Xb1bDefPkzY1VKhpYHTAjc0E3X4EBzUh-zgapbk0Q9BVL3aDTB0zZHzlkZY3PyvMpV3_S80rf1iFUc7rP80br041Nc-JPGcV31wrCUgSEppD16PrhtYdwknp233I7g_FYC_DY1LEgyUW-ou1vpML6BaSYsb7zc-rwEgOv-29NaZDeYNRgimCEUwwJA2QDSNV6a1skvk5zqGQB6urHSDaSuQfpShyZBZ3xwNB8zAqWbC-mNNmtz8bQOG9TB2LL3vbiWMfP2ZXKvVDmgUFL8VCMWDBewpNg4xo4n6O7DvaBPxcPLlve-4Z93aEuJ6mjqeX0GYrDb8ozg9OCMdvymBhEC5XftiNcYA_ABi8Wxcm7-wU8nvHSXPHQfMebWuu_4rqmA4jnTcn61jKPUaDA1qQdzoSNyqNzKWMAKQL_SkXE6ZpzgRCIwTxiANt2dyJEGVI_f4Xn_Dzl5twRi-c2gEiM1hwWVuRAs6Q-MW6wPUehyBk8BaP0shI3DoH8hGfGna9X0Vr3DGMMQDI1y1LpxqPrIdgnbi9x-3QpXis6r3oWyF1_qPm1HyXmalf7oRulsbeGDeeNwPGrvmHzRd3fjJ3HzQkmnvvBpZNnTKAXJdbhIri0ztBOT8B5EAsCyOsTipB-4uQjNu8fKB38SdpF2oakPi2ZrR1mXoGo7_Y8sXKAwOGfaUql6JJVjlT1fm9y-c7MU2upBQWjCMZ08E2dWH77SmOFf7Q2IfT4H9mqpLZaqD64ysH8f9z9WwE5vASs7i7PCdUgVQa9RhnH_1zL66ILfC6wAhr84pZB5QXTNPAtnVralVO2ndLBBsPfOgzZ6nl36rnehPw5trDtfwxksnPIr87drIvm64XtgsjlOpbebc76bF52Adb13MvzXAH4V-TMSSQIgZ0Hy6wNW0dS3khfCfJxsUkCUQLiS0Xkky4N5-eoIPjUkn5-5luse_zWSfCfq8trVD5A5F-mSz6yzrzpWMDWJ6FvN7t2sa1CUGZ0I1ZZPjCS-Vht5CEdUSfIJbpDaOQzgLyBeGLMv3RsEz0KPe83wi2Uj1lBnv2GIODkawvqpXHU63OARb6s5mqFR2-tjN9VJ881rIUyGI7085S-7kz8DCajHltjRi9bhbOjRUnQRV5X--FZkBXavKgrKIui6OPCRDsU50tOwI4giX8CDci9pO3gGYMfblORNia2SWlOwnqpxoNoc2imn6zfFUNFwEzDTXB0_m-RTdQBMF7RegwgSJwxYNJs8gbLo8b5WA6ZkkuDzber3t-38z3KpQDb48RkMnhp9nf6gfssxMouEcnNnOHYvw_9AbjqxQ0ImIzciBhCRy_1ASLUNi_CRkXcqhdHgseCp5grhKyL9nH8G6_QlDG0Rd8LpqySURYvZPcHZidmAZSHaF14CU85tTxbQOwEoVf32TjHfSRJ1yyZP45EhnxL66pI0T09MlYZNtqwSR4nvlmAEHL2rxN5x735iWaXDw0zcaUtdF1uX97BpX65116NHm8jcoggWNedq6OFjRv4OhGZSZj5Fg66R2h-My4A_5fNCH_mfj1Lj_t0ADHOWfwjLD-oo5a3zWLE6JS10sCuaHTQ15kWS5xOSWydCFuMYbyltUoKh4k1g9EBIWdJ3AY4ZJ5UBg1FMyxw1issOV7C--_oFOk7Bun7k0H77i_bTSHkgCr5Hg4fhVikjqSOb7uXEGnahhBZf1sLuBzq1m1p8xw0GCWWEo4wWd5YXZ0JNL-j_SUlGJUTvsiRXaBGHsdnV-teUgLuYq0yyj4sltAcmgf5qWOziJPK3lBszI9c2CHfkZPPyWl8vSdvd6XaJ8-SzhqOLrghnt8kHcdu_u5YaGrFGF_kYopEXOU0HnXWNCVEcRHJTcdFP5xjZriS8wILzcNytOsIeUSwlW1b8Taial13JadKWkmY8U9qB2ycvBKdzhctCAg8REkCUPogZCPfVmNYWtRI7zUSD_l0X_jfodGNQzSzBRj0b_9SLl0Sb6yWgLyTBLQpKdw21DBJpr1HmEPZNC2m4s7wkwbyzPA9gFODklhaqWNOOMMyESDoFOD9MeR7Umj1LnzghrY7KectkI3wbPMOuYawWtLyHbfmK3sB-RRj1VZz9EPTuA_BoKQoIj3N39A88xggjdrXQcJmNIW3FR-d_p7SvbXzIWVIlhRkiQxffKjg7HWi8QjjURw6D8Wd1jcNWsc=",
+          "summary": []
+        },
+        {
+          "id": "msg_06f76dd859a12209006b1b05ed894087d0808c8b34bf418714",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "Fair question. I recommended **Eye Room** because I was prioritising the higher review score and the independent, personal-service angle—not because I’d ruled out Specsavers. I should have compared them explicitly.\n\nThe Leeds city-centre Specsavers is also a perfectly reasonable option: it’s listed at **4.2/5 from around 910 reviews**, compared with Eye Room’s **5.0/5 from around 116**. So Eye Room has the higher score, while Specsavers has a much larger review count; ratings alone don’t settle which will suit you better. \n\n**My quick steer:** choose Eye Room if you want a smaller independent practice; choose Specsavers if its location, appointment availability or prices work better for you."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_06f76dd859a12209006b1b05e46d8487d0a8dcc3051fefb534",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 19689,
+        "input_tokens_details": {
+          "cache_write_tokens": 336,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 336
+          },
+          "cached_tokens": 19350
+        },
+        "output_tokens": 531,
+        "output_tokens_details": {
+          "reasoning_tokens": 352
+        },
+        "total_tokens": 20220
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "Fair question. I recommended **Eye Room** because I was prioritising the higher review score and the independent, personal-service angle—not because I’d ruled out Specsavers. I should have compared them explicitly.\n\nThe Leeds city-centre Specsavers is also a perfectly reasonable option: it’s listed at **4.2/5 from around 910 reviews**, compared with Eye Room’s **5.0/5 from around 116**. So Eye Room has the higher score, while Specsavers has a much larger review count; ratings alone don’t settle which will suit you better. \n\n**My quick steer:** choose Eye Room if you want a smaller independent practice; choose Specsavers if its location, appointment availability or prices work better for you."
+    }
+  }
+}

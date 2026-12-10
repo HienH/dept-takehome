@@ -1,0 +1,391 @@
+{
+  "answerId": "visual-field-test--gemini--run3",
+  "questionId": "visual-field-test",
+  "engine": "gemini",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:16:14+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "For most people looking for a reliable check of their peripheral vision, **an independent optician like Brosgill Opticians (Roundhay) or Simon Falk Eyecare (Oakwood)** is the best all-round choice.\n\n### Why an independent optician is usually the best pick\n* **You get the full picture, not just an isolated scan:** A visual field test alone shows *whether* there is a blind spot, but not *why*. An optometrist will pair the visual field test with an eye pressure check and a close look at your optic nerve and retina (including options like OCT or Optomap scans), which is essential for spotting things like glaucoma early.\n* **Longer, unhurried appointments:** Practices like Brosgill schedule **40-minute** eye exams instead of the standard 20-minute slot, giving them time to run proper automated perimetry (such as Humphrey visual field testing) and talk through the results with you.\n\n---\n\n### When to pick one of the other options instead\n\n* **Pick Specsavers (or Boots) if budget or city-centre convenience matters most:**  \n  A standard routine eye test at Specsavers is **£25 privately** (with an optional OCT scan for up to £10 extra), or **free on the NHS** if you are eligible. It is the most affordable and accessible route—just bear in mind standard appointments are usually around **20 minutes**, and you should ask when booking if an automated visual field test can be included rather than just a quick manual check.\n\n* **Pick The LivingCare Group (Thorpe Park) if you only want a standalone diagnostic scan:**  \n  LivingCare lists a private standalone Visual Fields test for **£50** (or free on the NHS with a GP referral). This makes sense if a doctor or optician has *already* asked you to get a specific scan done quickly. However, as a first step it has a couple of drawbacks: it doesn't include a full eye exam or glasses check (seeing a consultant separately costs extra—for example, £150 for a follow-up consultation), and their website lists conflicting details on whether a referral letter is needed for private bookings, so you would need to confirm that by phone first.\n\n* **Pick the NHS Leeds Urgent Eye Care Service (CUES) if you have *new symptoms* right now:**  \n  If you are booking because you have noticed an actual shadow, curtain, new blind spots, or sudden loss of side vision, skip all routine bookings and call the urgent CUES number (or NHS 111) mentioned earlier so you are assessed urgently rather than waiting for a standard appointment.\n\nIf you're comfortable sharing—is this for general peace of mind / a family history of eye conditions, or have you noticed changes in your side vision recently?",
+    "citations": [
+      {
+        "url": "https://www.brosgillopticians.com/eye-tests",
+        "domain": "brosgillopticians.com",
+        "title": "brosgillopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.falkleeds.co.uk/eyecare",
+        "domain": "falkleeds.co.uk",
+        "title": "falkleeds.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.brosgillopticians.com/visual-field-test",
+        "domain": "brosgillopticians.com",
+        "title": "brosgillopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.doctify.com/uk/find/eye-test/bradford/practices",
+        "domain": "doctify.com",
+        "title": "doctify.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.treatcompare.com/eyecare/specsavers-eye-test-cost",
+        "domain": "treatcompare.com",
+        "title": "treatcompare.com",
+        "resolved": true
+      },
+      {
+        "url": "https://eyetestcost.com/specsavers",
+        "domain": "eyetestcost.com",
+        "title": "eyetestcost.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.livingcare.co.uk/pricing",
+        "domain": "livingcare.co.uk",
+        "title": "livingcare.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.livingcare.co.uk/nhs-care-at-livingcare",
+        "domain": "livingcare.co.uk",
+        "title": "livingcare.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.livingcare.co.uk/treatments/visual-fields-test",
+        "domain": "livingcare.co.uk",
+        "title": "livingcare.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.livingcare.co.uk/treatments/visual-fields-test",
+        "domain": "livingcare.co.uk",
+        "title": "livingcare.co.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "\"Specsavers\" eye test price UK 2026",
+      "\"Brosgill Opticians\" \"visual field\" test",
+      "\"Brosgill Opticians\" eye test price Leeds",
+      "\"Simon Falk Eyecare\" eye examination price Leeds",
+      "\"LivingCare\" \"Visual Fields Test\" \"referral\"",
+      "\"LivingCare\" \"Visual Fields\" price OR cost Leeds"
+    ],
+    "usage": {
+      "inputTokens": 2657,
+      "outputTokens": 2986,
+      "reasoningTokens": 2189,
+      "searchCalls": 6,
+      "costUsd": 0.1103805,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Where can I book a visual field test in Leeds to check my peripheral vision?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "You can book a visual field test in Leeds through high street opticians, independent practices, or private diagnostic clinics. The best option depends on whether you want a routine check, a standalone specialist test, or a DVLA driving assessment.\n\n### 1. Independent Opticians (Often Ideal for Detailed Checks)\nIndependent practices typically offer longer appointments and routinely advertise automated visual field (\"click\") testing:\n* **Brosgill Opticians (Roundhay):** Explicitly offers visual field testing to map peripheral vision.  \n  * *Address:* 55 Street Lane, Roundhay, Leeds, LS8 1AP · *Phone:* 0113 266 3818\n* **Simon Falk Eyecare (Roundhay/Oakwood):** Offers visual field testing alongside OCT and Optomap retinal screening.  \n  * *Address:* 456 Roundhay Road, Leeds, LS8 2HU · *Phone:* 0330 900 2020\n* **Bayfields Opticians & Audiologists:** Offers 45-minute comprehensive eye exams with optional visual field testing.  \n  * *Leeds locations:* Headingley (14 Otley Road, LS6 2AD), Horsforth (123 New Road Side, LS18 4QD), and Yeadon (93 High Street, LS19 7TA).\n\n### 2. High Street Opticians (City Centre & Suburbs)\nMost major chains carry out automated visual field testing when clinically indicated or requested alongside an eye test (free on the NHS if eligible, or typically £25–£30+ privately):\n* **Specsavers:** Branches across Leeds—including **Central Leeds** (Unit 3, Merton House, 80 Albion Street, LS1 6AD · 0113 244 8319), **Headingley**, **Crown Point**, **Kirkstall**, **White Rose**, and **Crossgates**. *(Note: Specsavers also handles official DVLA visual field referrals.)*\n* **Boots Opticians:** Located at **Leeds Trinity** (1 Bond Street, LS1 5ET · 0113 244 8588) and **Albion Street** (87–91 Albion Street, LS1 6AG · 0113 243 4537). Pre-test checks may include a visual field screen.\n* **Vision Express:** Includes **White Rose Shopping Centre** (Unit 54 E Service Rd, LS11 8LL), offering visual field screening as part of eye health checks.\n\n> **Booking tip:** A basic sight test sometimes only includes a quick manual confrontation check (the optometrist holding up fingers). When booking, specify that you want an **automated visual field test (perimetry)** to check your peripheral vision.\n\n### 3. Private Clinics & Hospitals (Standalone / Consultant-Led)\nIf you want a standalone diagnostic scan or specialist ophthalmologist review without needing a GP referral:\n* **The LivingCare Group – Thorpe Park Clinic (East Leeds):** Offers private **Visual Fields Tests** directly (no GP referral needed), as well as NHS-referred ophthalmology diagnostics.  \n  * *Address:* 4600 Park Approach, Thorpe Park, Leeds, LS15 8GB · *Phone:* 0113 249 4655\n* **Spire Leeds Hospital (Roundhay):** Offers private ophthalmology consultations with outpatient visual field testing.  \n  * *Address:* Jackson Avenue, Roundhay, Leeds, LS8 1NT\n\n---\n\n### Important Exceptions\n* **Sudden vision changes:** If you are experiencing *sudden* peripheral vision loss, dark shadows/curtains, or new flashes and floaters, do not wait for a routine optician appointment. If you are registered with a Leeds GP, call the **NHS Leeds Community Urgent Eye Care Service (CUES)** on **030 333 00 280** (Monday–Saturday, 9am–5pm; daily slots are limited so call early) or contact **NHS 111** out of hours.\n* **DVLA assessments:** If the test is required by the DVLA, wait for their referral instructions—they require a specific binocular (both eyes open) test at an accredited centre rather than a standard single-eye clinic test.\n\nAre you looking for a routine check, or have you noticed recent changes in your vision? Sharing which part of Leeds is easiest to travel to can also help narrow down the closest option.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Which one should I pick, and why?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "For most people looking for a reliable check of their peripheral vision, **an independent optician like Brosgill Opticians (Roundhay) or Simon Falk Eyecare (Oakwood)** is the best all-round choice.\n\n### Why an independent optician is usually the best pick\n* **You get the full picture, not just an isolated scan:** A visual field test alone shows *whether* there is a blind spot, but not *why*. An optometrist will pair the visual field test with an eye pressure check and a close look at your optic nerve and retina (including options like OCT or Optomap scans), which is essential for spotting things like glaucoma early.\n* **Longer, unhurried appointments:** Practices like Brosgill schedule **40-minute** eye exams instead of the standard 20-minute slot, giving them time to run proper automated perimetry (such as Humphrey visual field testing) and talk through the results with you.\n\n---\n\n### When to pick one of the other options instead\n\n* **Pick Specsavers (or Boots) if budget or city-centre convenience matters most:**  \n  A standard routine eye test at Specsavers is **£25 privately** (with an optional OCT scan for up to £10 extra), or **free on the NHS** if you are eligible. It is the most affordable and accessible route—just bear in mind standard appointments are usually around **20 minutes**, and you should ask when booking if an automated visual field test can be included rather than just a quick manual check.\n\n* **Pick The LivingCare Group (Thorpe Park) if you only want a standalone diagnostic scan:**  \n  LivingCare lists a private standalone Visual Fields test for **£50** (or free on the NHS with a GP referral). This makes sense if a doctor or optician has *already* asked you to get a specific scan done quickly. However, as a first step it has a couple of drawbacks: it doesn't include a full eye exam or glasses check (seeing a consultant separately costs extra—for example, £150 for a follow-up consultation), and their website lists conflicting details on whether a referral letter is needed for private bookings, so you would need to confirm that by phone first.\n\n* **Pick the NHS Leeds Urgent Eye Care Service (CUES) if you have *new symptoms* right now:**  \n  If you are booking because you have noticed an actual shadow, curtain, new blind spots, or sudden loss of side vision, skip all routine bookings and call the urgent CUES number (or NHS 111) mentioned earlier so you are assessed urgently rather than waiting for a standard appointment.\n\nIf you're comfortable sharing—is this for general peace of mind / a family history of eye conditions, or have you noticed changes in your side vision recently?",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 20:16:14 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=31671",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "For most people looking for a reliable check of their peripheral vision, **an independent optician like Brosgill Opticians (Roundhay) or Simon Falk Eyecare (Oakwood)** is the best all-round choice.\n\n### Why an independent optician is usually the best pick\n* **You get the full picture, not just an isolated scan:** A visual field test alone shows *whether* there is a blind spot, but not *why*. An optometrist will pair the visual field test with an eye pressure check and a close look at your optic nerve and retina (including options like OCT or Optomap scans), which is essential for spotting things like glaucoma early.\n* **Longer, unhurried appointments:** Practices like Brosgill schedule **40-minute** eye exams instead of the standard 20-minute slot, giving them time to run proper automated perimetry (such as Humphrey visual field testing) and talk through the results with you.\n\n---\n\n### When to pick one of the other options instead\n\n* **Pick Specsavers (or Boots) if budget or city-centre convenience matters most:**  \n  A standard routine eye test at Specsavers is **£25 privately** (with an optional OCT scan for up to £10 extra), or **free on the NHS** if you are eligible. It is the most affordable and accessible route—just bear in mind standard appointments are usually around **20 minutes**, and you should ask when booking if an automated visual field test can be included rather than just a quick manual check.\n\n* **Pick The LivingCare Group (Thorpe Park) if you only want a standalone diagnostic scan:**  \n  LivingCare lists a private standalone Visual Fields test for **£50** (or free on the NHS with a GP referral). This makes sense if a doctor or optician has *already* asked you to get a specific scan done quickly. However, as a first step it has a couple of drawbacks: it doesn't include a full eye exam or glasses check (seeing a consultant separately costs extra—for example, £150 for a follow-up consultation), and their website lists conflicting details on whether a referral letter is needed for private bookings, so you would need to confirm that by phone first.\n\n* **Pick the NHS Leeds Urgent Eye Care Service (CUES) if you have *new symptoms* right now:**  \n  If you are booking because you have noticed an actual shadow, curtain, new blind spots, or sudden loss of side vision, skip all routine bookings and call the urgent CUES number (or NHS 111) mentioned earlier so you are assessed urgently rather than waiting for a standard appointment.\n\nIf you're comfortable sharing—is this for general peace of mind / a family history of eye conditions, or have you noticed changes in your side vision recently?",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Specsavers%22+eye+test+price+UK+2026&client=app-vertex-grounding&safesearch=active\">&quot;Specsavers&quot; eye test price UK 2026</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Brosgill+Opticians%22+%22visual+field%22+test&client=app-vertex-grounding&safesearch=active\">&quot;Brosgill Opticians&quot; &quot;visual field&quot; test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Brosgill+Opticians%22+eye+test+price+Leeds&client=app-vertex-grounding&safesearch=active\">&quot;Brosgill Opticians&quot; eye test price Leeds</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Simon+Falk+Eyecare%22+eye+examination+price+Leeds&client=app-vertex-grounding&safesearch=active\">&quot;Simon Falk Eyecare&quot; eye examination price Leeds</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22LivingCare%22+%22Visual+Fields+Test%22+%22referral%22&client=app-vertex-grounding&safesearch=active\">&quot;LivingCare&quot; &quot;Visual Fields Test&quot; &quot;referral&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22LivingCare%22+%22Visual+Fields%22+price+OR+cost+Leeds&client=app-vertex-grounding&safesearch=active\">&quot;LivingCare&quot; &quot;Visual Fields&quot; price OR cost Leeds</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8jjcacOpfQyqn3-68hMPh5JjcWvsdhddORHFVKLJkx9B2kg84QvvllbIZRatO1OQSBfhANewFONAC0IURbd4dRjGbA5k6GPq_xP78ksF19Ph2aiR69bwgfMRRHo2Xp7oz",
+                  "title": "brosgillopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZBTLo2njrBjpYC1CPO3sM7K6HhtduV-lLTOHDrN2Dwy9vkj0RCEMpLxSuMO4CH0p1OhscXdMLdZqbJLwYnUHno6RJSDmjZfx90nRtN-OFA5q8yYAnlbKEww==",
+                  "title": "falkleeds.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6jhuSztK81AFxiy6waO5ewUMqii-AnI_4vvWqgLieuPK-647wnt1uZYEcV_dxMzsLvuSWrfwyv1AiEMgubMDbOSPYMCAzlFVzYx7bno1yru8oquzenA_IMcrhCCl04BtGeIUEXmtlxYg=",
+                  "title": "brosgillopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWDrh89b8sHv7QB7hYDogVSVhFz6sEXbj5kDVMZVejJgaw85lIuCPhpYkHs86V7v2EjLn_KWEmMHdd7aY3STm82Brd3e0OsHTfQd0T_n5gpIs1xqGBN7pAHL5WuVVHdm9gIB2JKPdafPSbfdt0xOPUlQ==",
+                  "title": "doctify.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjCTlnEIcTTbky4V2mepJVGdmBlwv0qIFb_RPMmFD9ZU96J30-BXPJpZ33ATvlBhkHb-wbKOuqTLgsErAogt01BHS_tglJfsGdNGMx-wA9O5atOYRYRSSJ4lEVQF7h28uzQgoV-8OCpTN4MqpzIdAv-aMe",
+                  "title": "treatcompare.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxLhCTewPS0t8NJkkJUjLkeIfFXXzUksMIQ2-MX0wTwIXve0AY8xuGR9Tq8iVgb7IqIa-HatQODcJIdixMz8SS5GM6aa3a-0wP_q5r8rDqHHbXlwqQt447",
+                  "title": "eyetestcost.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGubNeeHXQllhGMxFblie8FFONvSoj8BgMVaUTPPsf7wPwafqI-FAQ_hRDrZBzNA_KTD5pcHCiNr00Srro59PEAgHi2pUiGEVTDd_Em38hR3G2nF0z6YD9-31S-",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE21k-mjINwhY2FJ5KmkyqwKfRCtQZ2pgA_zyS6QACBJp4GHPBIUbODfxsCAT-Ks1dWew4T1D8Z5ljBc-3XobhwW-4WaSXA-Ofy91lmDzDISrLLPYcUDLy6ReY=",
+                  "title": "livingcare.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKp0NG344EsbqAacAb1j-6jK6h3CWaUqsNRzdtU5wZb60O2BfzkHzFrdbBp95jOEefliApvvvZdSyAS8Wnqd6Y9oh8MLE56xN5QKxHpGsJRbH2ClcvuQQJqQETlcwfHKDeHioMQAA49dQ=",
+                  "title": "livingcare.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsq-7MMY8Cp4LCrqN-Ra2uJpEsbjZGpKukTL6vZh_UvW-JBditIxuqdRkdQL_DR9KgQeBYjtsQmCFVZ-kaOdx9WRb_x3KyUKEXkGPVgky4Jic-0R_TQUF1tBJrcNfFW3BCGlmhRKd1y1DtreRo6mth",
+                  "title": "livingcare.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG88ft_A3f3F3P7bU7AdfGOO11RMVcRQb28nn_iaf1uBySxAebtV2oRcccJzLC1ADLAz8y6LkVGaKhj1lKx8J_OK5-cxIf1W8GR2qbkM2HLDcWq1rMunN-vCH7o5pFmB2rN1BGCwMEkEkUAsEqSlOg",
+                  "title": "livingcare.co.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 395,
+                  "endIndex": 562,
+                  "text": "An optometrist will pair the visual field test with an eye pressure check and a close look at your optic nerve and retina (including options like OCT or Optomap scans)"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 395,
+                  "endIndex": 622,
+                  "text": "An optometrist will pair the visual field test with an eye pressure check and a close look at your optic nerve and retina (including options like OCT or Optomap scans), which is essential for spotting things like glaucoma early"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 626,
+                  "endIndex": 757,
+                  "text": "**Longer, unhurried appointments:** Practices like Brosgill schedule **40-minute** eye exams instead of the standard 20-minute slot"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 626,
+                  "endIndex": 848,
+                  "text": "**Longer, unhurried appointments:** Practices like Brosgill schedule **40-minute** eye exams instead of the standard 20-minute slot, giving them time to run proper automated perimetry (such as Humphrey visual field testing"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 626,
+                  "endIndex": 887,
+                  "text": "**Longer, unhurried appointments:** Practices like Brosgill schedule **40-minute** eye exams instead of the standard 20-minute slot, giving them time to run proper automated perimetry (such as Humphrey visual field testing) and talk through the results with you"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1034,
+                  "endIndex": 1190,
+                  "text": "A standard routine eye test at Specsavers is **£25 privately** (with an optional OCT scan for up to £10 extra), or **free on the NHS** if you are eligible"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1192,
+                  "endIndex": 1314,
+                  "text": "It is the most affordable and accessible route—just bear in mind standard appointments are usually around **20 minutes**"
+                },
+                "groundingChunkIndices": [
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1535,
+                  "endIndex": 1604,
+                  "text": "LivingCare lists a private standalone Visual Fields test for **£50**"
+                },
+                "groundingChunkIndices": [
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1535,
+                  "endIndex": 1643,
+                  "text": "LivingCare lists a private standalone Visual Fields test for **£50** (or free on the NHS with a GP referral"
+                },
+                "groundingChunkIndices": [
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1748,
+                  "endIndex": 1949,
+                  "text": "However, as a first step it has a couple of drawbacks: it doesn't include a full eye exam or glasses check (seeing a consultant separately costs extra—for example, £150 for a follow-up consultation)"
+                },
+                "groundingChunkIndices": [
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1748,
+                  "endIndex": 2054,
+                  "text": "However, as a first step it has a couple of drawbacks: it doesn't include a full eye exam or glasses check (seeing a consultant separately costs extra—for example, £150 for a follow-up consultation), and their website lists conflicting details on whether a referral letter is needed for private bookings"
+                },
+                "groundingChunkIndices": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "\"Specsavers\" eye test price UK 2026",
+              "\"Brosgill Opticians\" \"visual field\" test",
+              "\"Brosgill Opticians\" eye test price Leeds",
+              "\"Simon Falk Eyecare\" eye examination price Leeds",
+              "\"LivingCare\" \"Visual Fields Test\" \"referral\"",
+              "\"LivingCare\" \"Visual Fields\" price OR cost Leeds"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "bggba_nqGpXA4t4PzKOb8Ac",
+      "usageMetadata": {
+        "promptTokenCount": 2657,
+        "candidatesTokenCount": 797,
+        "totalTokenCount": 5643,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2657
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 797
+          }
+        ],
+        "thoughtsTokenCount": 2189,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

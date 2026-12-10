@@ -1,0 +1,113 @@
+{
+  "fixes": [
+    {
+      "rank": 1,
+      "title": "Point AI answers at the booking page, not the homepage",
+      "detail": "When the AI named you on the core eye-test questions, it almost always linked to your website in general: 22 answers linked to your site, only 1 linked straight to a booking page, and 1 gave no link. Each of those 22 answers sends a ready-to-book customer somewhere they still have to hunt for 'book'. Give the online booking page a clean, permanent web address, link it from every service page and your contact page, and use the same address on your Google and directory listings so the AI has one obvious booking link to show.",
+      "horizon": "quick",
+      "evidence": [
+        "eye-test--chatgpt--run1",
+        "eye-test--chatgpt--run2",
+        "eye-test--chatgpt--run3",
+        "eye-test--gemini--run1",
+        "eye-test--gemini--run2",
+        "eye-test--gemini--run3",
+        "eye-test-appointment--chatgpt--run1",
+        "eye-test-appointment--chatgpt--run2",
+        "eye-test-appointment--chatgpt--run3",
+        "eye-test-appointment--gemini--run1",
+        "eye-test-appointment--gemini--run2",
+        "eye-test-appointment--gemini--run3",
+        "cheap-eye-test--chatgpt--run1",
+        "cheap-eye-test--gemini--run1"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "State the facts the winners are picked for",
+      "detail": "You are named in 80% of answers but picked in only 53%, and Gemini picks you in just 6 of 15 runs despite naming you in 13 (about 8% once search volume is counted). The reasons given for choosing others were concrete and checkable: Vision Express for a £30 Advanced Eye Test bundling a 3D OCT scan, dry-eye and UV checks, and a £6 OCT add-on with an NHS test; Eye Room for NHS tests, a £30 pre-paid price, a location next to Leeds station and 'zero sales pressure'; Boots and David H Myers for review scores and counts. Put your own equivalents in plain text on your site: test price, OCT price, whether you do NHS tests, exact address and nearest landmark, opening hours, appointment length, and your review score and count.",
+      "horizon": "quick",
+      "evidence": [
+        "eye-test--gemini--run1",
+        "eye-test--gemini--run2",
+        "eye-test--gemini--run3",
+        "eye-test-appointment--gemini--run1",
+        "eye-test-appointment--gemini--run2",
+        "eye-test-appointment--gemini--run3",
+        "cheap-eye-test--gemini--run1",
+        "cheap-eye-test--gemini--run2",
+        "cheap-eye-test--gemini--run3",
+        "contact-lens-exam--gemini--run1",
+        "contact-lens-exam--gemini--run2",
+        "contact-lens-exam--gemini--run3"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Win the 'eye test near me' question",
+      "detail": "This is your biggest question: about 46% of the weighted search demand. You were left out in 5 of 6 answers. ChatGPT never named you, and Gemini named you only once in three runs. That puts an estimated 983 searches a month and about £6,628 in equivalent ad spend at risk, nearly all of the £6,716 total. Make your location unmistakable to the AI. Build a Leeds eye-test page with your full address, area and neighbourhood names, transport links and parking. Keep the address, hours and booking link identical across Google, the NHS service listing and the directories the AI cited, such as nhs.uk, yell.com and eyetest.co.uk.",
+      "horizon": "medium",
+      "evidence": [
+        "eye-test-near-me--chatgpt--run1",
+        "eye-test-near-me--chatgpt--run2",
+        "eye-test-near-me--chatgpt--run3",
+        "eye-test-near-me--gemini--run1",
+        "eye-test-near-me--gemini--run2"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Publish a visual field test page",
+      "detail": "ChatGPT never named you for visual field tests in any of its 3 runs, while Gemini named you every time. Half of the answers on this question left you out, which puts an estimated 135 searches a month (about £458) at risk. Add a dedicated page that explains the visual field test, who it is for, the price and how to book it.",
+      "horizon": "medium",
+      "evidence": [
+        "visual-field-test--chatgpt--run1",
+        "visual-field-test--chatgpt--run2",
+        "visual-field-test--chatgpt--run3"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Firm up contact lens, OCT and glaucoma pages",
+      "detail": "ChatGPT named you in only 2 of 3 runs for contact lens exams, OCT scans and glaucoma tests. For contact lenses, Vision Express won because its booking system clearly offers a 50-minute appointment covering a new-wearer assessment with a free trial, or an existing-wearer review. Spell out the same detail for each of these services: what the appointment includes, how long it takes, the price, and a direct booking link.",
+      "horizon": "medium",
+      "evidence": [
+        "contact-lens-exam--chatgpt--run1",
+        "contact-lens-exam--chatgpt--run2",
+        "contact-lens-exam--chatgpt--run3",
+        "oct-scan--chatgpt--run1",
+        "oct-scan--chatgpt--run2",
+        "oct-scan--chatgpt--run3",
+        "glaucoma-test--chatgpt--run1",
+        "glaucoma-test--chatgpt--run2",
+        "glaucoma-test--chatgpt--run3"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Build presence on the sites the AI trusts",
+      "detail": "The AI drew most often on nhs.uk (10 citations), davidhmyers.com and eyetest.co.uk (8 each), aceandtate.com and yorkshire.com (7 each), opticiansup.co.uk and reddit.com (6 each), and ratingsplus.co.uk, victorialeeds.co.uk and yell.com (5 each). Winners were also chosen for review scores and review counts. Over the coming months, keep your NHS listing complete and up to date. Get listed on the Leeds directories and guides above, and keep asking customers for reviews, so the AI finds you, and evidence to choose you, on the sources it already relies on.",
+      "horizon": "long",
+      "evidence": [
+        "eye-test-near-me--chatgpt--run1",
+        "eye-test-near-me--chatgpt--run2",
+        "eye-test-near-me--chatgpt--run3",
+        "eye-test-near-me--gemini--run1",
+        "eye-test-near-me--gemini--run2",
+        "eye-test--gemini--run1",
+        "cheap-eye-test--gemini--run1"
+      ]
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "promptVersion": "planner-v1",
+  "createdAt": "2026-12-10T20:20:28+00:00",
+  "usage": {
+    "inputTokens": 13642,
+    "outputTokens": 3064,
+    "reasoningTokens": 900,
+    "searchCalls": 0,
+    "costUsd": 0.115848,
+    "searchCostEstimated": false
+  }
+}

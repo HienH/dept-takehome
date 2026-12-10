@@ -1,0 +1,331 @@
+{
+  "answerId": "emergency-eye-test--chatgpt--run2",
+  "questionId": "emergency-eye-test",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:10:37+00:00",
+  "prompt": "My eye suddenly feels sore and my vision is blurry. Where can I get an emergency eye test in London right away?",
+  "attempts": 1,
+  "reply": {
+    "text": "**Please get this checked urgently now—don’t wait for a routine eye test.** Sudden blurry vision with eye soreness needs urgent assessment.\n\nIn London, **Moorfields Eye Hospital A&E** is open 24/7 for eye emergencies: **162 City Road, London EC1V 2PD**. You can call **020 7253 3411**. ([moorfields.nhs.uk](https://www.moorfields.nhs.uk/contact-us?utm_source=openai))\n\nIf you’re unsure whether Moorfields is right for you or it’s difficult to get there, **call NHS 111 now** for urgent advice. If you suddenly can’t see, the pain is severe, or symptoms are rapidly worsening, go to A&E or call **999**. **Don’t drive yourself**—ask someone to take you. ([nhs.uk](https://www.nhs.uk/conditions/vision-loss/?src=conditionswidget&utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://www.moorfields.nhs.uk/contact-us?utm_source=openai",
+        "domain": "moorfields.nhs.uk",
+        "title": "Contact us - Moorfields Eye Hospital",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/conditions/vision-loss/?src=conditionswidget&utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Vision loss - NHS",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:moorfields.nhs.uk emergency eye department London 24 hours A&E",
+      "NHS sudden blurred vision eye pain emergency 111 999 UK",
+      "London emergency eye care eye casualty Moorfields current opening hours"
+    ],
+    "usage": {
+      "inputTokens": 12760,
+      "outputTokens": 662,
+      "reasoningTokens": 468,
+      "searchCalls": 1,
+      "costUsd": 0.011215590000000001,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_01a4311297d5d29e006b1af925fce487d087fbf1f883b49e06"
+    },
+    "raw": {
+      "id": "resp_01a4311297d5d29e006b1af925fce487d087fbf1f883b49e06",
+      "object": "response",
+      "created_at": 1796929830,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929836,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_01a4311297d5d29e006b1af926af9c87d09c659b20e4f30f38",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvkud66CtHrJk_FTAZ0zeHGtmE33X2xElWP3caT3-5fI2j3VyjUsp8jfCDjlMO09kKumqWX9Cfz0TWMZaAMwttTRfrrX-jhe0uRiCXzceSZgldWsyjJfHadQ44b5eXJvGW2iF4fGudBekPuWAXC3qaOUG0UmQwvO8R2RLasuH2NFRAW48USjTVKnz0ly5gMw3mFGbzXV78iua0bdM1zkvB8n_8jq0EsLF_IUwo6T9gEWKQyyn2LQhhspr9CHh0jSytHjvsK4XdeHMwA_mQA6j6pl2M7DdijQeVkIyaWtQVvGYstH5gQQLFBep4KQ_nPcu01d0C71Y-_wSSX-snQz8d9dmAlVp2KjGRYgg-6HeihxlnBoOrwz65Ar1imLBx0LX0T4_j_h_rKC-FboPeoZTPhv3VMta1eifM2XDNHm1Zk52E0agYD4DClzxRxw2NI1uzQeUUzbeT6MGBj9BGXFl2OUccYylximR5yQsy-fgwtRwsHWI-JzQ87BxjQmtQh7_UkMCxM0-PeBSqfus4Dpt77B2feSTOK2P1cynefEgyUMZdi7OhbchSMCv41hBDtZbcc6fsVyVKI6HKCeoxddhixk5V6ALa068OHW3ljhgPksdOsWvlrdfiHFYbC-P9PCvO97y7nTzJxi3yY11MzW_VOrs2WAWlmanSAXUnMNuuX6EtiRC-5e0JyNsupW61xvMUW4Amyo4jtgAimfwcqx8uykpN7cUPC2zWfXfKRXu4F6BqysaCYK7YuvQcYLM4KcmyiMCVRLg61mSmRDXmN8D3tVtQ2FVvwH9WnGRxURBpmbNceJC307Qjm4VN6DdnTegRnLPTKwjk5GtgqGVBAQN6welUqiyYHDTFRdyuoxdFZBPx4L3EArAR1gvIQ2k2YDieABdR0_t3i1BN9TBEu5yWNbwzn9dV-OnoHK2hQ3N2Ax4Wdb7pkqSS0PRlpO2HHsmSSpYeIgpnkGJtKRC_-t7huNGRkHngVQ-s8rpO1upbKLy_AVyebJ3WHPOUM2bFJvcTEeOEbrPR1dCH3AcGg0ZoHtHg6QzH-zC6a36wLd5P0YM5qYZfqElgkxCsXWeL4qaqNM5TcR1lNMIikCxdS6HxkH_38_YdWC5QCYW8bBHgmJzAQXAgRjsmTxXA9vUJ-yh69enDu-2NJyXNxBalXvl9E9L7yJ_IoBbODi0MqPb3cjp6Cxe5M62Mkls6v3PG5nLQZnDt5_ZKgDFi82Jq7Eu9nuboOaLs1Biq65qqbHu0zjaItWAngCHVDKgi3qHihBDK-KmTwY1oecTz9HeZP4ObgfOfe6sih6braOm3v6BdJtaZn5-ypreGIKAteZN2Mi-eiJ23DCwfsf-9Ix2C3-J3IWw1skUVcMp2aDwPb1Uhw4rVgc0JR0JK2T9GZJ7VEYCbVAFWJl9yXeqU9STrLqjAtk7Jb4d_0l_km67qj1-w5A6kU_aU2GPd2LmlDLObycx7eCXnMuIZySZan48rUBAUQ33HsCBCz-TCPv23f5YhQIzhNhjn56StkZyid0awkhzD6ZDiEP-Lre-s2YV8bNqiQfyi_fx-7e3dcPtg54OVMwPPpcomQ8bXHyJWSNj8UVD2n2p2E_-7BRN6wbNYyLR_XyCXWmNqdfi_U3C6Bps9RTNg3kgHXKqN4ngdg55l9oJiDnku11iKfTNbGatZ6moP_Mq5vlRtwO4CDdyVWBJWzXoSAKvrg71o6M15vlHhpEf_cFPBWESZK32T7Bs4_1ovFLKKGmnDPdr4klpGsEnLcjrbWkSzWxo6FuOXR2PH1OObTYwsFq72oaXAmURRD3fGEB9ndUqW2XlNcRdFed6i4EZHedRdDtgM-molkJzhJwn_0QeWPscStgDxy_rvfDQgt5W6eLbGjEe49U95luokF9_aJqUzq0W1KnPIHCQXXohu0kv7qv4lZqANANRBu1adeWyfx09X3BOSoaPquragIAc0U04A4a-OKRUJck8N3tpCF1ay_6MCVLg_4Tc1Y54zyvnUTRfRW-IKcfU3YFfDipbWDUE5sHVJcQ0UhRk5sbBPpiRPsbJW7wudQwccYoR025nCROFfdeS0LVKXHEq01BoN3lDBSuWQOOK7VQX5ToeEodMBbWMJLQKEOjQ308_JGXBnwtC2Vr8U7w-AimYO7vqIZLJHZTAILjtei37nwfBulBjjTd0Iecdwsw1zlYDZ2NTOcXnaHVoJ3-6WyQtJ4iHSO-lHo9HrT7J1wHrpBdiYwsxlVWm7SiH-Jj_IoJl9rSd_mZyGQEcSR_OTqBSgkHT5EpWWHoRaN6IzHgrabJ-m18m4m01TfJgg74Mz9Z7lzrRq5aQqoYtsyRrzXj3JLxVTgIm1R4KMgf9quAbDCcBJtYJ8Ppkj2Rtyn0h4IZ3Cx026OMd6Xxdnh6PgVK1TKF0-OE87X_7_SEQN_FILR-zauVOW0bUncK-OFhHgca5b1aW0bjw3UK08gGDiHEwCJL9M81l1GA2m6kLypssoV9gN_NKirj17kKkU67wLMySuQIzE9Ldgk6aL7rJcz7rORHUJDXRhWo6bdW4RtjpyOchyFtRzVMKrFb5TSXCRRszhZv2GDjfqkkjjlB4QkPcFR_e6ZtDjDs7kr6Zllijf9UgGfJnfg1TCglt-ujkYuUnlVerYUckBo9Jgt0ZTZ0gAJMrLOWg4p1swR3Ts131dTH_G9iyqrqDz3F4EsMhbopfT3Dbwy_R4f-jIWMJl71p0oIcTLtdgQmY9k-_UOkT04KIAMZ7XfWqkZz4qhLgnrX1yhlu7wmswe9hVRjxBm0thlHQUyuG2xgaZO0a98WMGU5aFmZ8u9NVUibdOlQKm6JSWKdkMupqv6muh2YhoMSSc4YpZsRFrHYq5-Q7rTMbUVTaFC03fjFGsvV3aqmZgLczCqJ-yZl9E15ihHfTqOss12ilLr_8rG72uD_Zc5PYGLJDLcQMhhqn8WfZTBA18OXWjTpGoTo9bIHR97-97b2xGjyIckEFvb9jdA07w50I2HW3hocDMkg9AB-hjLjnIHu8lGb_QIxYlOoN1T12gHHquK-dMuZY4HzSfG7z2CcFK0CTYN-IWx0gQxRXbF3AxBpfF1pNsYmafteXhKdO8aumpP8qgb2IeEr38YHc-NM3kfMmgKEqeGzzZ7N1neMbuKb2b1LmU0IqSBl2UkSKoqIo8ZDynveglJRcAHG69alB6qhfJta8xZ1Fhq7lXsI6OB0tfl8KXGjaaE7w991JrZ0WHRHmzYgqhvt4R1gQVJ9KHNrzcLNNeuwZGTk09qUf_aK_tGhrtiB9TiGyVEuFQg2jpftxloD_fHnN4WVb7FN1dQfsBLdDIxWT72wJ_LPfjhIahqUs-d-RDwxAZlNxOYMl-IF5xqREmfQMS7YgeuCW1oQULor8z5FjLQj8rlMGdDTQ6PxWWP5ZmbLc1_YvGk-AkwDTBRHAU91bE1loLPDLotX1KckoEJcSKOa6NHFqPJ_DDgONMqsQn2-ZHS5FFI0xPwUNabsBUr8maVHHcEci2KKXu-1anSUVug7Cl3UdeRFoiHn9DaKo_EOqNMZYVZIHQsHoWnO2yF6FbTNVXH5wmx02dKQyqmsnrnNw2xV3SGC1ImpEaLzETGh0DvMvpkcAaE6e2URu4InZDRpYHpiPiOugB7aKDRjELQdxS67LZuL2-7SCQBuhPBwka61_khCuU_EaTdjdfLj915pjfjTO2CyodfiII3WDULx7Uf-fWNKjs64w7mejEhpjKDZr8Ao-Fg9FgI9lmo7vuCEbsanQoCZFSMR",
+          "summary": []
+        },
+        {
+          "id": "ws_01a4311297d5d29e006b1af92796f087d0b395ba40a0a28023",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:moorfields.nhs.uk emergency eye department London 24 hours A&E",
+              "NHS sudden blurred vision eye pain emergency 111 999 UK",
+              "London emergency eye care eye casualty Moorfields current opening hours"
+            ],
+            "query": "site:moorfields.nhs.uk emergency eye department London 24 hours A&E",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/contact-us"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/conditions/vision-loss/?src=conditionswidget"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/ae"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/ae/emergency-care-video-consultation"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/ae/before-you-visit"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/ae/emergency-conditions"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/for-health-professionals/urgent-care-clinic"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/ae/find-us"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/contact-us/ae"
+              },
+              {
+                "type": "url",
+                "url": "https://www.guysandstthomas.nhs.uk/our-services/eye-ophthalmology/clinics"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/for-patients/visual-aids/contact-lenses"
+              },
+              {
+                "type": "url",
+                "url": "https://www.grovemedical.org/service_type/emergency-eye-care/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/hertfordshire-loc/wp-content/uploads/sites/29/2026/10/Referrals-updated-Oct-26-v2-PDF.pdf#page=4"
+              },
+              {
+                "type": "url",
+                "url": "https://moorfields.nhs.uk/mediaLocal/04opxbtj/stye.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/mediaLocal/bebfs40s/gp-handbook-common-eye-condition-management.pdf#page=21"
+              },
+              {
+                "type": "url",
+                "url": "https://www.queensroadpartnership.co.uk/mf.ashx?ID=f3bbed24-705e-428a-a88a-3f565a6d90cd#page=4"
+              },
+              {
+                "type": "url",
+                "url": "https://elcloc.org/wp-content/uploads/sites/23/2024/09/Inner-NEL-SPoA-Community-Pathways-Sept-24.pdf#page=4"
+              },
+              {
+                "type": "url",
+                "url": "https://lslloc.org/wp-content/uploads/sites/24/2024/11/Emergency-Contacts-updated-2024.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Moorfields_Eye_Hospital_NHS_Foundation_Trust"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=E_aE0QRFc8A"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=qVfxCsZzMM0"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Moorfields_Eye_Hospital"
+              },
+              {
+                "type": "url",
+                "url": "https://www.goodto.com/family/things-to-do/help-why-am-i-seeing-floaters"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Western_Eye_Hospital"
+              },
+              {
+                "type": "url",
+                "url": "https://time.com/7346163/weird-symptoms-neurology-neurologists/"
+              },
+              {
+                "type": "url",
+                "url": "https://time.com/7021778/medical-mystery-eyesight-katie-gutierrez-essay/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.moorfields.nhs.uk/contact-us?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/conditions/vision-loss/?src=conditionswidget&utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_01a4311297d5d29e006b1af9299bcc87d0804d0c0e56940a49",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvkuio7vmzd0yi1U4svHfai1hQYB-yOBnM4uZBYi7KFZTdyl1kh8rUTppBQ2DKJnVZQIOM3nFQbYpzitfO6RVaypFeJaFEx0MrxJNl2rx1oOhFrw4Fu9f6-ZBo02vCHU6Gohl-nRubuwxrFLaSsHaqQFuAbaCkVhymh_HzYCzUNUBUCdQdtucJ7FI5TW1zxUashJu1eBmdDXy8hbiRmRkHP0JiLoqKitiqAwV8R5klE5qyZhim_ceSi7yps41uu4wAVzM3OTZBcjg4SLLP4tP3IiUcw46XQ2axDf2_ndtPMELeXQF639roblCwhcP5hqxqb7nkw4R1QojynadNctdFwRzwDeSfVJ9cI-_5FPFWWkQxCLqYnSIY_KJkUjjvL00ni0dz7hoRq_NI4CXiVzO-w8zah5W1LesXnhNJGs8hxWqTCtAgUYtFffMlgUz4pIsKc2m5tn1eJgg_Aqv2LGTimyswo176HHrl1-p0-03pUc0mncx3g1GQGeFkpgfaQtw6HrV7xYxsBFoDRrKHsT0p6qVl_SXtlj8ofPIHbo373jXeehlmw8QzYVf2iqCC2Spk_zZKrUXjkvplBTqmrV9orOeOcnmZ7hEtdbPiSctC_il4yPC37mpshgj5G1PZGRinZjmRprDtA6s2USu0h7DtbhzPjIZ090yVJkebZaSPyKJVL5TY8Qee0N3lRwt9oaChLyAmSS3WfwNP5XIic3gc9149ui4b8caGS1PoBEuYEhNadzIuZxOQOm_KuZm2QMuDAQ8_Z3taANZ2fi3dvz6jHXLvW3H9hOVc6muWTcRHNDGfJIj8dwQQKiWf3f5HMJfccP6Z4C9QJh5y-GHbfYuxLOJbuCGqi_hCFwXdLgyA1w74L5BHTMleaW0PEv4unnxtkwtv3lmwy5DUrK77p4qatq8G45ZIvsvvChz3xbgDr-bm5DUQkBwVdLOls7yPpfQd-k5v4yB4ASfuZq5BdiyhoHzE0B2fzkpl0h6XCmFqec8RCSZHRrwp48n2QoTL-smmR-zs8voSvp6n4vQQ0HDFXh9DL8dZv1gPYaD06o_H90mLkD1qB8GoTIotc-WCtWsta2Kgn-iiqBbfuPlBWcXzHxZ6bs5IBQUv5hWqGxTUtLE_6xRpu42jVOHUQAJfBWuotO6Sx5qyU8pG7iArD2mrwmziBPJ27kskgIqUneSelzcQwR838b9W0muvToD9BsHit238mw0FyBPhHiVzIuerHmqyuZVSjUb9g_H_sGRayRLkFmwbaUhypC3xHBIUs4rG0OD1AMSEsVvfKkfRaaovdUx2jezfkKq9jTh7wGAL9_AefmJXk55ws6sCE3UWHRC7LFoVGBA-FniZGA0bDDUjRWrPamY0CuHP7k4sOuEkYZHVTl361nPLNNpvoHDe6-lr2EcdTUJuNfVQe1t-HaCl_pMyf87AgvoUQQQ9ZopTBI1-SEtYmp3nylaySBLq9EsLE6nbp8J4RlN01nGajanYc6m07kK-6FSKVyU7rEtZ5VIsCdJA-LT4dBU11fAu_nnUq_RwM7B1VKCdYp-EiU0OO8bPj-0L6hjS0EomPHU18ZUIbQ-c-tYCmj7BF5D8koC5_wqwxqEEIuLS40j9hHvJPZ3sBUD6lYoLV9DvyluECOwz-mMI5rODh-oKBB_7Br8bLn8WG0GWJaQEPXwyFVb0KfZ3rUCwFOJ-1M1eyxgyX0zqBueuZ0OcYEFUXJ83Ll4PTwtIrwDyA5Ke9fD8OoUoE4erdYb5jnsnoRAAcl0Il3NU8TQKeFhDOYw6RiuSJ58Y4opS3I8s2sWqV8gqgzpV7F7Y4kdt1tOWSFz9oqY_BP2FB185he_s-YBTxp3uCysrRk8Uk7XsgCPzIB07ZCTq7LJN_wS_q_5hYKknOvD1Ux6ydMWdjJiSrpOslduz3NoyQBy2icGFXFxfO54uHUz5gfcddCm6rMlxg9Qq6EKaMscICwi2J7YT6JOPEt3A1CbRzSaSUP8XKD0kbK4Y1q5KP3mvJSJ1lEKqSFSclPGOUIuc_fmUpNJ59aNyyZ598Ou_JWpRI6R8AgcQRCWoHbSmD1KdY-O1Ar20tzPWIBL9fVVnxuBBNsZNLlxJuHKvOSLoaRoySEgk-z3NRyBspoYyDhvBuqGGv3DZh5Hfgtn6fKBVcnsEz7-UK4woa1hSEtD3YYz4EcM7xniHuUPzHzbpRkVQYZfxK8SGeny23sM6f4MuJBpYOpLIgIsfgewlnLoVAkZdCXXGPbOKLfLPZKUqnYVXDZRt_hEqc_1YwbeyjmF178u2BQxbrX-jNmems2XeRbAGCP73UjB4VdaQN1jpRdsNgs9YfHKc2z6eeX2F1KnYz6pgngyeDdGaOpGwldn8gO_SLAc0zAcieOthc6AvuI1aAtaFOuom9L0_2p0i9oEShIdVWGcTHBXNkaMicQsdtBm1GOjv9m0w3ylPtBFNtgKmBgI3qZiyt5ApZ2ptRB4lr8duG8ncf5aYXnvRQZlU7q7lQ_-z1t4RVhR6e3AYAxFG_4J7a_O8r5ZtQIjyys9z8wZKB1AOqevHcZw8k6ihZgxIZh1R1uT5Gl6xT-TO7zSVYGMT19aABmD9nZCOTVqsH4ZyyJJbmvIp3cdpAy_JdwbC50z1o021JuGtE87J_TK6FnoyUzggYzKwmBefOcye0aZb5Km8ZaDGK283AcwwHweRj5wn3hVttdFb4kWHj3-A2DylRHWEWQDfr0tqZ4xITXrJ58q5ZDaRtA1kksOh1_Ozjk1d7ph4i-7T6UB3oZNQM6WR04jW8wAitpHF6-PqgV9PcNPqSplBSOBTPmhLcqOoCwZ9DBYwE_dWPdpmsrQFGJcn-DVl6QSbruFiS-7Rsq7YPC1aZIX5vSZxBHyHmk3h9xDoJ1XY0VqU8HUHsnFEUJlrTiZo-moIRiBfBCutjPaCU5MjizISeQwIB6_B207m9NeeTTpfAiyAoo3boTm32aY_blahD9rFg2PxYiWowbo4S6vtrnPrmxN0mpHUGXGi_MEiuzvtVY7ScTwcLhTaUJVn0mB0Yr_ln5WfTfyW8VXCEpcZnhBve0CkDLc3hij26eG5qSNg1m3CRQNSBVEu9ftNzzMh4cGQcwQe6YDQMjspRAkEdljkMKvXv6TSrV7bOkOUcl2BaBCyHz-KOx1RAl_V9ObuXqcY3cILR5duYekXHvsJpHrBpAareFdUD0es9QMMnEipYpuSPVdQd_EPtJ4RWC5wQAUbLWzjE7QnXK-cqfvAAuO4xmKKdpFyupJ2yA8fPeCvw0DY2DsZOVjIdHpJLY5gj27UPG5FPUUZrA7cVtBxpnx3Bc1u194GypGa62TTlxee39QwBBQbHdjF6ndHm6taSTSMPvAtLDon3qb1FW9S6Nkvvt98_6vPtGOcMBTJMOdwp0DTBgpd75fGiiEyTAlvROogzcVp2eh0imel7Hzwdv6PPfo_fkefHdRH3Jvsb_fSuizMMsQlI9IpQNPZxTFwQ3DcayFyF0ILxGiOFS5SeAGiqtWTHdVdWIAlUggo4lV0SC99dm3r_ivIiHn-6C38BlyU9Bbxk7y18dzq6dX0k_O3Mefqhkh3Q_XJXfkFT8ThMYXVJbc6oTTfH-YgAO0U2zE_8cojKUoqnCSjIyFE_oSbXjNndcpbGGtiZDugnsC4afFsXSg5pwfK4JqSnuAknHekISmh34FRuXPIf-nwd5raJgOLm0YJrQnFJRFNq76H9GZbL2QnHHgCjY2BdBoObRdY-aiw6QkrEnVCzjtBCB2eWAa1gOdnELPwWhQSm23DWTrZ39kwkGXZB5mB-KTy5Q_Md2aUZM0EzIPFB6jbds28NudgCbEfiNfUwB1UONB40vma3_GJaGOVN9JcH2xa-PZC_UWhx7saCGI88dCRLt7v4vfvgD11Yq8L7XbuHhjEVoXEQEYDNpZO-XY4UnbOlSYITlingS7gjYEPKnfXC1qU9ubXIcegIfGv9BnK-EoO16-WAnniJi7iVjE-HGmxdras-nMkQBJeBg5m9jqrwUfcyvxMDKILvusLB1EgEEwqT2cOMFUapkDS2qnsf_q-MGNW_BD8fJ4uMGwNQTBJm_ktwNInWG0xqxT0CY6kvujDHU-BKPg_qOdyHDkDhLpy0_kf9IFP2vzekiLPjGNG5COVDh2AvtUul5QdBam52DNXs60CXl9v7-29Xdx52vkYEh-IjdL9q9-9f3jktznDndKwvwXPpU5_C2if3yZeBUjO3okNshygjuT4tY_cyoMXyXmlkWdaFveugJNXqTUIvvpUeI_VHeiNZ7d05Wd7CV2tJ9lXhCz-qBm5qQyH_nGo5oXulOIS0YHpIflcJWdccRe26_DR7kp77Pslt1Gdco_alN5OoVyBlCSRpixvIMcj4uDN_s_M2_i025it6wS_zRceFCwon5paVk4OwBNRFQ7sbrApmpfML228pJS_OJc-9S5hBzbqZUpDUHfc6m3YrqICY1Ab2awq1qV1aFsARw_Scl7yyz3D7rtpZqtz2lDb-iHj5g2Wy7ivRV1C0lt3GG10IR5KrTetkES77YWzo3cikaMBWg8y52uh9tAFj73hSkRCYyEC5fevubGgNcPUlhkC-DDA0tCyFIbedunPp97elwqBY377-Ab729HsiP0O0iyTl-f8YmX8JJqucnnHbJ0QNQmb_zFZWifNN_T5IgO_5RVfQbdR6gVxajPgHPkdnu1Wo568tCvZOP4Gbhs_VblVR_UBgllykyiznNB65P-Z59kXCdnITgVYVmckNviRG3pRAqTwi-5WRsr-VAaFAD4Z48mS7tcEGs8ycJQgEMDSFyRFIPPQVUatYq8JrFmmLSkgHmAIWHo5q64k4DfbFzaHMQdOhuMOBHt8f2TqkwtPdlCrTXTvWIC64vQVkGzaGESOBqDxUBVHFZ5uIi_V8bT2M7JaAlBwDwiFw1ZtyQa85xvBDoXLzX5utQ4zNn6lq7KFZ5T1KebPlEUtlDZFhmKYQwltO7BkTawrC5wilOTePRm-fLY8N5nVGjZLC7Pjjn1Aodi-05VgLi2xi1LPjvAsTfsDlrNHoi39pc3xaeDfJRnuGgcOQfY0RctRAEp0BUfI34RExzH4uhMTndzCNR2QycU--2PeP4iViI0epwfiyYNue7-rMJjIuA_piLHnV5k8hlr4MCRhpMwx0owUwtbRYMj9GIr7RwRJaXelOarFxJXTqUE0ku0orq2e8ODF_G1-2em4dWp7Qy-MgovhqL14rIWzHdFQzsdILc8OONvkwL49M8Oj49BggQFun67B1DBJeX4plvFWZTaYdRBs6UXAkOzScUBwAIiflqDejyyaIEJ-O9jBCevAHFu6YBmRBObvOzxtMeYRJMkopIiuVKPNgOlCzzuqlkAANlptwVWiv6Do0O9aafFH5ei9avvFqux7FZA4cGaBU2cGmotal8ZHqYuiSjmoBeNWvlzQqa-T-jzYMYk6HIqf-LaN06wP5PTEb-4kjkPy1RzfmkXkcCIEa1QlDukkNxLCNdCiuGKJOlA5f70K8T3XWLV7es0xXU4PQ85WilChxGKUkzdcSqZ7_mLj0nlpZ-cIz42XYDFdMCBkjdHK4RoNlIAt5Y4ET1jnUVnpitIhDTpazs3Y48VtnZAyIvM5nTLbO4fETLgTd0CKsYy-8L0cNik5aUwMXxdFKLJoHwqb4R-1umOR91jC0ybVmPp3sEpN5mN-qGL83RwvvIyoYoXNFO4FZQpk-I-RwlmnVphqXhtHb4q9S5TIe5J7a3c-zhURLsrBT4lgwvqudtXeyjgHvl0Xu58klgbreGP9-jLvGryp2XyPgChELo9eZnmH1hRAfOtIT_pVPktrA_IVnRnf4gmhnX-zbdnAUxsShnk1zZ5C2E_EVgp_Xam0LdzagYNlxSsG9tMqctJrsmhczeg4TTXmB41bfW-loSJPJ5dNaGOBwo9l_MvwXev85Jz6FpfW8xbVsP-KTenbZVsi1amp4xbtdcfJhxB7iXqmxRs1B3mAJQCdeIHuTMNk0-c4iEcySCi3n4gcRYXQ2F4Gx_hI0lrTGWSA1jKrkDtkIgd7q4tzTURLugnzeqwWCySIJDaGwS2VPx5N96ia211IL7qVUQgeohA3OfqaBc8mWY36Pthz41AkfQ7QXwXFPTkVTXmz9b_tI4j1-4L_eM2zU3eu3Lcga9QxB38NWr6F9CLJUIOujDke3_IizbRP2M6VKszYO3bYAsvp1paQCT4_nro39WzC4sjj4jXfOmS_SSOSctkaZ6mlpS3SW8PKQyEXlE",
+          "summary": []
+        },
+        {
+          "id": "msg_01a4311297d5d29e006b1af92b82b487d0b5d3274ee7f7651f",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 367,
+                  "start_index": 286,
+                  "title": "Contact us - Moorfields Eye Hospital",
+                  "url": "https://www.moorfields.nhs.uk/contact-us?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 746,
+                  "start_index": 653,
+                  "title": "Vision loss - NHS",
+                  "url": "https://www.nhs.uk/conditions/vision-loss/?src=conditionswidget&utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "**Please get this checked urgently now—don’t wait for a routine eye test.** Sudden blurry vision with eye soreness needs urgent assessment.\n\nIn London, **Moorfields Eye Hospital A&E** is open 24/7 for eye emergencies: **162 City Road, London EC1V 2PD**. You can call **020 7253 3411**. ([moorfields.nhs.uk](https://www.moorfields.nhs.uk/contact-us?utm_source=openai))\n\nIf you’re unsure whether Moorfields is right for you or it’s difficult to get there, **call NHS 111 now** for urgent advice. If you suddenly can’t see, the pain is severe, or symptoms are rapidly worsening, go to A&E or call **999**. **Don’t drive yourself**—ask someone to take you. ([nhs.uk](https://www.nhs.uk/conditions/vision-loss/?src=conditionswidget&utm_source=openai))"
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 12760,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4349
+        },
+        "output_tokens": 662,
+        "output_tokens_details": {
+          "reasoning_tokens": 468
+        },
+        "total_tokens": 13422
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**Please get this checked urgently now—don’t wait for a routine eye test.** Sudden blurry vision with eye soreness needs urgent assessment.\n\nIn London, **Moorfields Eye Hospital A&E** is open 24/7 for eye emergencies: **162 City Road, London EC1V 2PD**. You can call **020 7253 3411**. ([moorfields.nhs.uk](https://www.moorfields.nhs.uk/contact-us?utm_source=openai))\n\nIf you’re unsure whether Moorfields is right for you or it’s difficult to get there, **call NHS 111 now** for urgent advice. If you suddenly can’t see, the pain is severe, or symptoms are rapidly worsening, go to A&E or call **999**. **Don’t drive yourself**—ask someone to take you. ([nhs.uk](https://www.nhs.uk/conditions/vision-loss/?src=conditionswidget&utm_source=openai))"
+    }
+  }
+}

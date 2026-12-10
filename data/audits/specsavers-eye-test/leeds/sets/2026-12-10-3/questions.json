@@ -1,0 +1,117 @@
+{
+  "questions": [
+    {
+      "id": "eye-test-near-me",
+      "text": "Can you point me to a well-reviewed place near me in Leeds where I can get my eyes tested?",
+      "groupId": "eye-test-near-me",
+      "source": "search",
+      "role": "weighted",
+      "volume": 1180,
+      "lowConfidence": false,
+      "mustWin": true
+    },
+    {
+      "id": "eye-test",
+      "text": "Where can I get a full eye exam with a glasses prescription in Leeds?",
+      "groupId": "eye-test",
+      "source": "search",
+      "role": "weighted",
+      "volume": 1050,
+      "lowConfidence": false,
+      "mustWin": true
+    },
+    {
+      "id": "eye-test-appointment",
+      "text": "I need to book an eye test in Leeds as soon as possible, ideally today or tomorrow. Where can I get an appointment?",
+      "groupId": "eye-test-appointment",
+      "source": "search",
+      "role": "weighted",
+      "volume": 80,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "cheap-eye-test",
+      "text": "Where can I find an affordable eye test in Leeds, or somewhere that has deals on eye exams?",
+      "groupId": "cheap-eye-test",
+      "source": "search",
+      "role": "weighted",
+      "volume": 120,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "contact-lens-exam",
+      "text": "Where can I book a contact lens exam in Leeds that includes a fitting and check-up?",
+      "groupId": "contact-lens-exam",
+      "source": "search",
+      "role": "weighted",
+      "volume": 110,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "eye-exam-and-glasses",
+      "text": "Where in Leeds can I get an eye test and buy glasses at the same place, including reading glasses?",
+      "groupId": "eye-exam-and-glasses",
+      "source": "search",
+      "role": "separate",
+      "volume": 80,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "oct-scan",
+      "text": "Where can I book an eye exam in Leeds that includes an OCT retinal scan?",
+      "groupId": "oct-scan",
+      "source": "search",
+      "role": "separate",
+      "volume": 310,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "glaucoma-test",
+      "text": "Where can I go in Leeds to get tested for glaucoma and have my eye pressure checked?",
+      "groupId": "glaucoma-test",
+      "source": "search",
+      "role": "separate",
+      "volume": 50,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "visual-field-test",
+      "text": "Where can I book a visual field test in Leeds to check my peripheral vision?",
+      "groupId": "visual-field-test",
+      "source": "search",
+      "role": "separate",
+      "volume": 270,
+      "lowConfidence": false,
+      "mustWin": false
+    },
+    {
+      "id": "drivers-eye-test",
+      "text": "Where can I get an eye test in Leeds to check my vision meets the standard for driving?",
+      "groupId": "drivers-eye-test",
+      "source": "search",
+      "role": "separate",
+      "volume": 40,
+      "lowConfidence": false,
+      "mustWin": false
+    }
+  ],
+  "flaggedKeywords": [],
+  "approval": {
+    "hash": "5f6ebf5dbc95b09e1cdb98348416dad19ade65568126e94d46d8ad4d01432193",
+    "approvedAt": "2026-12-10T20:03:33.564Z"
+  },
+  "draftUsage": null,
+  "drafterModel": "question-set",
+  "promptVersion": "question-set",
+  "questionSet": {
+    "id": "2026-12-10-3",
+    "name": "Questions approved 10 Dec 2026",
+    "fingerprint": "18233162121eb5c67da198f9c83ddf111819e580410d4022e7f76c386f2e1c58"
+  }
+}

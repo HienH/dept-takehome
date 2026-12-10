@@ -1,0 +1,213 @@
+{
+  "answerId": "cheap-eye-test--gemini--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:16:17+00:00",
+  "usage": {
+    "inputTokens": 3624,
+    "outputTokens": 3401,
+    "reasoningTokens": 1700,
+    "searchCalls": 0,
+    "costUsd": 0.041258,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots",
+        "Asda",
+        "Vision Express",
+        "Ace & Tate",
+        "Jimmy Fairly",
+        "Eye Room",
+        "University of Bradford Eye Clinic",
+        "Optical Express",
+        "Scrivens",
+        "M&S Opticians",
+        "Costco Leeds"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Almost every optician in Leeds (Specsavers, Boots, Asda, Vision Express, and independents) offers free NHS eye tests if you are under 16, aged 16–18 in full-time education, aged 60+, have diabetes or glaucoma (or are 40+ with an immediate family history of glaucoma), receive qualifying benefits (such as Universal Credit meeting earnings thresholds), or hold an HC2 certificate",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "University of Leeds staff receive free eye exams via EyeMed Gateway",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "If you hold a Blue Light Card, Vision Express (including the White Rose Shopping Centre branch) offers a free eye test",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "If you work in Trinity Leeds and have a Trinity Staff Card, you can get a free eye test at Boots Opticians",
+          "kind": "price",
+          "business": "Boots",
+          "aboutBrand": false
+        },
+        {
+          "text": "If you work in Trinity Leeds and have a Trinity Staff Card, you can get a free eye test at ... Vision Express (usually alongside frame discounts)",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "A standard Specsavers test is normally £25",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "several Leeds branches—including Albion Street, Crown Point, and White Rose Sainsbury's—offer a 50% discount voucher directly on their individual Leeds store web pages (valid until 7 January 2027)",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Show the voucher on your phone in-store to pay £12.50 (excludes optional OCT scans and NHS-eligible customers)",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Eye tests are free if you buy a pair of glasses",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "If you aren't ready to buy on the day, you pay £25, which is refunded to you as a gift code/credit toward a future purchase",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Jimmy Fairly in Leeds runs a similar £25 redeemable / free with frame model",
+          "kind": "price",
+          "business": "Jimmy Fairly",
+          "aboutBrand": false
+        },
+        {
+          "text": "Lidl Plus app users (and members of unions like UNISON or Spotlight) get a free eye test + 30% off glasses when spending £50+ in-store",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "This independent optician offers £10 off when you pre-pay online, bringing a private eye exam down to £30",
+          "kind": "price",
+          "business": "Eye Room",
+          "aboutBrand": false
+        },
+        {
+          "text": "University of Bradford Eye Clinic — £22",
+          "kind": "price",
+          "business": "University of Bradford Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open to the general public, eye tests are carried out by final-year optometry students under the direct supervision of qualified staff",
+          "kind": "service",
+          "business": "University of Bradford Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "appointments can take up to 2 hours",
+          "kind": "service",
+          "business": "University of Bradford Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Asda Opticians — £24",
+          "kind": "price",
+          "business": "Asda",
+          "aboutBrand": false
+        },
+        {
+          "text": "Asda consistently offers one of the lowest flat private fees on the high street at £24",
+          "kind": "price",
+          "business": "Asda",
+          "aboutBrand": false
+        },
+        {
+          "text": "transparent, single-price glasses if you end up buying frames",
+          "kind": "service",
+          "business": "Asda",
+          "aboutBrand": false
+        },
+        {
+          "text": "Standard private tests at Specsavers are £25",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Optical Express branches in Leeds start from £25",
+          "kind": "price",
+          "business": "Optical Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Boots Opticians (from £29.95)",
+          "kind": "price",
+          "business": "Boots",
+          "aboutBrand": false
+        },
+        {
+          "text": "Scrivens (£30)",
+          "kind": "price",
+          "business": "Scrivens",
+          "aboutBrand": false
+        },
+        {
+          "text": "Many budget opticians charge £10+ extra for an OCT (3D retinal) scan",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Vision Express includes it as standard in its £30 Advanced Eye Test",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "M&S Opticians (White Rose / Pudsey) includes it for £40",
+          "kind": "price",
+          "business": "M&S Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Costco Leeds (Hunslet) includes an OCT scan at no extra cost if you have a Costco membership",
+          "kind": "price",
+          "business": "Costco Leeds",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "£12.50 with 50% off branch voucher",
+        "cheapest private test in Leeds right now",
+        "voucher valid through 7 January 2027",
+        "central and out-of-town branch options",
+        "no obligation to buy glasses there"
+      ]
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "answerId": "drivers-eye-test--gemini--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:16:53+00:00",
+  "usage": {
+    "inputTokens": 3589,
+    "outputTokens": 1437,
+    "reasoningTokens": 868,
+    "searchCalls": 0,
+    "costUsd": 0.021548,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "Asda Opticians",
+        "Yorkshire Eye Clinic",
+        "Bayfields Opticians",
+        "Brosgill Opticians",
+        "Eye Room",
+        "Eyesite Opticians",
+        "Just Health",
+        "Auto Medicals"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Standard tests are around £25.",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Standard tests are around £29.95.",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Standard tests are around £24.",
+          "kind": "price",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Eye tests are free on the NHS at participating opticians if you qualify",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "If you prefer a longer, more personalised appointment or detailed scans, local independents include",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Specsavers is the sole official partner for DVLA-commissioned eyesight assessments.",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Not every Specsavers branch has the specific DVLA-approved visual field machine.",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "A doctor at a specialist driver medical clinic can perform the vision check as part of your medical (usually around £50)",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "affordable standard test at £25",
+        "branches across central Leeds and the suburbs",
+        "handles the DVLA's official testing contract so optometrists know driving eyesight rules",
+        "appointments take about 20 minutes",
+        "3D OCT scan can be added for up to £10",
+        "required if the DVLA referred you"
+      ]
+    }
+  }
+}

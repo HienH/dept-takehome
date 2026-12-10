@@ -1,0 +1,46 @@
+{
+  "runRef": {
+    "auditSlug": "specsavers-eye-test",
+    "city": "leeds",
+    "date": "2026-12-10"
+  },
+  "answeredBetween": {
+    "firstUk": "2026-12-10T20:04:50+00:00",
+    "lastUk": "2026-12-10T20:16:14+00:00"
+  },
+  "engines": [
+    {
+      "engine": "chatgpt",
+      "modelId": "gpt-6-luna",
+      "locationSent": {
+        "type": "approximate",
+        "country": "GB",
+        "city": "Leeds",
+        "region": "England",
+        "timezone": "Europe/London"
+      }
+    },
+    {
+      "engine": "gemini",
+      "modelId": "gemini-4-hydrogen",
+      "locationSent": null
+    }
+  ],
+  "runsPerQuestion": 3,
+  "questionCount": 10,
+  "fx": {
+    "usdToGbp": 0.76848,
+    "date": "2026-12-10",
+    "source": "Frankfurter (ECB)"
+  },
+  "collected": {
+    "expectedRuns": 60,
+    "collectedRuns": 60
+  },
+  "costs": {
+    "keywordsUsd": 0.09,
+    "testedUsd": 8.858157545,
+    "helperUsd": 1.3330419999999996,
+    "totalUsd": 10.281199544999998
+  }
+}

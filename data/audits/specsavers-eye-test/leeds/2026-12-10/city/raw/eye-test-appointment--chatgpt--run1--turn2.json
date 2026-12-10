@@ -1,0 +1,164 @@
+{
+  "answerId": "eye-test-appointment--chatgpt--run1",
+  "questionId": "eye-test-appointment",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:05:23+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**I’d call Specsavers on Albion Street first**: it’s central, takes bookings by phone, and is listed as open until **7:30pm today, Thursday 10 December**—later than the nearby Boots and Vision Express branches. That makes it a practical first try if you’re hoping for a same-day slot, though I can’t confirm they have one. **0113 244 8319.** \n\nIf they’re full, call **Boots Trinity** next on **0113 244 8588**; it’s close by and open until 7pm today. ",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 22100,
+      "outputTokens": 430,
+      "reasoningTokens": 272,
+      "searchCalls": 0,
+      "costUsd": 0.002462915,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0e4aef83ce28e9a4006b1b05fdd91487d0a076dd04cd359c75"
+    },
+    "raw": {
+      "id": "resp_0e4aef83ce28e9a4006b1b05fdd91487d0a076dd04cd359c75",
+      "object": "response",
+      "created_at": 1796933118,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933122,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0e4aef83ce28e9a4006b1b05fed5ac87d088dc45876f2af6ad",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwYDAlpb4XjrsJ9yM7RdG7yZQilpHl6Y-IuwLv1-yntjruPuG7DFoa9EkrQG37hW3meAxQXfY3Zd_ObSuGz_qQzDj8PTeWEZS9H1_19zO46nxBKBOohWpHvfTc7qGk51ggKDcdfab0sWAUQ00CyKgg4oAU3Cw7bf6UYfTY8pZgSUuUYFsMgRSszk35FWfWvkjbZml2ZNc1fCPl2AbIaQU4VkxP9j6C_HCEwx6bvCavYdjYQ8mjWUHlpk_kwaU66RmhxFV7Uk-XUrNMr55by3Vj99o5Scxd6g_Bw4SPkPhnPwKsNHTPklIOk9OJGp8FsC4nn7ofs88F1J1JCdc1GIwnXicMfeUsFvrgvwBETxWWjXPAF7QSmjkIa-r6bdvWEg37Z2rwGARCeObKcwOUmKjb5iqvBAzWZqIK-Bh0n2g3nNatmc0mYAML9lzTo-bqwBYW_s1psjeJokOyXDeWuaXCSzYe0cn_PfUajAw8I7C46U3PRbQyn9rP01m4B-idI-YkpVeN7s4qirCeewSbSYuKq1IppdEkVi-D7o8tjX5sO-6gVphvxY-osyo27WjUyc5pSI5S7afnjEQHpTAop601qFO1yNQtLeBqTraE8HrbIUDV8L96hb7pmFbQAP93dfnfIc40_2RxfHdj_S7WiqPCLg-XatWoijkBhHsmAzc9667MvI4-P8kiAisM6mxRmVE2B1edQqTWXvvKS5h_4zEQuXiJ_z0cBaiTAuEaZotrgFRs61LJbFiVYESzvSUm1jFEwxhd_Khoq_eF9kAFN_3Oa17b8VxG6KCPc_HCQZJyDi2MUaxa8YVwM5FoE1EztKuNJyre-WS3ft0mOZbeolJNt7CVJ2x5VmcpLCN3o4Cw43p6foOWbZvwjCjCY2qWsyfEEajKtGubfCsSzNBWn6JLTOO_OHoEfrFLlx9Ub1mSkvVpTmGDMYw1L4RBrmYagQmK6295T33a_3pzUmh5pQu9glBjTmJGrJT47Qxmy0zr1Z96KqRdNXjrgAyeFm4BNyvo53_qpIraIQyxuurWFJ8oh1384E9wQ1aUcWBlVqbywNSQCUH9KDFcBwqD9Nnvq0LsWE7MCRHBdgFgQyN1QE75X7EVHhPeXlWDfOEz0qajjCkdHHsYb-xmLT7DqFA2-qzAFbxTIocLrnBGtekIwZfWL8-rxTiwLvzYK6ERDrONMEKSw17GQNuuQMt8rFsZuDH1pgZtQQK5bRjfzWz1CAnUwvQUTKQcMltelv0gg279r_GQX3uqJ1M8ipJUQ3DPejUqshZyhrgnX61Mh5OMW-oX2o9yxa7AYpM-3xh1DlkNUv6OXWgfgsZkD8CilB3m5mgnv5kATVjEgKx6OH2jkyjHZbSl47WHsRBEWi8TvV27UxYiToGL-nM_xBUMcGQR5edo4Lto8vHB4dm4exzuA4XatruNaIvBrkg0mLQ7PUJ6rh9W5cB7Xq1hMckewEnqpPwiYMvYraFKD8iyj3wKBI4ICI0rNNU3VbeAjyQETL_dkzgHB-OC_5huRmWne97e8yQiNjlzm7Os7dL7PsyEzXYOxvW_OIzZjMH28dvl3BVzUrwkKzmkoBcm4BTI3uMuiCbtje5GDqtrB82NoPtbReFlDwrhStjYSKmdUPo2pqKCFFsUVvSfUeCWWeR4EDQBKk5F6vrns5U_CW28wxECf1PObQGTGX5_b3FXQ830CFvYwLeO6iOgmjeVeBdjKK-lw7Jciy1ez4vk6Xtl7t__txGyB8L0wXQTVyoknQCy7o-1LnE7kMhYreLA7HrwlitW20HGBCyRPK-s0r5EbiYtss_6nad3XWXaQ_VforvnATRfZYHzxsxjSyC2ZNDH4Uv3rTmlIAay3ETrl6NWCtjQsIbg38e9esI_U_aKnh-XGDTMnMp7t7BRl4gjnRBwvG5gdSCDTOutuy8UgXuNZ2RdFzLeECjwJ_To7xH4_232t5q_sB4R3N0ejUjL602TYk-evWSUjFhEFYeMWvJcRNSFmcn49ZhDFjyN__vaU7lMu4uxPlSfFhXyqd0s6bXL4F0_eIcz7ssDanjBVgXIX5oEXP9rrzPRwJWSp2KSRfP6YZ9PHu469CdDbKMSV6IkZem3mpWL8jiDzt4T5KKqZp88O8J0tTTxqoNicG2bRw4rGv1Pux5TYy0lbbdQVNsshkBYtfG-jx6xKJhOlSOp0hWrK4iYvMMudX8ABcWVcOpxOujXbHXK1o3kljwbYI-lnQlzynoV9IH9HUEVsABOTGbWrEdmxMgDGENl6Fw0BKA6Aum-E0CEzniH67H-JXj6LBAZbW0ykWiX4ha3UE_1_MYH6Yz87HNWl5C3Q2CyALeQXzmt_QBTO1CGKZT63Ahsyuz0R5xFeeetyGZ8RrXkvwpQV8mJz2VJrVDSxTIQL9k_Z80BmHUUag4Q6-G3u4wlBZPsNqEtvkYNJPFX0qiLnWWzmrlBP7oENfJlwEWCKfejL61pj_u_udHPf3zHqiRoPK-6lLmv6VxXOrkQD_pj2aq-5J9t3TvK5vWBzsVMnx0qnJUyow02U6oPm_9Nf4I9nPbbD6sBUn45IOKbwVv2Sef-jgzf7XAb4xCnBZ2kGCQuxn8ke7dlMQ5tMZMggIIho07en-ALxZmbPMMwCgf3uY1Rg3veESxQFlPVmIXQUzKSFGk-qj1K6UZsN-43k8HQ65tRj7Cx9BT5HwXX_-d_uVmIO46_RMM4SMk4kerWhvwm0HgnU2SjYwwE3pG4KNayGhIzzZ2luG_L4ptE_NLPTz1A625nifUIKBczt8FFjJKwB-Jr_Eb09s45PRX_mFcTRU15Ic9CCpxkz_eAXBGHknStgv1dFmpq-bomm-15X3An8uhw6Dh5dqZpupx0j46XyKVxcAlpabZo_9X1kqoBEk85xPM42yQIYbPzg4plY6q3qdzuuQkQqbQd6jmQ3Om29rSwCrLxjk6aOon7z5cwesiD3dflP578EpSOapnxI5Zb8_xJxhFmG6cC1VyBN4MuEEHMzKsJ9AcMmnHVgR6QJbaSQ_l8GqPpj-CPzYMYaNAwjdtfKG6tEwJdnOm2eKKt9R9hbUPAtiM8lz2Zj8DZAWiiDhYfCJlb8B2CKP9N4ndpoPFFcZiic9iBXRUbQRjEclgVQM6C1lgJQz0jWurCG6Jcql0FAiuSaYOupvSCFHtNam6rUNczT6B_Sk2MmQZ2_miTGjUJ1lmtcGC9TknC5VQHuk2vN7hUFGtJ_zcpAmxaStj87Q2b9uMUWCL4knw5VXoGjDhNlPebdDN4E7mI1rTejgxGlidV7hUcg8bvOpBz1OANkwvd8NbfbS-weFwpG99xL-ZMxSJzmad5fsEQSXn4LMZYH72dR_t3QxSgJwrr7fd8yt_pGFnbA8O7FHNHnKX4uvFon_0rVzEt4fq8UZ7g9gortgoV4a0ZIwNdv7y-ofVqh8b5lKGeVe1XTj27N7NN1FCio2C8mI-GwIl9YL45Q5790ghOniESnmqRm90ZL7DdSOCMlYDRdirGlb-LOchab3KWYZVg-OjdkI-lt4dDGXUiBlXgU-dbHcpma9yU1Z_KJEtJZuL3RR5g7wgwHBZ3SFHSr646T43PHOgyb5kgOXQk6eKFhNgEqSgFU8hejxxsAHjc7lTgjc-7rX7iY_cjUliU2Je5pKobuN4QUtPESTI8RC1bDL-mwduUEBtioDFwJaOZD57fAESjYqMtvla3VmLXuCb22qMXNyFncjBvU9hKfY2pDfzW5dwi4qb64kL_gNUbPoPbPiMIDbjKDZnrS60zS28jMhxct7P0-9iMNdG7PF3uJ9OuRFET9bEd9qYOlltFgXqa77KanUpH2lwQNCu059iI8-FvLERY4m4Y8a9wcGfI80R2Q3K_XggrC0aAJQrTkvS8i7nXR-yI89vZikfWsu25Y4wWoxcXnBOEdOcjfhBmxUKmMGJ0J8itLXPn4UEu1MwYWJeVA1lJQHdAWfnC00qGAgojqx26kLapYX-fdpep2gMbc3jSt5wcu3TispK7ujjphu5ZBjSRI2oKIOJ2poF5M6DS5VI2kuc3Peg_5bmo8iBW9LMmu8n4WtkGaxAfFs2b9XphhfTzfqFSUSGx_VgrHVkgFqm5EOuT6QKXLowrysIHmgFc1cpMD1_qxvLhaRi6sEd0p82rWrrXEWGKMlJYFlBpw75bqXhGWwk1v3C9rXtwp25SvJLDfW8zyQLsLT4IiI-cgpiDIP-E5gPD4GPet_D-rld2mpwZSP7b4Vgxzd2NQBgErD75LXbiiWXBDBZRSDc1Yhv_clSguowbBo6CexrHdIDEcJ1UPwYzCXjQbhzrBeCsMhXDcmVcOVegdp09Ch_QiTaUvZEBxFHNL5OqFBp2i4Y-UxdaqMQNT6RTFokwlyB1efS_x_TF-jSOJm9upQdXYE7U-UsnTM_ntT-pA477WvdcXmJ-S3l-YkOXAWagF0sUZ1QHRfsopznjBV-0Q5IaFJ2ROTaH6s40G4FhABQJ4V6taQqQqdjKATiLcOSfK5hPffdp5Y-cr94_8YML9KniYWELcGQ_SKpzy6wPYC3W7nKhSbbHcnKVGZCa3qkY7hr0aGB9LD9Wmq4csc4fGWkkZ_vOixvnfVjdhOlFjei6eEV2EvM3XIh83kS0tb5vjOoJ81s-pMGU09qIQtJro3vnFFSX4sfT-rMw-S-OhZ1iKKaX2-erkfEE6ujKjIvJIDPbBt7DpJzdiRwCI0M7_3A2KcGQabk-nC8-Dh7l_MZk57ksMJ1s0IGXlZLSbn6Jt5ID0EY7CwKdnsqJ7gbwCaKOhKHcrTd7aQcU8Zd68zKDO0blZA6iNfvg83kyiYYbybiP23HeVr3oLlbDykBB-lTwG_wwspy6SCx_T6SViuz9WPb7UYZOKDXOuOceZV898OlYTpbseqLq9N1NY4DWgEnpFbtYPdUTVIU2wKZ4Iqg34DKseqslaVHJP6urtBl4svk96ma3KSRDwX97YzZYAuF4gAQkVoSZ5tE7gZohn2VluRSy7wU2f5JC4Ix41uo8yPurW-YUciZTpyCeAtMViisO8B2jTi9_U90Bx7cOACyh9tpmqIVo-q-mDCyS9-LxsMsKebevkqGqT4SzWbtZZvBgTMkV6t4ZeMUIait0DLgL2aL5alyMT-nYtX2z229yi1KeYx6FwZ9sCj5BtOTVxnvsw1MbghRgh38PWSSytJ5eoMPyRH4T2_Hvaa6Jz24HzZwINIgLNUoDhxRN2rnn1ENZlOCfwIG-fskdv0XrDe4ji6pzJZRB6NHOuqhfpKg-GW5L7d6degcT-jcpADHeF2X7rBq3V2tQOn3kg96k9ncT2sbIKyy8shqxkGBmr_zXmQvBL-hbi_ytjX4D2fxg1HpOYQUSqaDE5OCupplqJzyDFuduKB7GhjLMRpCgJULM_9iLOtPXfDrLLKxK_lh66D4RlZKE46JBBxxB4ApsAwGI18z9ZAWed3_LOF48boZ1nI0bwjGXiaQnpswmDSzlWrEcEFTEWIWSSFmIoa4SzaqtLfYArcJvYCG1cM5VSvLGpQzv4guGD-8657cf7cug1rOsG2C7qSw0NpNELlBqlPDiAgjPUBeGlwcYbqLzPYDGaemijbUN4cpfvetiiLCnOc3374NhUYDA6FsSUJ3-ue7O8UeLPl_X04o90XWEKdcQYTXVERGswOWxf8nnHqRl1iTSwHzYX1iaHgwXgdroLAajTKjWZgMxrUfFZmb71KrgCOEusMz6Yc0K4Lg51KDhhjuAPhLLn7T29E0DlQrNF-9A_mKVg0QkE9SV_DdPjbUqS6d5L3CPqMeqzMgzIWW1zblwpcGLFGnOQEIADMJZzago8AzIWFteJnWKxGkNpwlbMreUzwI0Oedce8HO_wli9EU2FKQquiVotUNavtm9BvgoVjuuUC4xqdOdbOc6lu8BvsI8JwJk697aGg9tvZJcNTBBLEF9NXTuTUXqokwEq0d-Tn-A6GburvsL1M1QLjO2huKkzEVEYuBjIWK-Zbr57bZbVjT9yWo2SgQ2jcmrEJ9qjlEtRIE-iLoWWqF8X25Xm5CGpbJp8HydESbCpib-iNlWZYeUYUXcq7FXnfxLL1gEP2XuqVf9u4ubaZfpsmWxMmfYBVwFzbQbpoaofGS_Oa_I045awQp4k7b0YH-HVHlc-RDwvHh2iyKjowDFA1emxHgUWbhDaGDb8C4SoqG-mgmI6iCCK__ubjqWYx5YX8jC3H6P0bl8hUYkBZfCHj0qiVwzcfjZRXSdGNIGFr85Kaz9dRWRP3tjt9ztjxQspG_8t7tflNBQBS_RG3Yzd_9ZOqHY4dzsWvL-SSbeXTeuAHv0r9CoMDm0MosOfc82RWANjBg4BXFXdnvuvvUSplJXxhVdWJk-RGhSB4A-2VeQRfJCI1WIBUsR-fIg-l4GZslhGPOsg22euVLHbtyA==",
+          "summary": []
+        },
+        {
+          "id": "msg_0e4aef83ce28e9a4006b1b0600e88887d08a2da74e5d740438",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "**I’d call Specsavers on Albion Street first**: it’s central, takes bookings by phone, and is listed as open until **7:30pm today, Thursday 10 December**—later than the nearby Boots and Vision Express branches. That makes it a practical first try if you’re hoping for a same-day slot, though I can’t confirm they have one. **0113 244 8319.** \n\nIf they’re full, call **Boots Trinity** next on **0113 244 8588**; it’s close by and open until 7pm today. "
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0e4aef83ce28e9a4006b1b05f07f5887d0a114064d743a5fac",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 22100,
+        "input_tokens_details": {
+          "cache_write_tokens": 17623,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 17623
+          },
+          "cached_tokens": 4474
+        },
+        "output_tokens": 430,
+        "output_tokens_details": {
+          "reasoning_tokens": 272
+        },
+        "total_tokens": 22530
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**I’d call Specsavers on Albion Street first**: it’s central, takes bookings by phone, and is listed as open until **7:30pm today, Thursday 10 December**—later than the nearby Boots and Vision Express branches. That makes it a practical first try if you’re hoping for a same-day slot, though I can’t confirm they have one. **0113 244 8319.** \n\nIf they’re full, call **Boots Trinity** next on **0113 244 8588**; it’s close by and open until 7pm today. "
+    }
+  }
+}

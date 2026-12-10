@@ -1,0 +1,83 @@
+{
+  "answerId": "oct-scan--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:18:29+00:00",
+  "usage": {
+    "inputTokens": 1947,
+    "outputTokens": 515,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.009044,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Boots Opticians, Trinity Leeds",
+        "Vision Express, Trinity Leeds",
+        "Brosgill Opticians, Street Lane",
+        "Scrivens, Penny Hill Centre, Hunslet",
+        "Specsavers"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Book the Advanced eye test, which includes OCT.",
+          "kind": "service",
+          "business": "Boots Opticians, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers an Advanced Eye Test with OCT 3D scan.",
+          "kind": "service",
+          "business": "Vision Express, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "Its advanced eye examination includes an OCT scan and Optomap retinal scan.",
+          "kind": "service",
+          "business": "Brosgill Opticians, Street Lane",
+          "aboutBrand": false
+        },
+        {
+          "text": "You can add an OCT scan when booking online",
+          "kind": "service",
+          "business": "Scrivens, Penny Hill Centre, Hunslet",
+          "aboutBrand": false
+        },
+        {
+          "text": "the booking page lists it as £10 extra",
+          "kind": "price",
+          "business": "Scrivens, Penny Hill Centre, Hunslet",
+          "aboutBrand": false
+        },
+        {
+          "text": "OCT is available at its Leeds city-centre, Crown Point and Headingley branches",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "it’s an extra charge",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Brosgill Opticians, Street Lane",
+      "pickIsBrand": false,
+      "reasons": [
+        "advanced eye exam includes both an OCT scan and an Optomap retinal scan",
+        "best for a thorough retinal check"
+      ]
+    }
+  }
+}

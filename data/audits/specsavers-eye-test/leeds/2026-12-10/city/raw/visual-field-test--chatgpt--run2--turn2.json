@@ -1,0 +1,179 @@
+{
+  "answerId": "visual-field-test--chatgpt--run2",
+  "questionId": "visual-field-test",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T20:11:39+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**I’d choose LivingCare** if your main aim is a dedicated peripheral-vision test. It lists a standalone visual field test for **£50**, says no GP referral is needed for private self-pay, and says an ophthalmologist reviews the results. Call **0113 249 4655** or use its online enquiry form to book. \n\nChoose **Brosgill Opticians** if you’d prefer an optometrist to check your overall eye health as well. They offer peripheral field testing at their Roundhay practice, but I’d call **0113 266 3818** first to confirm they’ll do it as a standalone appointment and tell you the price. \n\nIf you’re booking because your vision has **suddenly changed**, contact NHS 111 or seek urgent eye care rather than waiting for a routine test. ",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 27984,
+      "outputTokens": 543,
+      "reasoningTokens": 322,
+      "searchCalls": 0,
+      "costUsd": 0.00324984,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0e32c48efeb3a4dc006b1b0774e31887d0b83e0ebc5c1128e3"
+    },
+    "raw": {
+      "id": "resp_0e32c48efeb3a4dc006b1b0774e31887d0b83e0ebc5c1128e3",
+      "object": "response",
+      "created_at": 1796933493,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933498,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0e32c48efeb3a4dc006b1b0776043887d08e6dba36876f6b1b",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwd7paaaqxyIgNun8JxE0pATJvzwmWlP1CBAt2a_mfGPjvLclswZT8nNcF05m1TY9vaY3e_RQXFka9ZDIIO5F5HCBXb90PXreve1cdBnogKfehVy6ARrGsysohadpbzF1FgsSosQfq7Ahrlw-F8uBan_cF0cSIl9JCjkPo83FmYL6gxa52g949x-a2uW0KgATon2NJkl7DpFdkSemriqLZ5IiYip61loTtgYH-Ct66WjvhQZSZuxsAvFLVxGkXQcNFW5uk70nlyWt5AUsJRB3DID86TPfnUp9HJnHclCpUicN-H9Kkx0YvoP2ncMO2kex0orXk9-uUFIo35q-EnDD6GBCqVkOo4i1I1XJ1Ckw_gEmA_s-5F9H7YWtcwAOa8cST2nin6UvlE_S7cXyear9I9PrUDRT6Otb_KkxzUt-UQJHwwFfTnZ1joORNdo6SqsiQqWooTNhr3LJgrcABwrk3qOnD4cLY4JoBEpdppLlsc7zdYZkiWfU3mgBQRCvR2a0RPJ4bJUtPR_vesxvYnFzxxQW--U-TvEBssbWkjDwhitZJZEO-VB5amOIbk4Y5pHUa35p5C3ihUFvgKP45iZjAkRLfut3HgFr9kfqCxN6VDzukdHL6CbjXnM_RewSdJICaqQcPtqoDYwQLB9GwDBxoZSZDjXkkSqh88ppL0o_YF8Ic2Dy2lwkdCRD6R1ppMPKvi30ZA3Kw5EYK_AzB5yGmD6ImLcK1_SutN7FMaRIlNe-IDge5KI1-x1yVBZ5fLcwuKC3e5GojJhy8B6N4w2pImqTyQJ83LlvG6rXel2bDghg9p1xId3MNaTxtl0KfpOPa0vvbMfwZ_vsclR7poZcz7FyFnsTz-j9boP7btTrdn2ZDjAdO4BjON_xMZsDLh-i0mIE8NYpNX2_iRdEzKHzCSU7nfj-nWntict0lGzqGByoB55M4CtCJ3yNMJG8vnTfErJ2S94Pw1_Hm4ik5nVvmVfIfG8Y07oYr_XEyfTX_sPBqq97ldWEgJFly68aPJUDUMmWV7ycPdYDP-hfxP5JSKbdQV-ZopN0vAn2Yf3S8lhxXfZnIvWSBpkSGDF-rT156HjX0I2zGhGw1gZajX62OOApoDlleAAuzbToJlH4iHEPNzOpoeo0JJsl53yfOfJogAIK0FjEKtIGdSeAVWqSgXBoZ_ok0cvD6s0sHbnJfa32M8wN7VfQe2ZINOvLAG4AUsABSLxfsMeh0agaoDKkyruyggkNNCzpiSJEPtvYKfwSCT38Zvj1vbMyttO_LSxBsNrQB7D0b15jwIan-oOAJDttDfQiRO6wiF_Q9iD1a03OGC_FMVAnriEJe22nMhw01cLZ2jW7VG0XiYZMfdyJmQhjrvqDBL0Gxcg08AWHoqpKS_4OmwQqn4584aGXmhLJan3_ZkJQHo6BN-Gp5chHL3vqF96YSq-b5KaBg6F7xQS_az4BKFvYdSbQYx-NrAP5bzePrO9zcFmyDl5DcaVlaeS9sNvP2cjK6LSmsqG9So2pTGjvG9FvhVAw3M366_qPricKFgjQIBJjbQ5SgneVqpOgRbfyPjSHI2pyK93hjgLwdLWdmXyTwDka64r_8IEERbkuGJdv469Nz_3WXa-FME73ceoo0NNBSsvM3mSuivKhwj4gx6XOzYL_IGGkc2uG8o4r8nNo7CuUUim9t7m20KLxM5vHayEIlmoQOUx6MOoLyqbbx2FcAz2G8Jc9HJFsRAkNtjIrZEMIQpIBg4VzDB92Q5PwOyn_lA2bttQ3LjiWlg-7Bf7zwIskK1guBO0wtnoC99Fcm48MdjLvJn5vd0iRHaQyMQrm5Kpk5liRuEw7JhnSeByMva5bhCEubhxntgQBiF05nbKYrUGo49f2lsy6wVy-Dd3aXfsiM4gcqxmKsaFSeaQU_5LtddyBG_T9cg58Njh1vBae7LzgRGtTmYYjeafzzPPT6I3NrVEMjcTjIUeiKVG2eLKKHHm1e22izmn0Mbt0-Dy9RcwKmVHDCz9DotWI9kMDsccnpGMizF9r1_uI-FuUp0RNuOPFtSIM1OMUE5RpFXqc-cpbRSIlnCDk9ZTN-rRj7E0IJFFIjnQ3_Wnf5d5z9kG4ld-jpXY1kUoOBYiv-qSuCCWu0943uAbs2-Y_x2ZFwzxrABB_kyyoy0HCOLwo9TzTW__zvv0Zu--B0SciNXj6kVD0SUS-2QaTWBR4WcKQarkftDwEs0FlA9OWrac1M2Ka8CRcZ1RzGivfvxLPYVuy6hDTNxlzM8S44fsdB8iVSEIMGjjzcas9w0uPl--5-cIDYyRbvaOh8vSvddZZD9PDWXbS5Uo2UPgmop4jFylehZkRwq_FDTLPBA26mnjiSAiKCZaTzUkOU0t61DoD7mvPu8i8qE4pMo1I_Ix0EhkGW9az_Se1Ntm8ohCn8d5ClM14nOqQ6ET5OiQT4pvmePMXYj8Y-KFxSMG2peD4RtiZmuUE6CHpz17AtsMGU4VPUoDR5000s7qL979tB1UYBh0iQw9HjWJ9CFr64BcW6b-gOzUlY-31x4U_3sc-swg0A8tH_yg0ILwyEnBnOVsGkEHU3R0Oa2I0dMuqgF4LBIxnkAZ0UweeEL1qJor9SwEVycxFLgtm0cclr5gcZMDkGyK4f2C_xHdFUHV6GD0mndLMQPIc57KeU6ZmyFaXQ2HJ0mgxthfG16ReDemZDF8QKLNCcbdzL15G9PCE_R6AQos-TVHSDUhUJGv40b_9opoLrFYKCSxnZfI8WsMJh3Bgsp7YNyfyk7SCmk7iOBn1wJnYgHm7KRRVIE4vcu6pYu2Citx1EC8AWuuCgPtxZpkQSiLe1qvqA67bS1HpjouphI1d7oZaw9gA4hVzZZ5jU68_ZwC7hohfWKQbBJoToIIGqGx6KWiQZGRE3Z4dNCB9K58GZoWY7xELqHsfkFDl70Yj4K7Sm1mz_cl4qtN0vdHS-uZVSR-HP4axXVbkUZOLme3f0jBT80jgyUu1RNJyoZyKZeBF4xVjJnmd82s7QgtPFm0XU1fcw81X7HIuPe_4Nl_6ta2XbDm7om7Idld8_tJuJGFZp88q2pUUhTh0ASJsEuDz-9rzrmPnr5Ix36jPW8ER14fj3Ts8CfozjRwL5_aSjJ-3xVmxOhh7Zc5MhjRtj7jB5S7Zd_wKg8dBak-QtoKUyNuOtGfrah1BMw7Qer54ho1ivhjZYGxtpwlpPt76KFAZSzG3_d_3wPPRg_a5v0PpVTT5CUbKN7nedRCw0rGU6SsxmDkArerjhZ2JUIDOBEviwcLioaWwEwfmQCVFJjNF6jjh3nRcNbeBdvfaCfKH1j0fxIYLAA08P9mYUkeDYGQbAvLJhYq-majkRhx82n5wuiy_v3750_s4W6BCXhBcqUqc03HdfToP0UHleu4khG4dRlwuiQKGegNR-HQ9CkezYlyHJ5Up8KnCB-Ox-IYyvYf0TEtp6_rl_K_Pctf83Ft8wjbYBgIJ6_VUdV973ZSuQf_5cKPsuSP4mJTMkTIsDVttsilVAjmhWwoQTy-ptAu1erGf7KpRhatZtNPWLUb64s0VXKUsOz6_Uok-lKeP2pFYnNvIhz1A9dvwJbdQ0vfQekI7oza-atLDFW4fED4OUiSBja_aqDZ7O4ldAlbweFpe1a2rAJ6SGb_IawvCetsZsVa6sarCdMtaCRUS_q18ZZt7UPBmgFxaJM_rhnX-l0-wMeDUP_Zc8Ef_DUoN7Knxji5CiTWqDSTAHSlM9jIU6LaxI5A-O18K8qL9lV16lKkwbp2UEotpxfZI8hk58J_fPArBkuhzJo9GnGM5ajCzbEieAD4gGdfJ7nFaF4XQbIZ--5KeW5zFxgJqFS3ZkDUbHOx3Zlf1Kckr0fh4VBpOwXrE-0ZO6_WrsDmUlIl2BCJ1QMaHoUpiyU3dZevviqc2dHyahlIl0O6juku_GAtsfLQBcAl8XP7mVW18bHaZEaICJ3JHyDok3TYR_kqYSlf4XDgd5gcGlMyFfOkGdhtH-T9Iiu0JoyXpw7CncVgORlsLAKi92TjnwarMgvEq9IMqCMe_kwQ4YafupbIe_hyn62HnxOlGWHjw-BhfBxU7U8Adt2Z-3elDZ3JRS2wktTkW1En15gKWJImMhptVlrUQJbQSwipjq46cPOVO9dliXEfUfK2sxQwG74H8TZeIhPhtzVSNl-g3ZP7A9pbkxzKZ2bFjc2icC3paLOlDHB9cDgHT-t6NrsmLYK8JZKJxfuttw93NE-RssMVe0E8E85-hV0B-6IzQviuQLZwtQFNYp9yUE7k-RmWE32JKTaWCrWoD9OWLuAfqnhCSR9J9y-CJrPqrg_AQfFDaYOvQ-1_vzwvrg7VuPWlbMeg9Mu4o7glU2Ynjic2TblkjktksiOjWQLkhnPnA2a127EhpcbRFUlnDiPQ7NkK4aHW4_NfZqXjudGGh5I5rfnW5eu3EuhStatrrZqfaahjpwEGUG_jjssGzreqZhgpBp1FOGlSMmp8PldOOo1Ivm2CmcaCutBoOtMgzfoqLhcCSrU5T5bYt5SOD4o2HJ43uQxDKXD3We4jH0kcjTl4kOcK6tGizMmKAgIzq7n0cwbHA5B7wooVIzzZXbmlTRGc4lDL6Z-hl8fjTxez_wOyYZDm1A51lnUFXo9Z8RDWbtHFsU_pw5Eg-DLTP5eI0LEipOzN0DVZZyvIQhhDLetvAgJaTA3e6Pqx8sDxpdAx39UDuGfXq0L3wyWyVXIfEtCOafEMPwGcG03nTfIqK5q_HdcYB35BneqbdYgiXNNWi5F0Ij2VywDGc21725taWoDrXcCdIxQV0Qgn2N66Mmlih1sH-nbUZYOqjmW5GcjQOsQDerlFna2xLK0uRxMzCW6f79qw5qYpO8aBANF0x0tArO_Jm1WFscZ7glX2gOYHShiaqm7-Lqn-p3hHP4u5JtAtS9mZ8sZB6AASL00UJa6jNqe3t6Ma87m_h7hv3b8ubAQH9VZjROCFNYlDFarcib768bw8DT5nbHGlpPD4KE413JdKDWFwkVgycTcmEFROxqNuuXk=",
+          "summary": []
+        },
+        {
+          "id": "ws_0e32c48efeb3a4dc006b1b0777135087d080a7f7b89db7bf9b",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "open_page"
+          }
+        },
+        {
+          "id": "rs_0e32c48efeb3a4dc006b1b0777eb0887d0956b92354689f48e",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwd7HbO7r8i3gQA2C6-86jQ1kLSn_sJM1lZwdhBSV-p6C8afHgJK9nubcPoEVGviV1GoFvW0wv4g0jyetVVP9nSPdIPufEAQQPnd9hzCJ3ncgqi5q1za0waAy_tHS_4ZvTHyzjVHPh7HbpwxdDOj2SP3eHtcwL1iGNnglp63l7vq4Q5xS-l6jktFmXn59QBwJsdlnbxpoLG1HGfnRGNu-OOYrs9AWllLrnND6qk4R3Y78F-oMNbkPhznJe1tskea7daA5-o9CxRF3UxLoCqgm7eojgHqaBu1wfj5dbqyXbERe3A5CeH0_YcxWral9jDfzez_zS7uIDblFyWTkBo-sKJOyUBK0k7pKXdUnAyXRtSwl-8Abv4w7Q8If9YMNLxjdnr0JzBlLkL4jE_d0vBAlifx4ZKMgUaEPJzZBthnz--xFz9gmLV_r46Tw1_Li-PcxDjHcToPDNSTlb7QnzDMdu-MekDrgOWulNA3kCnCWDvDYDZZ0OgsWFPuYg_ic8R_GI_IwYtS70CWQT5PioN4Km_pYyvMeXUZO9t_Eqj8XJHX1C_T1biHlAstDVEsnpjCOrd4VhAT4nA8LRRgt7DJltuImAmC2Nz-StixH0D206qqVarxFvjAutml7nXkDLnVKPpRGxtSRHSQAeOKnmIs1sV0E9vpttJWb7WmWcvqVCCac35PMpamf5ljg9-75OEIUfMMJNLxZZiRASOj0Zw9ggpu3VmP1dJH7h8U7_VSA-ax1vzVn7Cfrju3FK1aAPmDkg17PCSENSVsr_QDYT05mYJgJcBsr3i-h15nOnSzF_aho8DuwoHQ6FS17trH5XAiw7egzcpxgqFH-7GT1nVxklFwiOCY4rdoEzJAZNc679x0kP3YkdEDfLGAJZMN-q-vKhx7dt1i8b4c7MD55F3RhfCGx18Ui5qnel9yA7L2r0BVk2f8pcUeJYyQCFiNXQ3ClwU3bpVVrRJgcTWu20X5aKpM6T129z-WnO7stkaKGxHDadY6Q0mMcHjIwbGwjZa1RZ0RxPZRCpE7NiqLZUat0Petu6StA-Va2QG59kfdSc-2AjwZfE0HnXeAC2o0ussfjQWdUiYc6SsTLjGY8ACS1O4nAuVs-qnifa94rEfAnxeAAO4VylXT5lLhzO2wptZDpTc7x2hHL2kf3VmRuQBgb6EncdSvCowVcWkKeJZa2fAGf-l-M18Ab1rk7oIiQMbLbc_oFnh6JgN-SR2eMy1_ZKha_voEpFnUvxAqzoRMZQPDHVZpwljf7cuZLeA-bHZue0KQmnzV9vkYqkjTxfUPZYmY2OnTgmoaFwHxicLxhC4ZwdHd4dUm3O1VgCkMq3ylbWrGQlKX-_pJ6Myl89qqTrpnvGqdqFZZM-L6s5EAlvNvO9uWdBszMdY-LIQvbETrYMrACaIa3FmGD4EUhjtahx4p69aaP3Wf-UvB5DJk81jdXsfARR_DNVG5bMkmXyKH8jtgxIGkxNgxAn4vR5lGKgZhjIARB4H5ToT1RbKmHmuF0ey84G6b8DMIMFEa7rGVOmvO0cP8roY5ClnG26xU5eDDb6SLw1_8kK4hm0fFTYp5DomJiYP_a2XKhdcCIXrax6oyBy9IbtRpy5SWrBNMv5ifUAT3hw0Pphnaefa7fHxNKNTPJAMWRWdh7wRy-mhbS1-lSC-JoKTl3_BTNt56cKVcURP3dADdaCb1zRKgcwESJApZUUBJ2_llbgB6ldr5UfDvSCYQISrZJtI-kVqvr2gSaNJ3i-3FY8BUqqWMh3OXJ8GTvBcBIoYY6_wKsoskpSUWveJHAVo054TPpFLECz8vxtypcP-kOd4MepcS6VgUUgXN5tpH0Jsq3CYm5KxKeNd6qim2_f9QHgHQU2yDVxoTDA6VRAbuuvSCRKJk3RKZ7TPJ0zSIeAhVUTIhAYOr8yX5Dny2fK5gzxTD8wnUwBfja3he5ZTh04QFtZZV6qNw0OKrIc5In_yLia4yJPRqzTafB8JCMuHavcPCuzZjyWBfI-sxhB7OTQFFu9n0RmN-HzQU-iR2ETxN-8eR_9pU_M__Jg_ME1CJMxwH-4jPZ2Ox_5N316G1s_0YXF0agWhNoryIJXtoqGnrlXUVrbfj2vdquN6TviRTq2dI9xVjK9VexUcWpuZ4er1n8k582tkMExtQnb99MLDbIbiDevNRauoLbVCdcAYJWva2FoJw9IR6YDLpkOjifRdGz9M5hx2E0LYtaGOtRIqGyB3zZngkfqtRuLY74V7DaE_1kZaaI6YJoENQKDiiJWhyLW0sLhxsE6L62As_1JvU5JqH5hWm1jXXnIjx7xBD6xeqb9FRXZK1Nm2dcSrboy0Wsm8DCYydQn6GhTVZn0vIyIt-6LiJb46Bl2D6447AZNN9UveUMJyMZDXzAvwhs-0PgfeX4a5cwtngH50gkkc_R9ju7-rk3DK0uOZRKD7XxlMLGYwlkh3Ra_Qani_KIAUl117htk8xWjIDuJ4OSowU2cNLbU-0DPvrozi74vXOAwU8jy1PGXfuB2BllA2ZxjgvOg3E22tEM7U8AzPLY6w-k1IXWq5aCd-qg2rizTfFscoJpe5HZzq1_OfunFQ7dMJlPBJF1lNxB9kI2uC9jX98J_BF3ldwCovzaa_-bYASx7B1yD3ih4ZmC33o0_5En6MTxh9x9ehNpVlrg9qLMneDTYZgbXyjHw9by7Op94IlwHHNbBvD0U_XvGwSsrQZCLl4datM58T-uxQUo9xUZdlmq-EfDXckt8m3Brg_jAve-EhA2J_kYOLAv-jsLqzl3IcSIWycps70ldXEHDP59H9ghWLny2u5WxRfFifIufhuh5O_LKsJvq8dDDOghOHdmMvYVjzQ9QsUgOHdkg5BEl_CtruAq4i94dJsZLG4eViVZHOSqKTZDFWiEWR9WKyQKQFINPcTAtB26OdzoqOSH8gq-X41BFqX40asDmzoFsGExuwvtUfAmyx0R0opoZvley_EgaDC0sUzZKIz0UQCU3cLH1ZC5X8E-4FslSur4HptafM5qGy3cCvEmDWtI7AU8-2foJtYNTYuQdhKDCLpWEYYona2qE9Jmbpg1IYWlEBXIbqgdTWMusRwgOA49CbVq5lAhpyLQPCgtED0KkFsYTWRnCx9sE76CV4Ycx3wj1Uhl_caIgcwa-jbNkpsVTCEGBqMrSK3inJ-7bDsqS1Q_a7wSdCVJlXw4uC2lAU_6mLiW5Q4-qSjy7XOPWSmN1JQfdS7V6dBMe6UXbmvz19TJafHFNqPAFWS3LoY6MDACNyA5-F7gmP8kDdjKW8gUeqOXJSTdqH9OHP_blSGLkFfxd1Mw_on58Cs9w76yCVbq1ijZKF1b-jwcov6ndgyNfBOkdQ3AcSqv3VbC9K7bY-d4mkzmjbUZkvUJC667lFwd3C-FORIiV9DJFSh-2o3K4Mv7lrmgooOlHAchwDb_Yfx_w1TG0zXLFfZsbBH9PJcgOwt_deeWfU_cQcKWD9AMFUslHeXYQL-UIuHVIFuQOp6Yhq3yTl7lKRnqw3G_dGE9c_WOOLSWtsXfB6xlOMaICPv9Qb4J3n28T3eDw1duoLy6f8suJuUHx8UQzk3fB84IAMzEgOBoo33Ri1r-cqQ5abIdcR9u_JcSXZvm3RptZxYPtFrc-8foUN83W-8ei8wZMk4DcbrMc23624X8n34JkE7Z49EsBK8KUuZ6BiRQwIv9_IAUam6cZSH33nSa6juQtnruA7U-WdoKLTKOogHM2pa3mKNr0zM6c0IDVfFyhkhxURnjq1PUXGvftKcHRG9qGXg_q3q5GjqTU0LEb60p39mKrlptkZQTWipjkE1JYEAg9C_t7S-SSJFi5Y6v0dRcxEsxk5FGFJNTYtJm1bLpLvLnYBgcuMZyRh7HAVI-KrHRebtNSWgxCFy9MYfVne5gjHufVbqPshNxzKDZPuD_3yO6s6KaGItVSzjmYRCZ86mbFEwBP-MKliTTv4wCVf9hTZ5VF_iJwzYquB4nA_dbAinjqcrzObOImmHpr2IlaQb4-M1dkfJmrh_8NPNmde17FMySzgnOMLerA-PI0P9uE3TDURcjvBlc2F9zI_BYQQTmsnmftUgaN2mCFACwJJBNXFjF2swR360aCobNL2kr3Pr2nMq8rVO1leyNuOvuqfwP9BWY6Xo3_jsl4vfBGrnP8LGRiRSwt4P7P6Gb-E2mM1zbbvNiQGEAaee2Lzi3SNv9GqUSVQn_2gCnS5tYZBlmp7pqR7xfM6BHXnHExA40F1aR1ZJ98rjrcF8D3XDnP3N9GcpHipj1SyKL4aPJ0ggBHery1oM2z_S7MZGBYXdzN0XYPNz4IRnTFtpGiUCzqHAs_4pAoawdzDS6qkXay_7eKd-V5qEy4g8281fA69TzhSLE9BIisJilbvVP35HLsxTeNvv3BVCYqh3zUc5lVUHsF7mCCjD8YWFmrL5qB-uR5vO3_TudytBsFYGkQaYloMtAwmx51MniLSZnV4-r3e_WpzLjTHG20GxKB1db5r4T1UUpxoEYDsubk24zZxIfYp2zP3MN8eZHajuuVvvqeV8TpqHrkiOJTBvZTdsqSGhIF6ePL7PLfSaBzkgezmLC_avt5cUC8jJEQZTBPs55Mh4iycN8HmLat--SsjhvXma4HgbK_ApkEPCcvNewtclm58vJ0nwJ_-2_b1B0EamTwIVojWPhVtZxp4asI1BSwBkyQvY6dbghhObtFyBM-hpB-A_5eU8-m44hBEi9WzpT81fswO6WlDWPhK06GxF5volGq9loCNUK4mM9GFYL-8EJlwzM2IX6dNHbz_99WAKg4OGjlvJ4k5qC8Q0YxrL-r4syTzBox0b1uNiHy6CCNmofe4-D5qbAIutmRpTnxzp_szP6cWNBVy0E2940pItl9U5fgiZUWU5co_Vlr6dulqGplWBVkIe5dXbVjOMEJW29-two1gWCshgsGooyfrx7zQB5-STt4ntKOk8aEMa0dlZyDVYO_UzAXNu23aExFJ__xpZrGnUJlAcq4xMS7QyhyVMyqfWDD_3m3_atapYsTw=",
+          "summary": []
+        },
+        {
+          "id": "msg_0e32c48efeb3a4dc006b1b0778ebac87d0be311a4204e721fa",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "**I’d choose LivingCare** if your main aim is a dedicated peripheral-vision test. It lists a standalone visual field test for **£50**, says no GP referral is needed for private self-pay, and says an ophthalmologist reviews the results. Call **0113 249 4655** or use its online enquiry form to book. \n\nChoose **Brosgill Opticians** if you’d prefer an optometrist to check your overall eye health as well. They offer peripheral field testing at their Roundhay practice, but I’d call **0113 266 3818** first to confirm they’ll do it as a standalone appointment and tell you the price. \n\nIf you’re booking because your vision has **suddenly changed**, contact NHS 111 or seek urgent eye care rather than waiting for a routine test. "
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0e32c48efeb3a4dc006b1b07679b8887d08ee6f4ca501d5a12",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 27984,
+        "input_tokens_details": {
+          "cache_write_tokens": 23268,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 23268
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 543,
+        "output_tokens_details": {
+          "reasoning_tokens": 322
+        },
+        "total_tokens": 28527
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**I’d choose LivingCare** if your main aim is a dedicated peripheral-vision test. It lists a standalone visual field test for **£50**, says no GP referral is needed for private self-pay, and says an ophthalmologist reviews the results. Call **0113 249 4655** or use its online enquiry form to book. \n\nChoose **Brosgill Opticians** if you’d prefer an optometrist to check your overall eye health as well. They offer peripheral field testing at their Roundhay practice, but I’d call **0113 266 3818** first to confirm they’ll do it as a standalone appointment and tell you the price. \n\nIf you’re booking because your vision has **suddenly changed**, contact NHS 111 or seek urgent eye care rather than waiting for a routine test. "
+    }
+  }
+}

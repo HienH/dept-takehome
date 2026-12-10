@@ -1,0 +1,96 @@
+{
+  "answerId": "eye-test-appointment--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:17:41+00:00",
+  "usage": {
+    "inputTokens": 1892,
+    "outputTokens": 1073,
+    "reasoningTokens": 509,
+    "searchCalls": 0,
+    "costUsd": 0.014514,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers, Albion Street",
+        "Boots Opticians, Trinity Leeds",
+        "Vision Express, Trinity Leeds",
+        "Vision Express at White Rose Centre"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "The store lists Friday hours of 8:00am–7:30pm",
+          "kind": "hours",
+          "business": "Specsavers, Albion Street",
+          "aboutBrand": true
+        },
+        {
+          "text": "its page has a \"Book appointment\" option",
+          "kind": "service",
+          "business": "Specsavers, Albion Street",
+          "aboutBrand": true
+        },
+        {
+          "text": "Its listing says it reopens Friday at 8:00am",
+          "kind": "hours",
+          "business": "Boots Opticians, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers online booking",
+          "kind": "service",
+          "business": "Boots Opticians, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "Listed Friday hours are 9:00am–6:00pm",
+          "kind": "hours",
+          "business": "Vision Express, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "with online booking",
+          "kind": "service",
+          "business": "Vision Express, Trinity Leeds",
+          "aboutBrand": false
+        },
+        {
+          "text": "is listed open 9:00am–8:00pm Friday",
+          "kind": "hours",
+          "business": "Vision Express at White Rose Centre",
+          "aboutBrand": false
+        },
+        {
+          "text": "call 0113 272 3545 or book online",
+          "kind": "service",
+          "business": "Vision Express at White Rose Centre",
+          "aboutBrand": false
+        },
+        {
+          "text": "the Boots listing says it's already closed",
+          "kind": "hours",
+          "business": "Boots Opticians, Trinity Leeds",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers on Albion Street",
+      "pickIsBrand": true,
+      "reasons": [
+        "opens at 8:00am",
+        "stays open until 7:30pm",
+        "online booking calendar or phone available",
+        "longer opening day gives a wider window to fit an appointment"
+      ]
+    }
+  }
+}

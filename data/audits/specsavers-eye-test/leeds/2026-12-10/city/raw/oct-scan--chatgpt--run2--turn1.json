@@ -1,0 +1,374 @@
+{
+  "answerId": "oct-scan--chatgpt--run2",
+  "questionId": "oct-scan",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T20:10:43+00:00",
+  "prompt": "Where can I book an eye exam in Leeds that includes an OCT retinal scan?",
+  "attempts": 1,
+  "reply": {
+    "text": "Here are some Leeds options that offer an eye exam with an OCT scan:\n\n- **M&S Opticians, White Rose Shopping Centre** — says an OCT scan is included. You can book through its store page or call **0113 322 8968**. ([mandsopticians.com](https://mandsopticians.com/stores/stores/leeds-white-rose?utm_source=openai))\n- **Boots Opticians, Trinity Leeds** — book the **Advanced eye test with OCT**. It’s at 347/348 Trinity Leeds, LS1 5AT; call **0113 244 8588**. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340?utm_source=openai))\n- **Brosgill Opticians, Street Lane, Roundhay** — its **Advanced Eye Test** includes both an OCT and Optomap retinal scan. At 55 Street Lane, LS8 1AP; call **0113 266 3818** or book through its eye-test page. ([brosgillopticians.com](https://www.brosgillopticians.com/eye-tests?utm_source=openai))\n- **Scrivens, Hunslet** — you can add an OCT scan to the eye examination for **£10** when booking online. At Unit 3 Penny Hill Centre, LS10 2AP. ([scrivens.com](https://scrivens.com/online-booking/?branchid=17434&oct-scan-available=yes&utm_source=openai))\n- **Specsavers, Crown Point or Headingley** — both list OCT scanning, with a charge; contact the branch for the price and select or request OCT when booking. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai))\n- **Vision Express, Trinity Leeds** — offers an Advanced Eye Test including an OCT 3D scan; at 312 Albion Street, LS1 5AT. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n\nPrices and appointment availability can vary, so it’s worth confirming the OCT is included in the specific appointment you book.",
+    "citations": [
+      {
+        "url": "https://mandsopticians.com/stores/stores/leeds-white-rose?utm_source=openai",
+        "domain": "mandsopticians.com",
+        "title": "M&S Opticians - Leeds White Rose",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340?utm_source=openai",
+        "domain": "bootsopticians.com",
+        "title": "Boots Opticians Leeds Trinity",
+        "resolved": true
+      },
+      {
+        "url": "https://www.brosgillopticians.com/eye-tests?utm_source=openai",
+        "domain": "brosgillopticians.com",
+        "title": "A range of eyecare services at Brosgill independent opticians in leeds and Ilkley",
+        "resolved": true
+      },
+      {
+        "url": "https://scrivens.com/online-booking/?branchid=17434&oct-scan-available=yes&utm_source=openai",
+        "domain": "scrivens.com",
+        "title": "Online booking | Scrivens Opticians & Hearing Care",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Specsavers Leeds - Crown Point Opticians & Hearing Centre",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Vision Express Opticians - Leeds - Trinity | Vision Express",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Leeds optician OCT scan eye test book official",
+      "Leeds OCT eye test opticians official Leeds retinal scan",
+      "site:boots.com opticians Leeds OCT scan eye test",
+      "site:visionexpress.com Leeds OCT scan eye test"
+    ],
+    "usage": {
+      "inputTokens": 12794,
+      "outputTokens": 636,
+      "reasoningTokens": 226,
+      "searchCalls": 1,
+      "costUsd": 0.01120671,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "Leeds",
+      "region": "England",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_07e6223df4bfbe08006b1b073b846087d0b7437958781c43bf"
+    },
+    "raw": {
+      "id": "resp_07e6223df4bfbe08006b1b073b846087d0b7437958781c43bf",
+      "object": "response",
+      "created_at": 1796933435,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796933442,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "ws_07e6223df4bfbe08006b1b073c188c87d0bdc7add7f5891867",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "Leeds optician OCT scan eye test book official",
+              "Leeds OCT eye test opticians official Leeds retinal scan",
+              "site:boots.com opticians Leeds OCT scan eye test",
+              "site:visionexpress.com Leeds OCT scan eye test"
+            ],
+            "query": "Leeds optician OCT scan eye test book official",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://mandsopticians.com/stores/stores/leeds-white-rose"
+              },
+              {
+                "type": "url",
+                "url": "https://scrivens.com/online-booking/?branchid=17434&oct-scan-available=yes"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leedscrownpoint"
+              },
+              {
+                "type": "url",
+                "url": "https://www.trinityleeds.com/en/shop-listing/boots-opticians"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3340&storeType=boots-store&urlRequestType=Base"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/headingley"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity"
+              },
+              {
+                "type": "url",
+                "url": "https://www.brosgillopticians.com/eye-tests"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&langId=-1&storeId=11352&storeLocatorStoreId=3421&storeType=boots-store&urlRequestType=Base"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&storeId=11352&storeLocatorStoreId=3126&storeType=boots-store&urlRequestType=Base"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/cues-practice-covid-leeds-oct.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://flipbooks.leedsth.nhs.uk/LN005951.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2021/02/leeds-glaucoma-level-2-and-ohtms-accredited-practices-1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://assets.newmedica.co.uk/uploads/pdf/referral-guides/465448-Newmedica-referral-guide_Harrogate-and-Leeds_No-crops.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aces-eyeclinic.co.uk/wp-content/uploads/2025/04/ACES_One_Pager_Leeds.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/leeds-loc/wp-content/uploads/sites/38/2022/06/Leeds-Service-Summary-CUES-telephone-triage.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/Leeds/comments/1kex9lw"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=67_STJTe0bQ"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=nq7BtOhFuuo"
+              },
+              {
+                "type": "url",
+                "url": "https://mandsopticians.com/stores/stores/leeds-white-rose?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.brosgillopticians.com/eye-tests?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://scrivens.com/online-booking/?branchid=17434&oct-scan-available=yes&utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_07e6223df4bfbe08006b1b073e481087d0bb100d945d29dc0e",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGwdDHGyk3V5nxo3R5xtcnQVd7R7q7QrKzxRrhKqAIcmUt3z9QvrRm9JekG6ez9gEEa6H9QoJ3n-oC-KXjuiX8ohwcaeikpd1fDlbIULgwPTRtGL-0Cs8BhHLy4qNHJk3FTTLPU2mK_Ep6qgqvY1fHJUZ6qEUpTTBjc60QBe1zg7MY4CArhLVPkrkUPJG6IW58s_EevMcbWFmXpyjVwKRUiZzLsYBqOmp907bDYRCjRC9mswQ1rBFn8o6olmLjVYjNFTpz1Fv3hjfoG613SURJ__20TdfbKnQRjBcXV6mP_2j1o84BWb_Zzm0RFkFghlAMgruyCEa3krFEzRX_gEgure79JWayCsDUwbbMNt-RHJcCugQ8xDlhEmBPGhPryV4EmEgp7N2FjwNziEvB9hazV8twqSUgOS976lbeEcabhv4_E2K9J8DVx6eexiFaPiIcAWXut25kniQuYrEwjmQIx0H2KoYQJ7mrWPczSPZwANifKO6DEXpPTxQ0YYWesU6QmPtUpHSGr6l7i6csU4JQqkqGgFpRrdcaO9tAJx1dIVn17w4IAkSjgnAF3OAmwLtW8TOkZfJxjx9j5qURK6R2RfuhjRfiVT5WWQftsPMm6cImdV_oZQt6aHOHvnIOgqpQ_v69zc3g3JSLG-dJgnj548VFxqVGn5OXfvKMy1ocpgrk2k0NEkN23j_LoKapAloI6ydlEM06Seueh0xQpYvmuMGZgcNN4JgQaAwm55VFl0sWpGhWIhyEcWDzCjH211S2hF0-Pz1PT0sV9GwkmC-Xl9AvivLjFb-NCSlA3fPTqsrVC4ZHy8vbkCIgnOx0SM_ddpgsfSbzfLf0_EAW69Wd6uTkjElqHoUJ8jkJYZHj5W2h-HCI-YJ2nXpljSGmc86ievdxRRd4i6epk1_1v5szFOfohVcGh5H6msWahgIVFLNP1VyZG9s0XY270phrcI7a4i7nJgkYQVTpcJsPVwE8UlW9S-ONxJWeGUH8wS3_3Z5y184gPNiG66pTXb7tYA2KAlc6PjCZP5aj0z2aKv5HT5HljIvXgFQ5q_vIz9v4CyEMTqDIUghF-4ft6iguFFKSiubkC-SrFh2Pf-RKBlJIfDaqhd4wf_cQu7cqZYHJr6V5SAw_dtPQ7nPVnVuLqpFhhhWSpYQKZ55Uxxu9B_GJj65yTWSfr6102-gLvH_PDqdm-vxgEMimKw1yrROxDzQ85U5xH53I9RdPVtAITQGPtB1wkQ0GvyIEVtIBnJDv2V0vldI51fHtKypUhQaXNUuFpyS4fgLP-2SAIhgNeJ--r0DMEPg3c8K8baZ0huw4Kdez-DlJqznAy0YF75qZOKh1cFtD-8YRsGxwdABdCqc3kvFv2I2TIxcpIxnKtbTSw3KioF7JvXNSGDk0oVH8BXFZ0nsD-0dw6L2Y0PItPtZ9MIbufGxVwoT7UkJ5lJMnHKCmsgNQ-TAOcx1WVJfYcSoqSY9bTF4dVKN9uYiJN4yHomKBo9VF3r4tB5U4B80_ze32FFcEf5I2KIpwOWZAh3Ql1EkzSXAlQdDImMSLQLeSAaOeJNXiC9Z7S0-EeBaZcELTsZrMXP28dGPv_iEZZmyXZAItO8_dZn3CRfndSXraJ4CD9-GyjgUv99fOsoFlUUEAT473X0IDri_P3JBh6eMFWl9edfOgPujLhR8zCbFQvevR9CkJy92GUJ-epGBcKaT8vKfAJEdUJUCqX_VkKKqXSSo4rrhdKPLX4W27LjY5rwKyhBed-j0Ij7pIbZe96gZq6PbLyHmjbAzSOpWAlWeOxxR-0JXbmsGlosJZlYRFI_JPsrbBDmJTcqeOdf4fpQb2hnxmCEqjzb-w2T3ky0Q0EWpf4buWdLvHerNNa2b4hseCjeQmDyxcou2X3OT-9wPpxGfYwuPN-SMQ0RevaaYmtSFwGhDI90GntkLYNJdFuqh8P80llMFIU8bqKPsEllX5ebUI_ILQ3IkVfhJ91A2OeiZ6pOj_1OVYOwSQmKbSSvu7ZrtdlsGu-C6HTpKDRgF0ONg773YLw_52kltDp3MqfrWCQb-rVxF-D809oXYkoAd6WBwTdfLhVpFCN24839XJb78GNtBql0MoeDdw-69P0ScyqIRpnO5i5HaVhqfKT0B9UN1rUDleW6Nr2O4CbFEviJ-6pdMj21b_UfaP0sNSe2TG7pw4kjnX1qPD54gCAg0Mw9cr7RtYZWN0m9VtsqRlYvoCtWHIxRibwkBc1whXammDgOsH6VjHbjgC6V_ugPwwbnPEmcHidJzwmFr6Lq7OXu9Yqe2Z_icaoaenHdRJStsEF8nQas0DvHGpw1AOT7yBfzxAB4Zixh6C9uViLM2SLTvBuhgVOogjQrECb4ukFS3FqGoxbEMBewCW5uhDHHKAIiA5dGpnsjkoYKUz4YlBBDsMpvCrXZ5d7VrhP05GbyJF_YoUrYYEE4LS3KbcL58_dTM9CByOMTPj5dzoPZPna8JKtzBx8ZgIF3H34bqO1VfXtlI5qrXwR3H6jSSt6rPL6INcES-6dR8PUJUfe_hXyuKI96NekjJ-bDQj4SIAnG8amx2gDRl5mQCHTF2cBvA6ymCfh0dx5QFwhgDYLo6_1UXWsWfVe17Ha0TMh9PsFIAfPRuf6MYCQ4q0z3nC8OwNNdIDzckag-_7S3_ZCI0Qq3NTl6ZrMxEKRlvcbVsbgu0zVdHUQ8LTBe9k19ILW4TeXhhKEA3h56dTNTuy0Y6JUWKE9nNi1PVMaPlcSwnMpZfeHXIX-Hz8_1i6U7ngYT6bDCHOWDwyQTV1ZFawjYBUel0W3gjAzbXcIrLvT2dt1yFneWL9pLfnGXnDtndfI_sz5mozInfAnOIi8n7v3HgGrWi4OhkfBrp7BYSIMJpAIeK29pDwmFeZbvcKkbqSZe3KERwm5h4tPN5yupxgXXm76rdxlTMW5EpHU8tQC5xdg85X9jSUKQnPXAYwGWT4QlbVtnzKshgeFKllO97G2kKJ9HWQnf_b9cC8kD0yJMv4OdKa8JRkIxrbOxhbT0CO-DWyBJvhUCm5COmPQwDeSlCRXZ7XterMo_wBglFUKl91i-NdDRHNvUl7ZuvEHNmbiea65yjJ1fw6sgp2DuG2CImVYMCXAPn25aJD_jdaUo1E-ne2LPj_uiwqoTANF1DMbgwLhHkZXVixU8WUkiqa6lMX54dxZ8T3l4gOYxypp8BVhIfb4-ylEXYaxm29QKsTvPBt_JW6eNnrwltMnehef-CzmRuHjuNqMDnFFAukpiQukRTcb1_0UYRwAB-6F8N7pfn-qwvR07HOFrFmP19tEOEeRzoykAEyNbvK2jF9x24y4JqXqGa2YmF4ZQTGW7eUaeQqQhgcpxj1aV9GfKxZwdSTVOfg9dxW5UWqTef6jsCvpfFLR0xmaqFtDUmkf5fXYhjpLtpIaLcDM1nv2r02vA-fV816LaOslTC487fm7fFRk3l4GN0hbosx0X3IxwM8jxSSS6tlH0Qwt8qjKDtElGLPc-F9Eu_AyRHL6gE23iNyY5aZcy6ddByBGdEdLaIXiLbSnEM2GiP0FmfJ7AHa2iXygp4YUIZtM7elIYOvyWDQv0wpvqFNDQ0Be3QW9wSq8xnQbNr2G9bFfnj3-6i6Z3t7qEz_T88KMVHXLDSsU1nMyzwZpx1eP3eYc4ewPMEKyV66mbqzH8Mjv-TGK572DJ4_Mm0EZIPcSXkXauWQkGPsG4WxC9tXBfRYbyGUFSoTL1CEW_JmrNRtgUSaP7xWUEhL4jq6g7yaXdN42rtPIKMRDQmdQjtiJnVAaIFZ1YtjR4IACnphpA9IdlK5Z-klS0DDY3E41lFwXcA80lBlzMEkaLpJTBZCoUR6TtnG2SFwJFEKy-Po3wHp8JStjZWe12MAVKBQ0qt9YP5_LzcQRkeOsjAPsv0bJiTawihPo8OWAdfMshVfKWYeQ_k3L__brOha7JIPB5tZciHcjDaj4B_BuPm5O0xF9p9BsyiRCF2jWkN6BldBPiPrxo5FCg1wNePLUAcENpV_QtNYlVuf2MucBevMDq9H4wHAbiNBfbK67bUu2-nlqytXQn0pFZ0oFfeEA-8PidC2DhZXH6rv0FAoVu0NzUuuOIqxkME5eunh2kWq9CX3O98NjAdT6cwyUhRZ8PT1y7ws__Zt81tR1UTs2chCImC879qBEdZAoEHUsx5XfnkILArYXjjesEg656b03M4xEz3K-E9oFc2ERNJO1ynUAU-AVlgx_RqeU7bo1DikTD5k1URExLtkLc5pz1VddLU0VPa5f6tnj0Re03wL171AJOQwW76ZU4-czGRgfXCnG3ZYRIL0ixOnWVObFiWDLk-mbofbz_X6YtEp9eKcJDcNSh8kxw59j6ecFxVu8xwV91Tow9ISeY2cPyeYPQABwvOqEyd2c1ApIhW_cWEY5Xsq2GwqrHMRimWV62oX1ANGKgXCUepWPcR4bQfgaRtfjo_VNWJ-cT6QyFQB_1tY386BNv-CJSJH_T8nTXKltqMug==",
+          "summary": []
+        },
+        {
+          "id": "msg_07e6223df4bfbe08006b1b073f653887d08fc9e0a485edeb53",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 312,
+                  "start_index": 213,
+                  "title": "M&S Opticians - Leeds White Rose",
+                  "url": "https://mandsopticians.com/stores/stores/leeds-white-rose?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 563,
+                  "start_index": 457,
+                  "title": "Boots Opticians Leeds Trinity",
+                  "url": "https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 861,
+                  "start_index": 773,
+                  "title": "A range of eyecare services at Brosgill independent opticians in leeds and Ilkley",
+                  "url": "https://www.brosgillopticians.com/eye-tests?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1117,
+                  "start_index": 1007,
+                  "title": "Online booking | Scrivens Opticians & Hearing Care",
+                  "url": "https://scrivens.com/online-booking/?branchid=17434&oct-scan-available=yes&utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1367,
+                  "start_index": 1276,
+                  "title": "Specsavers Leeds - Crown Point Opticians & Hearing Centre",
+                  "url": "https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1591,
+                  "start_index": 1491,
+                  "title": "Vision Express Opticians - Leeds - Trinity | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "Here are some Leeds options that offer an eye exam with an OCT scan:\n\n- **M&S Opticians, White Rose Shopping Centre** — says an OCT scan is included. You can book through its store page or call **0113 322 8968**. ([mandsopticians.com](https://mandsopticians.com/stores/stores/leeds-white-rose?utm_source=openai))\n- **Boots Opticians, Trinity Leeds** — book the **Advanced eye test with OCT**. It’s at 347/348 Trinity Leeds, LS1 5AT; call **0113 244 8588**. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340?utm_source=openai))\n- **Brosgill Opticians, Street Lane, Roundhay** — its **Advanced Eye Test** includes both an OCT and Optomap retinal scan. At 55 Street Lane, LS8 1AP; call **0113 266 3818** or book through its eye-test page. ([brosgillopticians.com](https://www.brosgillopticians.com/eye-tests?utm_source=openai))\n- **Scrivens, Hunslet** — you can add an OCT scan to the eye examination for **£10** when booking online. At Unit 3 Penny Hill Centre, LS10 2AP. ([scrivens.com](https://scrivens.com/online-booking/?branchid=17434&oct-scan-available=yes&utm_source=openai))\n- **Specsavers, Crown Point or Headingley** — both list OCT scanning, with a charge; contact the branch for the price and select or request OCT when booking. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai))\n- **Vision Express, Trinity Leeds** — offers an Advanced Eye Test including an OCT 3D scan; at 312 Albion Street, LS1 5AT. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n\nPrices and appointment availability can vary, so it’s worth confirming the OCT is included in the specific appointment you book."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "Leeds",
+            "country": "GB",
+            "region": "England",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 12794,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4341
+        },
+        "output_tokens": 636,
+        "output_tokens_details": {
+          "reasoning_tokens": 226
+        },
+        "total_tokens": 13430
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "Here are some Leeds options that offer an eye exam with an OCT scan:\n\n- **M&S Opticians, White Rose Shopping Centre** — says an OCT scan is included. You can book through its store page or call **0113 322 8968**. ([mandsopticians.com](https://mandsopticians.com/stores/stores/leeds-white-rose?utm_source=openai))\n- **Boots Opticians, Trinity Leeds** — book the **Advanced eye test with OCT**. It’s at 347/348 Trinity Leeds, LS1 5AT; call **0113 244 8588**. ([bootsopticians.com](https://www.bootsopticians.com/stores/leeds-trinity-ls1-5at-3340?utm_source=openai))\n- **Brosgill Opticians, Street Lane, Roundhay** — its **Advanced Eye Test** includes both an OCT and Optomap retinal scan. At 55 Street Lane, LS8 1AP; call **0113 266 3818** or book through its eye-test page. ([brosgillopticians.com](https://www.brosgillopticians.com/eye-tests?utm_source=openai))\n- **Scrivens, Hunslet** — you can add an OCT scan to the eye examination for **£10** when booking online. At Unit 3 Penny Hill Centre, LS10 2AP. ([scrivens.com](https://scrivens.com/online-booking/?branchid=17434&oct-scan-available=yes&utm_source=openai))\n- **Specsavers, Crown Point or Headingley** — both list OCT scanning, with a charge; contact the branch for the price and select or request OCT when booking. ([specsavers.co.uk](https://www.specsavers.co.uk/stores/leedscrownpoint?utm_source=openai))\n- **Vision Express, Trinity Leeds** — offers an Advanced Eye Test including an OCT 3D scan; at 312 Albion Street, LS1 5AT. ([visionexpress.com](https://www.visionexpress.com/opticians/leeds/leeds-trinity?utm_source=openai))\n\nPrices and appointment availability can vary, so it’s worth confirming the OCT is included in the specific appointment you book."
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "answerId": "oct-scan--gemini--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T20:18:32+00:00",
+  "usage": {
+    "inputTokens": 3788,
+    "outputTokens": 2292,
+    "reasoningTokens": 1240,
+    "searchCalls": 0,
+    "costUsd": 0.030496,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Vision Express",
+        "Specsavers",
+        "Boots Opticians",
+        "M&S Opticians",
+        "Optical Express",
+        "Asda Opticians",
+        "Bayfields Opticians & Audiologists",
+        "Brosgill Opticians",
+        "Simon Falk Eyecare",
+        "Middleton Opticians",
+        "Optivu Eyecare"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Their Advanced Adult Eye Test includes an OCT 3D scan as standard",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "£30 privately, or from £6 as an upgrade if you qualify for a free NHS test",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Book a standard eye test (~£25 or free on the NHS)",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "select the 3D OCT scan add-on (up to £10 extra)",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Advanced Eye Test (from £54.95, includes OCT)",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Ultimate Eye Test (from £79.95, includes both OCT and ultra-wide Optomap retinal imaging)",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Standard private eye tests (£40) include an OCT scan at no extra cost.",
+          "kind": "price",
+          "business": "M&S Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Enhanced eye examination with OCT scanning.",
+          "kind": "service",
+          "business": "Optical Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Selected superstores in the Leeds area (such as Morley and Holt Park); check during online booking that your chosen store has OCT equipment available.",
+          "kind": "service",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "45-minute appointments",
+          "kind": "service",
+          "business": "Bayfields Opticians & Audiologists",
+          "aboutBrand": false
+        },
+        {
+          "text": "the Advanced Eye Test with OCT is £64 (upgrades available for NHS-eligible patients)",
+          "kind": "price",
+          "business": "Bayfields Opticians & Audiologists",
+          "aboutBrand": false
+        },
+        {
+          "text": "40-minute appointments; book their Advanced Eye Test, which combines a sight test, Optomap scan, and OCT scan.",
+          "kind": "service",
+          "business": "Brosgill Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Uses a Zeiss Cirrus HD-OCT scanner; request an OCT scan when booking your appointment.",
+          "kind": "service",
+          "business": "Simon Falk Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers comprehensive eye examinations with 3D OCT retinal scanning.",
+          "kind": "service",
+          "business": "Middleton Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "30–40 minute appointments offering both NHS sight tests and advanced OCT scans.",
+          "kind": "service",
+          "business": "Optivu Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent practices generally offer longer appointment slots (30–45 minutes)",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "OCT scans are usually treated as a private diagnostic upgrade and typically incur an additional fee (around £6–£30 depending on the practice).",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}
