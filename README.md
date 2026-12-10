@@ -32,18 +32,6 @@ On the local screens there are two ways to run a city:
 
 A finished run appears as "View report" on the home page. The hosted site never has these screens or any keys; to publish a report, commit its run folder and merge.
 
-The same steps from a terminal (each paid step asks first; `--yes` skips the question):
-
-```sh
-npm run locations                                           # free: the UK city list
-npm run set-suggest -- --location <code> --seeds "<a>|<b>"  # search data and groups
-npm run set-draft -- --set <id>                             # writes the questions
-npm run city-add -- --set <id> --location <code>            # another city's volumes
-npm run audit-run -- --set <id> --city <slug>               # run, label, competitors, count, plan, eval
-```
-
-`audit-run` writes `progress.json` after each stage. `--date YYYY-MM-DD` resumes a run folder: finished stages are skipped and only failed or missing answers are redone.
-
 ## Cost
 
 | Step | Cost |
