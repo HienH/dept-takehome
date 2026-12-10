@@ -12,7 +12,8 @@ import type { RunLauncherProps } from "./run-launcher.types"
 
 /**
  * The key check first; the start button, which names the cost, appears only
- * once it passes.
+ * once it passes. This is a UI gate only: the start action does not rerun the
+ * check.
  */
 export function RunLauncher({
   setId,

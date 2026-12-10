@@ -131,6 +131,9 @@ export async function RunPage({ params, searchParams }: RunPageProps) {
 /** Why the tested calls are a worst case: turn 3 is assumed on every must-win run. */
 function mustWinNote(mustWin: number): string {
   if (mustWin === 0) return ""
-  const questions = mustWin === 1 ? "question" : `${mustWin} questions`
-  return ` (counting the follow-up on every run of the must-win ${questions})`
+  const questions =
+    mustWin === 1
+      ? "the must-win question"
+      : `the ${mustWin} must-win questions`
+  return ` (counting the follow-up on every run of ${questions})`
 }

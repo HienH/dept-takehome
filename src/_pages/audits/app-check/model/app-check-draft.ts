@@ -54,6 +54,8 @@ export function checksFromDraft(
         problem: `${app.name}: answer both questions, or set both to "Not checked" and clear the link.`,
       }
     }
+    const problem = fieldProblem(recordingUrl, date)
+    if (problem) return { problem: `${app.name}: ${problem}` }
     checks.push({
       app: app.name,
       level3: level3 === "yes" ? "pass" : "fail",
@@ -62,13 +64,21 @@ export function checksFromDraft(
       recordingUrl,
     })
   }
-  const parsed = AppCheckFileSchema.safeParse(checks)
-  if (!parsed.success) {
-    return {
-      problem: `Check the recording links and dates: ${z.prettifyError(parsed.error)}`,
-    }
+  // Every field is checked above, so a failure here is a bug and throws.
+  return { checks: AppCheckFileSchema.parse(checks) }
+}
+
+/** What is wrong with an answered app's link or date, in words, or null. */
+function fieldProblem(recordingUrl: string, date: string): string | null {
+  if (recordingUrl === "") return "add the recording link."
+  if (!z.url().safeParse(recordingUrl).success) {
+    return "the recording link must be a full web address, starting https://."
   }
-  return { checks: parsed.data }
+  if (date === "") return "add the date checked."
+  if (!z.iso.date().safeParse(date).success) {
+    return "the date checked must be a real date."
+  }
+  return null
 }
 
 /** One draft per checked app. */

@@ -37,5 +37,5 @@ export async function saveAppCheck(
     return { failure: { message: result.problem, output: null }, draft }
   }
   writeJson(runPaths(ref).appCheck, AppCheckFileSchema, result.checks)
-  redirect(`${routes.appCheck(ref)}?saved=1`)
+  redirect(routes.appCheck(ref, { saved: true }))
 }

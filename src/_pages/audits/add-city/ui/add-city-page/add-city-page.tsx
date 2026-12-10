@@ -34,7 +34,10 @@ export async function AddCityPage({ params, searchParams }: AddCityPageProps) {
   requireLocal()
   const set = loadSet((await params).setId)
   if (!set?.approval) notFound()
-  const location = searchParam((await searchParams).location)
+  const query = await searchParams
+  const location = searchParam(query.location)
+  // "Pick another city" comes back to step one with this city selected.
+  const editing = searchParam(query.step) === "edit"
   const picked = location ? loadCityLocation(location) : null
   const locations = loadLocations()
   const estimate = picked && volumeEstimate(set, picked.city, picked.slug)
@@ -51,7 +54,7 @@ export async function AddCityPage({ params, searchParams }: AddCityPageProps) {
         <Section id="city-list" title="Load the city list" level={2}>
           <LoadCityList />
         </Section>
-      ) : picked && estimate && location ? (
+      ) : !editing && picked && estimate && location ? (
         <Section id="confirm" title="Check the cost" level={2}>
           <Panel>
             <Facts
@@ -81,7 +84,7 @@ export async function AddCityPage({ params, searchParams }: AddCityPageProps) {
             refreshUsd={
               estimate.source === "saved" ? dataForSeo.volumePerCallUsd : null
             }
-            changeHref={`${routes.addCity(set.id)}?${new URLSearchParams({ location }).toString()}`}
+            changeHref={routes.addCity(set.id, { location, step: "edit" })}
           />
         </Section>
       ) : (
@@ -90,7 +93,11 @@ export async function AddCityPage({ params, searchParams }: AddCityPageProps) {
             setId={set.id}
             cities={cityChoices(locations)}
             defaultLocation={location ?? ""}
-            problem={location ? "Pick a city from the list." : null}
+            problem={
+              location && !editing && !picked
+                ? "Pick a city from the list."
+                : null
+            }
           />
         </Section>
       )}

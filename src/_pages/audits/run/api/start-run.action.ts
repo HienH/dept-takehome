@@ -68,7 +68,7 @@ export async function startRun(
   }
   // The pid lets the screen tell "starting" from "stopped" before the
   // script's first progress write.
-  redirect(`${routes.runScreen(set.id, city)}?pid=${pid}`)
+  redirect(routes.runScreen(set.id, city, { pid }))
 }
 
 function failure(message: string): ActionFailure {

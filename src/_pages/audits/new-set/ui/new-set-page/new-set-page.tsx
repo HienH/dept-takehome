@@ -31,6 +31,8 @@ export async function NewSetPage({ searchParams }: NewSetPageProps) {
   const picked = location ? loadCityLocation(location) : null
   const parsed = seedText === undefined ? null : parseSeeds(seedText)
   const locations = loadLocations()
+  // "Change" comes back to step one with the values filled in.
+  const editing = searchParam(params.step) === "edit"
 
   return (
     <div className={styles.page}>
@@ -43,7 +45,7 @@ export async function NewSetPage({ searchParams }: NewSetPageProps) {
         <Section id="city-list" title="Load the city list" level={2}>
           <LoadCityList />
         </Section>
-      ) : picked && parsed && "seeds" in parsed ? (
+      ) : !editing && picked && parsed && "seeds" in parsed ? (
         <Section id="confirm" title="Check the cost" level={2}>
           <Panel>
             <Facts
@@ -73,10 +75,11 @@ export async function NewSetPage({ searchParams }: NewSetPageProps) {
             location={location ?? ""}
             seeds={parsed.seeds}
             estimateUsd={suggestEstimate.totalUsd}
-            changeHref={`${routes.newSet()}?${new URLSearchParams({
-              location: location ?? "",
+            changeHref={routes.newSet({
+              location,
               seeds: parsed.seeds.join("\n"),
-            }).toString()}`}
+              step: "edit",
+            })}
           />
         </Section>
       ) : (
@@ -86,11 +89,13 @@ export async function NewSetPage({ searchParams }: NewSetPageProps) {
             defaultLocation={location ?? ""}
             defaultSeeds={seedText ?? specsaversEyeTest.service}
             problem={
-              location !== undefined && !picked
-                ? "Pick a city from the list."
-                : parsed && "problem" in parsed
-                  ? parsed.problem
-                  : null
+              editing
+                ? null
+                : location !== undefined && !picked
+                  ? "Pick a city from the list."
+                  : parsed && "problem" in parsed
+                    ? parsed.problem
+                    : null
             }
           />
         </Section>
