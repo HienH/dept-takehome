@@ -4,7 +4,7 @@ import {
   findBusinessNames,
   namesToKeepOut,
   type AuditConfig,
-  type CityRef,
+  type CitySetRef,
   type FxRateSource,
   type KeywordMetric,
   type KeywordsFile,
@@ -13,20 +13,23 @@ import {
 } from "../../shared/domain"
 import { withRetry } from "../../shared/lib/retry"
 import { writeJson } from "../../shared/store/json-file"
-import { cityPaths } from "../../shared/store/paths"
+import { citySetPaths } from "../../shared/store/paths"
 import { toGroupResult } from "./group-result"
 
-/** KEYWORDS and FILTER: writes `keywords.json`. The brand is never queried. */
+/**
+ * KEYWORDS and FILTER: writes the city's `keywords.json` for one question set.
+ * The brand is never queried.
+ */
 export async function runKeywordsStage(input: {
   audit: AuditConfig
-  ref: CityRef
+  ref: CitySetRef
   source: KeywordVolumeSource
   fx: FxRateSource
 }): Promise<KeywordsFile> {
   const { audit, ref, source, fx } = input
   const { dataForSeoLocationCode, languageCode } = audit.city
 
-  const paths = cityPaths(ref)
+  const paths = citySetPaths(ref)
   const fetched = await withRetry(() =>
     source.fetch(allKeywords(audit), dataForSeoLocationCode, languageCode),
   )
