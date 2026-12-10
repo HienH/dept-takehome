@@ -25,8 +25,10 @@ Every paid step asks first; pass `--yes` to skip the question. `audit-run` write
 The site is built from the saved files in `data/audits`; it needs no keys.
 
 ```sh
-npm run sample                   # optional: rebuilds the committed sample report
+npm run sample                   # optional: rebuilds the committed sample (a fictional brand, offline, no cost)
 npm run build && npm start
 ```
 
 Then open http://localhost:3000 for the saved reports. A new run appears after the next build.
+
+The sample goes through every step a real audit does, with fake sources and models: a new question set (suggestions, groups, drafted questions, approval), London added from the saved volume check, then run, label, competitors, count, plan and eval.
