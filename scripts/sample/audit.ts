@@ -1,5 +1,17 @@
-import type { AuditConfig, CityRef } from "../../src/shared/domain"
-import { audit } from "../cli"
+import {
+  auditForCity,
+  type AuditConfig,
+  type CityRef,
+} from "../../src/shared/domain"
+import { readCity, readSet } from "../../src/shared/store/sets"
+import { auditSlug, brand } from "../cli"
+
+/** London with the imported first set, until the sample gets its own set. */
+const audit = auditForCity(
+  brand,
+  readCity({ auditSlug, city: "london" }),
+  readSet(auditSlug, "2026-12-10"),
+)
 
 /** The sample's folder: data/audits/clearsight-eye-test/london/ */
 export const sampleCityRef: CityRef = {
