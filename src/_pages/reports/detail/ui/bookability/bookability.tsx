@@ -59,50 +59,54 @@ export function Bookability({
       </DataTable>
 
       <h3>In the real apps</h3>
-      <p>
-        The API can&apos;t show whether the assistant offers available times or
-        books for the customer, so we checked these by hand in the real apps.
-      </p>
       {appCheck && appCheck.length > 0 ? (
-        <DataTable caption="Checked by hand in the real apps" hideCaption>
-          <thead>
-            <tr>
-              <th scope="col">In the app</th>
-              {appCheck.map((check) => (
-                <th key={check.app} scope="col">
-                  {check.app}
-                </th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Shows available times</th>
-              {appCheck.map((check) => (
-                <td key={check.app}>{yesNo(check.level3)}</td>
-              ))}
-            </tr>
-            <tr>
-              <th scope="row">Books inside the assistant</th>
-              {appCheck.map((check) => (
-                <td key={check.app}>{yesNo(check.level4)}</td>
-              ))}
-            </tr>
-            <tr>
-              <th scope="row">Checked</th>
-              {appCheck.map((check) => (
-                <td key={check.app}>
-                  <a href={check.recordingUrl}>
-                    {formatDate(check.date)}, watch the recording
-                  </a>
-                </td>
-              ))}
-            </tr>
-          </tbody>
-        </DataTable>
+        <>
+          <p>
+            The API can&apos;t show whether the assistant offers available times
+            or books for the customer, so we checked these by hand in the real
+            apps.
+          </p>
+          <DataTable caption="Checked by hand in the real apps" hideCaption>
+            <thead>
+              <tr>
+                <th scope="col">In the app</th>
+                {appCheck.map((check) => (
+                  <th key={check.app} scope="col">
+                    {check.app}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Shows available times</th>
+                {appCheck.map((check) => (
+                  <td key={check.app}>{yesNo(check.level3)}</td>
+                ))}
+              </tr>
+              <tr>
+                <th scope="row">Books inside the assistant</th>
+                {appCheck.map((check) => (
+                  <td key={check.app}>{yesNo(check.level4)}</td>
+                ))}
+              </tr>
+              <tr>
+                <th scope="row">Checked</th>
+                {appCheck.map((check) => (
+                  <td key={check.app}>
+                    <a href={check.recordingUrl}>
+                      {formatDate(check.date)}, watch the recording
+                    </a>
+                  </td>
+                ))}
+              </tr>
+            </tbody>
+          </DataTable>
+        </>
       ) : (
         <p className={styles.empty}>
-          Not checked yet. These show here once someone has tried booking in the
+          The API can&apos;t show whether the assistant offers available times
+          or books for the customer, and this audit didn&apos;t check the real
           apps.
         </p>
       )}
