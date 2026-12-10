@@ -9,3 +9,40 @@
 .section > :is(h3, h4):not(:first-child) {
   margin-block-start: var(--space-4);
 }
+
+/* Open, the content keeps the section's spacing. */
+.disclosure {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* The whole heading row opens it: heading left, chevron far right. */
+.summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-inline-end: var(--space-2);
+  list-style: none;
+  cursor: pointer;
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.summary::after {
+  content: "";
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-block-end: 2px solid currentcolor;
+  border-inline-end: 2px solid currentcolor;
+  transform: translateY(-25%) rotate(45deg);
+  transition: transform 150ms ease;
+}
+
+.disclosure[open] > .summary::after {
+  transform: translateY(25%) rotate(-135deg);
+}
