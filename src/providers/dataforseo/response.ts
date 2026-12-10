@@ -22,9 +22,7 @@ export const statusSchema = z.object({
 })
 
 /** Google Ads search volume, live endpoint: one task per request. */
-const responseSchema = z.object({
-  status_code: z.number(),
-  status_message: z.string(),
+const responseSchema = statusSchema.extend({
   cost: z.number(),
   tasks: z.tuple([
     statusSchema.extend({
