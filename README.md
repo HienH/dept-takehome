@@ -4,7 +4,7 @@ For one brand, one service and one city, this shows how often AI assistants reco
 
 London result: Specsavers is left out of 38% of ready-to-book answers (named in 29 of 47, picked in 13 of 47); Vision Express is picked most.
 
-Live report: https://dept-takehome.vercel.app (read-only). SPEC.md holds every decision and the reason for it.
+Live report: https://dept-takehome.vercel.app (read-only). SPEC.md is the full build spec: every rule and decision, dated.
 
 ## Method
 
