@@ -6,7 +6,7 @@ AI Booking Audit prototype. See SPEC.md.
 
 Needs Node 26. Run `npm ci`, copy `.env.example` to `.env.local` and fill in the keys. Each script asks only for the keys it uses and never prints them. Run `npm run preflight` before any paid run (`--live` also makes free calls that check each key and model id).
 
-The local screens (`npm run local`, then `/audits`) run these scripts for you. From a terminal:
+The local screens (`npm run local`, then the home page) run most of these for you: approve the questions on the set page, then "+ Add city" fetches the city's volumes, shows the role each search gets there, and starts the run after the key check. A new question set is built from the terminal only. From a terminal:
 
 ```sh
 npm run locations                                         # free: the UK city list
@@ -29,6 +29,6 @@ npm run sample                   # optional: rebuilds the committed sample (a fi
 npm run build && npm start
 ```
 
-Then open http://localhost:3000 for the saved reports. A new run appears after the next build.
+Then open http://localhost:3000: the Specsavers eye test page, with each question set and the cities run with it, and a link to the sample report. A new run appears after the next build.
 
 The sample goes through every step a real audit does, with fake sources and models: a new question set (suggestions, groups, drafted questions, approval), London added from the saved volume check, then run, label, competitors, count, plan and eval.

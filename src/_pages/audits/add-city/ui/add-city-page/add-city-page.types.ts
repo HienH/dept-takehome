@@ -1,7 +1,5 @@
 export interface AddCityPageProps {
   params: Promise<{ setId: string }>
-  searchParams: Promise<{
-    location?: string | string[]
-    step?: string | string[]
-  }>
+  /** `city`: the city just added, at its volumes and run step. */
+  searchParams: Promise<{ city?: string | string[] }>
 }

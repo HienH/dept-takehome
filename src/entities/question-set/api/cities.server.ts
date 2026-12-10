@@ -3,10 +3,13 @@ import { existsSync } from "node:fs"
 import { dataForSeo } from "@/shared/config"
 import {
   cityOfLocation,
+  KeywordsFileSchema,
   slugify,
   type City,
   type DataForSeoLocation,
+  type KeywordsFile,
 } from "@/shared/domain"
+import { readJsonOr } from "@/shared/store/json-file"
 import { readLocations } from "@/shared/store/locations"
 import { citySetPaths } from "@/shared/store/paths"
 import { listCities } from "@/shared/store/sets"
@@ -39,4 +42,17 @@ export function loadCityLocation(
 /** True once the city's volumes for the set are saved, so adding it again reuses them. */
 export function hasCityVolumes(setId: string, city: string): boolean {
   return existsSync(citySetPaths({ auditSlug, city, setId }).keywords)
+}
+
+/** The city's saved volumes for the set, or null before they are fetched. */
+export function loadCityVolumes(
+  setId: string,
+  city: string,
+): KeywordsFile | null {
+  if (slugify(city) !== city) return null
+  return readJsonOr(
+    citySetPaths({ auditSlug, city, setId }).keywords,
+    KeywordsFileSchema,
+    null,
+  )
 }

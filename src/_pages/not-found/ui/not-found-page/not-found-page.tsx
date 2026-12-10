@@ -8,7 +8,7 @@ export function NotFoundPage() {
       <h1>Page not found</h1>
       <p>
         There is no saved report or page at this address.{" "}
-        <Link href={routes.reports()}>See every saved report</Link>.
+        <Link href={routes.home()}>Go to the home page</Link>.
       </p>
     </div>
   )

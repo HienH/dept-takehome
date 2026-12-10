@@ -1,0 +1,10 @@
+.volumes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+/* One search per line, each with its own volume. */
+.search {
+  display: block;
+}

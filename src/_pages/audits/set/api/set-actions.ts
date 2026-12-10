@@ -120,7 +120,7 @@ export async function copyAsNewSetAction(setId: string): Promise<FormState> {
   } catch (error) {
     return failed(error)
   }
-  revalidatePath(routes.audits())
+  revalidatePath(routes.home())
   redirect(routes.set(copy.id))
 }
 
@@ -136,7 +136,7 @@ function basedOn(set: QuestionSetFile): QuestionSetFile | null {
 
 function saved(setId: string, message: string): FormState {
   revalidatePath(routes.set(setId))
-  revalidatePath(routes.audits())
+  revalidatePath(routes.home())
   return { ...idleForm, message }
 }
 

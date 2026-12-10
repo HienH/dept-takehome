@@ -6,23 +6,23 @@ import { ActionError } from "@/shared/ui/action-error"
 import { FormActions } from "@/shared/ui/form-actions"
 import { SubmitButton } from "@/shared/ui/submit-button"
 import { runPreflight } from "../../api/preflight.action"
-import { startRun } from "../../api/start-run.action"
+import { resumeRun } from "../../api/resume-run.action"
 import styles from "./run-launcher.module.css"
 import type { RunLauncherProps } from "./run-launcher.types"
 
 /**
- * The key check first; the start button, which names the cost, appears only
- * once it passes. This is a UI gate only: the start action does not rerun the
- * check.
+ * The key check first; the resume button, which names the cost, appears only
+ * once it passes. This is a UI gate only: the resume action does not rerun
+ * the check.
  */
 export function RunLauncher({
   setId,
   city,
-  resumeDate,
+  date,
   estimateUsd,
 }: RunLauncherProps) {
   const [check, checkAction] = useActionState(runPreflight, null)
-  const [failure, startAction] = useActionState(startRun, null)
+  const [failure, resumeAction] = useActionState(resumeRun, null)
   return (
     <div className={styles.launcher}>
       <form action={checkAction} className={styles.step}>
@@ -50,17 +50,16 @@ export function RunLauncher({
           />
         )}
       </form>
-      <form action={startAction} className={styles.step}>
-        <h3>2. {resumeDate ? "Resume" : "Start"}</h3>
+      <form action={resumeAction} className={styles.step}>
+        <h3>2. Resume</h3>
         {check?.ok ? (
           <>
             <input type="hidden" name="setId" value={setId} />
             <input type="hidden" name="city" value={city} />
-            <input type="hidden" name="date" value={resumeDate ?? ""} />
+            <input type="hidden" name="date" value={date} />
             <FormActions>
               <SubmitButton pendingLabel="Starting...">
-                {resumeDate ? "Resume the run" : "Start the run"}, at most{" "}
-                {formatUsd(estimateUsd)}
+                Resume the run, at most {formatUsd(estimateUsd)}
               </SubmitButton>
             </FormActions>
             {failure && <ActionError failure={failure} />}

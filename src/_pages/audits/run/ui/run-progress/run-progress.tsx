@@ -1,11 +1,14 @@
 import Link from "next/link"
+import {
+  currentStage,
+  stageNames,
+  type RunPhase,
+} from "@/entities/question-set"
 import { routes } from "@/shared/config/routes"
 import type { ProgressFile } from "@/shared/domain"
 import { formatTime } from "@/shared/lib/format-date"
 import { ButtonLink } from "@/shared/ui/button"
 import { FormActions } from "@/shared/ui/form-actions"
-import { stageNames } from "../../config/stage-names"
-import type { RunPhase } from "../../model/run-phase.types"
 import styles from "./run-progress.module.css"
 import type { RunProgressProps } from "./run-progress.types"
 
@@ -70,11 +73,8 @@ function summary(
   progress: ProgressFile | null,
   hasReport: boolean,
 ): string {
-  const stages = progress?.stages ?? []
-  const failed = stages.find((stage) => stage.status === "failed")
-  const current =
-    stages.find((stage) => stage.status === "running") ??
-    stages.find((stage) => stage.status === "pending")
+  const failed = progress?.stages.find((stage) => stage.status === "failed")
+  const current = progress && currentStage(progress)
   switch (phase) {
     case "not-started":
       return "Not started yet."
@@ -82,7 +82,7 @@ function summary(
       return "Starting the run..."
     case "running":
       return current
-        ? `Running: ${stageNames[current.stage]}, stage ${stages.indexOf(current) + 1} of ${stages.length}.`
+        ? `Running: ${stageNames[current.stage]}, stage ${current.number} of ${current.total}.`
         : "Running."
     case "finished": {
       const at = progress?.finishedAt
