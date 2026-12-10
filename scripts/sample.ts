@@ -3,7 +3,6 @@ import { createDataForSeoSaved } from "../src/providers/dataforseo"
 import { questionLimits } from "../src/shared/config"
 import {
   AnswerKeyFileSchema,
-  AppCheckFileSchema,
   approveSet,
   auditForCity,
   confirmGroups,
@@ -34,11 +33,7 @@ import {
   sampleCity as city,
 } from "./sample/brand"
 import { createSampleEngine } from "./sample/engines"
-import {
-  sampleAnswerKey,
-  sampleAppCheck,
-  sampleHandChecks,
-} from "./sample/hand-files"
+import { sampleAnswerKey, sampleHandChecks } from "./sample/hand-files"
 import { sampleLabeller, sampleMerger, samplePlanner } from "./sample/models"
 import {
   sampleDrafter,
@@ -112,7 +107,6 @@ await main(async () => {
   const paths = runPaths(ref)
   writeJson(paths.handChecks, HandChecksFileSchema, sampleHandChecks)
   writeJson(paths.answerKey, AnswerKeyFileSchema, sampleAnswerKey)
-  writeJson(paths.appCheck, AppCheckFileSchema, sampleAppCheck(ref.date))
 
   await runChain(ref, set.id, {
     run: async () => {

@@ -86,11 +86,7 @@ export async function ReportPage({ params }: ReportRouteProps) {
         byEngine={metrics.mustWinByEngine}
         answersPage={answersPage}
       />
-      <Bookability
-        brand={audit.brand}
-        bookability={metrics.bookability}
-        appCheck={report.appCheck}
-      />
+      <Bookability brand={audit.brand} bookability={metrics.bookability} />
       <Claims brand={audit.brand} answers={answers} answersPage={answersPage} />
 
       <Demand

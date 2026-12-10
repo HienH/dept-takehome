@@ -35,8 +35,8 @@ export function HomePage() {
       {local && (
         <p>
           <ButtonLink href={routes.newSet()} variant="primary">
-            <span aria-hidden="true">+&nbsp;</span>Start new city: data +
-            questions
+            <span aria-hidden="true">+&nbsp;</span>New question set from a
+            city&apos;s searches
           </ButtonLink>
         </p>
       )}
