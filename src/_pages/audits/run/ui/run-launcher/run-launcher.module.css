@@ -1,0 +1,29 @@
+.launcher {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.step h3 {
+  font-size: var(--text-md);
+}
+
+/* A tick and a word; the teal is not the only signal. */
+.passed {
+  font-weight: 600;
+  color: var(--color-teal);
+}
+
+.passed::before {
+  content: "\2713\00a0";
+}
+
+.waiting {
+  color: var(--color-muted);
+}

@@ -1,0 +1,105 @@
+.progress {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.summary {
+  font-weight: 600;
+}
+
+.stages {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-block-start: 1px solid var(--color-hairline);
+}
+
+/* Marker, name and state on one line where they fit; the error wraps below. */
+.stages > li {
+  display: grid;
+  grid-template-columns: 1rem 1fr;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+  padding-block: var(--space-3);
+  border-block-end: 1px solid var(--color-hairline);
+}
+
+@media (min-width: 40rem) {
+  .stages > li {
+    grid-template-columns: 1rem 1fr auto;
+  }
+}
+
+.name {
+  color: var(--color-heading);
+  font-weight: 600;
+}
+
+.state {
+  grid-column: 2;
+  color: var(--color-muted);
+}
+
+@media (min-width: 40rem) {
+  .state {
+    grid-column: 3;
+  }
+}
+
+.error {
+  grid-column: 2 / -1;
+  overflow-wrap: anywhere;
+}
+
+/* Shape and word carry the state; colour only helps. */
+.marker {
+  align-self: center;
+  width: 0.75rem;
+  height: 0.75rem;
+  border: 2px solid var(--color-muted);
+  border-radius: 50%;
+}
+
+.done .marker {
+  border-color: var(--color-teal);
+  background: var(--color-teal);
+}
+
+.running .marker {
+  border-color: var(--color-brand);
+  background: radial-gradient(var(--color-brand) 40%, transparent 45%);
+}
+
+.failed .marker {
+  border-color: var(--color-gold-text);
+  border-radius: 2px;
+  background: var(--color-gold-text);
+}
+
+.failed .state {
+  color: var(--color-gold-text);
+  font-weight: 600;
+}
+
+.log {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.log h3 {
+  font-size: var(--text-base);
+}
+
+/* Long log lines scroll inside the box, never the page. */
+.log pre {
+  max-height: 24rem;
+  margin: 0;
+  padding: var(--space-3);
+  overflow: auto;
+  border-radius: var(--radius);
+  background: var(--color-panel);
+  font-size: var(--text-sm);
+}

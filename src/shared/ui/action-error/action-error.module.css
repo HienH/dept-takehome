@@ -1,0 +1,33 @@
+/* Words carry the failure; the gold rule only helps it stand out. */
+.error {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-width: var(--measure);
+  padding: var(--space-4);
+  border-inline-start: 4px solid var(--color-gold-text);
+  border-radius: var(--radius);
+  background: var(--color-yellow-light);
+}
+
+.message {
+  font-weight: 600;
+}
+
+.summary {
+  min-height: 2.75rem;
+  color: var(--color-link);
+  cursor: pointer;
+}
+
+/* Long log lines scroll inside the box, never the page. */
+.output {
+  max-height: 20rem;
+  margin: 0;
+  padding: var(--space-3);
+  overflow: auto;
+  border-radius: var(--radius);
+  background: var(--color-cream);
+  font-size: var(--text-sm);
+  white-space: pre;
+}

@@ -1,0 +1,18 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+/* A 44px tall target without looking like a button. */
+.back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+.title {
+  font-size: var(--text-xl);
+  text-wrap: pretty;
+}

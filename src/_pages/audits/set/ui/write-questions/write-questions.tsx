@@ -1,11 +1,11 @@
 "use client"
 
 import { useId, useRef, useState } from "react"
+import { ActionResult } from "@/shared/ui/action-result"
 import { Button } from "@/shared/ui/button"
+import { FormActions } from "@/shared/ui/form-actions"
 import { Panel } from "@/shared/ui/panel"
 import { useFormAction } from "../../lib/use-form-action"
-import fields from "../field/field.module.css"
-import { FormStatus } from "../form-status"
 import styles from "./write-questions.module.css"
 import type { WriteQuestionsProps } from "./write-questions.types"
 
@@ -39,7 +39,7 @@ export function WriteQuestions({
               <code>{"{city}"}</code> where the city goes. You then check and
               edit them. Or skip this and write them yourself below.
             </p>
-            <div className={fields.actions}>
+            <FormActions>
               <Button
                 ref={trigger}
                 variant="secondary"
@@ -49,7 +49,7 @@ export function WriteQuestions({
               >
                 Write questions
               </Button>
-            </div>
+            </FormActions>
             <form
               id={panelId}
               hidden={!confirming}
@@ -60,22 +60,24 @@ export function WriteQuestions({
                 This makes one paid AI call.{" "}
                 <strong>Estimated cost: {estimate}</strong>
               </p>
-              <div className={fields.actions}>
+              <FormActions>
                 <Button type="submit" disabled={pending}>
                   Confirm and write questions
                 </Button>
                 <Button variant="secondary" onClick={cancel} disabled={pending}>
                   Cancel
                 </Button>
-              </div>
+              </FormActions>
             </form>
           </div>
         </Panel>
       )}
-      <FormStatus
-        state={state}
-        pending={pending}
-        pendingText="Writing questions. This can take a minute..."
+      <ActionResult
+        pendingText={
+          pending ? "Writing questions. This can take a minute..." : null
+        }
+        failure={state.failure}
+        message={state.message}
       />
     </>
   )
