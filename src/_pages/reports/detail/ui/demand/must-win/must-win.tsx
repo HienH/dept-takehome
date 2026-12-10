@@ -11,6 +11,7 @@ export function MustWin({
   mustWinMisses,
   demandRows,
   answers,
+  answersPage,
 }: MustWinProps) {
   const misses = findAnswers(answers, mustWinMisses)
 
@@ -34,7 +35,9 @@ export function MustWin({
             </>
           )}
         </p>
-        {questionMisses.length > 0 && <RunLinks answers={questionMisses} />}
+        {questionMisses.length > 0 && (
+          <RunLinks answers={questionMisses} answersPage={answersPage} />
+        )}
         <p className={styles.note}>
           Some people asking this are only checking whether they qualify, so not
           every one of these searches is ready to book.

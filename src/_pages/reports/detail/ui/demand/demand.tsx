@@ -19,6 +19,7 @@ export function Demand({
   keywords,
   flaggedKeywords,
   answers,
+  answersPage,
 }: DemandProps) {
   /** The keyword group a question came from, as people searched it. */
   const searchName = (questionId: string) => {
@@ -113,6 +114,7 @@ export function Demand({
         mustWinMisses={mustWinMisses}
         demandRows={demandAtRisk.perQuestion}
         answers={answers}
+        answersPage={answersPage}
       />
 
       <LeftOutKeywords

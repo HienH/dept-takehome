@@ -9,4 +9,6 @@ export interface MustWinProps {
   /** Each weighted question's left-out count, as counted by the metrics. */
   demandRows: MetricsFile["demandAtRisk"]["perQuestion"]
   answers: ReportAnswer[]
+  /** The page the answers are on: the audit tab. */
+  answersPage: string
 }

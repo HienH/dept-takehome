@@ -26,6 +26,16 @@ export async function generateMetadata({
   }
 }
 
+export async function generateActionsMetadata({
+  params,
+}: ReportRouteProps): Promise<Metadata> {
+  const { ref, audit } = findReport(await params)
+  return {
+    title: `Actions, ${reportTitle(audit)}, ${formatDate(ref.date)}`,
+    description: `Demand at risk and the ranked fixes for ${audit.brand} ${audit.service} answers in ${audit.city}.`,
+  }
+}
+
 export async function generateScanMetadata({
   params,
 }: ReportRouteProps): Promise<Metadata> {

@@ -11,7 +11,7 @@ const horizonNames = {
   long: "Long term",
 }
 
-export function Plan({ plan, answers }: PlanProps) {
+export function Plan({ plan, answers, answersPage }: PlanProps) {
   if (!plan) {
     return (
       <Section {...sections.plan}>
@@ -28,7 +28,8 @@ export function Plan({ plan, answers }: PlanProps) {
     <Section {...sections.plan}>
       <p>
         Drafted by an AI model ({plan.model}) from the counted findings only,
-        most important first. Each fix links to the answers that support it.
+        most important first. Each fix links to the answers on the audit tab
+        that support it.
       </p>
       <ol className={styles.fixes}>
         {fixes.map((fix) => (
@@ -37,7 +38,10 @@ export function Plan({ plan, answers }: PlanProps) {
             <p className={styles.muted}>{horizonNames[fix.horizon]}</p>
             <p>{fix.detail}</p>
             <h5>Evidence</h5>
-            <AnswerLinks answers={findAnswers(answers, fix.evidence)} />
+            <AnswerLinks
+              answers={findAnswers(answers, fix.evidence)}
+              answersPage={answersPage}
+            />
           </li>
         ))}
       </ol>

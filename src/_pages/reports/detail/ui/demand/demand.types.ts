@@ -21,4 +21,6 @@ export interface DemandProps {
   flaggedKeywords: QuestionsFile["flaggedKeywords"]
   /** To name and link the must-win misses. */
   answers: ReportAnswer[]
+  /** The page the answers are on: the audit tab. */
+  answersPage: string
 }
