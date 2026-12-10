@@ -3,19 +3,20 @@ import {
   createDataForSeoSaved,
 } from "../src/providers/dataforseo"
 import { createFrankfurterFx } from "../src/providers/fx"
-import type { KeywordVolumeSource } from "../src/shared/domain"
-import { cityPaths } from "../src/shared/store/paths"
+import type { CitySetRef, KeywordVolumeSource } from "../src/shared/domain"
+import { citySetPaths } from "../src/shared/store/paths"
 import { runKeywordsStage } from "../src/stages/keywords"
-import { audit, cityRef, flags, keys, main, usd } from "./cli"
+import { audit, cityRef, firstSet, flags, keys, main, usd } from "./cli"
 
 /** The London response already paid for; `--source saved` replays it. */
 const savedResponse = "data/keyword-check/london-2026-12-09.json"
 
 await main(async () => {
   const { source = "saved" } = flags({ source: { type: "string" } })
+  const ref: CitySetRef = { ...cityRef, setId: firstSet.id }
   const file = await runKeywordsStage({
     audit,
-    ref: cityRef,
+    ref,
     source: keywordSource(source),
     fx: createFrankfurterFx(),
   })
@@ -23,7 +24,7 @@ await main(async () => {
   const { fx, usage } = file
   console.log(
     [
-      `Saved ${cityPaths(cityRef).keywords} (${file.source} source)`,
+      `Saved ${citySetPaths(ref).keywords} (${file.source} source)`,
       `  ${file.groups.length} keyword groups, ${file.leftOut.length} keywords left out`,
       `  FX: 1 USD = ${fx.usdToGbp} GBP on ${fx.date} (${fx.source})`,
       `  DataForSEO cost: ${usd(usage.dataForSeoUsd)}`,

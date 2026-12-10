@@ -52,9 +52,14 @@ export function ReportHeader({ report, current }: ReportHeaderProps) {
   )
 }
 
-/** "ChatGPT and Gemini asked 9 questions, 3 times each." The date is on the scan details tab. */
-function scanSummary({ manifest }: ReportData): string {
+/**
+ * "ChatGPT and Gemini asked 9 questions, 3 times each.", then the question
+ * set when the run asked one: "Set used: Questions approved 10 Dec 2026."
+ * The date is on the scan details tab.
+ */
+function scanSummary({ manifest, questionSet }: ReportData): string {
   const { engines, questionCount, runsPerQuestion } = manifest
   const models = list.format(engines.map(({ engine }) => engineNames[engine]))
-  return `${models} asked ${questionCount} questions, ${runsPerQuestion} times each.`
+  const asked = `${models} asked ${questionCount} questions, ${runsPerQuestion} times each.`
+  return questionSet ? `${asked} Set used: ${questionSet.name}.` : asked
 }

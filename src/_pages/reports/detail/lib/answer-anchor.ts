@@ -61,13 +61,10 @@ export function findAnswers(
 }
 
 /** Answers grouped by question, in the order each question first appears. */
-export function groupByQuestion(
-  answers: ReportAnswer[],
-): { question: Question; answers: ReportAnswer[] }[] {
-  const groups = new Map<
-    string,
-    { question: Question; answers: ReportAnswer[] }
-  >()
+export function groupByQuestion<T extends ReportAnswer>(
+  answers: T[],
+): { question: Question; answers: T[] }[] {
+  const groups = new Map<string, { question: Question; answers: T[] }>()
   for (const answer of answers) {
     const { question } = answer.result
     const group = groups.get(question.id) ?? { question, answers: [] }

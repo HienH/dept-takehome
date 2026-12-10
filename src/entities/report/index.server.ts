@@ -7,4 +7,5 @@ export type {
   ReportData,
   ReportSummary,
   ReportTurn,
+  WhyNotNamed,
 } from "./model/report-data"

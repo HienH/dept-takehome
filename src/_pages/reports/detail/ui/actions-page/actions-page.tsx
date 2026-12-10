@@ -4,6 +4,7 @@ import { findReport } from "../../api/report-route"
 import type { ReportRouteProps } from "../../api/report-route.types"
 import { parts, sections } from "../../config/sections"
 import { CheckFacts } from "../check-facts"
+import { MustWinHints } from "../must-win-hints"
 import { Part } from "../part"
 import { Plan } from "../plan"
 import { ReportHeader } from "../report-header"
@@ -11,8 +12,10 @@ import { TrustedSites } from "../trusted-sites"
 import styles from "./actions-page.module.css"
 
 /**
- * The actions tab of one saved report: the ranked fixes, the sites to get
- * listed on, then the facts to check on the audit tab. Evidence links go to the answers on the questions tab.
+ * The actions tab of one saved report: the ranked fixes, the AI's own hints
+ * on must-win answers that left the brand out, the sites to get listed on,
+ * then the facts to check on the audit tab. Evidence links go to the answers
+ * on the questions tab.
  */
 export async function ActionsPage({ params }: ReportRouteProps) {
   const { ref } = findReport(await params)
@@ -26,6 +29,11 @@ export async function ActionsPage({ params }: ReportRouteProps) {
       <ReportHeader report={report} current="actions" />
       <Part {...parts.act}>
         <Plan plan={report.plan} answers={answers} answersPage={answersPage} />
+        <MustWinHints
+          brand={audit.brand}
+          answers={answers}
+          answersPage={answersPage}
+        />
         <TrustedSites
           brand={audit.brand}
           total={picked.plain.total - picked.plain.count}

@@ -18,7 +18,12 @@ export function listReports(): ReportSummary[] {
         runPaths(ref).runSettings,
         RunSettingsFileSchema,
       )
-      return { ref, audit: settings.audit, sample: settings.sample }
+      return {
+        ref,
+        audit: settings.audit,
+        sample: settings.sample,
+        questionSet: settings.questionSet ?? null,
+      }
     })
     .sort(newestFirst)
 }

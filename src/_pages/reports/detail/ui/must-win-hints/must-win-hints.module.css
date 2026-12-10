@@ -1,0 +1,67 @@
+.questions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: none;
+  padding: 0;
+  list-style: none;
+}
+
+/* Light yellow, as the must-win box on the audit tab. */
+.question {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius);
+  background: var(--color-yellow-light);
+}
+
+@media (min-width: 40rem) {
+  .question {
+    padding: var(--space-5);
+  }
+}
+
+.questionText {
+  font-size: var(--text-md);
+}
+
+.replies {
+  max-width: none;
+  padding: 0;
+  list-style: none;
+  overflow-wrap: anywhere;
+}
+
+.reply {
+  border-block-start: 1px solid var(--color-hairline);
+}
+
+.summary {
+  padding-block: var(--space-3);
+  color: var(--color-teal);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding-block-end: var(--space-4);
+}
+
+/* A follow-up that failed: the run named as the others are, then the error. */
+.failed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-block: var(--space-3) var(--space-4);
+}
+
+.runName {
+  color: var(--color-heading);
+  font-weight: 600;
+}

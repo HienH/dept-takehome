@@ -6,7 +6,11 @@ import { KeywordMetricSchema, type KeywordsFile } from "./keywords"
 // Type-only: questions.ts imports QuestionSetRefSchema from here.
 import type { Question } from "./questions"
 import { citesBrandDomain, mentionsBrand } from "./rules/brand-match"
-import { findBusinessNames, namesToKeepOut } from "./rules/business-name-check"
+import {
+  findBusinessNames,
+  namesBusinessReason,
+  namesToKeepOut,
+} from "./rules/business-name-check"
 import { roleFor } from "./rules/question-role"
 
 /**
@@ -81,6 +85,24 @@ export const QuestionSetRefSchema = z.object({
 })
 export type QuestionSetRef = z.infer<typeof QuestionSetRefSchema>
 
+/**
+ * `sets/raw/<id>.failure.json`: suggestions whose grouping failed after
+ * retries. The suggestions and every reply were paid for, so they are kept;
+ * a rerun reusing this id groups them again without a new DataForSEO call.
+ */
+export const SetSuggestFailureFileSchema = z.object({
+  error: z.string(),
+  failedAt: z.iso.datetime({ offset: true }),
+  locationCode: z.number().int(),
+  languageCode: z.string(),
+  seeds: z.array(z.string()),
+  suggestions: z.array(KeywordMetricSchema),
+  dataForSeoUsd: z.number(),
+  /** Summed over every failed grouping attempt, reruns included. */
+  helper: TurnUsageSchema,
+})
+export type SetSuggestFailureFile = z.infer<typeof SetSuggestFailureFileSchema>
+
 /** Sets are named by UK date: a set approved late on 11 Dec UK time is still 11 Dec. */
 const ukShortDate = new Intl.DateTimeFormat("en-GB", {
   // Always a UK date by spec (SPEC "Step 4 decisions"); the domain cannot read config.
@@ -114,15 +136,17 @@ export function renderQuestionText(text: string, cityName: string): string {
 
 /**
  * The audit settings for one city run with a set: ready groups are asked,
- * wider groups are asked as separate, left-out groups are listed with their reason.
+ * wider groups are asked as separate, left-out groups are listed with their
+ * reason. A group with flagged business names is left out whatever its role,
+ * so a search that names a business never counts.
  */
 export function auditForCity(
   brand: BrandSettings,
   city: City,
   set: QuestionSetFile,
 ): AuditConfig {
-  const asked = set.groups.filter((group) => group.role !== "leave-out")
-  const leftOut = set.groups.filter((group) => group.role === "leave-out")
+  const leftOut = set.groups.filter(isLeftOut)
+  const asked = set.groups.filter((group) => !isLeftOut(group))
   return {
     ...brand,
     city,
@@ -142,7 +166,14 @@ export function auditForCity(
   }
 }
 
+function isLeftOut(group: SetGroup): boolean {
+  return group.role === "leave-out" || group.flaggedNames.length > 0
+}
+
 function leaveOutReasonOf(group: SetGroup): string {
+  if (group.flaggedNames.length > 0) {
+    return namesBusinessReason(group.flaggedNames)
+  }
   if (group.leaveOutReason === null) {
     throw new Error(`Left-out group "${group.id}" has no reason`)
   }
