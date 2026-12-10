@@ -24,6 +24,10 @@ export const sections = {
   },
   demand: { id: "demand", title: "What is it costing us?", level: 2 },
   plan: { id: "plan", title: "Action plan" },
+  mustWinHints: {
+    id: "must-win-hints",
+    title: "Why the AI left you out of must-win answers",
+  },
   sites: { id: "sites", title: "Sites the AI trusts" },
   checkFacts: { id: "check-facts", title: "Check what the AI says about you" },
   questionsAsked: { id: "questions-asked", title: "The questions we asked" },
@@ -71,8 +75,8 @@ export const parts = {
     id: "act",
     title: "What to fix",
     summary:
-      "Fixes ranked from quick wins to long term, each linked to the answers that support it, then the sites to get listed on and the facts to check.",
-    sections: ["plan", "sites", "checkFacts"],
+      "Fixes ranked from quick wins to long term, each linked to the answers that support it, then what the AI said when asked why it left you out of must-win answers, the sites to get listed on and the facts to check.",
+    sections: ["plan", "mustWinHints", "sites", "checkFacts"],
   },
   questions: {
     id: "questions",
