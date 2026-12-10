@@ -79,11 +79,9 @@ await main(async () => {
   // Checkpoint 2: the operator approves the drafted questions as they are.
   const set = approveSet({
     set: drafted,
-    previous: null,
     brand,
     limits: questionLimits,
     now: now.iso,
-    operatorNote: null,
   })
   writeSet(auditSlug, set)
 

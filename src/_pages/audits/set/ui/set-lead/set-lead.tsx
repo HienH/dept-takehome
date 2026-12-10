@@ -1,21 +1,11 @@
-import Link from "next/link"
 import { run, specsaversEyeTest } from "@/shared/config"
-import { routes } from "@/shared/config/routes"
-import { setTitle } from "../../api/set-route"
 import type { SetLeadProps } from "./set-lead.types"
 
-/** One line under the set's name: where it is in its life, and what it was copied from. */
-export function SetLead({ set, original }: SetLeadProps) {
+/** One line under the set's name: where it is in its life. */
+export function SetLead({ set }: SetLeadProps) {
   const brand = specsaversEyeTest.brand
   const whyMissed = run.mustWinFollowUpText.replaceAll("{brand}", brand)
   const example = set.groups.find((group) => group.mustWin)?.label
-  const copied = original && (
-    <>
-      {" "}
-      A copy of <Link href={routes.set(original.id)}>{setTitle(original)}</Link>
-      .
-    </>
-  )
   switch (set.status) {
     case "draft":
       return (
@@ -54,10 +44,10 @@ export function SetLead({ set, original }: SetLeadProps) {
             leaves {brand} out, the report flags it and the AI is asked &ldquo;
             {whyMissed}&rdquo;
           </p>
-          <p>Approving locks the questions and starts the run.{copied}</p>
+          <p>Approving locks the questions and starts the run.</p>
         </>
       )
     case "approved":
-      return copied ? <p>{copied}</p> : null
+      return null
   }
 }

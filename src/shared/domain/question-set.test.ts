@@ -6,11 +6,9 @@ import {
   approvedSetRef,
   approveSet,
   auditForCity,
-  changeNote,
   cityQuestions,
   confirmGroups,
   keepAskedWithinLimit,
-  copyAsDraft,
   draftSetName,
   fingerprintSet,
   isSetUnchanged,
@@ -80,7 +78,6 @@ function set(
     status: "groups-confirmed",
     createdAt: "2026-12-10T10:00:00+00:00",
     firstCity: "london",
-    basedOn: null,
     suggestions: [],
     groups,
     questions: [],
@@ -332,11 +329,9 @@ describe("fingerprintSet", () => {
 describe("isSetUnchanged", () => {
   const approved = approveSet({
     set: set([group({ id: "a" })], { questions: [question({ id: "a" })] }),
-    previous: null,
     brand,
     limits: { maxFromSearch: 10, maxOwn: 5 },
     now: "2026-12-10T10:00:00+00:00",
-    operatorNote: null,
   })
 
   it("is true for an approved set that still matches", () => {
@@ -361,11 +356,9 @@ describe("isSetUnchanged", () => {
 describe("approvedSetRef", () => {
   const approved = approveSet({
     set: set([group({ id: "a" })], { questions: [question({ id: "a" })] }),
-    previous: null,
     brand,
     limits: { maxFromSearch: 10, maxOwn: 5 },
     now: "2026-12-10T10:00:00+00:00",
-    operatorNote: null,
   })
 
   it("names an approved set by its id, name and fingerprint", () => {
@@ -391,86 +384,6 @@ describe("approvedSetRef", () => {
     expect(() =>
       approvedSetRef({ ...approved, status: "groups-confirmed" }),
     ).toThrow("not approved")
-  })
-})
-
-describe("changeNote", () => {
-  const previous = set([group({ id: "a" }), group({ id: "b" })], {
-    questions: [question({ id: "a" }), question({ id: "b" })],
-  })
-  const name = "10 Dec"
-
-  it("counts reworded questions", () => {
-    const next = {
-      ...previous,
-      questions: [
-        question({ id: "a", text: "Eye test in {city}?" }),
-        question({ id: "b" }),
-      ],
-    }
-    expect(changeNote(previous, next, name)).toBe(`1 reworded since ${name}`)
-  })
-
-  it("counts added and removed questions", () => {
-    const next = {
-      ...previous,
-      questions: [
-        question({ id: "a" }),
-        question({ id: "own-1", groupId: null, source: "ours" }),
-        question({ id: "own-2", groupId: null, source: "ours" }),
-      ],
-    }
-    expect(changeNote(previous, next, name)).toBe(
-      `2 added, 1 removed since ${name}`,
-    )
-  })
-
-  it("counts groups whose role or must win changed", () => {
-    const next = {
-      ...previous,
-      groups: [
-        group({ id: "a", role: "wider", mustWin: true }),
-        group({ id: "b", mustWin: true }),
-      ],
-    }
-    expect(changeNote(previous, next, name)).toBe(
-      `1 role changed, 2 must win changed since ${name}`,
-    )
-  })
-
-  it("counts questions moved to another group or source", () => {
-    const next = {
-      ...previous,
-      questions: [
-        question({ id: "a", groupId: "b" }),
-        question({ id: "b", groupId: null, source: "ours" }),
-      ],
-    }
-    expect(changeNote(previous, next, name)).toBe(`2 moved since ${name}`)
-  })
-
-  it("counts groups added and removed", () => {
-    const next = {
-      ...previous,
-      groups: [group({ id: "a" }), group({ id: "c" }), group({ id: "d" })],
-    }
-    expect(changeNote(previous, next, name)).toBe(
-      `2 groups added, 1 group removed since ${name}`,
-    )
-  })
-
-  it.each<[string, Partial<SetGroup>]>([
-    ["label", { label: "other" }],
-    ["must win why", { mustWinWhy: "why" }],
-    ["searches", { searches: ["a", "b"] }],
-  ])("counts a group whose %s changed as edited", (_, change) => {
-    const next = {
-      ...previous,
-      groups: [group({ id: "a", ...change }), group({ id: "b" })],
-    }
-    expect(changeNote(previous, next, name)).toBe(
-      `1 group edited since ${name}`,
-    )
   })
 })
 
@@ -591,87 +504,22 @@ describe("approveSet", () => {
     },
   )
 
-  function approve(
-    target: QuestionSetFile,
-    previous: QuestionSetFile | null = null,
-  ): QuestionSetFile {
-    return approveSet({
-      set: target,
-      previous,
-      brand,
-      limits,
-      now,
-      operatorNote: "checked",
-    })
+  function approve(target: QuestionSetFile): QuestionSetFile {
+    return approveSet({ set: target, brand, limits, now })
   }
 
-  it("locks a first set with its fingerprint, name and no change note", () => {
+  it("locks a set with its fingerprint and name", () => {
     const approved = approve(ready)
     expect(approved.status).toBe("approved")
     expect(approved.approval).toEqual({
       fingerprint: fingerprintSet(ready),
       approvedAt: now,
       name: "Questions approved 12 Dec 2026",
-      changeNote: null,
-      operatorNote: "checked",
     })
-  })
-
-  it("writes a change note against the set it was copied from", () => {
-    const previous = approveSet({
-      set: ready,
-      previous: null,
-      brand,
-      limits,
-      now: "2026-12-10T10:00:00+00:00",
-      operatorNote: null,
-    })
-    const copy = copyAsDraft(previous, "2026-12-12", now)
-    const edited = {
-      ...copy,
-      questions: [
-        question({ id: "a", text: "Eye test in {city} today?" }),
-        ...copy.questions.slice(1),
-      ],
-    }
-    expect(approve(edited, previous).approval?.changeNote).toBe(
-      "1 reworded since 10 Dec",
-    )
-  })
-
-  it("refuses a copy that changed nothing", () => {
-    const previous = approveSet({
-      set: ready,
-      previous: null,
-      brand,
-      limits,
-      now: "2026-12-10T10:00:00+00:00",
-      operatorNote: null,
-    })
-    const copy = copyAsDraft(previous, "2026-12-12", now)
-    expect(() => approve(copy, previous)).toThrow(
-      "Nothing changed since 10 Dec; there is nothing to approve",
-    )
-  })
-
-  it("refuses a copy of a set that is not approved", () => {
-    const draftPrevious = { ...ready, id: "2026-12-01" }
-    expect(() =>
-      approve({ ...ready, basedOn: "2026-12-01" }, draftPrevious),
-    ).toThrow("Set 2026-12-01 is not approved")
   })
 
   it.each(["draft", "approved"] as const)("refuses a %s set", (status) => {
     expect(() => approve({ ...ready, status })).toThrow(`is ${status}`)
-  })
-
-  it("refuses a previous set that is not the one it was copied from", () => {
-    expect(() => approve(ready, set([], { id: "2026-12-01" }))).toThrow(
-      "is based on no set, not 2026-12-01",
-    )
-    expect(() => approve({ ...ready, basedOn: "2026-12-01" })).toThrow(
-      "is based on 2026-12-01, not no set",
-    )
   })
 
   it("refuses an asked group without a search question", () => {
@@ -760,56 +608,6 @@ describe("approveSet", () => {
     expect(() => approve(noCity)).toThrow(
       'Question a: The question needs "{city}"',
     )
-  })
-
-  it("refuses new searches on a copied set", () => {
-    const previous = approve(ready)
-    const copy = copyAsDraft(previous, "2026-12-12-2", now)
-    const added = {
-      ...copy,
-      groups: [
-        group({ id: "a", searches: ["a", "new"] }),
-        ...copy.groups.slice(1),
-      ],
-    }
-    expect(() => approve(added, previous)).toThrow("cannot add searches: new")
-  })
-})
-
-describe("copyAsDraft", () => {
-  const original = approveSet({
-    set: set([group({ id: "a" })], {
-      questions: [question({ id: "a" })],
-      usage: { dataForSeoUsd: 0.09, helper: null },
-    }),
-    previous: null,
-    brand,
-    limits: { maxFromSearch: 10, maxOwn: 5 },
-    now: "2026-12-10T10:00:00+00:00",
-    operatorNote: null,
-  })
-
-  it("copies the groups and questions at the question step", () => {
-    const copy = copyAsDraft(
-      original,
-      "2026-12-12",
-      "2026-12-12T09:00:00+00:00",
-    )
-    expect(copy).toEqual({
-      ...original,
-      id: "2026-12-12",
-      status: "groups-confirmed",
-      createdAt: "2026-12-12T09:00:00+00:00",
-      basedOn: original.id,
-      approval: null,
-      usage: { dataForSeoUsd: 0, helper: null },
-    })
-  })
-
-  it("refuses a set that is not approved", () => {
-    expect(() =>
-      copyAsDraft(set([]), "2026-12-12", "2026-12-12T09:00:00+00:00"),
-    ).toThrow("is not approved")
   })
 })
 

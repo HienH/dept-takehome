@@ -25,8 +25,7 @@ export function SetBlock({ block, local }: SetBlockProps) {
   const rows = local
     ? block.rows
     : block.rows.filter(({ run }) => isRunDone(run))
-  // Two sets approved on one day share a name; the change note tells them apart.
-  const step = set.approval?.changeNote ?? nextStep[set.status]
+  const step = nextStep[set.status]
   // Route 1, the same questions in another city, once the first city has run.
   const canAddCity =
     local &&

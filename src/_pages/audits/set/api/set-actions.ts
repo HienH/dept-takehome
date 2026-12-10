@@ -5,7 +5,6 @@ import { redirect } from "next/navigation"
 import {
   auditSlug,
   loadFirstCity,
-  loadSet,
   startCityRun,
 } from "@/entities/question-set/index.server"
 import { questionLimits, specsaversEyeTest } from "@/shared/config"
@@ -114,11 +113,9 @@ export async function saveQuestionsAction(
   try {
     approved = approveSet({
       set: edited,
-      previous: basedOn(edited),
       brand: specsaversEyeTest,
       limits: questionLimits,
       now: new Date().toISOString(),
-      operatorNote: null,
     })
     writeSet(auditSlug, approved)
   } catch (error) {
@@ -143,16 +140,6 @@ export async function saveQuestionsAction(
   // The pid lets the screen tell "starting" from "stopped" before the
   // script's first progress write.
   redirect(routes.runScreen(setId, started.slug, { pid: started.pid }))
-}
-
-/** The set a copy was made from; a copy whose original is gone cannot be approved. */
-function basedOn(set: QuestionSetFile): QuestionSetFile | null {
-  if (set.basedOn === null) return null
-  const previous = loadSet(set.basedOn)
-  if (!previous) {
-    throw new Error(`Set ${set.basedOn}, which this set copies, is missing`)
-  }
-  return previous
 }
 
 function saved(setId: string, message: string): FormState {
