@@ -1,5 +1,8 @@
 import { z } from "zod"
-import type { KeywordMetric } from "../../shared/domain"
+import {
+  KeywordCheckRequestSchema,
+  type KeywordMetric,
+} from "../../shared/domain"
 
 const OK = 20000
 
@@ -20,11 +23,7 @@ const responseSchema = z.object({
       status_code: z.number(),
       status_message: z.string(),
       cost: z.number(),
-      data: z.object({
-        location_code: z.number().int(),
-        language_code: z.string(),
-        keywords: z.array(z.string()),
-      }),
+      data: KeywordCheckRequestSchema,
       result: z.array(resultItemSchema).nullable(),
     }),
   ]),

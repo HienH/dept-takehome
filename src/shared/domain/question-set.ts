@@ -54,7 +54,7 @@ export const QuestionSetFileSchema = z.object({
   id: z.string(),
   status: SetStatusSchema,
   createdAt: z.iso.datetime({ offset: true }),
-  /** The city slug the suggestions came from; null for an imported set. */
+  /** The slug of the city whose searches the groups were built from. */
   firstCity: z.string().nullable(),
   /** The id of the set this one was copied from. */
   basedOn: z.string().nullable(),

@@ -15,7 +15,7 @@ Do not add anything that is not in this spec. If something seems missing, ask fi
 4. Local screens for running audits of the one brand. No brand screen and no config written by hand: the brand (name, spellings, website, booking link pattern) and the service live in the brand's settings file, set once (the brief asks for one brand). Agreed 2026-12-10:
    - Home: one block per question set, newest first. Each block: the set's name ("Questions approved 12 Dec 2026") with a "View questions" button, then the cities run with it, each with its run date and "View report", then "+ Add city". Below all blocks: "New question set". No results on this page; they stay in each report.
    - Question sets: a set is the keyword groups (searches, role, must win and its why) and one question per group written with {city}. A set is named by its approval date ("Questions approved 10 Dec 2026"); approving an edit makes a new set and the engine writes the change note ("1 reworded, 1 added since 10 Dec"), with an optional note from the operator. A set is locked by its fingerprint; a run refuses a set that changed since approval. Each run saves the set it used, and its report says which set it used and links to the other cities run with the same set.
-   - Specsavers already has its first set: the hand-made keyword groups in `src/shared/config/audits/specsavers-eye-test-london.ts` and the London questions in `data/audits/specsavers-eye-test/london/questions.json` once approved. Step 4 imports them as the first question set ({city} put in place of "London"); it does not rebuild them from suggestions.
+   - Specsavers already has its first set: the hand-made London keyword groups (imported to `data/audits/specsavers-eye-test/sets/2026-12-10.json`) and the London questions in `data/audits/specsavers-eye-test/london/questions.json` once approved. Step 4 imports them as the first question set ({city} put in place of "London"); it does not rebuild them from suggestions.
    - New set from scratch (only when there is no set to start from): the operator picks the first city from DataForSEO's locations; DataForSEO suggests related searches with monthly volume and CPC (one paid call, only with the operator's OK; verify the exact keyword ideas endpoint and price before building); AI groups searches that mean the same thing, suggests a role (ready to book, wider local demand, leave out), flags searches that name a business and suggests must-win candidates. Checkpoint 1: the operator confirms groups, roles and must win with its why. AI drafts one question per group. Checkpoint 2: the operator edits and approves.
    - Add city: pick the city from DataForSEO's locations; DataForSEO fetches that city's volumes for the set's searches (saved per city, reused unless refreshed); weights and roles by the 50-a-month rule follow that city's volumes; no new questions. Then run.
    - Run screen: key check (preflight), estimated cost, the UK run window, start, progress by stage, then a link to the report.
@@ -162,16 +162,26 @@ Every outside call goes through one wrapper: up to 3 tries with a short wait. If
 ## Cost
 - Save usage and cost with every call. The report shows the audit's total cost.
 - Call cap: 300 per run, counting only calls to the two tested models, retries included. A run that would exceed it stops and says why. Labelling and other Claude/OpenAI helper calls are counted and reported separately.
-- Expected tested-model calls: questions x 2 models x 3 runs x 2 turns = 120 for 10 questions, 180 for 15.
+- Expected tested-model calls: questions x 2 models x 3 runs x 2 turns = 120 for 10 questions, 180 for 15. Each must-win question adds up to 6 for the third turn (2 models x 3 runs), only when turn 1 left the brand out.
 
 ## Storage (JSON files, no database)
 ```
-data/audits/<brand>-<service>/<city>/
-  keywords.json, questions.json
-  <date>/
-    city/   raw/  labels/  metrics.json
-    competitors.json, app-check.json, plan.json, report.json
+data/audits/<brand>-<service>/
+  sets/
+    <set-id>.json
+    raw/<set-id>.ideas.json
+  <city>/
+    city.json
+    keywords.json, questions.json   (from before step 4, kept as they are)
+    sets/<set-id>/
+      keywords.json, keywords.raw.json, questions.json
+    <date>/
+      questions.json, keywords.json, run-settings.json, progress.json
+      city/   raw/  labels/  metrics.json
+      competitors.json, app-check.json, plan.json, report.json
+data/dataforseo/locations-gb.json
 ```
+The brand and service are not data: `src/shared/config/audits/<brand>-<service>.ts`. Only folders named as a date under a city are runs.
 Raw file names include question id, model, run number and turn, so nothing overwrites anything. Raw files are never edited. Labels and numbers can always be rebuilt from them. Validate every file with zod on read and write.
 
 Neighbourhoods are out of scope. The layout can take a neighbourhoods folder next to `city/` later.
@@ -179,7 +189,7 @@ Neighbourhoods are out of scope. The layout can take a neighbourhoods folder nex
 ## App and hosting
 - Next.js, TypeScript.
 - Hosted: read-only. Visitors browse and filter saved reports. No API keys in the hosted environment, and no run routes there.
-- Local: the scripts, and later the screens.
+- Local: the scripts, and the screens under `/audits` (`npm run local`, which sets `LOCAL_AUDITS=1`). Without that flag every `/audits` page and server action is a 404.
 - Keys in `.env.local`, gitignored, never logged.
 - No accounts and nothing else the prototype does not need.
 

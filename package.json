@@ -13,6 +13,7 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "dev": "next dev",
+    "local": "LOCAL_AUDITS=1 next dev",
     "build": "next build",
     "start": "next start",
     "e2e": "playwright test",

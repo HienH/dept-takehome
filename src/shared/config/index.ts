@@ -1,7 +1,6 @@
 import type { City, EngineId } from "../domain"
 
 export { specsaversEyeTest } from "./audits/specsavers-eye-test"
-export { specsaversEyeTestLondon } from "./audits/specsavers-eye-test-london"
 
 /** Exact model ids, never "latest". */
 export const models = {

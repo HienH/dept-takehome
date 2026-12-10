@@ -1,5 +1,5 @@
-import { specsaversEyeTestLondon } from "../../src/shared/config"
 import type { AuditConfig, CityRef } from "../../src/shared/domain"
+import { audit } from "../cli"
 
 /** The sample's folder: data/audits/clearsight-eye-test/london/ */
 export const sampleCityRef: CityRef = {
@@ -35,8 +35,8 @@ export const businesses = {
  * second must win, so the report shows more than one.
  */
 export const sampleAudit = {
-  ...specsaversEyeTestLondon,
-  keywordGroups: specsaversEyeTestLondon.keywordGroups.map((group) =>
+  ...audit,
+  keywordGroups: audit.keywordGroups.map((group) =>
     group.id === "childrens-eye-test" ? { ...group, mustWin: true } : group,
   ),
   brand: businesses.clearsight.name,
