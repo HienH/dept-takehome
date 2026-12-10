@@ -121,7 +121,9 @@ test("a claim link on the audit tab opens its answer on the questions tab", asyn
   await expect(page).toHaveURL(new RegExp(`/questions#${targetId}$`))
   const target = page.locator(`[id="${targetId}"]`)
   await expect(target).toHaveAttribute("open")
-  await expect(target.getByRole("heading", { name: "Question 2" })).toBeVisible()
+  await expect(
+    target.getByRole("heading", { name: "Question 2" }),
+  ).toBeVisible()
   await expect(target).toBeInViewport()
 })
 
