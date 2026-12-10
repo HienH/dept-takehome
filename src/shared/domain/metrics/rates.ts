@@ -17,7 +17,7 @@ export function countRate(runs: ScoredRun[], hit: Hit): Rate {
  * each question's rate pooled over its scored runs. A question with no scored
  * runs has no rate, so its volume is left out too.
  */
-export function weightedRate(runs: ScoredRun[], hit: Hit): WeightedRate {
+function weightedRate(runs: ScoredRun[], hit: Hit): WeightedRate {
   let totalVolume = 0
   let weightedHits = 0
   let largest: { questionId: string; volume: number } | null = null

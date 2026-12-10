@@ -8,7 +8,6 @@ export const AiClaimSchema = z.object({
   /** The business the claim is about, as written, or "none". */
   business: z.string(),
 })
-export type AiClaim = z.infer<typeof AiClaimSchema>
 
 /** A saved claim: code decides whether it is about the brand, as for the pick. */
 export const ClaimSchema = AiClaimSchema.extend({

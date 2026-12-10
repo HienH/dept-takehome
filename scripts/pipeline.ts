@@ -11,6 +11,7 @@ import {
   type Rate,
   type RunRef,
 } from "../src/shared/domain"
+import { formatPercent } from "../src/shared/lib/format-percent"
 import { listRawTurns } from "../src/shared/store/audit-store"
 import { readJson } from "../src/shared/store/json-file"
 import { runPaths } from "../src/shared/store/paths"
@@ -168,5 +169,5 @@ function rate({ count, total, share }: Rate): string {
 }
 
 function percent(share: number | null): string {
-  return share === null ? "n/a" : `${Math.round(share * 100)}%`
+  return share === null ? "n/a" : formatPercent(share)
 }

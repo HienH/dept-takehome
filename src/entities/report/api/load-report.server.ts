@@ -1,6 +1,5 @@
 import "server-only"
 import {
-  AppCheckFileSchema,
   CompetitorsFileSchema,
   HandChecksFileSchema,
   KeywordsFileSchema,
@@ -45,7 +44,6 @@ export function loadReport(ref: RunRef): ReportData {
     metrics: readJson(paths.metrics, MetricsFileSchema),
     competitors: readJson(paths.competitors, CompetitorsFileSchema),
     plan: readJsonOr(paths.plan, PlanFileSchema, null),
-    appCheck: readJsonOr(paths.appCheck, AppCheckFileSchema, null),
     questions,
     keywords: readJson(paths.runKeywords, KeywordsFileSchema),
     answers: buildReportAnswers({

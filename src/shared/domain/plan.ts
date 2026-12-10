@@ -29,4 +29,3 @@ export const PlanFailureFileSchema = z.object({
   failedAt: z.iso.datetime({ offset: true }),
   usage: TurnUsageSchema,
 })
-export type PlanFailureFile = z.infer<typeof PlanFailureFileSchema>

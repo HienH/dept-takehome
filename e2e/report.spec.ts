@@ -20,7 +20,6 @@ async function expectNoHorizontalScroll(page: Page) {
   expect(overflow).toBeLessThanOrEqual(0)
 }
 
-/** Opens the sample report's questions tab from its audit tab, as a reader would. */
 /** A tab in the report's tab bar, not a link elsewhere with the same words. */
 function tab(page: Page, name: string) {
   return page
@@ -28,6 +27,7 @@ function tab(page: Page, name: string) {
     .getByRole("link", { name })
 }
 
+/** Opens the sample report's questions tab from its audit tab, as a reader would. */
 async function openQuestionsTab(page: Page) {
   await openSampleReport(page)
   await tab(page, "Questions").click()
@@ -197,15 +197,12 @@ test("the questions tab shows every answer and passes axe", async ({
 
 test("the limits tab shows the limits and passes axe", async ({ page }) => {
   await openSampleReport(page)
-  await page.getByRole("link", { name: "Limits" }).click()
+  await tab(page, "Limits").click()
   await expect(page).toHaveURL(/\/limits$/)
   await expect(
     page.getByRole("heading", { level: 2, name: "Limits and next steps" }),
   ).toBeVisible()
-  await expect(page.getByRole("link", { name: "Limits" })).toHaveAttribute(
-    "aria-current",
-    "page",
-  )
+  await expect(tab(page, "Limits")).toHaveAttribute("aria-current", "page")
   await expectNoAxeViolations(page)
   await expectNoHorizontalScroll(page)
 })

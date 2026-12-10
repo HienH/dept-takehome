@@ -72,7 +72,6 @@ export const searchPrices = {
   // $14 per 1,000 grounded queries after 5,000 free a month. The billed count
   // is not in the response, so Gemini search cost is always an estimate.
   geminiPerQueryUsd: 14 / 1000,
-  geminiFreeQueriesPerMonth: 5000,
 }
 
 export const run = {
@@ -126,7 +125,7 @@ export const dataForSeo = {
   volumePerCallUsd: 0.09,
   country: "GB",
   languageCode: "en",
-  timezone: "Europe/London",
+  timezone: ukTimeZone,
 }
 
 /** Saved live volume replies, replayed instead of a paid call when they cover every search. */

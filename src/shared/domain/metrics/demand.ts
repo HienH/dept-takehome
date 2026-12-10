@@ -35,8 +35,10 @@ export function demandAtRisk(
   }
 }
 
-/** Separate questions on their own line, listed even when no run counted. */
-/** Separate questions, worked out the same way but kept out of every total. */
+/**
+ * Separate questions, worked out the same way but kept out of every total.
+ * Listed on their own line even when no run counted.
+ */
 export function widerDemand(
   questions: Question[],
   runs: ScoredRun[],

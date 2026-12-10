@@ -31,7 +31,7 @@ export const routes = {
   // The local screens (LOCAL_AUDITS=1 only).
   set: (id: string) => `/audits/sets/${id}`,
   /** `city`: the city just added, at its volumes and run step. */
-  /** Route 2: a new city, its search data and fresh questions. */
+  /** Route 2: a new question set from one city's searches. */
   newSet: () => "/audits/sets/new",
   addCity: (setId: string, params?: { city?: string }) =>
     withQuery(`/audits/sets/${setId}/cities/new`, params),
@@ -40,10 +40,4 @@ export const routes = {
     withQuery(`/audits/sets/${setId}/cities/${city}/run`, {
       pid: params?.pid?.toString(),
     }),
-  /** `saved`: show that the check was just saved. */
-  appCheck: (ref: RunRef, params?: { saved?: boolean }) =>
-    withQuery(
-      `/audits/runs/${ref.auditSlug}/${ref.city}/${ref.date}/app-check`,
-      { saved: params?.saved ? "1" : undefined },
-    ),
 }
