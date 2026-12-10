@@ -1,0 +1,129 @@
+{
+  "answerId": "childrens-eye-test--gemini--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:14:58+00:00",
+  "usage": {
+    "inputTokens": 3328,
+    "outputTokens": 2113,
+    "reasoningTokens": 1072,
+    "searchCalls": 0,
+    "costUsd": 0.027786,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "David Clulow",
+        "Leightons",
+        "Visioncare Opticians",
+        "Chakshu London",
+        "Moorfields Private",
+        "Clinica London",
+        "The Harley Street Eye Centre",
+        "St John & St Elizabeth Hospital Children’s Eye Clinic",
+        "Moorfields Eye Hospital"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "all children under 16 (and those under 19 in full-time education) are entitled to free NHS-funded eye tests",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Chains such as Specsavers, Boots Opticians, Vision Express, and David Clulow have branches across Central and Greater London and offer easy online booking.",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Chains such as Specsavers, Boots Opticians, Vision Express, and David Clulow have branches across Central and Greater London and offer easy online booking.",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Chains such as Specsavers, Boots Opticians, Vision Express, and David Clulow have branches across Central and Greater London and offer easy online booking.",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Chains such as Specsavers, Boots Opticians, Vision Express, and David Clulow have branches across Central and Greater London and offer easy online booking.",
+          "kind": "service",
+          "business": "David Clulow",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent practices (such as Leightons, Visioncare Opticians on Baker Street, or Chakshu London in Camden) often offer longer appointment times",
+          "kind": "service",
+          "business": "Leightons",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent practices (such as Leightons, Visioncare Opticians on Baker Street, or Chakshu London in Camden) often offer longer appointment times",
+          "kind": "service",
+          "business": "Visioncare Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent practices (such as Leightons, Visioncare Opticians on Baker Street, or Chakshu London in Camden) often offer longer appointment times",
+          "kind": "service",
+          "business": "Chakshu London",
+          "aboutBrand": false
+        },
+        {
+          "text": "some high-street stores have a minimum age policy unless there is a specific concern",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Dedicated children's eye services with paediatric ophthalmologists and orthoptists.",
+          "kind": "service",
+          "business": "Moorfields Private",
+          "aboutBrand": false
+        },
+        {
+          "text": "Sees children from birth to 18 with consultant ophthalmologists and orthoptists.",
+          "kind": "service",
+          "business": "Clinica London",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers specialist paediatric eye examinations.",
+          "kind": "service",
+          "business": "The Harley Street Eye Centre",
+          "aboutBrand": false
+        },
+        {
+          "text": "Private paediatric ophthalmology consultations.",
+          "kind": "service",
+          "business": "St John & St Elizabeth Hospital Children’s Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "your GP or optician can refer your child to an NHS hospital paediatric eye clinic (such as Moorfields Eye Hospital)",
+          "kind": "service",
+          "business": "Moorfields Eye Hospital",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

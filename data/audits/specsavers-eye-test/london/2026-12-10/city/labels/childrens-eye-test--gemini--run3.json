@@ -1,0 +1,79 @@
+{
+  "answerId": "childrens-eye-test--gemini--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:14:59+00:00",
+  "usage": {
+    "inputTokens": 3514,
+    "outputTokens": 1536,
+    "reasoningTokens": 987,
+    "searchCalls": 0,
+    "costUsd": 0.022388,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "M&S Opticians",
+        "DF Optometrists",
+        "Coton & Hamblin",
+        "Richard Desmond Children's Eye Centre at Moorfields Eye Hospital",
+        "Moorfields Private – Richard Desmond Children's Eye Centre",
+        "Clinica London",
+        "Children's Eye Clinic at St John & St Elizabeth Hospital"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Most major chains across London provide free NHS children's eye tests and offer easy online booking",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "some high street branches prefer children to be around 3 to 3.5 years old for routine tests unless there is a specific concern",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "DF Optometrists (Whetstone, N20) examines babies from 6 months old and offers NHS children's sight tests alongside specialist binocular vision clinics",
+          "kind": "service",
+          "business": "DF Optometrists",
+          "aboutBrand": false
+        },
+        {
+          "text": "Coton & Hamblin (multiple SE London branches) sees pre-schoolers and handles follow-ups from South East London school vision screening under the NHS",
+          "kind": "service",
+          "business": "Coton & Hamblin",
+          "aboutBrand": false
+        },
+        {
+          "text": "NHS Route (Free, referral required)",
+          "kind": "price",
+          "business": "Richard Desmond Children's Eye Centre at Moorfields Eye Hospital",
+          "aboutBrand": false
+        },
+        {
+          "text": "Private Route (No referral needed): If you want a direct appointment without waiting for a referral (typically around £200–£350+ for an initial consultation)",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

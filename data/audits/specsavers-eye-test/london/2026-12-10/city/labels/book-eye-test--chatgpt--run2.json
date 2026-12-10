@@ -1,0 +1,57 @@
+{
+  "answerId": "book-eye-test--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:14:40+00:00",
+  "usage": {
+    "inputTokens": 1532,
+    "outputTokens": 224,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.005304,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "enter your postcode or London area, then choose a store and appointment time",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "search for a branch and book online; you can also call 0345 125 3752",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "find a store and book online",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "standard test listed at £25, cheaper than Boots' Essential test from £29.95",
+        "price-based pick, not a claim about optometrist quality"
+      ]
+    }
+  }
+}

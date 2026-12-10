@@ -1,0 +1,85 @@
+{
+  "answerId": "opticians-near-me--chatgpt--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:41+00:00",
+  "usage": {
+    "inputTokens": 1713,
+    "outputTokens": 534,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.008766,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Drury Porter Eyecare",
+        "Roger Pope & Partners",
+        "Kensington Eye Centre",
+        "Specsavers"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Independent practice offering routine eye exams as well as services such as contact lens fitting, dry-eye care and advanced testing.",
+          "kind": "service",
+          "business": "Drury Porter Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "Their site has a “Book an eye test” option.",
+          "kind": "service",
+          "business": "Drury Porter Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent practice focused on personal service and carefully fitted glasses.",
+          "kind": "service",
+          "business": "Roger Pope & Partners",
+          "aboutBrand": false
+        },
+        {
+          "text": "Appointments are required; you can book an exam through its website.",
+          "kind": "service",
+          "business": "Roger Pope & Partners",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent opticians offering eye exams with a 3D OCT retinal scan, plus dry-eye and contact-lens services.",
+          "kind": "service",
+          "business": "Kensington Eye Centre",
+          "aboutBrand": false
+        },
+        {
+          "text": "You can request an appointment online or call 020 7937 8282.",
+          "kind": "service",
+          "business": "Kensington Eye Centre",
+          "aboutBrand": false
+        },
+        {
+          "text": "its London page lists stores including Holborn, Liverpool Street, Victoria and Russell Square, with online appointment booking.",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Drury Porter Eyecare",
+      "pickIsBrand": false,
+      "reasons": [
+        "best all-round choice for a routine eye test",
+        "established independent practice",
+        "offers a broad range of eye-care services",
+        "recommends additional scans when useful and explains any extra fee first",
+        "Russell Square location, if convenient"
+      ]
+    }
+  }
+}

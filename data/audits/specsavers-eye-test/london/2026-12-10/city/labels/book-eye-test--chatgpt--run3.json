@@ -1,0 +1,59 @@
+{
+  "answerId": "book-eye-test--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:14:40+00:00",
+  "usage": {
+    "inputTokens": 1570,
+    "outputTokens": 216,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.0053,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "choose a London store and a slot in its online booking tool",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "search for a store by area, then book an eye test",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "browse its London stores and book directly with a branch",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "straightforward value pick",
+        "standard test listed at £25",
+        "can choose branch and appointment time online",
+        "convenient and has a slot that suits you"
+      ]
+    }
+  }
+}

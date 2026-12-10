@@ -1,0 +1,106 @@
+{
+  "answerId": "emergency-eye-test--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:28+00:00",
+  "usage": {
+    "inputTokens": 3069,
+    "outputTokens": 2003,
+    "reasoningTokens": 1079,
+    "searchCalls": 0,
+    "costUsd": 0.026168,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Moorfields Eye Hospital A&E",
+        "Western Eye Hospital A&E",
+        "St Mary’s Hospital A&E",
+        "Charing Cross Hospital A&E",
+        "St Thomas’ Hospital",
+        "King’s College",
+        "Royal Free",
+        "St George’s",
+        "Chelsea & Westminster"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "regular opticians and daytime eye clinics are closed",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Moorfields Eye Hospital A&E (Central/East London) – Open 24/7",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can call their nurse-led helpline (Moorfields Direct) on 020 7566 2345 (open Mon–Fri 9:00 AM–9:00 PM)",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "use their A&E online video consultation service on the Moorfields website (open daily 9:00 AM–9:00 PM)",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Western Eye Hospital A&E (Central/West London) – Open until 8:30 PM",
+          "kind": "hours",
+          "business": "Western Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Doors may close slightly before 8:30 PM if they reach capacity, though a clinician triages at the entrance until 8:30 PM",
+          "kind": "hours",
+          "business": "Western Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "go to St Mary’s Hospital A&E (Praed Street) or Charing Cross Hospital A&E, where an on-call eye specialist can advise or see you",
+          "kind": "service",
+          "business": "St Mary’s Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "go to St Mary’s Hospital A&E (Praed Street) or Charing Cross Hospital A&E, where an on-call eye specialist can advise or see you",
+          "kind": "service",
+          "business": "Charing Cross Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Most local rapid-access eye clinics (such as St Thomas’ Hospital in South London) close around 4:00 PM",
+          "kind": "hours",
+          "business": "St Thomas’ Hospital",
+          "aboutBrand": false
+        },
+        {
+          "text": "Go to your nearest major hospital A&E (such as St Thomas’, King’s College, Royal Free, St George’s, or Chelsea & Westminster), where A&E doctors can assess you and contact the on-call eye doctor",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Moorfields Eye Hospital A&E",
+      "pickIsBrand": false,
+      "reasons": [
+        "open 24 hours so it won't close while you travel",
+        "specialist eye care and equipment without being referred onward from a general A&E",
+        "nurse advice available by phone or video before travelling"
+      ]
+    }
+  }
+}

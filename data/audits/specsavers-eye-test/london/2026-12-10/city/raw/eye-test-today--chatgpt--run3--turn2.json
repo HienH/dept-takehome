@@ -1,0 +1,164 @@
+{
+  "answerId": "eye-test-today--chatgpt--run3",
+  "questionId": "eye-test-today",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:13:16+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**I’d try Creed Optics first** if East London is convenient: they explicitly advertise walk-in, same-day eye tests, and list a private test at **£25**. Call **020 8548 1155** before setting off to make sure they can still see you today. \n\nIf you’re nearer central or north London, choose **Camden Opticians** instead—they also advertise same-day appointments and list Thursday hours until **6:30pm**. Call **020 7383 3838**. \n\nI’d base it on which is easier to reach; neither can be guaranteed without confirming a slot by phone.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 33980,
+      "outputTokens": 464,
+      "reasoningTokens": 290,
+      "searchCalls": 0,
+      "costUsd": 0.00396572,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_06f0e6fb793cf43c006b1af9c6c14c87d0978ecf6ab55f85b5"
+    },
+    "raw": {
+      "id": "resp_06f0e6fb793cf43c006b1af9c6c14c87d0978ecf6ab55f85b5",
+      "object": "response",
+      "created_at": 1796929991,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929995,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_06f0e6fb793cf43c006b1af9c80b1887d0a93097149b5252cb",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvnMmbHAh8Z8IQmKYZMrWwU-v3yT9y-vlKGDCw0f62Yh1SOotBwxKEbkTOrTX8TxxUcnvw068lNxuyiih0VSgR_AzkBzuF4Xbxe9cSpQSxqziq7r8oF6RqtC9Oy-_158UtsjCtdN52nzKMsECB_m67kJHSkp0DldPDPj2p4X5I_uhDyB1EwqGqaK0oL21nQ4GLZhoxxegJpSLb7zRrZoWh1aI9HJP9q1DhQ1MhEOZG_oeWp4RnYfeZNUpMK1JGJL9Qb4l0oIlVkOWC9g5JVSymsv-Hayu9xA8MI3_r5d5docoe3WC1Cs0yIN3EHpDLsyZD1cW2N2du7O2NIZqRnT2GfCsQC8gGUY3GmwUP6FJSn9RqnaXUX3c80QkxV3A_9pPcMgmRxHxC3jSoSVBoKzi_4El8qYZehds-UeOxBuOsJ7111-VBQQQOiEymNAMRJtdf-He8mK62XHOvmwfs4THJ0_rZcr6AhiuFlLCFFTqjfsYpzQqWUFvAf_s5p9M0NCT7I5c4ifC4d7_8Wuf4SToe7486Q3QWaMUHBZpuD31CVu_TB459EB0tkxFYrpGUvVRaueAsgcbTwNyTc1soWb_MBzkSVjXtsLFE_8KU25G6-3sbGIT7lzJEyjHFP_ufV8GbmpWMpg7isyzZQ3j4Ha7BNESjUnKVmDu4O5aB-4MRZJHOGQZmysbomiJkQzRi_wY0Cn7k9SQTFIh9etzgvgkiUEvti9Q0S2B98e_kBeBtm1R3IfU7QYZaUGsxb-k0-1YbA5vJ6yW2V6M22ewHUIUXtrJnTlwGHz1y5HJX43KD0wbdECVKEL0oxA6IagF6p-pN-MZ1fPOO1RMBVMLRq7S8IkmxNYPlb9toaJ03I29K9jqSMoadQzFJa0IPMDX_E8J2d8Q5cnyb4Isswsqx00CqFENfhbgP1Lf4fQlmRDwIEJDD5yEtbwtyuOSWw9z3wN7gZw7fH6yLq_BgGzffAETr9surMD9JUVYeN2gpku8MI0uDXa5rvIScYhKYPP-DUEUkpeJovdThbeGdxkpxdIRVpMZhPgjcQGifAnTP_wfhy7oJ_mE9vi94ESY0fFCX0zcpemgTILNEVclXH9n6Ebu14Zfo3HcsuP1segmv0GCUAmKdkzTC7VC54xUdj9NxmX7_bw8dGmjF8u_nuR5OOfMR4APU7AmfrcfmhY-VzeWOZRd83cn5mC7sFwC9iRNmwRMkfVGzeuBOSIRNSzkscoqMfroRtFKYW-Ww3dUSfvnYQI8mRo7z0ghwKuASxt_5xvWdeZwVHocqvuPh9jeJ-F5zcElJeU4vC_fHjmYBZzlaPR-UbyRkq-CZV0N877bjLWOC2OdtNs_jm1vZB9dFN6BNR8YgSstn6gV7hXtawulsutfxXNqGV0Ihgmew6E6phtp0SagB7_DGwvBwFO61P-uI6cQPGx0H2oLjxBYu8MC26I4kxo1wyZNdJhDoNUjfjWyrZytEFOTq8-GuXzo-A_QVvtxShxR4vMAyFUKTHMfOHrjCRlk6iya0d-pgQ0jdcIw54OKiJ28h2rTO9x50N9eCLavcafMOB09VJ_rJFO9CLaz6vl7I6ztfx7v0LeOcRiPv5C-BzWe38LZ79QXfiVMQ4u5JmJ8M8GzjAC-cjvM6JNFdjWcZUx16I0a1SpY2BT5rLlhYsB0zgzuymlmhGR8q7IAnIEp4cAb5qDSin6Sym_eS4x5nSqWwNouP-B5xfjbfbLxVA8W8EZAFiHTrb8QC8Z5WdYCCSf1m_hHmbySBgBU9Z3i4d_pLgL8UuzlEgmr0qkTjTZrmKQlQ8bayt3Bz_aOWElLfc8S5rSXIEUmDP87chvuXgHN04iht6NrU6Sd4wkfcLsfO59YFfIkyAWFeB0Ve0BSejxvKaIk9DEhckpagYdwHy5utET9-RfrCTqfN-5CjGAqvaTGTnGZMzUzYqtjhZ-LeVnJrUpVJ4LzoNQAhBMLmg-DGAdALHg5d1JABVmWuIjtFDlSyXNcgCjB7wHpQcFSeEh4szVbJ0Cq0CRBVsXNlzYDfrRE3hDwYw_cQVXEDkJXEEEFkEEEAL50792mZcF83VItkYjboIMkp64QywTJlKNDNyZyiQ59Kleg3Ii51LCIf9RcOQt_HydjrKdgfgss55FIYthklUZh1tmpPMovl2wDJNZLYTjqlbYMyI-VkyFyqr6k_6XMOKuBNcHnFLrL2m8M0t6Um5bFYdaCAALQhD2LDR0M1753dvKV7Ti07qpj-4Fku8cY1P0PiJWN2Y6QRq9O8-biA_rAlGWH_pKr4Q3cwgR_-NujTpuY6Vtad3TpxBxnrdk2rO6i-A-Rk34Ld-6LdrzT5LtQ6yoT0JQQB_3_3w6LcnxufzkzK9rVIuhUpCbL5LWTxzbj3vQhSYUS8fk41aeNl7sT66x0Jc4MH-o6kYHHT6hOVZp0RsBdg3NVxPfk5gsZYd7qrb1v8-pDdiv6XB7UiQveO3jOnHUQK9zLllSN51mwHUHtvyW1pdMBA0td5R0nk0CZSSvr2uBaxQ6iZut7kEBQcEkOVIVcFnk4Qen0B14z6h-_sKb6-2c_nsB14FJC9rXeiYAHXsbjPUeUUa82RaeDTR8Z99Ob_X3YlXZxtabZUqNqnAKUmCvQLhITeEy41RBolqmSFdLzj-3QCSP2Q1Xhte7jpXLnduHfFeuLdxlpZIBNnvaAKqQecizixdY_eqrLkvyOXYDHz22M7ZE6Aga7MH3wTIy2zcr0vvQuXuX3OTXJJjvjjOd5ZTEYiyx4rJg9RhMia6toYHj0QmjyV8w1TNhax-yJPZyZm3-7AyoxpyjFw8vgTInEZAjzn43Okixuo0j9aApkuz_6tSUpWpy34FixBeRQ2Y2QkvVQdgK5r6-aU7FjQhl8UJRuWSZ8sDjx-iZGzuS5RU3PbWfy_5NK162Gup7Gq_UTmnkxVH_M_v0zLdbcQ_DHZMraq3hjwvHOh94EgRa2GolzwEyJwGGXkfXWbC0AY7Wg1RkGVUjX5gA0ypM1HHRjJaKM3JjmK_Gc6w7OE1xv15_mqzMz140N-twqC2Meg_aPuUX7GIjQUxopv4vWQMekaquhIvmgw-l0pl0kmPDO4_1SJGC6EmjBuWnLy1eJFNAXScoKOcNj2TYSbWhv8wIaBu-KGNyF8zA5BLEvdi78qEL9iZfwsQRE85TDyOrnjL-54FG-ugpIZR_ofXmRMhq_EXvczrZKzW7QSnf6RT_cHoPfi40qJQ1zOzNSBNKQ4P3Rvi7_j0V5aM_2KgwOwjXxT8VACEa4g594utqQqriVcJxFnzzSagWWr5j72TDeYhRCCPsm5LZ_-mdwFuqRN33JamvRwJNKmaMLlXi-QXw8Y7jmmyAKS2H4PjJhEb4GAKwDOeVIFkhU3XtW4Cfb6Hqpa6lJk_XQkKAjpw4kXUMdWDzhnptJHe0jRTG9XAER80_V3FJ1beTNdj5qru9PUUk_j_7P9q4AU41OhQ3s_ceWyRZngpoB72h_sRj_oTwGhAHS7pZXt0N5cjeTwDPE9eVA45PkAqwVNfR2p_Vm_lvzKQeKlT_s6YoZ1juHDAfAmh2_evsEYCPdWvobRV_xpfa6C4-elX1V6oYnHfsFKKjLH2H0dObUX0d5R_1DDCfFnMvt2f0lCiACRJd0q-BZfCP3Bxj6vvZxgxxzCX48mMOf5gwty9UBw4PqQ5h51utRNU1FxeKMiWxLiJ_g10LFyDSi016v8CLQHyyLot866Bt9rvk9cuBKI5AIBiLadH1JV0zLB3QYIM5xMfImifxyJFCrv-ip0xgWFo4iCwRn1c2M0aUfCZLsbZeQi50GgFAiLPCuldjdmrK-ukzybd9dxr2o5B6hiYtpkxMrooR2cCrddOdMKroRsk0RYZJL38pNYhVeJzoV0enEAJeaBLrjc0d6ODEHyPuddRh6N-nTKHcKCL4OoEUbD_EIM0VnXk8Uz1h4pi3S_cL2O3LTy_2izuWPBXc07EiwKIBJeRKsfljv4Hd-Dq2GfGvbhbDgBYN7YvCqV4A9Fxy0mGltzKZ70a-qmsnYITU-fMJ4tBz_3rixvUhEIG5Q5Goim0VpMTijD3sLNwDad4dz44yQT2koh7H88rqVLkoK0A3tVL-A2DGX6xSTByzIc5KCiNNhPrcG8VwYxI_yFVeHyxDzdpDykkCMMK3zaWirLLC8-UbE_d8J15FoLVBv2JIVoSfKAKK0hstNinLI3VBydFYjm7JwYdg_kEmLzlU6AfxH5hznavKUBev3g6gtCjNVxfVChWjwmSLQMImQ_3ZowL6aWV76gFBXRL0bEomxiysmv1nGDRwtJCXHG1yBy_ZUEKwjL6sy8_4xe8mdReQCZd8vzE4QtCW5qCUU7XsGivQ8Pg9iyPzBNHGLUnZrd6N9MpcoMVGJEoU3JdCiKjI2i1KhT4-4w0HsTYjt7pevAdifG0Da-dVO3MHSN-gpNEm-doFe39QZVTNZhi9Rg3dH7KwKrIa_7Jd5SwWnxtJD-ZiofRfDrCKRXLi2ktvArHtO8ch5yvB1jVT3cf2J1z9i08TEscvWhWF1u0K12mX0x8urzSIAHpTwuVKtsGMgaYpXad44TCLL2VEki1jBA5_FkrYwjfIaMaZx1UF3u3dl_t_XKHvmkE8s7bD6AInZA11otZoPwnwGJsTwcKUXBuLwz89iFatd4gPCvWj3eLU5qg4XYX6x_e72gXGufRKUhORYGXbwRkBz_PEIIBd7884QYgrFd_5q8zxNTxmdQJmv1ZCGvMUgNl4yVfYuYrq7AU3DTGQ1GROIWe0LKQYQvDco-JvyWyQo2G440brMX6M0DCakLnQlZV70Wjw23_wNaUvXh08ier6TBAXFdTm23yWHVW2hAP2yW_GzJGRb1Q3cKawnQQ4K2BB71Mv5ppw9qKQwHMktr19nCnd8fQn0HFl_xSTUSG7BrfpO6o46C4g7SNFabpvYciqHh3-Wyq0ZgfMMu1hvJ1eijvsP14ZoXwfRyqiPd_wjyUZQgvwy6A7uLpt4-HyOv_kP-n5O89Eo8KcTepgwfqiDjrOjdL_u0hQKZjNZi1Qy0bHn-fdBTAMKz8jLhWPFAS5OfBXju-ovqpoPf_e7RfR9gVikx_ULrIz3jn8k1VO5wP4OkL0eRq7Ct_2XZUxi5MEApieYXGxB96tJrNS0xWPsP8_LwMbJTF-6mYTfzQ8W50DZ6KKQ3tnlcmGIap-v4caa9g6SlJv2jSx1rvArV25IQlykA3lWMlD0ZK8pbBYDSBntPVhFn62thmvxr0_2tfcJVyaF1z2LGj0qzsQuah8L7rQRofLSaiNTK1MjMLNWOsvgPtwKinYIpr7dZXUoxR8Ly1Fo7_HyUxBSKU7cnmma_XSOcf01YB6NLHVav1QEmsgZzr0oKoA0SQH-kyAtG_d1oupvdgRFSl8Bc3mT5AP106mlBzNIqmNbDWaXYHtgbvjVyOP9YQrbdyF88gJK1bEPG_HqRHuUvLlDaP3M3CCV792hFwThgkaI4UUxV5MqjMVjnqTudDYsm1Qshr_J3Nlq2PBaVRNa9BOoh5h4hrqLbdZNCriGa8dmWpGGnp7_-lhFEuRo04Fehy1CsXVz7KS2i2380T-lNfayFm8Cx16Hswn6Pry9Nfit5yvX7CA856aKfHZWDJo1MQB_HgPkKXQBj8N3Hsq2HBrBHCH0hc4MLROONmBHfwln0MFRC05pz3gFpTQYNoezcvYP1lGBWUhjf3WrdUA1xotAID8akuhof87rm80zNyrAKPNVOzK4cFdnY7Zzl-IkrcSM05MJXAvuMYF-nYbDCdutKfVrwZWqnbAZC_h0VqJmHhj_jGMoGwvUWjS450mhjgT7K_6G3DfVMoiUomRxGtFNl7NuE5SxKE63xQTf-BIsLCZWRDVhyaUyzCpjpdWoG3QbLJeQ8yQ1duTqb7IhUDN9zNStVzkerRxorva-4x77c-DE-m3-Z6UDWSfQg2AS6CDKd6cSKhnDRre-a0r0wF7HjP1c1ByOF2d0WxnpJBJe6JcWeKy1YWUERmWNqxzW64jJaCnh0BNwthNYS2ZNC5N_p-HwkFpgIMPrcU5MNrFZQ9-bzc3DSU38glc-L2zqPvGPS5yB7VXDedXmJcjr0jLvT-XrHVNzBRz6Wv_4CMqzAmyQPE_4E9FuPcSCv1wDCCLMIchHUKepkB824YowzFEe65Ro_bkpBZU1Xr_Qv-Hkgu7WeuhJwGapoPHlZvw5dwgnpxPAmJRHil6IYZBvSQX7msWerR1Z9jZsts1Wgbhwhx7ymlHRgiJ2bdMaJlFa2_kpYiUR7xgcC7WszwDkmh9Iq0aLml0MeLGXnrfOlq2hPRBtVvK6WDkMwfMHHEUcq7gdH_FXYGM-AnwCfLOF-dRt-wgFnHyqQBrjRK0vWPYkJ_EgLojR2rUMXHia6KmREBOcHHgSVRXP6APnTrxmnkRsTrpG1xr75GSPWoep33gaxlD_BgkHcea_KXC-VmWmXnr7puIDahh0ZfrGj0MHjxo7iqIeTW63smPhdHJau65nNqWDDvAqfMdDxegLuWoveQwkc_dXLMo3v3bY1VRDdmkIjGTg5y45guIbCToWweov7IohcAcKLjd9cTvyaWXlpxqY0iZKtJon6jH9NIOVDp4cwXIZ_Ax3Yj9oMGvGEhvmWydtmB7VoEnlZZjilGDPCEzNaWa1s9DDbFA8QiefDMJHwYh8uCQchaenGtqT-2U4KkxGGodQEslf_VMT10EHhnZyuNVUDgkC8ShgY8kgrEt_UO9UkkC7nCTjvska0SjxtG7pdYjiujPFBHe9G9dI2vJkGfZG33kdR1Zh9h9Wi_WTO-6KmQG7qHmnl5GA37ODE3B06r1fI-I_hna5m3ep9yvnLeaA096_OH7upSU1ZgavAc7vopL_jyYYIyX_P6vjf6goVfdKYawuk0IGWpCgQaCLic8Lg==",
+          "summary": []
+        },
+        {
+          "id": "msg_06f0e6fb793cf43c006b1af9c9ee8487d0991ad86725edccf3",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "**I’d try Creed Optics first** if East London is convenient: they explicitly advertise walk-in, same-day eye tests, and list a private test at **£25**. Call **020 8548 1155** before setting off to make sure they can still see you today. \n\nIf you’re nearer central or north London, choose **Camden Opticians** instead—they also advertise same-day appointments and list Thursday hours until **6:30pm**. Call **020 7383 3838**. \n\nI’d base it on which is easier to reach; neither can be guaranteed without confirming a slot by phone."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_06f0e6fb793cf43c006b1af9b84f9487d0ac864773dae74ceb",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 33980,
+        "input_tokens_details": {
+          "cache_write_tokens": 29510,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 29510
+          },
+          "cached_tokens": 4467
+        },
+        "output_tokens": 464,
+        "output_tokens_details": {
+          "reasoning_tokens": 290
+        },
+        "total_tokens": 34444
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**I’d try Creed Optics first** if East London is convenient: they explicitly advertise walk-in, same-day eye tests, and list a private test at **£25**. Call **020 8548 1155** before setting off to make sure they can still see you today. \n\nIf you’re nearer central or north London, choose **Camden Opticians** instead—they also advertise same-day appointments and list Thursday hours until **6:30pm**. Call **020 7383 3838**. \n\nI’d base it on which is easier to reach; neither can be guaranteed without confirming a slot by phone."
+    }
+  }
+}

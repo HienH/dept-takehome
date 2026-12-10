@@ -1,0 +1,31 @@
+{
+  "answerId": "free-eye-test--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:27+00:00",
+  "usage": {
+    "inputTokens": 1775,
+    "outputTokens": 39,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.00394,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [],
+      "bookabilityFromUrls": 0,
+      "claims": []
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

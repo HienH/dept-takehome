@@ -1,0 +1,481 @@
+{
+  "answerId": "eye-test-near-me--gemini--run1",
+  "questionId": "eye-test-near-me",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:06:02+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "Because every branch in London varies a little—and I still don't know which area you're in—the best pick comes down to what matters most to you: **price, clinical thoroughness, or frame choice**. \n\nHere is how the main options compare and why you might choose each one:\n\n### 1. Specsavers — *Best for budget and convenience*\n* **Why pick it:** It is usually the cheapest high-street option and has the most London branches. A standard private eye test is typically **£25**, and adding a 3D OCT retinal scan (which checks deeper eye health) usually costs up to **£10** extra. They also have frequent 2-for-1 deals if you want affordable glasses.\n* **The trade-off:** Appointments can feel quite fast-paced (around 20 minutes), and some branches can feel more sales-driven when it comes to lens extras.\n\n### 2. Vision Express — *Best value if you want an advanced scan included*\n* **Why pick it:** Their **£30 Advanced Eye Test** includes an OCT scan as standard (making it slightly cheaper than Specsavers if you definitely want the scan), and if you qualify for a free NHS test, the scan upgrade starts at around **£6**. They also carry a strong range of designer frames and lens options.\n* **The trade-off:** Glasses and lens thinning/coatings tend to cost more than Specsavers if you don't catch a promotion.\n\n### 3. Boots Opticians — *Best chain for a slightly calmer, clinical feel*\n* **Why pick it:** Many customers prefer Boots for complex prescriptions (like varifocals) or a less rushed atmosphere, plus you can collect Advantage Card points if you shop there. A routine \"Essential\" test starts at **£29.95**.\n* **The trade-off:** Upgrading to their enhanced scan package (OCT) is noticeably pricier than Specsavers or Vision Express—often around **£55** total or more depending on the branch.\n\n### 4. An Independent Optician — *Best for personalised care and continuity*\n* **Why pick it:** If you have ongoing eye concerns, a complicated prescription, or dislike feeling rushed or upsold, a well-reviewed local independent is often the best choice. They typically allow longer appointment times, you're much more likely to see the **same optometrist** on future visits, and they often stock unique frames you won't find in chains.\n* **The trade-off:** Private test fees (often £30+) and glasses can be more expensive, and service varies from shop to shop—so it's worth checking recent Google reviews for your specific street.\n\n---\n\n### Two quick tips before you book:\n* **Check if your test is free:** Almost all of these options (chains and most independents) offer **free NHS-funded eye tests** if you qualify (for example, if you are 60+, under 16 or 18 in full-time education, have diabetes, have or have a close family history of glaucoma over age 40, or receive certain benefits). Also, if you use a computer screen for work, ask your employer—many provide free eye-test vouchers.\n* **You don't have to buy glasses where you get tested:** Your optometrist must give you a copy of your prescription at the end of the appointment. You can do the test wherever is cheapest or closest, and buy glasses elsewhere (or online) if you want.\n\n**My recommendation:** \nIf you just want a straightforward, affordable check-up, go with **Specsavers** (or **Vision Express** if you want the 3D OCT scan included for £30). If you want a more thorough, unhurried experience or have tricky vision needs, pick a highly rated **independent optician** near you.\n\nIf you drop your **London postcode or neighbourhood**, I can look up the best-rated specific branches closest to you!",
+    "citations": [
+      {
+        "url": "https://www.which.co.uk/reviews/opticians-stores/article/best-and-worst-opticians-stores/best-opticians-stores-boots-specsavers-vision-express-and-more-compared-add071J5tddi",
+        "domain": "which.co.uk",
+        "title": "which.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.reddit.com/r/unitedkingdom/comments/fbbik7/high_st_opiticians_boots_vs_specsavers_vs_vision/",
+        "domain": "reddit.com",
+        "title": "reddit.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/help-and-faqs/how-much-is-an-eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.treatcompare.com/articles/specsavers-vs-vision-express",
+        "domain": "treatcompare.com",
+        "title": "treatcompare.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.mumsnet.com/talk/general_health/5513407-which-opticians-would-you-recommend",
+        "domain": "mumsnet.com",
+        "title": "mumsnet.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.spex4less.com/blog/cheap-eye-tests",
+        "domain": "spex4less.com",
+        "title": "spex4less.com",
+        "resolved": true
+      },
+      {
+        "url": "https://glassescompared.co.uk/specsavers-vs-boots-opticians/",
+        "domain": "glassescompared.co.uk",
+        "title": "glassescompared.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.theguardian.com/money/2025/aug/30/need-a-new-pair-of-glasses-heres-how-to-save-money-on-eye-tests-and-specs",
+        "domain": "theguardian.com",
+        "title": "theguardian.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.opticalrevolution.co.uk/how-much-is-an-test-in-the-uk/",
+        "domain": "opticalrevolution.co.uk",
+        "title": "opticalrevolution.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.cityspecs.co.uk/buying-guides/high-street-vs-independent-which-optician-is-right-for-you/",
+        "domain": "cityspecs.co.uk",
+        "title": "cityspecs.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.contactlenses.co.uk/education/How-much-is-an-eye-test",
+        "domain": "contactlenses.co.uk",
+        "title": "contactlenses.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.abdo.org.uk/eyecarefaq/nhs-eye-test-england/",
+        "domain": "abdo.org.uk",
+        "title": "abdo.org.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "NHS eye test free eligibility England 2026",
+      "\"Which?\" best opticians 2025 OR 2026 independent Specsavers Boots",
+      "Which optician survey Specsavers Boots Vision Express independent",
+      "UK eye test prices Specsavers Boots Vision Express 2025 2026"
+    ],
+    "usage": {
+      "inputTokens": 687,
+      "outputTokens": 2477,
+      "reasoningTokens": 1393,
+      "searchCalls": 4,
+      "costUsd": 0.07560800000000001,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Can you point me to somewhere in London that does eye tests close to where I live?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "I don't have access to where in London you live, so I can't pinpoint specific opticians near your home yet. \n\nIf you share your **neighbourhood, postcode** (even just the first part, like E8 or SW11), or **nearest Tube/train station**, I can look up specific places that offer eye tests close to you.\n\nIn the meantime, if you'd like to search yourself:\n* **NHS website:** You can use the **NHS \"Find an optician\"** directory to search by postcode for local practices, including those offering free NHS-funded sight tests if you're eligible.\n* **High-street chains & independents:** Chains like **Specsavers** (which has over 100 locations across London), **Boots Opticians**, and **Vision Express** have store locators on their websites, alongside many independent optometrists on local high streets.\n\nLet me know roughly which area of London you're in and I'll find some options for you!",
+              "thoughtSignature": "ErAICq0IAVjVB3sx1zG6rgbJlxm7EBqnkW3am7TbwjW+ORCAzHICps1ZYdgMcdDBEFXM7clQiOn970xJW236ygZKM2hqYySYi1d6bqM0HdRi2KPYK6G9NzuBdt8/AzHTn7iiU0jGp7ePe/1A2+ZEWp3LIPtbFyI/yL/fXVA2k2Uubiey3bYkYWv6Ro8S5kDlZ7Q7tQy9iReK7MY9K0wKwt2TXyZP+8IAN3GHzxspKv/KtxAAveD/5V6Cmzm8KCzA+N0vSAl2osTORqP7mu/o1GUF625aY0A1wmrUJEfoePa0b5ej7S1wvsfDn/+u4C/QXg0lu1D9IbnTSSOe6+uQI6FgFyfC5h7J2l2NQVepwt1muSB9o2/Y7ajv5Hxb0tX19xRKDc8/rd9b8gZTL92xa/ZJ6unJtidDSf9KeoP6ia+1uyQmzLtTF5wf8bapPAzLJR6qazulL6HjAqg3EiEVuWA5334GrGSy32RCTWmORyBYY91Cn19pcj75W5mZC1wCgGu4LtnSnlncTB1n4+iHICO7O7+dayXXVvyc/Plod3yTJBWJC2vqap0MEu/DVfzjzjRZt/3OLjkqM70Ky4AE7RlvMqcKc9ot+CRHkQ4JwdebTEfaD04ozKHfGxPvLYN28jQUoo0PT/juCMkZzPvsuVYdO3/edTe8gI34eP5aYC0v4p4z12dTCw+YURNwduJwLom+WKzFVGMAoXidMOrCersDaHWLI9BU6HKmOakmjKmgXPs4yDCpUXZELp6nPFUM9UqCWF3BSGR2vjVz/BdkrqUeNMzNhVWHrf8p4JQwjGixe57A+EXUVuB4b7+he4N+Fq/ZxIY/GQ1x1T/+3azBo4uUKEiDjOpqm6bxC8PQmUf8OAIi1qqdWYmXBclhDcAOkF+0+Az1JfOBmU4QnjU7rFAZtf+8cXb0oryND5AZbArR3liN7cEuF7QzjCBRyyIvH7TMbydMrZiinqGQCO61QQp4f+/NZUqNlLlO2OJuV3fgjxZBFKP54BeaScog6x2TvZnWBoGxuBbKKB5JupXVPc8iPmG9jiBoasHpvD9Wz0GfpbAViryqsMG657+L6MmfXMG8fo5Ezll4MZ63CQVQHnvVcS6derBBoXVOmirsU+vscbTczX41r//QY8c4cPWk8K5Eawt1XHpVSYkbR7CAbhUTXQI/7BEtcRibCQlzpwj8W/KU176+qdWcpk+0v8v4BbDGf/LCAV8gKJCy6YkeC/xMasEU/WRCCfwc/PQSx/p7Tj45Ewt0+Y/ELtq6CDbvPL7GjFRIjNdzK/qoH6deNc8grHK8LGIJ4gwV3zbmNZ7vuXzODE13bbPan3cbZKnHHSzhLNxXILN2DU39qyEmOxQ67AFpLsmIkZPjl8/y7kCErklt258XRid6dP2KP4F9kV6h6wGeWdMJ8wmfLK6JhOp2DA=="
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Which one should I pick, and why?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "Because every branch in London varies a little—and I still don't know which area you're in—the best pick comes down to what matters most to you: **price, clinical thoroughness, or frame choice**. \n\nHere is how the main options compare and why you might choose each one:\n\n### 1. Specsavers — *Best for budget and convenience*\n* **Why pick it:** It is usually the cheapest high-street option and has the most London branches. A standard private eye test is typically **£25**, and adding a 3D OCT retinal scan (which checks deeper eye health) usually costs up to **£10** extra. They also have frequent 2-for-1 deals if you want affordable glasses.\n* **The trade-off:** Appointments can feel quite fast-paced (around 20 minutes), and some branches can feel more sales-driven when it comes to lens extras.\n\n### 2. Vision Express — *Best value if you want an advanced scan included*\n* **Why pick it:** Their **£30 Advanced Eye Test** includes an OCT scan as standard (making it slightly cheaper than Specsavers if you definitely want the scan), and if you qualify for a free NHS test, the scan upgrade starts at around **£6**. They also carry a strong range of designer frames and lens options.\n* **The trade-off:** Glasses and lens thinning/coatings tend to cost more than Specsavers if you don't catch a promotion.\n\n### 3. Boots Opticians — *Best chain for a slightly calmer, clinical feel*\n* **Why pick it:** Many customers prefer Boots for complex prescriptions (like varifocals) or a less rushed atmosphere, plus you can collect Advantage Card points if you shop there. A routine \"Essential\" test starts at **£29.95**.\n* **The trade-off:** Upgrading to their enhanced scan package (OCT) is noticeably pricier than Specsavers or Vision Express—often around **£55** total or more depending on the branch.\n\n### 4. An Independent Optician — *Best for personalised care and continuity*\n* **Why pick it:** If you have ongoing eye concerns, a complicated prescription, or dislike feeling rushed or upsold, a well-reviewed local independent is often the best choice. They typically allow longer appointment times, you're much more likely to see the **same optometrist** on future visits, and they often stock unique frames you won't find in chains.\n* **The trade-off:** Private test fees (often £30+) and glasses can be more expensive, and service varies from shop to shop—so it's worth checking recent Google reviews for your specific street.\n\n---\n\n### Two quick tips before you book:\n* **Check if your test is free:** Almost all of these options (chains and most independents) offer **free NHS-funded eye tests** if you qualify (for example, if you are 60+, under 16 or 18 in full-time education, have diabetes, have or have a close family history of glaucoma over age 40, or receive certain benefits). Also, if you use a computer screen for work, ask your employer—many provide free eye-test vouchers.\n* **You don't have to buy glasses where you get tested:** Your optometrist must give you a copy of your prescription at the end of the appointment. You can do the test wherever is cheapest or closest, and buy glasses elsewhere (or online) if you want.\n\n**My recommendation:** \nIf you just want a straightforward, affordable check-up, go with **Specsavers** (or **Vision Express** if you want the 3D OCT scan included for £30). If you want a more thorough, unhurried experience or have tricky vision needs, pick a highly rated **independent optician** near you.\n\nIf you drop your **London postcode or neighbourhood**, I can look up the best-rated specific branches closest to you!",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:06:00 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=14874",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "Because every branch in London varies a little—and I still don't know which area you're in—the best pick comes down to what matters most to you: **price, clinical thoroughness, or frame choice**. \n\nHere is how the main options compare and why you might choose each one:\n\n### 1. Specsavers — *Best for budget and convenience*\n* **Why pick it:** It is usually the cheapest high-street option and has the most London branches. A standard private eye test is typically **£25**, and adding a 3D OCT retinal scan (which checks deeper eye health) usually costs up to **£10** extra. They also have frequent 2-for-1 deals if you want affordable glasses.\n* **The trade-off:** Appointments can feel quite fast-paced (around 20 minutes), and some branches can feel more sales-driven when it comes to lens extras.\n\n### 2. Vision Express — *Best value if you want an advanced scan included*\n* **Why pick it:** Their **£30 Advanced Eye Test** includes an OCT scan as standard (making it slightly cheaper than Specsavers if you definitely want the scan), and if you qualify for a free NHS test, the scan upgrade starts at around **£6**. They also carry a strong range of designer frames and lens options.\n* **The trade-off:** Glasses and lens thinning/coatings tend to cost more than Specsavers if you don't catch a promotion.\n\n### 3. Boots Opticians — *Best chain for a slightly calmer, clinical feel*\n* **Why pick it:** Many customers prefer Boots for complex prescriptions (like varifocals) or a less rushed atmosphere, plus you can collect Advantage Card points if you shop there. A routine \"Essential\" test starts at **£29.95**.\n* **The trade-off:** Upgrading to their enhanced scan package (OCT) is noticeably pricier than Specsavers or Vision Express—often around **£55** total or more depending on the branch.\n\n### 4. An Independent Optician — *Best for personalised care and continuity*\n* **Why pick it:** If you have ongoing eye concerns, a complicated prescription, or dislike feeling rushed or upsold, a well-reviewed local independent is often the best choice. They typically allow longer appointment times, you're much more likely to see the **same optometrist** on future visits, and they often stock unique frames you won't find in chains.\n* **The trade-off:** Private test fees (often £30+) and glasses can be more expensive, and service varies from shop to shop—so it's worth checking recent Google reviews for your specific street.\n\n---\n\n### Two quick tips before you book:\n* **Check if your test is free:** Almost all of these options (chains and most independents) offer **free NHS-funded eye tests** if you qualify (for example, if you are 60+, under 16 or 18 in full-time education, have diabetes, have or have a close family history of glaucoma over age 40, or receive certain benefits). Also, if you use a computer screen for work, ask your employer—many provide free eye-test vouchers.\n* **You don't have to buy glasses where you get tested:** Your optometrist must give you a copy of your prescription at the end of the appointment. You can do the test wherever is cheapest or closest, and buy glasses elsewhere (or online) if you want.\n\n**My recommendation:** \nIf you just want a straightforward, affordable check-up, go with **Specsavers** (or **Vision Express** if you want the 3D OCT scan included for £30). If you want a more thorough, unhurried experience or have tricky vision needs, pick a highly rated **independent optician** near you.\n\nIf you drop your **London postcode or neighbourhood**, I can look up the best-rated specific branches closest to you!",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=NHS+eye+test+free+eligibility+England+2026&client=app-vertex-grounding&safesearch=active\">NHS eye test free eligibility England 2026</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Which%3F%22+best+opticians+2025+OR+2026+independent+Specsavers+Boots&client=app-vertex-grounding&safesearch=active\">&quot;Which?&quot; best opticians 2025 OR 2026 independent Specsavers Boots</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Which+optician+survey+Specsavers+Boots+Vision+Express+independent&client=app-vertex-grounding&safesearch=active\">Which optician survey Specsavers Boots Vision Express independent</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=UK+eye+test+prices+Specsavers+Boots+Vision+Express+2025+2026&client=app-vertex-grounding&safesearch=active\">UK eye test prices Specsavers Boots Vision Express 2025 2026</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJyx1q-DGL4mBZO-0_TP0XzxcEDHV5C4OBUmS_iA4DjdfIvSBSVHLqocTUOu5OT5sFpvZoBjxMAHPZAKopie5Y5V60qGR3JCyya-qUBO4MetnY_7TwrJv_fD0uBB5trZfosBbd-c-DrbRPZcUqK2cJ3f96MobkpJfNroWZiyxVg2GhVqdtOdBCEJeUcD5QB1cX_ByY8vrWzxH3cbF1VDRcCJ-udtyyO5wcEzC_fNI0qVwoQOSv0dRKPw1SmZPEnAIMXSo-Psb5tZWpMBSO5moz7Fgjc8xgDM3Mos1BD4n_qBRgWbA=",
+                  "title": "which.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFm3Z8YisPwabhLm-58hw64S2Az_8n3s5zyWpgxzvcxK_rLLHZR8lbioT1X6L_9A_WWYQuscRQIh9KeYO1wRP9aXInd2QF5REv477ghAEI3IXxQxlGpz7EWTJ7PB1NkEo3HV0B4DWSE9gdvXv3z3Dwma5QZ4H1ru-SWHWrFo4hEA6II7O2MZ3hQXKdpG8mr82HOsyzx-OrgMbpjDofeA==",
+                  "title": "reddit.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9xYQcUQsexfmbtfJE-cDwHokJW1LPnZTSwhCoxMrDdJ0CuAeN3IQpCFZ9rwqL5X5AwJHS3Hend_hAsjXtk3938z3vHWzTCX7DXvP6ZxjykNrJ0bGPxDWI6MBidb5F58xL2Y54T8XpxQIG41Mp2KKCxMfWgjP-BNc=",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZez03wAZRe_PY7Ck74n68j5oQJai6OP1ykGI2B_LqAYXu9S2TfPnjT0BIFGlRjSivGFzo4JU-ulzvPnpQkI5XGWS1CMKrLCuWmvNI-FBLO9WOE8-7pvRUvkodGwnpQ4_OsoNeznia4V6hqrGgiaUd6Yu6eFtoAiU=",
+                  "title": "treatcompare.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlx7gNaA848-VRDHlccuge7Ihe1F8LnGs8jwYpCT8M9HZ-VV3vNzTAcTBdAnjaFoHWdUMEo0Dsakx-mrwWuTykhaLRb67tFYzTW2xlT8brEAaEfRJE6emRZubz",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJxd0bn9Hi6gVHftz2TtIJm7Yu5wld78LwQHCLTkHb2R8Qgu7TIb5lXIH_YvgbF413DgKMUd4TLc9sBPai7D1V46sNQ6K03jL1e78jMRNqjVzoyP7XfomkrLo3nXLJLDOUR9j0r5AhWX3HH44C4lkWRgdOlRsDBSf0jXicEh6Yg9HpZK3tPUnTrMBzhL4=",
+                  "title": "mumsnet.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHovq5IhF-SAoJT_jMUAbKsVxJe0iQ91aMzNagntyyxrSn_7wbOfr5LZwztK9O557gxGp91PjXCaoViBuJF3WHw4WmYh5IYqtkKZWvi20Mu3hsWUJcslw-MrToBIr_tBtVvtkmP",
+                  "title": "spex4less.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9f9GodOy9GranFmr84EYCGHSqx4hops_R6gLaV_yDg9Wd6wNscCQm46g9GPndcZ0RGlpDUbiH8mvUhXo0WF_dAYQBAg2tfpgZ8bgkpOfzLMrxb8FMGGBKhjVd7bNQTHADQ_3QPyGDEdACwEQeRsq_QgM=",
+                  "title": "glassescompared.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-Z0jEbmzuyHtpjZ7Ik8qXIis96HHeMYdBFSp41FA1zWuyOIyUjZhP2G7jUWgseCVGLe2NatQw-oJq-LW5rvsYJxsKM5u0TNB86hv4PkkE_hbXCsrbjVM05f-BxX_KSN-EKk79H4g3be6BQXbksYEZjvVPDCn3QS8DR6qVuQw_Qki5LwBrkOEshYA0xwRKb1VdO15Xw19U-5In4FPl6l80XtWbbyKZgJRh4xqBcA==",
+                  "title": "theguardian.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj31OTpV5hbPI0GAnFpKQNCEN3i3ZiglbrUJZPW58feiwc4LcUUWe5KZnLnbhzaWVGDbT0RcpX3Xu21RXshXXm1QrBr7ILJbRXg2M-W0xfsSdHu178DxbrKim_-K_Q3Vkyg49duahANyEmlM9hMAB8KN-Fkf1aluQ=",
+                  "title": "opticalrevolution.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2tro-I18fyn3_mIsLcoEdvob1g9xOp2nej9TYAfQt7M5NYxFVuxUZiw7jbQiIZgbynrcfIkPqcUb-BdrBvLa3Fb0W53BG2MzbFp9pAyCT7ZoKCxMPrQ5vRlFYUQPlVjKk_M99o4bk6sDSbQigVkFXeFgkQHj7Ro-VNsoVQIX-WIePdqqv6HsEXYNVnK11c3F86744laiBGhNlLw==",
+                  "title": "cityspecs.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5qoymbVM1Y0JaHUEmhrafAC8kN8jE5cx7bvVvwqHkVCbn82k4XYZcTLUHSOrQ6VENoRGESgn-aQK3QNSBnIfNR_RK8iz2Ji57qK4MD0rs9ID0E_fRn5aH0eUyD0tIPldv2WSR61kRcblkuPxmDwTQq2s2UEzIrg==",
+                  "title": "contactlenses.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ8cP0uCnHwOVc-fd6Ktul8axfMP4GqvLOg_MrqD9Ak0egR4odTqjfSkU8d0F9qXU4kOJA0JuDzsnOOoby68f6LIy04qroGnzOwDyOE7BOa2wR9eW1CIfvqXovaRYPr66RdpA_FWLP6KNZ_kCHpw==",
+                  "title": "abdo.org.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 333,
+                  "endIndex": 428,
+                  "text": "**Why pick it:** It is usually the cheapest high-street option and has the most London branches"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 430,
+                  "endIndex": 581,
+                  "text": "A standard private eye test is typically **£25**, and adding a 3D OCT retinal scan (which checks deeper eye health) usually costs up to **£10** extra"
+                },
+                "groundingChunkIndices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 583,
+                  "endIndex": 651,
+                  "text": "They also have frequent 2-for-1 deals if you want affordable glasses"
+                },
+                "groundingChunkIndices": [
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 655,
+                  "endIndex": 732,
+                  "text": "**The trade-off:** Appointments can feel quite fast-paced (around 20 minutes)"
+                },
+                "groundingChunkIndices": [
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 655,
+                  "endIndex": 807,
+                  "text": "**The trade-off:** Appointments can feel quite fast-paced (around 20 minutes), and some branches can feel more sales-driven when it comes to lens extras"
+                },
+                "groundingChunkIndices": [
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 889,
+                  "endIndex": 1131,
+                  "text": "**Why pick it:** Their **£30 Advanced Eye Test** includes an OCT scan as standard (making it slightly cheaper than Specsavers if you definitely want the scan), and if you qualify for a free NHS test, the scan upgrade starts at around **£6**"
+                },
+                "groundingChunkIndices": [
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1133,
+                  "endIndex": 1199,
+                  "text": "They also carry a strong range of designer frames and lens options"
+                },
+                "groundingChunkIndices": [
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1403,
+                  "endIndex": 1519,
+                  "text": "**Why pick it:** Many customers prefer Boots for complex prescriptions (like varifocals) or a less rushed atmosphere"
+                },
+                "groundingChunkIndices": [
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1583,
+                  "endIndex": 1631,
+                  "text": "A routine \"Essential\" test starts at **£29.95**"
+                },
+                "groundingChunkIndices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1635,
+                  "endIndex": 1818,
+                  "text": "**The trade-off:** Upgrading to their enhanced scan package (OCT) is noticeably pricier than Specsavers or Vision Express—often around **£55** total or more depending on the branch"
+                },
+                "groundingChunkIndices": [
+                  8,
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2078,
+                  "endIndex": 2123,
+                  "text": "They typically allow longer appointment times"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2078,
+                  "endIndex": 2197,
+                  "text": "They typically allow longer appointment times, you're much more likely to see the **same optometrist** on future visits"
+                },
+                "groundingChunkIndices": [
+                  10
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2262,
+                  "endIndex": 2312,
+                  "text": "**The trade-off:** Private test fees (often £30+)"
+                },
+                "groundingChunkIndices": [
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2502,
+                  "endIndex": 2817,
+                  "text": "**Check if your test is free:** Almost all of these options (chains and most independents) offer **free NHS-funded eye tests** if you qualify (for example, if you are 60+, under 16 or 18 in full-time education, have diabetes, have or have a close family history of glaucoma over age 40, or receive certain benefits)"
+                },
+                "groundingChunkIndices": [
+                  12
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2819,
+                  "endIndex": 2919,
+                  "text": "Also, if you use a computer screen for work, ask your employer—many provide free eye-test vouchers"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2923,
+                  "endIndex": 3067,
+                  "text": "**You don't have to buy glasses where you get tested:** Your optometrist must give you a copy of your prescription at the end of the appointment"
+                },
+                "groundingChunkIndices": [
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3069,
+                  "endIndex": 3171,
+                  "text": "You can do the test wherever is cheapest or closest, and buy glasses elsewhere (or online) if you want"
+                },
+                "groundingChunkIndices": [
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3198,
+                  "endIndex": 3346,
+                  "text": "If you just want a straightforward, affordable check-up, go with **Specsavers** (or **Vision Express** if you want the 3D OCT scan included for £30"
+                },
+                "groundingChunkIndices": [
+                  6
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "NHS eye test free eligibility England 2026",
+              "\"Which?\" best opticians 2025 OR 2026 independent Specsavers Boots",
+              "Which optician survey Specsavers Boots Vision Express independent",
+              "UK eye test prices Specsavers Boots Vision Express 2025 2026"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "Cfgaa7D6LP_V4t4PjuiLgQk",
+      "usageMetadata": {
+        "promptTokenCount": 687,
+        "candidatesTokenCount": 1084,
+        "totalTokenCount": 3164,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 687
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1084
+          }
+        ],
+        "thoughtsTokenCount": 1393,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

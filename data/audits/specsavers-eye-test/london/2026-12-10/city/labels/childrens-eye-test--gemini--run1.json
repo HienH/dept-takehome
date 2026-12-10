@@ -1,0 +1,97 @@
+{
+  "answerId": "childrens-eye-test--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:14:56+00:00",
+  "usage": {
+    "inputTokens": 3381,
+    "outputTokens": 1469,
+    "reasoningTokens": 819,
+    "searchCalls": 0,
+    "costUsd": 0.021452,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "M&S Opticians",
+        "Asda Opticians",
+        "Leightons",
+        "David Clulow",
+        "Kensington Eye Centre",
+        "St Mary's Hospital",
+        "Moorfields Eye Hospital",
+        "Moorfields Private",
+        "The Portland Hospital",
+        "Hospital of St John & St Elizabeth",
+        "The Harley Street Eye Centre",
+        "Eye Clinic London",
+        "Western Eye Hospital"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "NHS sight tests are free for all children under 16 (and young people aged 16–18 in full-time education).",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Major chains have branches across London and accept online bookings for children's NHS appointments.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "If your child needs glasses, they will also receive an NHS optical voucher, which covers the full cost of selected children's ranges at most chains.",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Kensington Eye Centre in W8, which offers private appointments, myopia management, and behavioural optometry",
+          "kind": "service",
+          "business": "Kensington Eye Centre",
+          "aboutBrand": false
+        },
+        {
+          "text": "some central London independents operate purely privately ... or charge for enhanced scans",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Hospital of St John & St Elizabeth – Private Children's Eye Clinic (St John's Wood, NW8)",
+          "kind": "service",
+          "business": "Hospital of St John & St Elizabeth",
+          "aboutBrand": false
+        },
+        {
+          "text": "Western Eye Hospital (which runs a 24-hour emergency eye service",
+          "kind": "hours",
+          "business": "Western Eye Hospital",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "easiest all-rounder for convenience",
+        "over 100 branches across London",
+        "fast online booking and weekend slots",
+        "optometrists regularly test children of all ages",
+        "selected kids' ranges free with NHS optical voucher",
+        "frequent offers for a complimentary spare pair"
+      ]
+    }
+  }
+}

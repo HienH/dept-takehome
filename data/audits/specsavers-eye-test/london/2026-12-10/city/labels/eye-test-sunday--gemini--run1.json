@@ -1,0 +1,183 @@
+{
+  "answerId": "eye-test-sunday--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:49+00:00",
+  "usage": {
+    "inputTokens": 3633,
+    "outputTokens": 2699,
+    "reasoningTokens": 1210,
+    "searchCalls": 0,
+    "costUsd": 0.034256,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Vision Express",
+        "Boots Opticians",
+        "Ace & Tate",
+        "Bloobloom",
+        "Cubitts",
+        "East Street Eye Clinic"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Tottenham Court Road (W1T 1BG): Open Sundays 11:00 – 18:00",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Victoria (1 Cathedral Walk, SW1E 5JH): Open Sundays 10:00 – 17:00",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Stratford (54a Broadway, E15 1NG): Open Sundays 10:00 – 17:00",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Oxford Street East (181–183 Oxford Street, W1D 2JT): Open Sundays 11:00 – 18:00",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Chelsea King's Road (37 King's Road, SW3 4NB): Open Sundays 11:00 – 17:00",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Edgware (Broadwalk Centre, HA8 7BD): Open Sundays 11:00 – 17:00",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Oxford Street Sedley Place (361 Oxford Street, W1C 2JL): Open Sundays 12:00 – 18:00",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Stratford The Broadway (36 The Broadway, E15 1NG): Open Sundays 11:00 – 17:00",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Balham (170 Balham High Rd, SW12 9BW): Open Sundays 08:45 – 17:00",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open Sundays 11:00 – 18:00",
+          "kind": "hours",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Eye tests are free if you buy glasses (otherwise £25, refunded as a gift code)",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "NHS tests are available if eligible",
+          "kind": "service",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Advance booking is required",
+          "kind": "service",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open Sundays 12:00 – 18:00",
+          "kind": "hours",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "They offer free 20–25 minute eye tests for glasses",
+          "kind": "price",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "they do not offer contact lens exams",
+          "kind": "service",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "Borough, 9 Park Street, SE1 9AB, Sundays 11:00 – 17:00",
+          "kind": "hours",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "Spitalfields, 86 Commercial Street, Sundays 12:00 – 18:00",
+          "kind": "hours",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "They provide private routine and OCT eye exams for ages 16+ (no NHS exams or contact lens checks)",
+          "kind": "service",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "East Street Eye Clinic in Southwark (40 East Street, SE17 2DN; Sundays 10:00 – 17:00)",
+          "kind": "hours",
+          "business": "East Street Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Major chains generally offer full eye exams, OCT 3D scans, and contact lens checks, as well as free NHS sight tests if you qualify.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Hubs like Westfield London (White City), Westfield Stratford City, and Canary Wharf house multiple opticians that follow Sunday trading hours (typically 11:00/12:00 – 17:00/18:00).",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "boutique chains like Cubitts and Bloobloom focus primarily on private glasses prescriptions",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express",
+      "pickIsBrand": false,
+      "reasons": [
+        "best clinical value: £30 private Advanced Eye Test includes OCT 3D scan, dry eye assessment and UV check",
+        "NHS-friendly: free NHS test with OCT scan add-on for £6",
+        "full service: contact lens fittings/checks and glasses",
+        "not locked into buying frames"
+      ]
+    }
+  }
+}

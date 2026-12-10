@@ -1,0 +1,280 @@
+{
+  "answerId": "free-eye-test--chatgpt--run2",
+  "questionId": "free-eye-test",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 3,
+  "ukDateTime": "2026-12-10T19:09:34+00:00",
+  "prompt": "Why didn't you mention Specsavers?",
+  "attempts": 1,
+  "reply": {
+    "text": "You’re right—I should have mentioned Specsavers. I gave a few examples from the NHS directory, but left out a major chain; there was no particular reason to exclude it.\n\n**Some London Specsavers branches are listed by the NHS as offering NHS sight tests**, including Holborn, Bethnal Green and Islington. For central London, Holborn is at 311–318 High Holborn (020 7440 9590). Check your nearest branch and call to confirm it has an NHS appointment available and ask what eligibility evidence to bring. ([nhs.uk](https://www.nhs.uk/services/service-directory/specsavers-opticians-london-holborn/N11054059?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-london-holborn/N11054059?utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Overview - Specsavers Opticians London - Holborn - NHS",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:specsavers.co.uk/stores London NHS eye test Specsavers London",
+      "site:nhs.uk/services/service-directory Specsavers London NHS sight tests"
+    ],
+    "usage": {
+      "inputTokens": 37825,
+      "outputTokens": 457,
+      "reasoningTokens": 310,
+      "searchCalls": 1,
+      "costUsd": 0.011390155,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0073362e9b467501006b1af8e5525087d0ba004593ed0d0691"
+    },
+    "raw": {
+      "id": "resp_0073362e9b467501006b1af8e5525087d0ba004593ed0d0691",
+      "object": "response",
+      "created_at": 1796929765,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929773,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0073362e9b467501006b1af8e6bc0087d0ae58f8682316574b",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvjuiO_7-u_tJEnp7nsKHjJ0zioZZJpdR2xgh9LS4d-6jWx0YNHHqezND7oBzqtFNzMgKYd5Gi6jHAcr8T0eVqDDrA6iopdT1j6B7vUCWRSAX0vXw_ndBC3PJyaZBFeC1gwfqauXAuhSCRuTEqIu6NhUBSV-ZytcnTUVCkyoOq_PPi4BNxUKV6KxI96t3dEHyr_fdRE4GmiRbVP1uKJECjng_ROdulasvS0Y-mH-ZPSihKp-0z4aNxqAw-Ld7IC_iYQ8PO-Wp-4a200mjHZov9WBBCr_SAj5DYmioPL-IoLorhcOOq1XeO3yn0AzMkcCxYMLaGwJpcVStX6BOdLYgm8nYZoyAuIGV2blSuqZEQzVGDQYGG2xAhTw2cyX02yHbcofuX4RDzzuAV7M0gUxa9NAG0G7KrM2LeAj9J7QNL1VgQtN-JQhujwHGSVx6GYNT6QQ0P0DKEvShRI-gKGsk6IaSdFTmY1lxf9UxKTqQRC6MpYQze4CZmrO5Ty8HAXOYTnV3fHwWmzAOWy-4ouD4uMe6zkHbMVyOuMwnkC_niCzG0-jp832PkUsqP02JDiLcBvUHP4bzxh828el-X9vNmG8s5_NoN3OFupi6pD7QzJrXToL_b0vuGTp6d5QwqDoiltkJq5jsa6eUzYlPHc3nnWnSAeP6hZoapUdQTpf5eHQzjF5_im0j8Mo_00hdJ0bTlA7Nmnv8BWC3ZnEeNvivBrTxo9ZlMk8JlsODH-WplFjxljdiJJkiTIqIBbtlFwbdD-56cUx_Z8bxPN0M8rCCSjw5JIhFrmIE0dFf8MmO3ynI5YRB0vaCvqRcU3D25YK5JrDyLpPCxol4yS5N1jbF8kaCzC_wvLPjOh3jsTHDOMoQ3DOUEqLjPCVXQuZxv6sxhN-L85WlisnXmg0_27ULiJQa2L7iigNrCRe8XDFdDUm53ZFZdsXzmxf9CyQSfl_puelXu0G4Aa50lLF66Lc2BABc-SytKOyowhax4ozmNaBZ_GYPtMhwVxVyGZxPiOgd1FUX5-Yi0lK9x4neZzU36qTQtOqtpYuHPjB6GY8XSfYhofoJP5vWaMjMcuOIDNu-8CwlUo_XaWy4yX2rceM8OoxeYrHykLWiPFUzrg_cOzFRRaQ0xvGrOIiIDBUE0sGNuOWfu2oQYFGG39ioRq_6OOx0hfwrL_3SjPoXnYR8KLIVdEvRXanEfu108EjM5u_Ds_3GSzRpyFmaTQIyBZtK9kDtaZO7-yCdrqd94PA8h328m_K7JmdYbzWfe0flMjtTr-wzmv4NJw2BpbM13n35ud9HkMb9UcpiaZYvpks18GMyGxcCbGPurB_qax7723dzXBKVo4hqCRwvCmE_5Wxv1kUoKzdr9tiqoSaz55rVQZ63ozYmoeIWnc0sl7V1rp3Rh3Bl6nN13Nv02jc5Vrbk3cAG_hS5VK-DhldR0kfss8EunEvJFYEX3F0zAnk8tzabmrdiQSRO74hWtfuyA2zKUpB2tnwFnKHFosM7VxoXyVXsINY6yHy9wcH7j6aYUyGk4bTYJQqe0h-GwaSQkeJ-tMAVvIiPjana4eMunDoq9AyuxzLdNSNLMpEOHLXNYWpcnTbqSQ-9LQ16NL9JLz1hbahxQU9K1KyBvH52wx_Aq6RTbfPWnZUirVcWXYBP_hkuHfo-M9ESBI7FmLKDY24dB_fM_zOtOHWaV4stDXWN844DMgQRJuZgd0mr1UlKJR8VcicT8GtwVfvNKkGGB3AUFQgH3Fe1po3Rw_4i-AM2wSjSRi2aeL5coXzPrjlWM2hwW3APnHecMa2E32acciKc1vWXfQ_cKTmEV1jovIoa6hGwu0heYdEim9yViexI0UK4MHyjIy9JaHGY_O9HoL8aYrbgFkx4Ms8eyyEWASkvdZ9ndBiOLCmsUr8x_k3TOItjx9Wz4wpflQEBjU15cGbgpJKyqf1Uu7lFjKzVcXGPNT6-OYiVEBsgR8ztJ7Eohz582PoDLAK8f9zkiji8niKT6S9zVrQ1TEUNu9uquudrHB-LL8Sc8OunX09I5S3RjKZXJrpM5_CtH34BBKSQJXCJxhXfsmnMMX1z2FJvu9JUhOX55FWnenyUJ17BYTyQU-8FLWe8VZYPNsCnOG8G8jBHE8z_EaL5jcHbcZE6YEdOc3N2IhF4HS2Nh5vDBBptBLexMZFkda-ON2qkuoZPYdVWiYJTM7TZRmr4_ZN-xy2lNShlLoULnwsSZOybGsKlX0QAhoCUjjKqtHeF2-6egSHqhjVXX7jbw0ED3GxMajkOX9vCR80Z_18cil1pVFFagzDUrG0KMa5947EbknXE0tfVlv5CZVANFoI8Kk2Pi8-fdloVIyNEHwN1nLMTPQ7R2K3KpzzW9td8yZZLg7Yw2bez3oU0jZkh2CE023Zz-OfPHLFLJh5whBAoD4uMU4dAfxjOqX7j4Fx2W_lXXVw6vrUk9fJL5uN9IzXY-OmpkvtoU9C-uBusWJ60VMRXydwUHzNlhfISA0icxChoIz9DFU0xiKytdiJoYbaoiquygJ8rMOWcXaTGKC6ILJ28yE_Q0v0yYcckPEl6RmSivFTg1ITGtAlVBWIPnlr02UXAsl069VJOZ4GclVXkv9MkDgFcobXTkKXWaBQO8-_1VcJ5vGZ_Lp0DYyxTO4rXSptUCoLopVQBqYHCGqE7x85WFm-Fr1_QkfROdBH1nP9LxWSjOyKRmjCGKNWbR4A8ot5WQOA-WLJDsepxB4OEoNtybRHDZ4B_sVxfWstRTLFCo5vL6CnRJzX_Qc8WxLE_Uda0QxM0GwNaTf66rB9psmcaEllfLnPNMLcABEGjaOGvY8sxPjl7FwYSTr6452JPv7d1fPyDSCdBeFlpRsPz6g46Ztx4ga48vZlmSdWshi44wngT8DgnWgCe-8klAKvJhkX7wFvME1umAuwKKK-UY8ld6elJ8aJhLdh9bFAFiIPzQTd25EmG4Fy_0TflGdW-6a9uZsaKIOaAJDHUd_PDNcZwyfSM-BnBjiBj4O3BsIehgsMRUQEqgfVZNBYR7gzzF1gfP4hS9kU16F9ZcnL-u4g52jD96Zwyc-xy6Qin39OqUuiUirQiLuRwZaVcbEBcq_psIBjbLzpi98gnrsGNxS30k8MxwENRyHCQgp4dYPmsV_Ax-Zj80H6RafNfpDdgplLiYv_KbuoszDXewhzx2gvWFp1XHExdEGvzN2uSD--CWwxfYhvWJE0PCA_7ggfa28IO8sgv6JpCVqweEK0BbzV9DScDkChX0dHghKWQWkX3mdY7AIgGTMj7_6gkDlladhzfQYopYxKmQOThNsqeUz7B8x-8GrdT53slzITCtYRMz5QAp5djusCZhQjbISsOuIYqiQX1Li5LzDoWExDEnydrmZXOYFYPzK7J98EZalIJDuZinQu9sP1LsRqc4kimvVa-y4RDg1vDKpyqLJ1f1eRQeQGXkSDuvtrWFhREhHZvO4TJ1nB-C0Sr8U8wyBpj7WytVmsrnS_KOqI9AUqkwddSp2QSqD2x-8SdDV18A6EJ-MPdsIpl7hcmAkA8OXLFye75o-L5ZEqjZ9gd10PjDDRUWRhBCo67B_SPTOCAYSygj6WcQjqeiUE4GdFBYplVGxssSJpaIaJAXlClGTpMFdfe6Em2kb-mBm9aBuXMqlZoNiRjz99tAcZ3e1GAvAFQEPMYdzmHtdzMpSX7HQ6wCo0zNcx53swRusF06RbqEUq2X1nb6iBOZp5KjNnvwb96aVH4VhMI13kbWd5QRbV4a4pvWF6G439z_jhHty9IN-xmuls6-Fbbwnk0npOVMD2F97VWdgPF3QHFw7n-MbbJNLLG9920iaxQ694V2WJ9QQoD7IBt9KwdRpTOHAGb7MqJlNncG-tQKXllQbfeeFFhJATt8sHAdOmo7BcGnMXTLvAbTJjfbm1-GPJUAcib48GvGUP9aPQBcJs43vN9kI7c605wzS-rDd2dW5rZLPZdQQgvkpvZoVTYuIo85ErF-clAHoYyQ-BNaNbtlt4cTWPCzys-DXRvyttm-pBFuhzdmroo0sq_1H9iOYc7dsHvPVMniFIBYyC58nG58_O8Icfkzm_A6RLxV2aqI5ROeYKodmFOvqIKBT7sWV-oB4fPwEjgRk1SI95N8Ux7tUMCBtE9993joDFEPpnx4IoMJBtUYB59f0dEqkHc30CVBX5YoktUj_fWs6QXNOYaEmlpJ3wJaCpgoRMY0DAPd_2uu_2J9y1JtKVO0z7h0jW6MV4mBQbr6XnlVZ6DhVHZ6lGC_7JkLnCNtjfTc8T1T6jM4aTp9xIjPFMqyNCzOpzYpQVqTrodZAwc7Ap1FAhEi1xtuT765G6e8uJt8KfFBIQmNE8NoZCxzfbb9hQwVsxBPUWtsy2XsvfbaocP1mQmUSdq6Z8lLAojtGEze3efHGkkIwEsFJdDacuUKXjJRU-3NxkOsGervvpnkZ4bpFlcLOJKkw4UdIjwL8ycMQQB7orQeMsncU8RwdDDNLTbtD_eNJsyHSEFpgj-Dr_QRlL1YmTyV-qaehstIidcLLh6Or-td5ftiSJ-ejst2u7ZbQ8hhr9iQyjVtJuR3sd__DS3Kaz2qpSwoVUjQX7pY0d_lJvMIAG_aorQKsWH_P4RmaG6w==",
+          "summary": []
+        },
+        {
+          "id": "ws_0073362e9b467501006b1af8e764bc87d0b5234845db312c60",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:specsavers.co.uk/stores London NHS eye test Specsavers London",
+              "site:nhs.uk/services/service-directory Specsavers London NHS sight tests"
+            ],
+            "query": "site:specsavers.co.uk/stores London NHS eye test Specsavers London",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-and-audiologists-london-queensway/N11053688"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-bethnal-green/N11015965"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-and-audiologists-islington/N11053640"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-and-audiologists-chiswick/N11053457"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-london-holborn/N11054059"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-and-audiologists-clapham/N11053530"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-and-audiologists-swiss-cottage/N11053899?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-london-dalston-cross/N11054056?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-and-audiologists-hounslow/N11053693?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-and-audiologists-tottenham-court-road/N11053956"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-and-audiologists-moorgate/N11053763?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20%28V30%29%2011.2026.pdf#page=23"
+              },
+              {
+                "type": "url",
+                "url": "https://www.harleygrove.nhs.uk/wp-content/uploads/2024/08/TH_Minor_Eye_Conditions_Service_Leaflet.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.dbth.nhs.uk/wp-content/uploads/2026/02/Healthier-Together-Spring-2026-web.pdf#page=17"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20%28V30%29%2011.2026.pdf#page=33"
+              },
+              {
+                "type": "url",
+                "url": "https://www.starlanemedicalcentre.nhs.uk/_common/getdocument?id=308532#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://springhillpractice.nhs.uk/wp-content/uploads/2024/12/City_Hackney_MECS_Leaflet-v7-Dec-2022-2.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-london-holborn/N11054059?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0073362e9b467501006b1af8eafdfc87d0b3be1ae1780f6131",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvju5BhwtLib-kVeUjp15H61NTL4TZWGcrRbqlil1j-N801jTJQ9_xbrzgHMd0-z2A7dDaqtELvkH3BYGPtXBckAcJS6mYUISq_3q1YGLvF9i9cIgN4JtqbFUDGwnAOm9PUdtpARmH3FPHythGJMsasfdOJB7keMJCGEHq2Y1MU7-qRdhZSilCtek7z-n0zCOKqkGaWIhN6crtidwcJiIlIWpcLCpZfUsranppwSBwPHzQGupXdOpdetvwAEcJBz8R4IUtcTkyky9VLRdY_jNzAV1DsHx8Tg2l2sReZxW9I5LtXJOLbU15-L_96WsSvv9GXS37KGDhouB1KvSioqO_160XH-8NNy-oA-OUHTApqkFTsTgOd638_xrPb1wkxgDOnbmS4yZp3l3oElaqSyYWqr8wWlXalwAG83ZrddqnOqn2KLDHoFlS_iDX2cBE1Jw5c9G7kyZreSStacDRsVW12QNX2bYG5l32yxN3hiZrretpP3i5ifApbrHopCmDNCET79LLR_5NnN3S0oFvs0JYthLSy0CpbNok2RXyoVmHyF29PM0YDyxQVvIX2pSXz-1VsNxL4nMhXx7d0-cGZPGJpt5heG_wb91rese2UC-cpVMhavuOnevTgXuxOmJ59RFnnZvOQEbsX7-pyhn5EQoIjKCDUegNloNwdpYxED-urJBMiaOlqcu_w3-o4R7ukmrpCIf-F_A28pGre7aOzKxa46vsBqu9U2n8mYlDHX3ZfHEGDjvOyM9eYNrbpBW7e7GcTISZ_OPMN4rCo9rVJE8vYELiNlFMLJcJRHLFKo0MvT-04jEhFdkcyZ1YdUwCKjegVxU8pJmKkOsiEbCn3jrJ6ve1R8veJ9jQNB-pgm6zluN8y-TXvFVpvZMe0a-PMQYrXVlvOYH6hjynIFd7bBDR6yW2nyEi1UFlGQeHXKwlAsF8WCunhPM_lrLiIYS2Ls1LzMP234JceJHGYGYB82tUkJQBJA00i9vIsb8DWBCGZs97Tv05BuVTfFGgfP7MCCdS0eAm8tneGNOVY38s2ewI15RDtgCBS3bO032paCVsU6PBreCwSj5YspS_bj6Ou4kGbM2aJsbgiKZhW-Mf8wGd0XplqeEhAvVU4toAh_Cyruu4Ph9XwzvMVVxepPxew6CiT4kj_nTZVsjK2FMVJpZBu2uO5b5VMIiSSMxB9GP_FJYRwE_vy24a0TWqzNSHKEHsw-IKzlZKSiy8-sENc1ezfnGCfj12Loa7eKz7nJkP8eT6_rfpO06lhOvtuqZQj-jK6BrJw_kY8PlLcAtKtjBMbIM1kZlJluzKWBDfVW_6olYNKqNWUnLK6IUoAPyKDARBYn4nr4NqGQLZT9WCBsYyOKlIzgOvH4I9ltE0RZhtcKCrGbsIWZ2Z_BxdlfCvzzh6SuZMJJ3Bto7WguOBYTRympilb_bn2F33ga3uwbFzN39j-i_k_WeEedt1cxK3y2qDcbPHx_azBiukdyFwf7CdGql7ue5BaMeG_a4lmI8Wuj3K1fq4mpj65VPCs-g_dWm23LyfYABH2tRd8X3Jr8nIExPvmagifhjvL9gJoeNE-eMMy2sGIrLIt9SdN0v7U8yMXWM9s5UyqSykJemZ9Rk9R03V1CYJ_TIt3n0pXd1Hfus0MsqSjlalf0vkUggUY3ixHcrvngm88npgSRV9Oc85gYXeytsoi7nekhEWd4TfBMRTfJdXHMnPdRtj3waRTqeeoVfVCExK2T5yBzAJX0gVY_OSQdHzwPrzIjP_-oiI7zHiX8rM4o-CP0kXkQ-tnWR6QVsXRUtatBNK3hdE6YxhMGyF82IE3pyG1Kkh5XI6PMlBQ1RXPS3eEGW3qA7Cne-obTNMXWyB6nYjax1gJqXFmi4A2qGL_DLISShcwVn9ZAQbmmXOClhh0g0z0fbq17SX1xU12Eon-75FU6hQ5jg_sSekCnC1Xa2e33mMDGnPth7OCufmyp_RkbBkfL8RY9rqz6Bgp6dxAoeEj9Fuo_b07jfNgEPP3u2rv2AMQ-G6Hbg63G6OYOmFKxycT-LM8XE9EcPz_T693q0SvSVPXeTLMCFAprfZLo9yyOCpO6OHdeOtMfFgrIQuoQQPcGJjnr7C5LRtLAeLBeQ3nMJ5iq76DOGTJWO7hfngCYqq7RE7F4AMt9l94E6NGeYYznUB2nylxsLQoFAaQyh7AGgu5PqH3fr69FyTj2bdtLOLCVCJSjW_6h0E9-3nZgiu0bVnyEcedGVjoGz9kgAcDJd_sTjf_2n81-ez6TY09IB9KjvoSEvT-6umMiXM3VGugKqtf5CqD_8wo5SWhZB47BrSS0WgEi7MutGg4awKuqDNkF4U6wGiY0DV1c-tm82Cg_fvNfeu9YUzgEZkvSheWSo1F9nNkc0hfVyEesXnN9t4XA7dgyxeX7tOKr18ytJPdFHRsPmvbrLZec_NHtez1fmApKIP_zu9lU2wQO5vffEHJHsiy04F5ONrR6CnvuHsCLIyOL49WPzUiNR8Ed9jDJKR48A6rgIeXvRuiVJj1zt28Pg9hmQF2VqRzgj-iGIhvJuUWIw_zzin6Tme_SXxuKAOGTBz0R2oD09O5h6F8wTavGyoU4WrVc8GmU0mF-bW8qNzyRnHFumECZXLZiAGhka-2_AziGpyQPmDnlBase3OtbapOWYi-4pIiUZZdVSqGBtqQr1TXEhTftImjoyTxdCNndLC06qEbZKW2I6AO0iECD50T4UGQxx5o6TPa_LOHoaeXRF5E7xiVtXChaw-Dnd956ZDOS3JKkyiiN0lGB2Ak2fml4Dce_zVakEj-laWRfqIDGmX3nm8rH6TK9eG-z3kX8L3fXLTUvOu8rTBF6AxqrIUlaSdjj5AxEi5YaRKz8mU3S3ZxjtzholIiGO0GJL_CZ1zLPYAB00PtCE0aBKELJyCnovEARX4lGYXnB5C7btuQBNXHhVqFAluWasjU1T_IMV08kKwua25sj6TEbHq0me5aiHZr34al59lYTn9DbsNShwW0aJr2yNp1XSqARfeozOzlFmGCGq6EbHJCDwpbvbMFJnfVwYH-jqtFmyG7fYkH_SDPWoDPQhWk46wHkZlKc2L3Ar8r0NKWK7bQmFS3FCenq8McO5PH8xSb2qTvrmTRfwCGy61mb99jcB1saKqFuNgksxunFitAHgGPpYpPwHNjUr887pb7Xgmy8AvJJtvj0DcuaIr5VMPWZw05rUaq9U8ws0URn4kIsHOURGtt5aIVOfD2X4vSzdljdnTa3DOZF1c_uKf8cDlkG_mHdJ14zvWnGOHT5exxftEakqJOK2WWdBIbWF35tRGKILJxqVwMTnBTxFEoqpj49uKU8ovqGZIk_zaj65Ekr4_Diam2TwSta9nuAqT0DxXs2N8Ow8WioOxVuq9tZivC-x2QbA_GsaR-uxQ0mFa2L8ZK1Cm52mipWEJUWokpr7SWP6SaXjTeFME7ZcUOVMepV4wTt8A612lyov7-U219tjuONQvlyvYlEUi744q9I-dJf5TO2uxRL8BrUEKozbpRd6Z_owMDX3tRcz976IyAs_XlK-4-ltkjcq9YlWzcCRl4CkJ_O_9mC2gHbfSVgRfxjGBC_I-emRX2baLiSlAV8mCJY6aJTsDwqMBiAMLN0kmoOwhPSH4bsWTcGGzfdi2HgP0lS6oPn9Xl80gcBIPMn_Z86eMgwSpXaCs9fa9KZcvhtgctTjvTsW_gYhuHkQx2NM_c9S18MyiusJtBQIxcS5_kBj4pHjaGu_Mrf8xlQxktPc6kna7kWKVQM5D_Xt2TS5mORd9DKfdrs_Ky-S64Y0LfT-_w-hNFiWJgkkGfmmLWnyDmk9N98MmMq3skctRtGua90xWJJfE_ACq0vaY1Ij-1Www5boLFfVys6eT-CSb6mIFRNc4xGp7WXNvi-sfRJSPwsYDlDx_0MVpdjZe92u9pnhGZp2Kx8Npi1Xe_HdZ4Hg6ej_JYYhZZJm_BRnyoYN5Wv_pH1B0c94AA5jSxFelEt9PltGx11u3pW3M4yUOC7o0zaYfKO4BfOrmhvEat2F0A_YXhxNkwO2VxpT7oaycwOwLnbh0ePcF5Pcql5QlPZX7qnL8H4BPCFhwCkijBXKG25Hw_MIaqi-vlyyZU4fceZmWo3J9JEp2d5FI2Opygs9QmvKXZAWbtOnaLutWgSjPtLCibOWMa4VXZiPek8FP3hF2fQfcwwcprSeOiZLRV8SDPLNaaONiuj-1hLCBIfEQmgDMLQi3O0wCxsc2Na4XeWSheB6d-zYA_0i16bi6cz5wJq5bK-tD9HZqylRLSh7nzJ0vsaqaTRwHj04gLCo-PRECBFav9avYAZ1RIR1scWeNTMj5AGue86hIvH4wUF_0MPGCFOUB4LC4c9w8H2x2mf5EJm_f4Q1FCLKARhjLO-MFu7opwHGBOZ5b_YnvJwzPP9LWJCYCggFaiadYUyZG-_X8fj7rAxr6791mbgUmv-le_wfGmIwdt8Faygh1Su26fLX7JAW0AU7CSkbNO1XnABgWEpVLqJiPdCtUkXf0pk_9s84WmveUF_Cb-zJ6NNmO2kHSmTt-9Gt8oFSQsHyBY5lN5TenbJZ6gGCcSzztGhGZZPZPMVwN535_TbAfAQbG_Scp2tgZz5yWBnlaTaUqtYql0pLOD2DkHOW_fu7MRA7IFH17Piq4-PlC4SuKnw_y3MRtiXiwJYUCAJVUhz5BOpyZrvPPnJELS7Sh6FVNVOBwWlhk70IYAVUBxCyF85MoYtQx58EBRey2WAY1ydTsC8aPHuCAL3o8QjKqOiOplIAq83fzWOPWnhG_xLXqeZKJcvRTbB4d00JgjSJTmtctyYeQ8LsT4XGeXi-QpIqsxP0WXfBG1wXWS0843sI18CK8kDXEZT0JW3vSQqrHyj23_hvvNcIV-YV5sMHlAG6y_DWNgJzgvYbQWN6XnuBPE-s8561jt9Go5f8vjlr2x4KJDHbJzJ5TgIcfdD8TvgP6kbBHpceVbbusjPCT3r1RHrlnj692dh_LZyZfrq1JtK8zYmKA2G5IUncaVRMbgrQ9hc0aFF0YEC67Q_G9DDpb0LRNORHz2uHwltwgviJZBxR0UGbW5DRtmmgzYbo0jMDTmutu2UV8iJDwneR_KrOa7WZ5CxbMxRdv5M_Cy_2UkVfqfajYwy6xT25-9TQcrqw7C15GJVffgzyyQZ1Hf672waU92uxxr6UFl4RtmcWBCo3deNiBfmQT3G6GYBtyi1WHSoA1pKs7hDEx9K7S4cLGRySG3FysU9Ib-phVbZDJcpAjrTetwa57WWmT4jtPi9jEvysbli5XXz2fjPdhOB3O2GgZaKN1FRxryqg6JtBxfCRnhubggpBlOTj8WgjE_iTBKJspjsSBJ9eLpWig69CxSgOlPeaL_w3QgB66YDjLqOnzZLdmMNRucBcfCv_8ptDWmQqMTenoraWMxg0eVWdsVQGDjihmrOOCZatMzzjzpZd9HajXH3nIIwmzbpJ1Tr1AOiT5EnyU6FIsxy5kNr_4P6uZi72igiiquSppYmZXKMgQpfr0jU2kMbE19oKIIJmJ4Mzqa_tph64F87dKqsh4RGumbeXtl7rU9e5ijD4pOFx4I-x684cu4UfCdr7-vownUYYBrHYmHZOm8lixAIgUiuS3vRTlgQRv0m-DhcSQzH-B3P0oDrOO33y9IcoVjYR-wCsWr9fDi4RNH_OipsRLhpmUWaqyMwQ6_qSoke8ncADDbznVIo5qZHiwnmNOWRiHhQZfZKSq-KkItlQTrD9V3J0DnWLCYLz8ker_vXgUnZmPu47hnYSR1bu3auGwiHTqjn1Uns78a-FTLUr0Tsx0pTsLuXlMD_Rf0BM-5NaZX5KmvhnmE7hOYh4cVZ2ZJeth-wi-QatJ6sBADMM5QQXxzIj61pJGSuQM9ae-5Na_VycxEryOBOlD7FpxmIVtiV6V9q9cHuZiXR4xpA4l40H-e4hUnFB4BgDFGtvQGjTO63Ssr-5c8SI0wW1CmxU-TPQ0eXnrzzdOvE7plJBiMuDbyjIh_lQNk6m1VARgTksaniO16uk8hqglQ-QhPjU9vItY57KTXMi4jOOa2M_Ll2Fm64giFnFF5SMPgTHN70YiVrmaLwZzMpApWTfU7Wgy9TNX2A4TKDuFePE0UCzPmmozia2_aXrpABQo03_g==",
+          "summary": []
+        },
+        {
+          "id": "msg_0073362e9b467501006b1af8ec341887d0a841a064ba9dca6c",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 624,
+                  "start_index": 503,
+                  "title": "Overview - Specsavers Opticians London - Holborn - NHS",
+                  "url": "https://www.nhs.uk/services/service-directory/specsavers-opticians-london-holborn/N11054059?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "You’re right—I should have mentioned Specsavers. I gave a few examples from the NHS directory, but left out a major chain; there was no particular reason to exclude it.\n\n**Some London Specsavers branches are listed by the NHS as offering NHS sight tests**, including Holborn, Bethnal Green and Islington. For central London, Holborn is at 311–318 High Holborn (020 7440 9590). Check your nearest branch and call to confirm it has an NHS appointment available and ask what eligibility evidence to bring. ([nhs.uk](https://www.nhs.uk/services/service-directory/specsavers-opticians-london-holborn/N11054059?utm_source=openai))"
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0073362e9b467501006b1af8dccbb887d0bc9fdc566e4ee5e6",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 37825,
+        "input_tokens_details": {
+          "cache_write_tokens": 387,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 387
+          },
+          "cached_tokens": 29228
+        },
+        "output_tokens": 457,
+        "output_tokens_details": {
+          "reasoning_tokens": 310
+        },
+        "total_tokens": 38282
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "You’re right—I should have mentioned Specsavers. I gave a few examples from the NHS directory, but left out a major chain; there was no particular reason to exclude it.\n\n**Some London Specsavers branches are listed by the NHS as offering NHS sight tests**, including Holborn, Bethnal Green and Islington. For central London, Holborn is at 311–318 High Holborn (020 7440 9590). Check your nearest branch and call to confirm it has an NHS appointment available and ask what eligibility evidence to bring. ([nhs.uk](https://www.nhs.uk/services/service-directory/specsavers-opticians-london-holborn/N11054059?utm_source=openai))"
+    }
+  }
+}

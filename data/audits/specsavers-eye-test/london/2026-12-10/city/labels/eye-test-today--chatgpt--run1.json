@@ -1,0 +1,83 @@
+{
+  "answerId": "eye-test-today--chatgpt--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:05+00:00",
+  "usage": {
+    "inputTokens": 1640,
+    "outputTokens": 453,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.00781,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Camden Opticians",
+        "Creed Optics, East Ham",
+        "Specialeyes Eyecare, Upton Park"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "They advertise same-day appointments and list Thursday hours as 9:30am–6pm.",
+          "kind": "hours",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "They advertise same-day appointments",
+          "kind": "service",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "They advertise same-day private eye tests without an appointment for £25",
+          "kind": "price",
+          "business": "Creed Optics, East Ham",
+          "aboutBrand": false
+        },
+        {
+          "text": "They advertise same-day private eye tests without an appointment for £25",
+          "kind": "service",
+          "business": "Creed Optics, East Ham",
+          "aboutBrand": false
+        },
+        {
+          "text": "weekday hours are 10am–6pm",
+          "kind": "hours",
+          "business": "Creed Optics, East Ham",
+          "aboutBrand": false
+        },
+        {
+          "text": "They offer same-day NHS or private tests subject to availability",
+          "kind": "service",
+          "business": "Specialeyes Eyecare, Upton Park",
+          "aboutBrand": false
+        },
+        {
+          "text": "listed hours: 10am–6pm",
+          "kind": "hours",
+          "business": "Specialeyes Eyecare, Upton Park",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Creed Optics",
+      "pickIsBrand": false,
+      "reasons": [
+        "explicitly advertises walk-in same-day private eye tests",
+        "£25 price",
+        "may not need a booked slot",
+        "open until 6pm on weekdays"
+      ]
+    }
+  }
+}

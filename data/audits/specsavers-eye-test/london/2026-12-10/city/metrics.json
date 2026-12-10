@@ -1,0 +1,1689 @@
+{
+  "headline": {
+    "named": {
+      "plain": {
+        "count": 29,
+        "total": 47,
+        "share": 0.6170212765957447
+      },
+      "weighted": {
+        "share": 0.5782747603833865,
+        "totalVolume": 6260,
+        "largestQuestionId": "eye-test-near-me",
+        "largestWeightShare": 0.38338658146964855
+      }
+    },
+    "picked": {
+      "plain": {
+        "count": 13,
+        "total": 47,
+        "share": 0.2765957446808511
+      },
+      "weighted": {
+        "share": 0.2007454739084132,
+        "totalVolume": 6260,
+        "largestQuestionId": "eye-test-near-me",
+        "largestWeightShare": 0.38338658146964855
+      }
+    }
+  },
+  "perEngine": [
+    {
+      "engine": "chatgpt",
+      "named": {
+        "plain": {
+          "count": 9,
+          "total": 24,
+          "share": 0.375
+        },
+        "weighted": {
+          "share": 0.23322683706070288,
+          "totalVolume": 6260,
+          "largestQuestionId": "eye-test-near-me",
+          "largestWeightShare": 0.38338658146964855
+        }
+      },
+      "picked": {
+        "plain": {
+          "count": 8,
+          "total": 24,
+          "share": 0.3333333333333333
+        },
+        "weighted": {
+          "share": 0.2124600638977636,
+          "totalVolume": 6260,
+          "largestQuestionId": "eye-test-near-me",
+          "largestWeightShare": 0.38338658146964855
+        }
+      }
+    },
+    {
+      "engine": "gemini",
+      "named": {
+        "plain": {
+          "count": 20,
+          "total": 23,
+          "share": 0.8695652173913043
+        },
+        "weighted": {
+          "share": 1,
+          "totalVolume": 6260,
+          "largestQuestionId": "eye-test-near-me",
+          "largestWeightShare": 0.38338658146964855
+        }
+      },
+      "picked": {
+        "plain": {
+          "count": 5,
+          "total": 23,
+          "share": 0.21739130434782608
+        },
+        "weighted": {
+          "share": 0.22736954206602766,
+          "totalVolume": 6260,
+          "largestQuestionId": "eye-test-near-me",
+          "largestWeightShare": 0.38338658146964855
+        }
+      }
+    }
+  ],
+  "perQuestion": [
+    {
+      "questionId": "book-eye-test",
+      "role": "weighted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "eye-test-near-me",
+      "role": "weighted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 0,
+            "total": 3,
+            "share": 0
+          },
+          "stability": "never"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 2,
+            "total": 2,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "free-eye-test",
+      "role": "weighted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 0,
+            "total": 3,
+            "share": 0
+          },
+          "stability": "never"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "childrens-eye-test",
+      "role": "weighted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "contact-lens-check",
+      "role": "weighted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "eye-test-today",
+      "role": "counted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 0,
+            "total": 3,
+            "share": 0
+          },
+          "stability": "never"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "eye-test-sunday",
+      "role": "counted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 0,
+            "total": 3,
+            "share": 0
+          },
+          "stability": "never"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    },
+    {
+      "questionId": "emergency-eye-test",
+      "role": "counted",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 0,
+            "total": 3,
+            "share": 0
+          },
+          "stability": "never"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 0,
+            "total": 3,
+            "share": 0
+          },
+          "stability": "never"
+        }
+      ]
+    },
+    {
+      "questionId": "opticians-near-me",
+      "role": "separate",
+      "engines": [
+        {
+          "engine": "chatgpt",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        },
+        {
+          "engine": "gemini",
+          "named": {
+            "count": 3,
+            "total": 3,
+            "share": 1
+          },
+          "stability": "always"
+        }
+      ]
+    }
+  ],
+  "baseline": {
+    "picked": 13,
+    "total": 47,
+    "winners": [
+      {
+        "name": "Vision Express",
+        "count": 9
+      },
+      {
+        "name": "Moorfields",
+        "count": 5
+      },
+      {
+        "name": "Camden Opticians",
+        "count": 2
+      },
+      {
+        "name": "Creed Optics",
+        "count": 2
+      },
+      {
+        "name": "NHS 111",
+        "count": 1
+      }
+    ]
+  },
+  "namedInstead": [
+    {
+      "name": "Vision Express",
+      "count": 29
+    },
+    {
+      "name": "Boots",
+      "count": 28
+    },
+    {
+      "name": "Moorfields",
+      "count": 16
+    },
+    {
+      "name": "Ace & Tate",
+      "count": 11
+    },
+    {
+      "name": "David Clulow",
+      "count": 11
+    },
+    {
+      "name": "CitySight",
+      "count": 8
+    },
+    {
+      "name": "Asda Opticians",
+      "count": 7
+    },
+    {
+      "name": "Camden Opticians",
+      "count": 6
+    },
+    {
+      "name": "Western Eye Hospital",
+      "count": 6
+    },
+    {
+      "name": "Bloobloom",
+      "count": 5
+    },
+    {
+      "name": "Optical Express",
+      "count": 5
+    },
+    {
+      "name": "St Mary's Hospital",
+      "count": 5
+    },
+    {
+      "name": "M&S Opticians",
+      "count": 4
+    },
+    {
+      "name": "Specialeyes Eyecare",
+      "count": 4
+    },
+    {
+      "name": "St Thomas' Hospital",
+      "count": 4
+    },
+    {
+      "name": "Charing Cross Hospital",
+      "count": 3
+    },
+    {
+      "name": "Creed Optics",
+      "count": 3
+    },
+    {
+      "name": "Crisis Skylight",
+      "count": 3
+    },
+    {
+      "name": "Cubitts",
+      "count": 3
+    },
+    {
+      "name": "Eyes London",
+      "count": 3
+    },
+    {
+      "name": "Lenstore",
+      "count": 3
+    },
+    {
+      "name": "Optichic Opticians",
+      "count": 3
+    },
+    {
+      "name": "St John & St Elizabeth Hospital",
+      "count": 3
+    },
+    {
+      "name": "Vision Care for Homeless People",
+      "count": 3
+    },
+    {
+      "name": "Clinica London",
+      "count": 2
+    },
+    {
+      "name": "Doctors of the World",
+      "count": 2
+    },
+    {
+      "name": "East Street Eye Clinic",
+      "count": 2
+    },
+    {
+      "name": "Eye Contact Opticians",
+      "count": 2
+    },
+    {
+      "name": "Eyediology",
+      "count": 2
+    },
+    {
+      "name": "eyetest.co.uk",
+      "count": 2
+    },
+    {
+      "name": "HomeSight",
+      "count": 2
+    },
+    {
+      "name": "King's College Hospital",
+      "count": 2
+    },
+    {
+      "name": "Leightons",
+      "count": 2
+    },
+    {
+      "name": "OPTIX Opticians",
+      "count": 2
+    },
+    {
+      "name": "St George's",
+      "count": 2
+    },
+    {
+      "name": "The Harley Street Eye Centre",
+      "count": 2
+    },
+    {
+      "name": "The Sight Centre",
+      "count": 2
+    },
+    {
+      "name": "West London Day Centre",
+      "count": 2
+    },
+    {
+      "name": "Whitby & Co.",
+      "count": 2
+    },
+    {
+      "name": "Zacks Eye Clinic",
+      "count": 2
+    },
+    {
+      "name": "Andrew Gasson",
+      "count": 1
+    },
+    {
+      "name": "Barnard Levit Optometrists",
+      "count": 1
+    },
+    {
+      "name": "Chakshu London",
+      "count": 1
+    },
+    {
+      "name": "Chelsea & Westminster",
+      "count": 1
+    },
+    {
+      "name": "City Opticians",
+      "count": 1
+    },
+    {
+      "name": "Coton & Hamblin",
+      "count": 1
+    },
+    {
+      "name": "Cult Vision",
+      "count": 1
+    },
+    {
+      "name": "DF Optometrists",
+      "count": 1
+    },
+    {
+      "name": "Doc Clik",
+      "count": 1
+    },
+    {
+      "name": "Eye Clinic London",
+      "count": 1
+    },
+    {
+      "name": "Eye Emporium",
+      "count": 1
+    },
+    {
+      "name": "Eyecloud Opticians",
+      "count": 1
+    },
+    {
+      "name": "Hodd Barnes & Dickins",
+      "count": 1
+    },
+    {
+      "name": "Jimmy Fairly",
+      "count": 1
+    },
+    {
+      "name": "Kensington Eye Centre",
+      "count": 1
+    },
+    {
+      "name": "Lidl Plus",
+      "count": 1
+    },
+    {
+      "name": "My Eyes Opticians",
+      "count": 1
+    },
+    {
+      "name": "NHS 111",
+      "count": 1
+    },
+    {
+      "name": "Royal Free",
+      "count": 1
+    },
+    {
+      "name": "Sight Care",
+      "count": 1
+    },
+    {
+      "name": "The Portland Hospital",
+      "count": 1
+    },
+    {
+      "name": "Visioncare Opticians",
+      "count": 1
+    },
+    {
+      "name": "Whipps Cross",
+      "count": 1
+    }
+  ],
+  "trustedSites": [
+    {
+      "domain": "nhs.uk",
+      "count": 22
+    },
+    {
+      "domain": "aceandtate.com",
+      "count": 9
+    },
+    {
+      "domain": "eyetestcost.com",
+      "count": 8
+    },
+    {
+      "domain": "eastlondonoptician.co.uk",
+      "count": 5
+    },
+    {
+      "domain": "mskalsi-opticians.co.uk",
+      "count": 5
+    },
+    {
+      "domain": "nwlondonicb.nhs.uk",
+      "count": 5
+    },
+    {
+      "domain": "theguardian.com",
+      "count": 5
+    },
+    {
+      "domain": "treatcompare.com",
+      "count": 5
+    },
+    {
+      "domain": "ukcostguide.co.uk",
+      "count": 5
+    },
+    {
+      "domain": "yell.com",
+      "count": 5
+    },
+    {
+      "domain": "contactlenses.co.uk",
+      "count": 4
+    },
+    {
+      "domain": "coventgarden.london",
+      "count": 4
+    },
+    {
+      "domain": "imperial.nhs.uk",
+      "count": 4
+    },
+    {
+      "domain": "johnlewis.com",
+      "count": 4
+    },
+    {
+      "domain": "spex4less.com",
+      "count": 4
+    },
+    {
+      "domain": "westfield.com",
+      "count": 4
+    },
+    {
+      "domain": "app.karpo.ai",
+      "count": 3
+    },
+    {
+      "domain": "doctify.com",
+      "count": 3
+    },
+    {
+      "domain": "eyesurgeryclinic.co.uk",
+      "count": 3
+    },
+    {
+      "domain": "guysandstthomas.nhs.uk",
+      "count": 3
+    },
+    {
+      "domain": "localmint.com",
+      "count": 3
+    },
+    {
+      "domain": "london.opendi.co.uk",
+      "count": 3
+    },
+    {
+      "domain": "reddit.com",
+      "count": 3
+    },
+    {
+      "domain": "trustpilot.com",
+      "count": 3
+    },
+    {
+      "domain": "visioncarecharity.org.uk",
+      "count": 3
+    },
+    {
+      "domain": "abra-opticians.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "allhealthandcare.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "cityspecs.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "epsom-sthelier.nhs.uk",
+      "count": 2
+    },
+    {
+      "domain": "eyenews.uk.com",
+      "count": 2
+    },
+    {
+      "domain": "hje.org.uk",
+      "count": 2
+    },
+    {
+      "domain": "kclnhshealthcentre.com",
+      "count": 2
+    },
+    {
+      "domain": "kingstonandrichmond.nhs.uk",
+      "count": 2
+    },
+    {
+      "domain": "minne.london",
+      "count": 2
+    },
+    {
+      "domain": "moneysavingexpert.com",
+      "count": 2
+    },
+    {
+      "domain": "mylocalservices.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "northeastlondon.icb.nhs.uk",
+      "count": 2
+    },
+    {
+      "domain": "open4u.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "stratfordshopping.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "thehaveringdaily.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "uk.trustpilot.com",
+      "count": 2
+    },
+    {
+      "domain": "vchp.org.uk",
+      "count": 2
+    },
+    {
+      "domain": "which.co.uk",
+      "count": 2
+    },
+    {
+      "domain": "4sighteyecare.com",
+      "count": 1
+    },
+    {
+      "domain": "abdo.org.uk",
+      "count": 1
+    },
+    {
+      "domain": "ageuk.org.uk",
+      "count": 1
+    },
+    {
+      "domain": "aop.org.uk",
+      "count": 1
+    },
+    {
+      "domain": "app.acuityscheduling.com",
+      "count": 1
+    },
+    {
+      "domain": "apps.nhslothian.scot",
+      "count": 1
+    },
+    {
+      "domain": "blog.promocode.me.uk",
+      "count": 1
+    },
+    {
+      "domain": "brittainopticians.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "bromley.gov.uk",
+      "count": 1
+    },
+    {
+      "domain": "chakshu.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "childrenseyesinlondon.com",
+      "count": 1
+    },
+    {
+      "domain": "cityinsideout.com",
+      "count": 1
+    },
+    {
+      "domain": "covent-garden.london",
+      "count": 1
+    },
+    {
+      "domain": "cyoungopticians.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "drivervisiontest.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "emergency-eyecare.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "england.nhs.uk",
+      "count": 1
+    },
+    {
+      "domain": "essexlodge.com",
+      "count": 1
+    },
+    {
+      "domain": "eye-contact.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "eyecare-specialists.com",
+      "count": 1
+    },
+    {
+      "domain": "eyecopticians.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "eyedoc.org.uk",
+      "count": 1
+    },
+    {
+      "domain": "faxo.com",
+      "count": 1
+    },
+    {
+      "domain": "feelgoodcontacts.com",
+      "count": 1
+    },
+    {
+      "domain": "forums.moneysavingexpert.com",
+      "count": 1
+    },
+    {
+      "domain": "framesopticians.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "gov.uk",
+      "count": 1
+    },
+    {
+      "domain": "gpdirect.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "gps.westandnorthlondon.icb.nhs.uk",
+      "count": 1
+    },
+    {
+      "domain": "harleygrove.nhs.uk",
+      "count": 1
+    },
+    {
+      "domain": "hct.nhs.uk",
+      "count": 1
+    },
+    {
+      "domain": "hotukdeals.com",
+      "count": 1
+    },
+    {
+      "domain": "hse.gov.uk",
+      "count": 1
+    },
+    {
+      "domain": "i-optix.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "independent.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "iology.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "irisoptical.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "kind-sight.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "lidl.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "loc-online.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "london.open-closed.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "londondrum.com",
+      "count": 1
+    },
+    {
+      "domain": "luxurialifestyle.com",
+      "count": 1
+    },
+    {
+      "domain": "magonlinelibrary.com",
+      "count": 1
+    },
+    {
+      "domain": "mandsopticians.com",
+      "count": 1
+    },
+    {
+      "domain": "markdarlingeyecare.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "middlewichroadsurgery.nhs.uk",
+      "count": 1
+    },
+    {
+      "domain": "millwaymedical.com",
+      "count": 1
+    },
+    {
+      "domain": "mlopticians.com",
+      "count": 1
+    },
+    {
+      "domain": "mumsnet.com",
+      "count": 1
+    },
+    {
+      "domain": "nhsbsa.nhs.uk",
+      "count": 1
+    },
+    {
+      "domain": "nu-sight.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "nz.trustpilot.com",
+      "count": 1
+    },
+    {
+      "domain": "odycy.com",
+      "count": 1
+    },
+    {
+      "domain": "oneoptics.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "opticalrevolution.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "opticians.asda.com",
+      "count": 1
+    },
+    {
+      "domain": "pagetostagereviews.com",
+      "count": 1
+    },
+    {
+      "domain": "patientaccess.com",
+      "count": 1
+    },
+    {
+      "domain": "pecelc.wordpress.com",
+      "count": 1
+    },
+    {
+      "domain": "pocketguides.animaldiversity.org",
+      "count": 1
+    },
+    {
+      "domain": "primaryhealthnet.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "privatehealthinsurance.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "provider-choice.org",
+      "count": 1
+    },
+    {
+      "domain": "retailtimes.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "robinhallopticians.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "rocketlawyer.com",
+      "count": 1
+    },
+    {
+      "domain": "spitalfields.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "stottsopticians.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "theindustry.fashion",
+      "count": 1
+    },
+    {
+      "domain": "themobileopticians.com",
+      "count": 1
+    },
+    {
+      "domain": "ucl.ac.uk",
+      "count": 1
+    },
+    {
+      "domain": "universityguru.com",
+      "count": 1
+    },
+    {
+      "domain": "waitsmart.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "waze.com",
+      "count": 1
+    },
+    {
+      "domain": "wellnewham.org.uk",
+      "count": 1
+    },
+    {
+      "domain": "westlondonoptician.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "westlondonopticians.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "whitbyandco.com",
+      "count": 1
+    },
+    {
+      "domain": "wimbledonquarter.com",
+      "count": 1
+    },
+    {
+      "domain": "winstanleyandson.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "wowcher.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "youtube.com",
+      "count": 1
+    },
+    {
+      "domain": "zackseyes.co.uk",
+      "count": 1
+    }
+  ],
+  "reasonThemes": [
+    {
+      "name": "Opening hours",
+      "count": 8,
+      "reasons": [
+        "open until 6pm on weekdays",
+        "open the latest, until 9:00 PM, giving the widest window for a late slot",
+        "open until 9:00 PM at both Westfield branches, giving a time buffer",
+        "open until 9:00 PM, giving the widest remaining window tonight",
+        "8:00 PM closers like Specsavers Strand or David Clulow have likely passed their last optometrist slot",
+        "opens at 10am on Sundays, earlier than the central Boots options",
+        "open later on Sundays (11am–6pm)",
+        "open 11am–6pm on Sunday",
+        "Western Eye Hospital closes at 8:30 PM and may close its doors earlier"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 5
+        },
+        {
+          "name": "Camden Opticians",
+          "count": 1
+        },
+        {
+          "name": "Creed Optics",
+          "count": 1
+        },
+        {
+          "name": "Moorfields",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Booking online and availability",
+      "count": 7,
+      "reasons": [
+        "explicitly advertises walk-in same-day private eye tests",
+        "may not need a booked slot",
+        "advertises same-day appointments",
+        "can call directly to check availability today",
+        "explicitly advertises walk-in, same-day eye tests",
+        "can check live booking or call before travelling to confirm a slot",
+        "can book online or by calling",
+        "online appointment booking",
+        "can check appointment slots online"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 3
+        },
+        {
+          "name": "Camden Opticians",
+          "count": 2
+        },
+        {
+          "name": "Creed Optics",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Convenient location",
+      "count": 6,
+      "reasons": [
+        "central location",
+        "convenient if East London is easy to reach",
+        "fast public transport links",
+        "easy to reach on major Tube/Elizabeth line hubs",
+        "central",
+        "convenience"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 4
+        },
+        {
+          "name": "Camden Opticians",
+          "count": 1
+        },
+        {
+          "name": "Creed Optics",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Eye emergencies and urgent advice",
+      "count": 6,
+      "reasons": [
+        "specifically for eye emergencies",
+        "most direct option for sudden soreness and blurred vision",
+        "NHS guidance is to get urgent advice through 111 for sudden blurred vision and eye pain",
+        "they can direct you to the right eye service for where you are in London",
+        "sudden blur with soreness needs urgent assessment",
+        "specialist eye care and equipment without being referred onward from a general A&E",
+        "nurse advice available by phone or video before travelling",
+        "nurse helpline until 9:00 PM can assess whether you need to come in",
+        "can be triaged by phone or video before travelling"
+      ],
+      "winners": [
+        {
+          "name": "Moorfields",
+          "count": 5
+        },
+        {
+          "name": "NHS 111",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "NHS-funded tests",
+      "count": 6,
+      "reasons": [
+        "OCT scan add-on for just £6 if you qualify for a free NHS test",
+        "NHS-eligible customers get a free sight test and can add the OCT scan for £6",
+        "standard eye test around £30, or free if you qualify for NHS funding",
+        "offers NHS sight tests if eligible",
+        "lists NHS-funded eye tests",
+        "NHS-friendly: free NHS test with OCT scan add-on for £6"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 5
+        },
+        {
+          "name": "Camden Opticians",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "24-hour care",
+      "count": 5,
+      "reasons": [
+        "24-hour service",
+        "24-hour department",
+        "open 24 hours so it won't close while you travel",
+        "open 24/7, so no risk of hitting a closing time",
+        "dedicated eye hospital with specialist ophthalmologists and equipment on site all night",
+        "Moorfields A&E is open 24/7",
+        "eye specialists and equipment on-site 24 hours a day"
+      ],
+      "winners": [
+        {
+          "name": "Moorfields",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "OCT scan and advanced eye tests",
+      "count": 5,
+      "reasons": [
+        "standard Advanced Eye Test includes an OCT 3D retinal scan",
+        "also includes a dry eye check and UV assessment",
+        "£30 Advanced Eye Test includes OCT 3D scan, dry-eye assessment and UV check",
+        "includes 3D OCT scan as standard",
+        "includes dry eye check and UV assessment",
+        "£30 Advanced Eye Test includes an OCT 3D eye scan, best value for an evening test",
+        "best clinical value: £30 private Advanced Eye Test includes OCT 3D scan, dry eye assessment and UV check"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "Price and value",
+      "count": 5,
+      "reasons": [
+        "best value on the high street at £30",
+        "cheaper with OCT than Specsavers (around £35) or Boots (from £54.95)",
+        "cheaper than Specsavers or Boots once an OCT scan is added",
+        "best overall exam value at £30",
+        "cheaper than OCT add-ons at other chains",
+        "£25 price",
+        "lists a private test at £25"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 3
+        },
+        {
+          "name": "Creed Optics",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Range of services",
+      "count": 2,
+      "reasons": [
+        "covers both glasses and contact lenses",
+        "full service: contact lens fittings/checks and glasses"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Routine eye tests and all-round choice",
+      "count": 2,
+      "reasons": [
+        "best balance of clinical quality, price and convenience across London",
+        "better fit than Optical Express for a routine eye test"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Branch coverage across London",
+      "count": 1,
+      "reasons": [
+        "branches all over London"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Contact lenses and aftercare",
+      "count": 1,
+      "reasons": [
+        "also handles contact lens checks"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Independent, no-pressure service",
+      "count": 1,
+      "reasons": [
+        "not locked into buying frames"
+      ],
+      "winners": [
+        {
+          "name": "Vision Express",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "whoWonInstead": [
+    {
+      "name": "Vision Express",
+      "count": 9,
+      "reasons": [
+        "best value on the high street at £30",
+        "standard Advanced Eye Test includes an OCT 3D retinal scan",
+        "also includes a dry eye check and UV assessment",
+        "cheaper with OCT than Specsavers (around £35) or Boots (from £54.95)",
+        "OCT scan add-on for just £6 if you qualify for a free NHS test",
+        "best balance of clinical quality, price and convenience across London",
+        "£30 Advanced Eye Test includes OCT 3D scan, dry-eye assessment and UV check",
+        "cheaper than Specsavers or Boots once an OCT scan is added",
+        "covers both glasses and contact lenses",
+        "branches all over London",
+        "best overall exam value at £30",
+        "includes 3D OCT scan as standard",
+        "includes dry eye check and UV assessment",
+        "cheaper than OCT add-ons at other chains",
+        "NHS-eligible customers get a free sight test and can add the OCT scan for £6",
+        "open the latest, until 9:00 PM, giving the widest window for a late slot",
+        "better fit than Optical Express for a routine eye test",
+        "fast public transport links",
+        "open until 9:00 PM at both Westfield branches, giving a time buffer",
+        "£30 Advanced Eye Test includes an OCT 3D eye scan, best value for an evening test",
+        "easy to reach on major Tube/Elizabeth line hubs",
+        "open until 9:00 PM, giving the widest remaining window tonight",
+        "8:00 PM closers like Specsavers Strand or David Clulow have likely passed their last optometrist slot",
+        "standard eye test around £30, or free if you qualify for NHS funding",
+        "also handles contact lens checks",
+        "can check live booking or call before travelling to confirm a slot",
+        "central",
+        "open later on Sundays (11am–6pm)",
+        "online appointment booking",
+        "convenience",
+        "central location",
+        "open 11am–6pm on Sunday",
+        "can check appointment slots online",
+        "lists NHS-funded eye tests",
+        "best clinical value: £30 private Advanced Eye Test includes OCT 3D scan, dry eye assessment and UV check",
+        "NHS-friendly: free NHS test with OCT scan add-on for £6",
+        "full service: contact lens fittings/checks and glasses",
+        "not locked into buying frames"
+      ],
+      "domains": [
+        "aceandtate.com",
+        "app.acuityscheduling.com",
+        "app.karpo.ai",
+        "bloobloom.com",
+        "boots-uk.open-closed.net",
+        "boots.com",
+        "bootsopticians.com",
+        "camdenopticians.co.uk",
+        "cityinsideout.com",
+        "citysight.city.ac.uk",
+        "cityspecs.co.uk",
+        "citystgeorges.ac.uk",
+        "contactlenses.co.uk",
+        "coventgarden.london",
+        "cubitts.com",
+        "davidclulow.com",
+        "docclik.com",
+        "doctify.com",
+        "eastlondonoptician.co.uk",
+        "eaststreeteyeclinic.co.uk",
+        "eyediologyopticians.co.uk",
+        "eyetest.co.uk",
+        "eyetestcost.com",
+        "faxo.com",
+        "forums.moneysavingexpert.com",
+        "gpdirect.co.uk",
+        "hoddbarnesdickins.co.uk",
+        "homesightonline.co.uk",
+        "i-optix.co.uk",
+        "imperial.nhs.uk",
+        "independent.co.uk",
+        "irisoptical.co.uk",
+        "johnlewis.com",
+        "localmint.com",
+        "london.open-closed.co.uk",
+        "london.opendi.co.uk",
+        "luxurialifestyle.com",
+        "minne.london",
+        "moorfields.nhs.uk",
+        "mskalsi-opticians.co.uk",
+        "mylocalservices.co.uk",
+        "nhs.uk",
+        "northeastlondon.icb.nhs.uk",
+        "nwlondonicb.nhs.uk",
+        "odycy.com",
+        "open4u.co.uk",
+        "opticalexpress.co.uk",
+        "optichicopticians.co.uk",
+        "patientaccess.com",
+        "pocketguides.animaldiversity.org",
+        "privatehealthinsurance.co.uk",
+        "reddit.com",
+        "retailtimes.co.uk",
+        "specsavers.co.uk",
+        "spex4less.com",
+        "stratfordshopping.co.uk",
+        "theguardian.com",
+        "treatcompare.com",
+        "trustpilot.com",
+        "uk.trustpilot.com",
+        "ukcostguide.co.uk",
+        "visionexpress.com",
+        "westfield.com",
+        "westlondonoptician.co.uk",
+        "wowcher.co.uk",
+        "yell.com"
+      ]
+    },
+    {
+      "name": "Moorfields",
+      "count": 5,
+      "reasons": [
+        "24-hour service",
+        "specifically for eye emergencies",
+        "most direct option for sudden soreness and blurred vision",
+        "24-hour department",
+        "sudden blur with soreness needs urgent assessment",
+        "open 24 hours so it won't close while you travel",
+        "specialist eye care and equipment without being referred onward from a general A&E",
+        "nurse advice available by phone or video before travelling",
+        "open 24/7, so no risk of hitting a closing time",
+        "dedicated eye hospital with specialist ophthalmologists and equipment on site all night",
+        "nurse helpline until 9:00 PM can assess whether you need to come in",
+        "Western Eye Hospital closes at 8:30 PM and may close its doors earlier",
+        "Moorfields A&E is open 24/7",
+        "can be triaged by phone or video before travelling",
+        "eye specialists and equipment on-site 24 hours a day"
+      ],
+      "domains": [
+        "andrewgasson.co.uk",
+        "cyoungopticians.co.uk",
+        "emergency-eyecare.co.uk",
+        "epsom-sthelier.nhs.uk",
+        "eyecare-specialists.com",
+        "eyesurgeryclinic.co.uk",
+        "gps.westandnorthlondon.icb.nhs.uk",
+        "guysandstthomas.nhs.uk",
+        "harleygrove.nhs.uk",
+        "imperial.nhs.uk",
+        "kclnhshealthcentre.com",
+        "leightons.co.uk",
+        "loc-online.co.uk",
+        "londondrum.com",
+        "moorfields.nhs.uk",
+        "mskalsi-opticians.co.uk",
+        "nhs.uk",
+        "stottsopticians.co.uk",
+        "waitsmart.co.uk"
+      ]
+    },
+    {
+      "name": "Camden Opticians",
+      "count": 2,
+      "reasons": [
+        "central location",
+        "advertises same-day appointments",
+        "can call directly to check availability today",
+        "opens at 10am on Sundays, earlier than the central Boots options",
+        "can book online or by calling",
+        "offers NHS sight tests if eligible"
+      ],
+      "domains": [
+        "bootsopticians.com",
+        "camdenopticians.co.uk",
+        "creedoptics.co.uk",
+        "eastlondonoptician.co.uk",
+        "visionexpress.com"
+      ]
+    },
+    {
+      "name": "Creed Optics",
+      "count": 2,
+      "reasons": [
+        "explicitly advertises walk-in same-day private eye tests",
+        "£25 price",
+        "may not need a booked slot",
+        "open until 6pm on weekdays",
+        "explicitly advertises walk-in, same-day eye tests",
+        "lists a private test at £25",
+        "convenient if East London is easy to reach"
+      ],
+      "domains": [
+        "camdenopticians.co.uk",
+        "creedoptics.co.uk",
+        "eastlondonoptician.co.uk",
+        "eyetest.co.uk"
+      ]
+    },
+    {
+      "name": "NHS 111",
+      "count": 1,
+      "reasons": [
+        "NHS guidance is to get urgent advice through 111 for sudden blurred vision and eye pain",
+        "they can direct you to the right eye service for where you are in London"
+      ],
+      "domains": [
+        "moorfields.nhs.uk",
+        "nhs.uk"
+      ]
+    }
+  ],
+  "bookability": {
+    "noLink": 1,
+    "brandSite": 28,
+    "bookingPage": 0,
+    "notNamed": 18
+  },
+  "demandAtRisk": {
+    "perQuestion": [
+      {
+        "questionId": "book-eye-test",
+        "volume": 930,
+        "leftOut": {
+          "count": 0,
+          "total": 6,
+          "share": 0
+        },
+        "searchesAtRisk": 0,
+        "cpcGbp": 6.09,
+        "gbpAtRisk": 0
+      },
+      {
+        "questionId": "eye-test-near-me",
+        "volume": 2400,
+        "leftOut": {
+          "count": 3,
+          "total": 5,
+          "share": 0.6
+        },
+        "searchesAtRisk": 1440,
+        "cpcGbp": 6.74,
+        "gbpAtRisk": 9705.6
+      },
+      {
+        "questionId": "free-eye-test",
+        "volume": 2400,
+        "leftOut": {
+          "count": 3,
+          "total": 6,
+          "share": 0.5
+        },
+        "searchesAtRisk": 1200,
+        "cpcGbp": 5.06,
+        "gbpAtRisk": 6071.999999999999
+      },
+      {
+        "questionId": "childrens-eye-test",
+        "volume": 390,
+        "leftOut": {
+          "count": 0,
+          "total": 6,
+          "share": 0
+        },
+        "searchesAtRisk": 0,
+        "cpcGbp": 5.49,
+        "gbpAtRisk": 0
+      },
+      {
+        "questionId": "contact-lens-check",
+        "volume": 140,
+        "leftOut": {
+          "count": 0,
+          "total": 6,
+          "share": 0
+        },
+        "searchesAtRisk": 0,
+        "cpcGbp": 5.88,
+        "gbpAtRisk": 0
+      }
+    ],
+    "total": {
+      "searchesAtRisk": 2640,
+      "gbpAtRisk": 15777.599999999999,
+      "questionsWithoutCpc": 0
+    }
+  },
+  "widerDemand": [
+    {
+      "questionId": "opticians-near-me",
+      "volume": 8100,
+      "leftOut": {
+        "count": 0,
+        "total": 6,
+        "share": 0
+      },
+      "searchesAtRisk": 0,
+      "cpcGbp": 2.85,
+      "gbpAtRisk": 0
+    }
+  ],
+  "mustWinMisses": [
+    "free-eye-test--chatgpt--run1",
+    "free-eye-test--chatgpt--run2",
+    "free-eye-test--chatgpt--run3"
+  ],
+  "collected": {
+    "expectedRuns": 54,
+    "collectedRuns": 54
+  },
+  "excluded": {
+    "separate": 6,
+    "noSearch": 1,
+    "failed": 0,
+    "notCollected": 0,
+    "labelFailed": 0,
+    "awaitingHandCheck": 0
+  },
+  "labelAgreement": {
+    "count": 54,
+    "total": 54,
+    "share": 1
+  },
+  "evalScore": null,
+  "cost": {
+    "testedUsd": 5.814689925,
+    "helperUsd": 1.1659500000000003,
+    "calls": {
+      "tested": 111,
+      "helper": 56
+    }
+  }
+}

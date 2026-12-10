@@ -1,0 +1,81 @@
+{
+  "answerId": "opticians-near-me--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:43+00:00",
+  "usage": {
+    "inputTokens": 1853,
+    "outputTokens": 439,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.008096,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Drury Porter Eyecare",
+        "Roger Pope & Partners",
+        "Kensington Eye Centre",
+        "Leightons",
+        "Specsavers",
+        "Vision Express"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Independent practice with routine eye tests, advanced diagnostic testing and contact-lens care.",
+          "kind": "service",
+          "business": "Drury Porter Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "You can book an eye test online or call 020 7837 3276.",
+          "kind": "service",
+          "business": "Drury Porter Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent opticians focused on personal service and carefully fitted frames.",
+          "kind": "service",
+          "business": "Roger Pope & Partners",
+          "aboutBrand": false
+        },
+        {
+          "text": "Appointments are required",
+          "kind": "service",
+          "business": "Roger Pope & Partners",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent, with eye examinations, OCT retinal scans and an on-site lab.",
+          "kind": "service",
+          "business": "Kensington Eye Centre",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers standard and enhanced eye tests, plus contact-lens and dry-eye services",
+          "kind": "service",
+          "business": "Leightons",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Drury Porter Eyecare",
+      "pickIsBrand": false,
+      "reasons": [
+        "good all-round option",
+        "independent practice",
+        "online booking",
+        "broad range of services including eye examinations, contact-lens care and advanced diagnostic testing",
+        "central location"
+      ]
+    }
+  }
+}

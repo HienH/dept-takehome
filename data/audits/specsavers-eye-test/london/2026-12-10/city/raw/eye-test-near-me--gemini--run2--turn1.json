@@ -1,0 +1,103 @@
+{
+  "answerId": "eye-test-near-me--gemini--run2",
+  "questionId": "eye-test-near-me",
+  "engine": "gemini",
+  "run": 2,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:08:44+00:00",
+  "prompt": "Can you point me to somewhere in London that does eye tests close to where I live?",
+  "attempts": 1,
+  "reply": {
+    "text": "I don't have your London address or neighborhood, so I can't pinpoint a clinic specifically close to where you live yet. \n\nIf you share your area, borough, or the first part of your postcode (for example, E1, SW11, or NW3), I would be happy to find specific opticians near you. \n\nIn the meantime, major chains like **Specsavers**, **Boots Opticians**, and **Vision Express** have branches located on high streets and in shopping centers across almost every part of London, alongside many local independent opticians. Let me know your area and I can give you exact options!",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 237,
+      "outputTokens": 673,
+      "reasoningTokens": 541,
+      "searchCalls": 0,
+      "costUsd": 0.005403,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Can you point me to somewhere in London that does eye tests close to where I live?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "I don't have your London address or neighborhood, so I can't pinpoint a clinic specifically close to where you live yet. \n\nIf you share your area, borough, or the first part of your postcode (for example, E1, SW11, or NW3), I would be happy to find specific opticians near you. \n\nIn the meantime, major chains like **Specsavers**, **Boots Opticians**, and **Vision Express** have branches located on high streets and in shopping centers across almost every part of London, alongside many local independent opticians. Let me know your area and I can give you exact options!",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:08:44 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=4424",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "I don't have your London address or neighborhood, so I can't pinpoint a clinic specifically close to where you live yet. \n\nIf you share your area, borough, or the first part of your postcode (for example, E1, SW11, or NW3), I would be happy to find specific opticians near you. \n\nIn the meantime, major chains like **Specsavers**, **Boots Opticians**, and **Vision Express** have branches located on high streets and in shopping centers across almost every part of London, alongside many local independent opticians. Let me know your area and I can give you exact options!",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "uPgaa9mzA-yy694P_oqqsAw",
+      "usageMetadata": {
+        "promptTokenCount": 237,
+        "candidatesTokenCount": 132,
+        "totalTokenCount": 910,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 237
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 132
+          }
+        ],
+        "thoughtsTokenCount": 541,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

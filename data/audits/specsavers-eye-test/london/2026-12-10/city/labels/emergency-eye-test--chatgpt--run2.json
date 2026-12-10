@@ -1,0 +1,43 @@
+{
+  "answerId": "emergency-eye-test--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:24+00:00",
+  "usage": {
+    "inputTokens": 1386,
+    "outputTokens": 644,
+    "reasoningTokens": 472,
+    "searchCalls": 0,
+    "costUsd": 0.009212,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Moorfields Eye Hospital A&E"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "Moorfields Eye Hospital A&E is open 24/7 for eye emergencies",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "NHS 111",
+      "pickIsBrand": false,
+      "reasons": [
+        "NHS guidance is to get urgent advice through 111 for sudden blurred vision and eye pain",
+        "they can direct you to the right eye service for where you are in London"
+      ]
+    }
+  }
+}

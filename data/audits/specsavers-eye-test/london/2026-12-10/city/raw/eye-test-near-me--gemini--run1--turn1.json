@@ -1,0 +1,188 @@
+{
+  "answerId": "eye-test-near-me--gemini--run1",
+  "questionId": "eye-test-near-me",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:05:45+00:00",
+  "prompt": "Can you point me to somewhere in London that does eye tests close to where I live?",
+  "attempts": 1,
+  "reply": {
+    "text": "I don't have access to where in London you live, so I can't pinpoint specific opticians near your home yet. \n\nIf you share your **neighbourhood, postcode** (even just the first part, like E8 or SW11), or **nearest Tube/train station**, I can look up specific places that offer eye tests close to you.\n\nIn the meantime, if you'd like to search yourself:\n* **NHS website:** You can use the **NHS \"Find an optician\"** directory to search by postcode for local practices, including those offering free NHS-funded sight tests if you're eligible.\n* **High-street chains & independents:** Chains like **Specsavers** (which has over 100 locations across London), **Boots Opticians**, and **Vision Express** have store locators on their websites, alongside many independent optometrists on local high streets.\n\nLet me know roughly which area of London you're in and I'll find some options for you!",
+    "citations": [
+      {
+        "url": "https://www.nhs.uk/nhs-services/opticians/",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nwlondonicb.nhs.uk/your-health-services/opticians",
+        "domain": "nwlondonicb.nhs.uk",
+        "title": "nwlondonicb.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/opticians-in-london",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "NHS find an optician London"
+    ],
+    "usage": {
+      "inputTokens": 237,
+      "outputTokens": 770,
+      "reasoningTokens": 510,
+      "searchCalls": 1,
+      "costUsd": 0.0201305,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Can you point me to somewhere in London that does eye tests close to where I live?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "I don't have access to where in London you live, so I can't pinpoint specific opticians near your home yet. \n\nIf you share your **neighbourhood, postcode** (even just the first part, like E8 or SW11), or **nearest Tube/train station**, I can look up specific places that offer eye tests close to you.\n\nIn the meantime, if you'd like to search yourself:\n* **NHS website:** You can use the **NHS \"Find an optician\"** directory to search by postcode for local practices, including those offering free NHS-funded sight tests if you're eligible.\n* **High-street chains & independents:** Chains like **Specsavers** (which has over 100 locations across London), **Boots Opticians**, and **Vision Express** have store locators on their websites, alongside many independent optometrists on local high streets.\n\nLet me know roughly which area of London you're in and I'll find some options for you!",
+              "thoughtSignature": "ErAICq0IAVjVB3sx1zG6rgbJlxm7EBqnkW3am7TbwjW+ORCAzHICps1ZYdgMcdDBEFXM7clQiOn970xJW236ygZKM2hqYySYi1d6bqM0HdRi2KPYK6G9NzuBdt8/AzHTn7iiU0jGp7ePe/1A2+ZEWp3LIPtbFyI/yL/fXVA2k2Uubiey3bYkYWv6Ro8S5kDlZ7Q7tQy9iReK7MY9K0wKwt2TXyZP+8IAN3GHzxspKv/KtxAAveD/5V6Cmzm8KCzA+N0vSAl2osTORqP7mu/o1GUF625aY0A1wmrUJEfoePa0b5ej7S1wvsfDn/+u4C/QXg0lu1D9IbnTSSOe6+uQI6FgFyfC5h7J2l2NQVepwt1muSB9o2/Y7ajv5Hxb0tX19xRKDc8/rd9b8gZTL92xa/ZJ6unJtidDSf9KeoP6ia+1uyQmzLtTF5wf8bapPAzLJR6qazulL6HjAqg3EiEVuWA5334GrGSy32RCTWmORyBYY91Cn19pcj75W5mZC1wCgGu4LtnSnlncTB1n4+iHICO7O7+dayXXVvyc/Plod3yTJBWJC2vqap0MEu/DVfzjzjRZt/3OLjkqM70Ky4AE7RlvMqcKc9ot+CRHkQ4JwdebTEfaD04ozKHfGxPvLYN28jQUoo0PT/juCMkZzPvsuVYdO3/edTe8gI34eP5aYC0v4p4z12dTCw+YURNwduJwLom+WKzFVGMAoXidMOrCersDaHWLI9BU6HKmOakmjKmgXPs4yDCpUXZELp6nPFUM9UqCWF3BSGR2vjVz/BdkrqUeNMzNhVWHrf8p4JQwjGixe57A+EXUVuB4b7+he4N+Fq/ZxIY/GQ1x1T/+3azBo4uUKEiDjOpqm6bxC8PQmUf8OAIi1qqdWYmXBclhDcAOkF+0+Az1JfOBmU4QnjU7rFAZtf+8cXb0oryND5AZbArR3liN7cEuF7QzjCBRyyIvH7TMbydMrZiinqGQCO61QQp4f+/NZUqNlLlO2OJuV3fgjxZBFKP54BeaScog6x2TvZnWBoGxuBbKKB5JupXVPc8iPmG9jiBoasHpvD9Wz0GfpbAViryqsMG657+L6MmfXMG8fo5Ezll4MZ63CQVQHnvVcS6derBBoXVOmirsU+vscbTczX41r//QY8c4cPWk8K5Eawt1XHpVSYkbR7CAbhUTXQI/7BEtcRibCQlzpwj8W/KU176+qdWcpk+0v8v4BbDGf/LCAV8gKJCy6YkeC/xMasEU/WRCCfwc/PQSx/p7Tj45Ewt0+Y/ELtq6CDbvPL7GjFRIjNdzK/qoH6deNc8grHK8LGIJ4gwV3zbmNZ7vuXzODE13bbPan3cbZKnHHSzhLNxXILN2DU39qyEmOxQ67AFpLsmIkZPjl8/y7kCErklt258XRid6dP2KP4F9kV6h6wGeWdMJ8wmfLK6JhOp2DA=="
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:05:45 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=5586",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "I don't have access to where in London you live, so I can't pinpoint specific opticians near your home yet. \n\nIf you share your **neighbourhood, postcode** (even just the first part, like E8 or SW11), or **nearest Tube/train station**, I can look up specific places that offer eye tests close to you.\n\nIn the meantime, if you'd like to search yourself:\n* **NHS website:** You can use the **NHS \"Find an optician\"** directory to search by postcode for local practices, including those offering free NHS-funded sight tests if you're eligible.\n* **High-street chains & independents:** Chains like **Specsavers** (which has over 100 locations across London), **Boots Opticians**, and **Vision Express** have store locators on their websites, alongside many independent optometrists on local high streets.\n\nLet me know roughly which area of London you're in and I'll find some options for you!",
+                "thoughtSignature": "ErAICq0IAVjVB3sx1zG6rgbJlxm7EBqnkW3am7TbwjW+ORCAzHICps1ZYdgMcdDBEFXM7clQiOn970xJW236ygZKM2hqYySYi1d6bqM0HdRi2KPYK6G9NzuBdt8/AzHTn7iiU0jGp7ePe/1A2+ZEWp3LIPtbFyI/yL/fXVA2k2Uubiey3bYkYWv6Ro8S5kDlZ7Q7tQy9iReK7MY9K0wKwt2TXyZP+8IAN3GHzxspKv/KtxAAveD/5V6Cmzm8KCzA+N0vSAl2osTORqP7mu/o1GUF625aY0A1wmrUJEfoePa0b5ej7S1wvsfDn/+u4C/QXg0lu1D9IbnTSSOe6+uQI6FgFyfC5h7J2l2NQVepwt1muSB9o2/Y7ajv5Hxb0tX19xRKDc8/rd9b8gZTL92xa/ZJ6unJtidDSf9KeoP6ia+1uyQmzLtTF5wf8bapPAzLJR6qazulL6HjAqg3EiEVuWA5334GrGSy32RCTWmORyBYY91Cn19pcj75W5mZC1wCgGu4LtnSnlncTB1n4+iHICO7O7+dayXXVvyc/Plod3yTJBWJC2vqap0MEu/DVfzjzjRZt/3OLjkqM70Ky4AE7RlvMqcKc9ot+CRHkQ4JwdebTEfaD04ozKHfGxPvLYN28jQUoo0PT/juCMkZzPvsuVYdO3/edTe8gI34eP5aYC0v4p4z12dTCw+YURNwduJwLom+WKzFVGMAoXidMOrCersDaHWLI9BU6HKmOakmjKmgXPs4yDCpUXZELp6nPFUM9UqCWF3BSGR2vjVz/BdkrqUeNMzNhVWHrf8p4JQwjGixe57A+EXUVuB4b7+he4N+Fq/ZxIY/GQ1x1T/+3azBo4uUKEiDjOpqm6bxC8PQmUf8OAIi1qqdWYmXBclhDcAOkF+0+Az1JfOBmU4QnjU7rFAZtf+8cXb0oryND5AZbArR3liN7cEuF7QzjCBRyyIvH7TMbydMrZiinqGQCO61QQp4f+/NZUqNlLlO2OJuV3fgjxZBFKP54BeaScog6x2TvZnWBoGxuBbKKB5JupXVPc8iPmG9jiBoasHpvD9Wz0GfpbAViryqsMG657+L6MmfXMG8fo5Ezll4MZ63CQVQHnvVcS6derBBoXVOmirsU+vscbTczX41r//QY8c4cPWk8K5Eawt1XHpVSYkbR7CAbhUTXQI/7BEtcRibCQlzpwj8W/KU176+qdWcpk+0v8v4BbDGf/LCAV8gKJCy6YkeC/xMasEU/WRCCfwc/PQSx/p7Tj45Ewt0+Y/ELtq6CDbvPL7GjFRIjNdzK/qoH6deNc8grHK8LGIJ4gwV3zbmNZ7vuXzODE13bbPan3cbZKnHHSzhLNxXILN2DU39qyEmOxQ67AFpLsmIkZPjl8/y7kCErklt258XRid6dP2KP4F9kV6h6wGeWdMJ8wmfLK6JhOp2DA=="
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=NHS+find+an+optician+London&client=app-vertex-grounding&safesearch=active\">NHS find an optician London</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESOjtpwOFV_RVp0D5n4pVcIvr2Hbe-90LE8wgj47crfEpV3eoCb6aU9G1V96eBAmme36V6bkYW-gttxO7Wl25Z1pvAw_2T6EtlzrPa3Msrfjfpb1Ykae6K9xzGL6VD9f8=",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi5AJBYDgld5GmCT8Cr0mTILYLqeoC9operQjyVwboVtzTPngu_JPLSV-CBdEiq5mPGkVC5knWnJmRSMTaEWyKqSjTUHkxD1FshPSV0PJwC3bOzBPz9AX1530xuPrfe8vzyVDcWuJq7qf6nhVqnl6mal0t",
+                  "title": "nwlondonicb.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxVdoxqYWwJa_zNomVFleDS6i60zo2gUV16GOBciB4IgQusZUlpObKG5i6ZnbmcPJEZ51Vj7VZTNB2DERRx0Fz_1Xtd3xhvd8Fr5XLEXlUC-t7-xQlRQz8AnhgcNLY5APVi_l_ErGoIFWTegdESvWubZ6VA3lLigFdvLNslkJ3ItjcsX-bJxWg",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpHCA1igZq9BXP3B0S-dBmxSYA7H35p5iOQ9qAOmAggSzO_4980pNR7qe9LYjbYKyrq7iArV5I6scXw4rBTYdh6tHqhQFpFZ8jEPHEwoOTrKnIn1ZiENGD8_T0Qs4F1y722zGCOng=",
+                  "title": "specsavers.co.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 355,
+                  "endIndex": 539,
+                  "text": "**NHS website:** You can use the **NHS \"Find an optician\"** directory to search by postcode for local practices, including those offering free NHS-funded sight tests if you're eligible"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 543,
+                  "endIndex": 653,
+                  "text": "**High-street chains & independents:** Chains like **Specsavers** (which has over 100 locations across London)"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "NHS find an optician London"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "A_gaa8LVM_u34t4PzuTZqQs",
+      "usageMetadata": {
+        "promptTokenCount": 237,
+        "candidatesTokenCount": 260,
+        "totalTokenCount": 1007,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 237
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 260
+          }
+        ],
+        "thoughtsTokenCount": 510,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

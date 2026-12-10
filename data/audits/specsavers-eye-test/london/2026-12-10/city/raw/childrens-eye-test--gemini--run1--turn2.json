@@ -1,0 +1,277 @@
+{
+  "answerId": "childrens-eye-test--gemini--run1",
+  "questionId": "childrens-eye-test",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:06:59+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "For most families, the best choice comes down to whether this is a **routine check-up** or if you’ve already noticed **a potential problem**.\n\nHere is how to pick the right one:\n\n### 1. For a routine check-up (No obvious symptoms)\n**Pick: Specsavers, Asda Opticians, or a well-reviewed local NHS independent optician.**\n\n* **Best for convenience: Specsavers**  \n  With over 100 branches across London, Specsavers is the easiest all-rounder for fast online booking and weekend slots. Their optometrists regularly test children of all ages, and if your child needs glasses, selected kids' ranges are free with an NHS optical voucher—and they frequently run offers for a complimentary spare pair.\n* **Best for keeping costs at £0 if glasses are needed: Asda Opticians**  \n  If there's an Asda store with an opticians near you, it is hard to beat on value. Alongside free NHS eye tests and free selected children's frames (including popular character styles), Asda includes **thinner lenses, scratch-resistant coatings, and anti-reflective coatings at no extra charge**—add-ons that often cost extra elsewhere.\n* **Best for under-4s, shy kids, or sensory/additional needs: A local NHS independent optician**  \n  High-street chains can feel busy and rushed. A smaller neighbourhood optician (found using the NHS \"Find an optician\" tool) usually offers quieter waiting rooms, slightly longer appointment slots, and the chance to see the exact same optometrist every year. Just double-check when booking that they accept NHS appointments for children.\n\n*(Tip: Regardless of where you get the eye test done, you aren't locked into buying glasses there—you can take your child's prescription and NHS voucher to any optician you prefer.)*\n\n---\n\n### 2. If you've noticed a specific concern\n**Pick: Your GP / an optician for an NHS hospital referral, OR Moorfields Private.**\n\nIf your child has an eye that turns inward or outward (a squint), a drooping eyelid, failed their school vision screening, or is struggling significantly with vision at a very young age, a routine high-street check is mostly a stepping stone to a hospital specialist.\n\n* **Best free route: NHS Referral to the Richard Desmond Children's Eye Centre (Moorfields)**  \n  Ask your GP or a high-street optician to refer you to an NHS paediatric eye clinic. In London, Moorfields' **Richard Desmond Children's Eye Centre** (near Old Street) is dedicated exclusively to children's eye conditions, with child-friendly spaces and specialist orthoptists and ophthalmologists.\n* **Best private route (if you want to skip NHS waiting lists): Moorfields Private**  \n  If you have private medical insurance or are happy to self-pay for a consultant appointment, **Moorfields Private** (also operating out of the Richard Desmond Children's Eye Centre) gives you direct access to world-leading paediatric eye specialists in a purpose-built children's setting.\n* **Important warning:** If you have noticed a **white reflex in photographs** (where one pupil looks white instead of red/black in a flash photo), don't wait for a routine optician booking—seek medical attention immediately via your GP, NHS 111, or a specialist eye A&E (such as the paediatric A&E at Moorfields).\n\n---\n\n### Still deciding?\nIf you're comfortable sharing **your child's approximate age**, **which part of London you're in**, and **whether you've noticed any specific signs** (like squinting, headaches, or sitting close to the TV), I can tell you the single best type of appointment to book first.",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/glasses/childrens-glasses/buyers-guide",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://corporate.asda.com/newsroom/2025/28/08/back-to-school-rush-many-children-missing-out-on-vital-first-eye-test",
+        "domain": "corporate.asda.com",
+        "title": "asda.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.magicfreebiesuk.co.uk/free-stuff/free-kids-prescription-glasses-at-asda-opticians",
+        "domain": "magicfreebiesuk.co.uk",
+        "title": "magicfreebiesuk.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.moorfields.nhs.uk/locations/moorfields-richard-desmond-childrens-eye-centre",
+        "domain": "moorfields.nhs.uk",
+        "title": "moorfields.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.moorfields.nhs.uk/private/locations/moorfields-private-at-richard-desmond-childrens-eye-centre",
+        "domain": "moorfields.nhs.uk",
+        "title": "moorfields.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://features.diplomatmagazine.com/introducing-moorfields-private/",
+        "domain": "features.diplomatmagazine.com",
+        "title": "diplomatmagazine.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/eye-test/childrens-eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Moorfields Private children eye clinic Richard Desmond",
+      "Specsavers NHS children eye test free glasses spare pair UK",
+      "Asda opticians NHS children glasses free lenses"
+    ],
+    "usage": {
+      "inputTokens": 3034,
+      "outputTokens": 2782,
+      "reasoningTokens": 1867,
+      "searchCalls": 3,
+      "costUsd": 0.067416,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "My child needs their eyes checked. Where can I book a children's eye test in London?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "In London, where you book depends on whether your child needs a **routine check-up** or has **specific eye symptoms** requiring a specialist. \n\nFor routine checks, **NHS sight tests are free** for all children under 16 (and young people aged 16–18 in full-time education). You do not need a GP referral, and children do not need to be able to read or speak to have their eyes tested.\n\n### 1. Routine Eye Tests (Free via the NHS)\nFor a standard check-up, you can book directly online or by phone at any NHS-registered optician across London:\n\n* **Find your nearest practice:** Use the **Find an optician** tool on the official **NHS website (nhs.uk)** and enter your London postcode to view local clinics offering free NHS sight tests.\n* **High-street opticians:** Major chains have branches across London and accept online bookings for children's NHS appointments. Options include:\n  * **Specsavers** (over 100 London branches)\n  * **Boots Opticians**\n  * **M&S Opticians**\n  * **Asda Opticians**\n  * **Leightons**\n  * **David Clulow**\n  *(Note: If your child needs glasses, they will also receive an NHS optical voucher, which covers the full cost of selected children's ranges at most chains.)*\n* **Independent opticians:** Many local independent practices also carry out free NHS tests for children. However, some central London independents operate purely privately (for example, **Kensington Eye Centre** in W8, which offers private appointments, myopia management, and behavioural optometry) or charge for enhanced scans, so confirm whether an appointment is NHS-funded when booking.\n\n### 2. Specialist Paediatric Eye Clinics (For Specific Concerns)\nIf your child has a visible squint (eye turn), a drooping eyelid, failed a school vision screening, was born prematurely, or has a family history of childhood eye conditions, a specialist paediatric eye assessment is recommended:\n\n* **NHS Hospital Clinics (via referral):** Book a standard appointment with your GP or a high-street optometrist first; if needed, they will refer your child to an NHS hospital paediatric ophthalmology clinic (such as **St Mary's Hospital** in Paddington or **Moorfields Eye Hospital**).\n* **Private Paediatric Clinics (self-pay or insured):** If you prefer to book directly with a consultant paediatric ophthalmologist without waiting for a GP referral, Central and North London options include:\n  * **Moorfields Private** (Bath Street, EC1V)\n  * **The Portland Hospital** (Great Portland Street, W1W)\n  * **Hospital of St John & St Elizabeth** – Private Children's Eye Clinic (St John's Wood, NW8)\n  * **Harley Street clinics** (such as **The Harley Street Eye Centre** or **Eye Clinic London**)\n\n### 3. Urgent Problems & Additional Support\n* **Urgent eye issues:** If your child develops sudden pain, injury, severe redness, or sudden vision changes, call your local optician for an urgent appointment (many participate in the NHS Minor/Urgent Eye Care service), call **NHS 111**, or visit a specialist emergency eye department such as the **Western Eye Hospital** (which runs a 24-hour emergency eye service; check with your GP or NHS 111 first if possible).\n* **Special Educational Needs (SEND):** Participating special educational schools across London offer an **NHS In-School Sight Testing Service**. If your child attends a special school, ask the school office if they take part.\n\n**Tip:** When booking, let the clinic know your child's age—especially if they are under 5—so they can allow time for age-appropriate, picture- or light-based testing.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Which one should I pick, and why?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "For most families, the best choice comes down to whether this is a **routine check-up** or if you’ve already noticed **a potential problem**.\n\nHere is how to pick the right one:\n\n### 1. For a routine check-up (No obvious symptoms)\n**Pick: Specsavers, Asda Opticians, or a well-reviewed local NHS independent optician.**\n\n* **Best for convenience: Specsavers**  \n  With over 100 branches across London, Specsavers is the easiest all-rounder for fast online booking and weekend slots. Their optometrists regularly test children of all ages, and if your child needs glasses, selected kids' ranges are free with an NHS optical voucher—and they frequently run offers for a complimentary spare pair.\n* **Best for keeping costs at £0 if glasses are needed: Asda Opticians**  \n  If there's an Asda store with an opticians near you, it is hard to beat on value. Alongside free NHS eye tests and free selected children's frames (including popular character styles), Asda includes **thinner lenses, scratch-resistant coatings, and anti-reflective coatings at no extra charge**—add-ons that often cost extra elsewhere.\n* **Best for under-4s, shy kids, or sensory/additional needs: A local NHS independent optician**  \n  High-street chains can feel busy and rushed. A smaller neighbourhood optician (found using the NHS \"Find an optician\" tool) usually offers quieter waiting rooms, slightly longer appointment slots, and the chance to see the exact same optometrist every year. Just double-check when booking that they accept NHS appointments for children.\n\n*(Tip: Regardless of where you get the eye test done, you aren't locked into buying glasses there—you can take your child's prescription and NHS voucher to any optician you prefer.)*\n\n---\n\n### 2. If you've noticed a specific concern\n**Pick: Your GP / an optician for an NHS hospital referral, OR Moorfields Private.**\n\nIf your child has an eye that turns inward or outward (a squint), a drooping eyelid, failed their school vision screening, or is struggling significantly with vision at a very young age, a routine high-street check is mostly a stepping stone to a hospital specialist.\n\n* **Best free route: NHS Referral to the Richard Desmond Children's Eye Centre (Moorfields)**  \n  Ask your GP or a high-street optician to refer you to an NHS paediatric eye clinic. In London, Moorfields' **Richard Desmond Children's Eye Centre** (near Old Street) is dedicated exclusively to children's eye conditions, with child-friendly spaces and specialist orthoptists and ophthalmologists.\n* **Best private route (if you want to skip NHS waiting lists): Moorfields Private**  \n  If you have private medical insurance or are happy to self-pay for a consultant appointment, **Moorfields Private** (also operating out of the Richard Desmond Children's Eye Centre) gives you direct access to world-leading paediatric eye specialists in a purpose-built children's setting.\n* **Important warning:** If you have noticed a **white reflex in photographs** (where one pupil looks white instead of red/black in a flash photo), don't wait for a routine optician booking—seek medical attention immediately via your GP, NHS 111, or a specialist eye A&E (such as the paediatric A&E at Moorfields).\n\n---\n\n### Still deciding?\nIf you're comfortable sharing **your child's approximate age**, **which part of London you're in**, and **whether you've noticed any specific signs** (like squinting, headaches, or sitting close to the TV), I can tell you the single best type of appointment to book first.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:06:58 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=18877",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "For most families, the best choice comes down to whether this is a **routine check-up** or if you’ve already noticed **a potential problem**.\n\nHere is how to pick the right one:\n\n### 1. For a routine check-up (No obvious symptoms)\n**Pick: Specsavers, Asda Opticians, or a well-reviewed local NHS independent optician.**\n\n* **Best for convenience: Specsavers**  \n  With over 100 branches across London, Specsavers is the easiest all-rounder for fast online booking and weekend slots. Their optometrists regularly test children of all ages, and if your child needs glasses, selected kids' ranges are free with an NHS optical voucher—and they frequently run offers for a complimentary spare pair.\n* **Best for keeping costs at £0 if glasses are needed: Asda Opticians**  \n  If there's an Asda store with an opticians near you, it is hard to beat on value. Alongside free NHS eye tests and free selected children's frames (including popular character styles), Asda includes **thinner lenses, scratch-resistant coatings, and anti-reflective coatings at no extra charge**—add-ons that often cost extra elsewhere.\n* **Best for under-4s, shy kids, or sensory/additional needs: A local NHS independent optician**  \n  High-street chains can feel busy and rushed. A smaller neighbourhood optician (found using the NHS \"Find an optician\" tool) usually offers quieter waiting rooms, slightly longer appointment slots, and the chance to see the exact same optometrist every year. Just double-check when booking that they accept NHS appointments for children.\n\n*(Tip: Regardless of where you get the eye test done, you aren't locked into buying glasses there—you can take your child's prescription and NHS voucher to any optician you prefer.)*\n\n---\n\n### 2. If you've noticed a specific concern\n**Pick: Your GP / an optician for an NHS hospital referral, OR Moorfields Private.**\n\nIf your child has an eye that turns inward or outward (a squint), a drooping eyelid, failed their school vision screening, or is struggling significantly with vision at a very young age, a routine high-street check is mostly a stepping stone to a hospital specialist.\n\n* **Best free route: NHS Referral to the Richard Desmond Children's Eye Centre (Moorfields)**  \n  Ask your GP or a high-street optician to refer you to an NHS paediatric eye clinic. In London, Moorfields' **Richard Desmond Children's Eye Centre** (near Old Street) is dedicated exclusively to children's eye conditions, with child-friendly spaces and specialist orthoptists and ophthalmologists.\n* **Best private route (if you want to skip NHS waiting lists): Moorfields Private**  \n  If you have private medical insurance or are happy to self-pay for a consultant appointment, **Moorfields Private** (also operating out of the Richard Desmond Children's Eye Centre) gives you direct access to world-leading paediatric eye specialists in a purpose-built children's setting.\n* **Important warning:** If you have noticed a **white reflex in photographs** (where one pupil looks white instead of red/black in a flash photo), don't wait for a routine optician booking—seek medical attention immediately via your GP, NHS 111, or a specialist eye A&E (such as the paediatric A&E at Moorfields).\n\n---\n\n### Still deciding?\nIf you're comfortable sharing **your child's approximate age**, **which part of London you're in**, and **whether you've noticed any specific signs** (like squinting, headaches, or sitting close to the TV), I can tell you the single best type of appointment to book first.",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Moorfields+Private+children+eye+clinic+Richard+Desmond&client=app-vertex-grounding&safesearch=active\">Moorfields Private children eye clinic Richard Desmond</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Specsavers+NHS+children+eye+test+free+glasses+spare+pair+UK&client=app-vertex-grounding&safesearch=active\">Specsavers NHS children eye test free glasses spare pair UK</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Asda+opticians+NHS+children+glasses+free+lenses&client=app-vertex-grounding&safesearch=active\">Asda opticians NHS children glasses free lenses</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYSARdbB45jL3mS8F2t3I5z8JNpDYxbyHllSeeoNWGJEyvAcdd3Ze_mg-1Rd3q1ErpDOAqYQLGAlSmz9vNjZhrs2BmiwnCnlaDgO94mRTUGC8LW2EnFpi8L86RDe1FRQKpUk0vn3Gl2JtQWJ-69JVWoX8sxAlmRV-C",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWjgF1Om20Gb2PN5CzGBdwuMPnMOWgCTaWEENTyrSNsVE-4EYx4OR1sPkZT9YyvKagn5Hnj7Vc3tL_0_3MegIT2OzUh6yROa3vXiujqxaIXULwESC4XNhyMPETz3urQCF8-npxZeIpPcK9uZy8DEiqtUzX_dOe78Cahv_gFfeaMgecp9e2LiIG5sC5czQtrRNuF4-q5UXFxeC7Ut-w2lSPBDxF7v21EuVbAA==",
+                  "title": "asda.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPx57LMpAc2QylLFcBfjFcaDFG91FUklJrbtY45DKwUiTa-nnSmGPhanGEy1LAIDagxwzMwPFuLhjXlW7vNc-utZAJvJgKhMtkfKWU3FZJEKeoWm1pRxU5jp4YwWsSnVFSAFOCOrAyrpXARBoOZZJWGX9sHUODeRfdjwmjv_oWRy9kjvia_GsOSNZohdPmirMCxgo=",
+                  "title": "magicfreebiesuk.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2Act9IJDq6ga0w8YE51vSdCKlXBI1_T8Ytydw6JKIbY95WoTiiVvZk2cxlB2mXOfcdFCoqBerOJu3Cgk0V-78zKSh55jzwmzYYjBfgdScUP06VsYhzjsMoffNH5o7oH_G-kGFdPbd9uyAaFO1J1JoDCKC9bQumHgx2AZB-eLXz_5Hp-cak1qgPiyPAmE=",
+                  "title": "moorfields.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9_ug6zUXrAVhlC9aHzsnZ_zSX7zHND0pMG-UCabfVcp4jd32bxpHIozZers85l4CN-aGr4siS_fUYED8I5gpk3Ckt62cQ62QNvgroZ-rIeQYQvBXyC7LfhGUfa7R-0Z8752K1wOg1zu0YPbt3dywXbrmm9H7t05Od2VZG1lkIUenQNG8ELE9kdoRX2hpyremyDQfuYhCtybkt-l0XfJn_",
+                  "title": "moorfields.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdHvU2m9doTHtOKMjm6arEi6Wf7K4dI9CjjZdhKFwLSGhfvkiZliAM-phM1ciiQ8STMofyq4C7haePECPG87ycD0npF0m8PJTk8vXQQ9xY0HXfcpgQJQN-3dJzr4kyU2qo065Zd95hIj7Mn1xSp7rJGhsMq6FZD_YQ6N0=",
+                  "title": "diplomatmagazine.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrBTpHH53HyACCXX_49heohpX9v-DT_SCUM5ITgbWNZCl_UahCNDDDhOamLC1ctpRTmxf4QGjBaurOeJuFCLD3ru-lWg743MEyXHMNC0UQvJYDqiJdbaUKzOcS9vXRRtdeu8aHxLtYxhJo1b4osA==",
+                  "title": "specsavers.co.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 485,
+                  "endIndex": 696,
+                  "text": "Their optometrists regularly test children of all ages, and if your child needs glasses, selected kids' ranges are free with an NHS optical voucher—and they frequently run offers for a complimentary spare pair"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 858,
+                  "endIndex": 1112,
+                  "text": "Alongside free NHS eye tests and free selected children's frames (including popular character styles), Asda includes **thinner lenses, scratch-resistant coatings, and anti-reflective coatings at no extra charge**—add-ons that often cost extra elsewhere"
+                },
+                "groundingChunkIndices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2325,
+                  "endIndex": 2537,
+                  "text": "In London, Moorfields' **Richard Desmond Children's Eye Centre** (near Old Street) is dedicated exclusively to children's eye conditions, with child-friendly spaces and specialist orthoptists and ophthalmologists"
+                },
+                "groundingChunkIndices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2628,
+                  "endIndex": 2915,
+                  "text": "If you have private medical insurance or are happy to self-pay for a consultant appointment, **Moorfields Private** (also operating out of the Richard Desmond Children's Eye Centre) gives you direct access to world-leading paediatric eye specialists in a purpose-built children's setting"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2919,
+                  "endIndex": 3232,
+                  "text": "**Important warning:** If you have noticed a **white reflex in photographs** (where one pupil looks white instead of red/black in a flash photo), don't wait for a routine optician booking—seek medical attention immediately via your GP, NHS 111, or a specialist eye A&E (such as the paediatric A&E at Moorfields)"
+                },
+                "groundingChunkIndices": [
+                  6,
+                  5
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "Moorfields Private children eye clinic Richard Desmond",
+              "Specsavers NHS children eye test free glasses spare pair UK",
+              "Asda opticians NHS children glasses free lenses"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "QPgaa__aDrnJjuMP2O7mmAQ",
+      "usageMetadata": {
+        "promptTokenCount": 3034,
+        "candidatesTokenCount": 915,
+        "totalTokenCount": 5816,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3034
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 915
+          }
+        ],
+        "thoughtsTokenCount": 1867,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

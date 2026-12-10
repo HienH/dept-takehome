@@ -1,0 +1,124 @@
+{
+  "answerId": "emergency-eye-test--gemini--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:30+00:00",
+  "usage": {
+    "inputTokens": 3146,
+    "outputTokens": 2356,
+    "reasoningTokens": 1296,
+    "searchCalls": 0,
+    "costUsd": 0.029852,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "St Thomas’",
+        "Whipps Cross",
+        "NHS 111",
+        "Moorfields Eye Hospital A&E",
+        "Western Eye Hospital A&E",
+        "St Mary’s Hospital",
+        "Charing Cross Hospital",
+        "St George’s",
+        "King’s"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "high-street opticians and daytime hospital eye clinics (such as those at St Thomas’ or Whipps Cross) are generally closed in the evening",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Moorfields Eye Hospital A&E (Central London – Open 24/7)",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Dedicated 24-hour walk-in A&E strictly for urgent, sight-threatening eye emergencies.",
+          "kind": "service",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Evening triage options (open until 9:00 PM tonight)",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "call the Moorfields Direct nurse-led helpline on 020 7566 2345 (open Mon–Fri until 9:00 PM)",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "access their Attend Anywhere emergency video consultation via moorfields.nhs.uk (open daily until 9:00 PM)",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Video triage cannot examine your eye physically",
+          "kind": "service",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Western Eye Hospital A&E (West/Central London – Open until 8:30 PM)",
+          "kind": "hours",
+          "business": "Western Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open daily 8:00 AM – 8:30 PM.",
+          "kind": "hours",
+          "business": "Western Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "doors can close before 8:30 PM if they reach capacity (though a clinician triages at the entrance until 8:30 PM)",
+          "kind": "hours",
+          "business": "Western Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "After 8:30 PM, patients in West London are directed to the main A&E at St Mary’s Hospital (Praed Street) or Charing Cross Hospital, where an on-call ophthalmologist covers urgent cases.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "111.nhs.uk (available 24/7)",
+          "kind": "hours",
+          "business": "NHS 111",
+          "aboutBrand": false
+        },
+        {
+          "text": "They can assess your symptoms immediately and direct you to the nearest general hospital A&E (such as St George’s, King’s, St Thomas’, or Whipps Cross) that has an on-call eye specialist overnight.",
+          "kind": "service",
+          "business": "NHS 111",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Moorfields Eye Hospital A&E",
+      "pickIsBrand": false,
+      "reasons": [
+        "open 24/7, so no risk of hitting a closing time",
+        "dedicated eye hospital with specialist ophthalmologists and equipment on site all night",
+        "nurse helpline until 9:00 PM can assess whether you need to come in"
+      ]
+    }
+  }
+}

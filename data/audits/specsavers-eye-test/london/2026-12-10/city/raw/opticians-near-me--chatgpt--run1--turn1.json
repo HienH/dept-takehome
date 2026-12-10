@@ -1,0 +1,403 @@
+{
+  "answerId": "opticians-near-me--chatgpt--run1",
+  "questionId": "opticians-near-me",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:07:59+00:00",
+  "prompt": "What are some good opticians in London where I can book an appointment?",
+  "attempts": 1,
+  "reply": {
+    "text": "Here are a few options, depending on what you’re looking for:\n\n- **Drury Porter Eyecare — Russell Square/Bloomsbury:** Independent practice offering routine eye exams as well as services such as contact lens fitting, dry-eye care and advanced testing. Their site has a **“Book an eye test”** option. ([druryportereyecare.co.uk](https://druryportereyecare.co.uk/?utm_source=openai))\n- **Roger Pope & Partners — Marylebone (W1):** Independent practice focused on personal service and carefully fitted glasses. **Appointments are required**; you can book an exam through its website. ([rogerpope.com](https://rogerpope.com/))\n- **Kensington Eye Centre — Kensington (W8):** Independent opticians offering eye exams with a 3D OCT retinal scan, plus dry-eye and contact-lens services. You can request an appointment online or call **020 7937 8282**. ([kensingtoneyecentre.co.uk](https://kensingtoneyecentre.co.uk/))\n- **Specsavers — many London locations:** A convenient option if you want plenty of branches to choose from; its London page lists stores including Holborn, Liverpool Street, Victoria and Russell Square, with online appointment booking. ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-london))\n\nIf you tell me which part of London you’re in—and whether you need a routine eye test or something specific—I can narrow the list down.",
+    "citations": [
+      {
+        "url": "https://druryportereyecare.co.uk/?utm_source=openai",
+        "domain": "druryportereyecare.co.uk",
+        "title": "Drury Porter Eyecare | Russell Square Independent Opticians",
+        "resolved": true
+      },
+      {
+        "url": "https://rogerpope.com/",
+        "domain": "rogerpope.com",
+        "title": "Independent Opticians London W1 | Roger Pope & Partners",
+        "resolved": true
+      },
+      {
+        "url": "https://kensingtoneyecentre.co.uk/",
+        "domain": "kensingtoneyecentre.co.uk",
+        "title": "Kensington Eye Centre | Independent Opticians, Kensington W8",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/opticians-in-london",
+        "domain": "specsavers.co.uk",
+        "title": "Find an opticians in London | Specsavers UK",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "London opticians book eye test official booking London branches independent opticians",
+      "London optician book appointment official site eye test London"
+    ],
+    "usage": {
+      "inputTokens": 20977,
+      "outputTokens": 792,
+      "reasoningTokens": 485,
+      "searchCalls": 1,
+      "costUsd": 0.012105285,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0200d32e91fc2dad006b1af8848edc87d0b73516f87fc1d4eb"
+    },
+    "raw": {
+      "id": "resp_0200d32e91fc2dad006b1af8848edc87d0b73516f87fc1d4eb",
+      "object": "response",
+      "created_at": 1796929668,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929678,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0200d32e91fc2dad006b1af885502087d0b73941ba440bd4d5",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGviQA7NAKd0knihEMr2Idv7n_uitOiqayl8iAYGueFsHAGNFmNVle2ATmaTTC3HP4zb5xQ5pAx-bzimAb5am6OoERtLNQHWdeGoAzAtdUyYtXuNF909y8c877semeQJjnF2GgyL_1Nn6uonJCIC_QtPMfqVHfNw45f9qKElO1HJdE_zBkWEUwL-jbaIm7z3jJdPFD7ec_a6YrG5Y3d762lig9E8sK5HLhEvuFYPSqJdqVD9oLMWuygD3RwDE8gsj312boJfGAV61XKp52TeeOXmOSK7e0HzxtQ3FzFCAX9W_F7od1ybcmcVIsFLeznsbJOjb1EEILVKLxlzLKQ4NLGDT8VhXgBpvKcZYzPDt8PZrbz4iNBJ3AMRDvPpZNJlbRCLNu53rHAzOKcq8zuolr3a-reiflQh4iljTIWa1X2ftWKmVmWeOFPRCgcXsXgYAFY4dkjTGWC7HOZ5D-ChkC_7PvtkwrNFThJ80N6Cwci3hfHHIkOYlNHqY9tIZkzAAXuRUBxUlGv3hXiEnA5y2Zk141CF3F2uRNcoXfmgKeZGuJyUArBI1GGPNNv5U89Gqt9PBiKgi5Z8tGeKPQGZyLOM2zctii3iJSrcKHU3lWwm-fWXtZaDRj6EmjxfcPD_rTRNtgnkzqu0bVkfqHcZSaVYV0SjsTLX3TY8ZUACNeHapZrqmD_nQ-uzYqGwLouEtKBQpG5va-XEIr2M8okMC0V2pEOHADYCA53D0BzH5sXOh4yaQ3uB2JFk5hHSN48j7reKb0hbDQpjniKc6xuLonM876f_LrZ-vEkoOyHzuAWm1e57IUZ4Cz3GF5NtPnzAlp1wDTDK6WW3mD7jKMzn98NlUdl2bKetjfcCZaHn0SO_B5fzeOML0lj5F1xTJooYq8hmHv78ZMQM40t8Pa9asapsppdOZj6MHoXxUS2Ry4SveVPi6LpE-EdhWd69O4wHLxDPBPlRm-E76L2nEULJ2ciV6zgEXZjn16T6FOyodZgVPNF-QAElbCnQL6C6mwhPv4ZaRU3TJiY3hmqCFNElynRGf-3hZbhKZkJrw4AhZFwLfv8byXNeLc3GKyAa0FhBJtb53IUac7wZ41OEQGV-3Oc4VLfnknPhjGfXVxepW9NMPMTN2oOat3kUH_hWeiiWTNteFe5F3ySO9C8OLxU-2-uI-3KCFNIGdHhlFSAx4PunEC7ztfOQoKZmshcwwKyq41t9GZwZwFPl9wrMPyBSQ2a7FFMjwiWSqmoqelnkN6MZ5JkoXeTXxkaOj7XvW5rMkCV-WBH5LeaPz6dKSEkRDisE8uFATRO0CrX5u8rdoqVioHRQY-lE3fsCdgBDnHfOlxhxsAsV-8qxM0ZUYf_ytxnIwEd1HhHpe2jBITcIbFJjy0tWxtO4SUTdmkiNetWcAHXqfXNtFs9QlsjncpauBCbebw5Xo1DoSN-XCXSE0SOSgjO9S_hxZphwt3YISMP7wgWJ1PJhp7qW5sPyC5LH-jjQXzr-u7szsetQBh7jPvMrPwX11EPDZwYm8KFnmfBOQEsXXGVXxt4hBS3BcbjCKsAsJE2JOYxrbqKz1DniCl5hzJTBs7PWWhDDtxHOj0WZGgW1qIfbUWcc1a7Ag6JblmJrMJApIZRIEcO16TRGCVd72gH2Mxyu2gpZqqZWjT1CgwqzSocYr26UqN3NQBodjOf_5WevZ7h5Qrj1VDBwaq8IEpv4Zj9C2_Hi0HxSkkZh3O6PyE7o6y-l_77W3yFoCKz31glScIiWhfMyto7GLcCRzlia6FiJvwrsIkhCBx4oTuLg55fwDE1Hbk1Fga72T7Oxgi1T3RryDAqHjDui0mzHiRtj2RMDC-DDO7x9sy62SBTpHjJeg4R3NMvnYbp0q1wRBBlspAes-6O0-cVJ0eazrcuVOn8g30sSbAwleQxI7LUapK8V6UxDH7MKryg3P_k8_9iSKTRxIq5EyHNyX1celRl5eJ2iYS3A5gN5ZPnLUzjhe7YZNcrnQ2rS0fkwp4-ixmAtzFgn-ez3QlBFf9tvQJiurGD5Nq78Nyw1l5vq4K8eI51m_SGx5QDhD7CTLlqXPmvre1CcGMLUgqipsHGfnqJEs4rZlG8xHWe6x6WaAoRGx3Ab-VBrZh9hE8sI6YMiysii5w_deqkXlr5mdlVPzGLZ5tVOvjilWGxjVuvwaf69HZKmbmGXO999MdJg5WQ4IC55r4qmGHPlCbQUCJDfLopc3uLoNGdp3Rw1lpbCR59lBn708tYDIzzfocr_zU6qALjXgxTRTIqMKiLC8Yl5CdUqmLaUMne4kG3K8ehO-BGEQxy28WnjJlfDXThzY6bmAGboIHEdxLsMEo86wFsq3QcxVLBrO3N6Hejh9rWgYWQE9D8TKm3Df0o4zM05Moh6y-GhuGNEdfxIM5YGBgcXkyORI6OPT0JUqnEVaidiVJ42IxRfQ95JR-8GWZ0fTuThPOGV9KjHuMkKs52obVqmucuQ1J2JRHFKejdvenNnSiKh7acH9gsRU6EB_iK_vIZTaj5TJUxl_m9KQ1dxaVSaj1GTa_w8ssxZcURKHhLX_1FgXOo4Mk4DDcmwTQnJlY7aD7npmxlLC4JyLYCXRWnevvw0Q_R8qO5b4IX8WMg4AjV5SUXZ4IURzEhtJi_VyDGPy2FdaiQKJ6fKYRkEIN7DLrXeS8ZjZU4_4BAzhLqmnFWnVE9Qk5dwccqlOsaVSBan1JANNxYrZOPGhT9rQ-svmeINKsZ5GIwwVKqCwnHTP6CyNKXbyW7HHWmu32apOzvfVr1blXaLd8DQ0jlOE6ZBd54_EUzR3MYGhxAZzZu9LcXjF4jeOd7gzsA8nYj3Wbbw1oowi2TRS2DDWAd8mcwERPSm3Q5VgJ7-oXcq3g3PNXof7rw-kabtj--NNC3BzcANa41tGwbD6wlktyuRukS37tRbGeGUkU-3_hSvuXdUqDWcnaNMq2fitFmmAG99LvQRbZTBpV0vIqvPJo9wl4MSYPaCBs0x-VHmRBLdyMshN8VL2T_qVxBYQMMMCX4Gp_ktHhYfVhHvZ6gI03IxcwaSajRY=",
+          "summary": []
+        },
+        {
+          "id": "ws_0200d32e91fc2dad006b1af885ad7087d082e902a0f1b8d0cc",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "London opticians book eye test official booking London branches independent opticians",
+              "London optician book appointment official site eye test London"
+            ],
+            "query": "London opticians book eye test official booking London branches independent opticians",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.wallpaper.com/fashion-beauty/cutler-gross-store-design-london-regent-street"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/opticians-in-london"
+              },
+              {
+                "type": "url",
+                "url": "https://rogerpope.com/"
+              },
+              {
+                "type": "url",
+                "url": "https://druryportereyecare.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.monclondon.com/pages/eyecare"
+              },
+              {
+                "type": "url",
+                "url": "https://brahamopticians.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://brahamopticians.co.uk/faqs"
+              },
+              {
+                "type": "url",
+                "url": "https://www.uniaopticians.co.uk/book-an-appointment/"
+              },
+              {
+                "type": "url",
+                "url": "https://kensingtoneyecentre.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyelandvisioncare.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aceandtate.com/gb/stores/united-kingdom/london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aceandtate.com/se/stores/united-kingdom/london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/nelondon-loc/wp-content/uploads/sites/17/2024/08/PRJ2014-ITT-Document-2_Service-Specification.pdf#page=27"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leanderfamilypractice.co.uk/mf.ashx?ID=61b4f677-cf99-4e69-922f-48c9f37f0d40#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.harleygrove.nhs.uk/wp-content/uploads/2024/08/TH_Minor_Eye_Conditions_Service_Leaflet.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=219TIUeHHXE"
+              },
+              {
+                "type": "url",
+                "url": "https://www.americanexpress.com/content/dam/amex/uk/merchant/DavidClulowOpticiansNov23ParticipatingLocation.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://leanderfamilypractice.co.uk/mf.ashx?ID=61b4f677-cf99-4e69-922f-48c9f37f0d40#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=gDWdVVaWvjY"
+              },
+              {
+                "type": "url",
+                "url": "https://practice365.co.uk/uploads/sites/1077/2025/04/City_Hackney_MECS_Leaflet-v3-2.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1rwyrc4/anyone_know_of_optometrists_that_are/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_edouardarchipel/comments/1x5m9sx/wheres_a_good_place_to_get_an_eye_test_in_london/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/HENRYUKLifestyle/comments/1gx4st5"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1dkp3m3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/qoqmx3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/u5khj7"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_edouardarchipel/comments/1x5maba/recommendations_for_buying_prescription_glasses/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_KieranNanaPinkSEO/comments/zevygn"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_paineandhunter/comments/17ru7l4"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1ggd898"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Roger_Pope_%26_Partners"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Marratt_and_Ellis_Opticians"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/glasses/comments/1jiq5xo"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_paineandhunter/comments/18d0bss"
+              },
+              {
+                "type": "url",
+                "url": "https://www.wallpaper.com/design-interiors/cubitts-manchester-store-opening-youth-studio"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0200d32e91fc2dad006b1af888484087d0b37e7b1d789938e7",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGviQByKRa2Wg7swZcwEIqZTE68cr6jZvb7WqOBDWteF7-YriH8c6zdZJE0AEV1RmmMfI5dIiLjuNkkZqTMOsGSJvuKGKVR-roSgNQnxdYYPqxI7I_jmdGz7sHBKfV8wfx8M-3UCROuSkkJOYIFGWmB48YHjjEAvU5hhcVDk5Jo2bGurtNbmN8kIuGVbZjQ9-E6B78FQnC_O0IN2mkhrRnmaK6S_JEzTrfGFW9J8ZMH25fpqJVinuF50yNJMsEyUOvwvWNVKtQ4sFjz9j151iHBn416LMxt1YIQCiAA-_TipIUWDnm27Ij4YNXdT4vRSgteJ1_YJl2cMzfzrpapo1KZf87K9mNhAswRdAT2VKmQQkKpYpVIAAmHmOnXdnIsyOHWN-uGqKmkZxlTTgQxyvoFPDGYpSa0N10pV7GEl-KZKlSJfrxtfLIrp3l4kj61-Jk3sPoSp1MQUsgr3zoDXcdZw2Yhhc8x4ZLb-GwE2eErrCsHtDkAoTT_H0y_H8h5IAOOLzacOkrciXWUlgWF7Pu0M5p8_vGdQCoWiqnK0LMWtbKiUBLbYRaaA2eGMMBMCZkbUuo-SwljDeHbsBDvjaFXgYNck6wxrW3tqOkdGumc_DHwDnpMs3-PG1-gZZsVrQG11kExOxkP6GDU3DsdVmFQjwb3Sbs5so6Rgd8Zga0h-utman7lTWGXZiHBqiakae0crGSRT9q7kgrLsPtd5lw5IcaJ0VTmZi3CDVuNoB8r9qT5_53MUochffXWGt_6a6_gCnnW0_jehNBSyZzZt12ayuMSAe7tblf1FmYSpgsw_ESb8VyqkAB9Np0X9je5L2RkhqCulnwpnpRBl4f7JGMgzyJi2kDe9ce6v4nQoR9xLO35vSSiQLqLgaIF-yFYBR_dTFzBNR7NvaFRdDRnzkIMUKIuJqY7IoGjQfpTULsYzHCbS6EHUb_Y-z0D0kKKOBt_mqdIIbDN1A8TSTWWmfb1YQ_hygRER0eu_Z3G_QUgmQU4AvZRE7SrMM4o5Zr4QfB33q1TO2aey8H3GYBHpIRlwviZ1HY_8O8VP8NOW64RyiGtNdZkOa3l95B9__4bhi5WF7MUWE5c5aRZBw3TFSDxpMaa11eXDZnuBJtZA_fy-mKvsx4YSXm-PZhqitfuz9QLFYXdmlttd8AmbE4kqiB6Db4G1VlYSS4a60_J1Zmi94jph18KzVHeLj77kjgEeqJPHvivH5NntJ2WCn9iwy0ddoYHrGDOCw5pAO4_1UNf9baMnLz11N7KV3AHPfIJpLTyPkh3pzOx-_oXHWOhT5o5WugnentnZHz6l5yM4YLnMus2yyLPSAUQ1xXVduIgKaz9NHYXZIiWuu7zr1JEKrEm4hSyQld78yYObZbHLnzcifOh1xbteZKa7JbQuvRhLJmALmhUtsZj7CpntsX5dXT-rZnwgb0EHblK5-gQAXj4a9P9_QDI613D2xXT9m6zNoIDmcd4m7EFCQAVZl3y_aXTc9GRtDYCB7sY9Lz94Dauv18iExUiOcp1Q6yfGx39ZeVEM-WwiFDOTreBl3kKyPeWK6QqpoNo1W5jZMn0_NVmxJE23BIMueoPni4cuRT5IAKxcfYBRHffayx4VvPX3dH6q6dTtd-0hqzHIp1twPsy6YIhylBqURLdpVsO0PzsjK2P9UTI29pUYKXOs917WOmwdm6ny-BMBG8H7dbCgTTTomH1TrQZret50px6ocmNZV3xg-khWU7SX7VvGCxXGYhtf1MXKq1vLkqchcEiz-avTrJzC4BhCuMy3qNvwG6kB8bdUaxRUl_MJCFbtueB4ADepx0Iwq_laIR5yVk9ZXREdAK196SRzpezMQs6WoUAJewdTLDXeQyJJyCcaxAZCS9SqU_SU1VO-vEhg6qjSS814o12jv_sdmgdd3xk-8De0Y_kBP0yxEARPTfvvU4G_914kgDr8fdXb8uzylEumb4IUPNTPf_WS6vRj7deMAKFAtGD8cKcf3by2JCI1zo4uluN36Z52wY0FUPVbbp2uj33TVddgKrga9dsNNK-FM5HmRIoygm9z6MES-sj01nu7GvVZn2UwgwK4qe0UDSFHMYZvXX5Xaq5PkozBglpQc-C_auausJWiomM2MtFbn6f8RB2qo4Gfqfqs5GAeVHC_Pgca59BtkPGF0YPj-RQX166PJ6ZoZOKcrHDBu4ctYBLfOIrX4hpCAVGKZFLiduiNI7_gDhkkxAYwOSJUpdePYOu061imz-Sfh3CFm7V7SCy1m4hEQn9FTVYZRE6ihBsXMB5KUKc5HszKdog0th5wyUqZbWCnsdIDKMaWPsbo0vqbjYpdtOm7Y4Ec7ynjM04cqrFQIHRbyD_q4Q2FjwXogqXUo2HSgXJXBL88B0pdYL5OQ_hnQnIFRdUJY-eFulgkRhhvd29-jzlpqA-rBIisS-sBDwtvndiJWwI-3RjJdxiHVk-OUh0jT_ZcI3SKRKSrTb_6oX0CVYBsPG_GzQ0F7GoxaORrjqpkjuA17_QGe49x1AlkSnTGjMI10dFMO9CLSI8cCl2AO2W4-OD4DIFlWFYshS7YO2nJPt_BLcW0aLmdZTf346SVco-97J68vgZLr_0IPfHZiD-INnxvzPP-6ot2AnxrS51FXkymenTbF3O-wF8-RsnJSgrxzH4TAuiW9Yks13Rgf6uVrywMhMZST1H3RLM4otWQ45lpoDG5e8FQtz1fcXoIJjopSJMioCT352gM9aSTwH1DMBDbTrbGDYmealezZQ661n5r8uRWAHfgnBZYCv1AWn4pSVeo7UIPLloQopWoRVuWBmFVSQXVLhdV51CJDmL5SVFrnCc4qtEtpLLYrMLJeKb-Sq3CjgymEho3lv6YIgkisLUzBQ_5Th0DtuOagobcofH0jtHMC7VwBgHk9DvPocMt4iHotb5d4w8gsCP36D7tZjX-KdaKxzJF4jMRiZ2sgZ2pe3T2A3TBsypLWQARgkJnf9NDfVdKkQ6ZgK9BvlMZjGX4OKVYQxOyToZI5HHe22KzF9EaJp7Ietp_g5b2o2XDVIb7-jKBQLINTUM56L0BFQLrSyEUSfF76jsCP9alh-vJGaD67DxyR8Evo28mQBWXp0m5Lgg21A2GnjlY15n03_gYFSyOUoaL5fJc1BS2Rf1osTu5fuBSsdHSVg6dIYurqB-JlzKJdurNnVnREZHAX29Bmtvo5kPVSOWla9aRRc8V8cBsRwo6MtGyZSjvTOhvnLPdXtHJFmnid-LPFDe1hQAd_eG2iURF0cOxfOadnkzv_Key61-AR75LoAi8QoSHh87KKYMosGcJV8ND5CNzk8uNmD2U-50uPQ-Fc",
+          "summary": []
+        },
+        {
+          "id": "ws_0200d32e91fc2dad006b1af888b44087d08fa021cb514f87ca",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "open_page",
+            "url": "https://druryportereyecare.co.uk/"
+          }
+        },
+        {
+          "id": "rs_0200d32e91fc2dad006b1af88a4f3487d0a0ca8ecd8ecd3299",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGviQdof8Q5ZWzdUzE685cNs7b__vuQPayGE7rCahf7bzJRrkhlui-LZNJXGXj0XIrVQ1Ryl4UmaTdhJiByaCFcHAcYUClg43CDGi_vSbpxL0O0h0A7fhuoPVQ7JBu7bgvJm1SVcp5Vq9RPCp-w6wwjNCZuMzeNBQqMdVL4lm_GNjZmtKu1CCpQhnKiD8fwxucDyr_yYVnsvyc5vg8b-P-5Q129IY5g7SUXPw_engZd9_GZSrqOGbtb-O4Buc5v409t5f2Pzzf142-zV40-2mmPu9AazCbNWAJMp3-wcZU7xIPYqAYzMnt1XBDO4-qCMqyacvjwjesdKWiF2tLG07pB0bKCbmrm2Q53b_x0m_4BOmJXBHWMfdKmXJfY4MuIkvYXff0ryHQTWXy6EueJQPy2rjAMZf4ZfN17GGrda25b5CIOeLn8JIDRpCramx3qe7JRt0Z0D-yPkbpc0urktM2CiPw4kUCyQ4L4xlQnrDTkQ97nJLrusaJrYjZcGrzlpLJNwa6bJh_-pZjGQKCnkztf4MKALPcpqvOHgQKXd0vDqbvwfYIFXFarfVWhl1f9Z075slgR3t2GeNRvd6jdk_HY0GW3DUPe-a8jreCiEMbHQhhfnyRqY8fBZzt6kDBRNOqfnvc4eGI6KcoP_om9CdgdIDjzhkFNg9YA3TwsBSMjcpnZzo0Ice2g44vXVHfy8P2YqjvywBFcuSCyH1onZzs40wv8RCHmFNxf6YNaFvFnrCrGaltQcjx3ij8WvlnkrnGKkitLCdBVwioApbm-9s24_p1K7hEj3cx_7jMNdUeS1ZUSIRfgJYy05yuDaWKZK6x7EibBLLFxmVrc9JJ83HNDFSzKhOx_iteeTQSGrdlTehD6xiJW0eiSItrgyyEay7zeQ6jls1wAW7dLin_Cnmm92IsCV6XJdNxG-W05h68-CqnyJYRW0oEpAWKJzjYzJuOftYYvJdHWt07_VkYLU_BbhQBoUcx55QYZcg8_3zlYtC31JiCqscA-7UHJkNGBPTxeb0u4Q6QbqHF00O6zuul3PdmGVJ5DYS9fD-nxHO9OZKmE917TQMEAtyNngJcIHs7JjtWHab2XylbihvP8pcU58LnrGt9ozWBABu8PMR-lufH9wlDd0bWAz0wreW0Fehb7BV4jGBS24nn7fBZtvKxdsH_K9_S459kH3Ccr6tbZBcv7R2mRxOX4dh9uSk4UOcPNq3n5svB-yD9iiFQy2TqDSnsU9Kn2xT_X1Xh_iraF5ZAPWoButqSstFoawwwKbw8JUKeLZmTUCfBGPwcrz__c7E0vwJJ1SEBMajDA9464YRYl-Y4kxf1elgAZKmLDfGP3OmOWSMlf5HnjEJZfQcQFGrIrHYD84Yr500_7s7SNMoZBO8UOv06wl8vloz9iRyRA20bGmN7bUhWvOTJf9WscBdpBdEbkn3kVfyFGaHtSgpXAJggLMbf4dCa721z31zlgEkkmz1fMg_aNsRgTDvh66WcRofPltaGD6RaoufSYlPzS3-QL4SD8FGXfHcGSWIoMZQIf2A7GhnBNE2duTGY486M_Qx_5DGNizNLE6f44bfwEITRvyg3pSLc3ev7RbpDStOYM-IcNPH2L-zStMf3SBm1IeUGMqHeAN7T5AJAjfDTRC8J5TkfVTcqWX0jKrTUL2JlYtnwlkviDiDwyod0QhinfWijpS9x1HS9QYelMrxB1Uai6Ca8215aAKgUTkGNhvrL1VTzaIxkr1iKkQvPZeM9zlnmmfDRVlsUBiyZIBKt5-c15WWcHoNmEWswgUlrJU4KTZkpDmk3qUeceRuDxhLHM0H_hfBbzn1kedLKZQ3XI6D3BGoRUgMlFaMdDHFbmvXAz-jwJlosOjy6AtcN2Mhp2AZ6bh75LjMDAHoU-RYFVNErwizKNbsYm0yLIwkAbZy2DIKielm_5xFkE6uiweq_rsXTHzSIlMchMjs_r5XCBSa-gAiAk1eUTlj8o_2v3d-o7mK627tZq6w5GrqTBNoADdTUwYdRQesb4iS2XNlqJy0zdfnv_e1vzDDyhbSRbjDPHu-K0jXhdMH5NOqZaIz5zfz2e_Yim5-EMkTrx5mHe9klGA2wCeWr8r_GFt3hAu0S9amYJkPYbINPDY7no2WboxfLKlfz_qn2n_eb2m7HvHk3htteYiBXN6cPLvB-7GmGW0yHyr1HiZwvnNu7fcMzrTOTgBVlviwhF9M6YzMh0ki2L0peB7OP2oeMRcLpzSo3DsVHmhtB6y_IGTaE8Lk-nPR4pCcquIEdsiMKSz2n5PXO30SQsi4f3NphIxJKm_PEcpX-SLs_rTcYPu22idsh0ik7njJdPKfTC1_bjOX4vkMEhC9BI36iPH5ArFiKOl-_P4vpnRgUxbrx28rA_qIUPGvAv6DdAQMXBq0tWTjP82eQX9vl7jgXMr0d_6Jl1pGpGBTQ3gI0Qsy0WhMU4Gzy8YuOj04YDOwq245TpLAcPUTrMDUuYnx_rYpcDPXwSaJ9B9WSTT5F8xZw9FesRgR7a3T5scdjV8QCRt_xwZIUoLaD0G5ZpO8c-R1ydR_h8nXMNQOmuVMIr4Sh-BB8h7_onNY-ufay5VKdJCYx-iMo-bNcAdfnevUJgayFuZX-ib3ElAt2bWc4PNPll8KwYi9la6yklwFJPqmhEAGSbFlmDjs4R1HPN9vzQVir2zQ83KgkNtw0AWmP-R1gOF4c8TADgXqYPiqagJ65sa2JNFdU2Ev7KS9kU2qpGivQF96Sog3Q6Xxx2FkPrquLO9GvpkTU77c1BFFcJXKDZ9NmsxRfluOgCBVecYwNb_bABOEN8QMrxn7ghm_zhm-lZv9agpN66C9qsjm4He29FKMD-eQHf2FmF2y3vnI2gaHdFbZnLLTtji6F-bucc_Als_1fX0RwcbZag1TQJhwx2M1M753RxG54WWs8G9ECsG2Dtb6DTEIbwrc3tObQ8mgoPw9iwziM8GQENQ9keE_1cOS2gVlcapl8Ilmse7o7-oPTodBDBETpxatskGDQWqn3KRwNyTGVBygcw8UDBVxi06zQljA9JuVzyTFIzvbVi0N6zK6pDuufCLX9Ek-BJnYokJEDeA5ocap4FHQYf-ZFm28sOKRXiVig_BuNWKDkO8aRbaoyqZN0JWUGC_r8sXoviS3BRLdju2521ioC4kdaecE7QE4wku_JUXZwW-ps2LCsfZmgWvUieX5TJECaJsdGFlh3uBoNp8kQ9Q0LaN0svo8URPo7EGkBHWfTxi3eZ4fTJY23yB0WcYHkRC-isLMQXgxMUCvTBYiCPq4eU1NZVEpnz2A4af8Y24vN_kzd7rSQGbsmbdA9xsaSqdrHmSw5_uriKbSiC2x2XNwP_u2Bl0Aisea6tjLiN75Ks3yobqsmEW-ueskh4IW6ix6ooMZEWkW9Ww-F6wOrT4JEVjUu_obOAA2owjVU6RK9Q-tAJxdsU58IfV39z-8E46jWd9_L5Aqijm9p-xg2PTkHC6w1C1ST856l40Nu1eLXBHvnusN9M8AfADU1NGCmYtF4tVVGzIy1tPr1Zzt2Q5IJCp5S9hw90grR905Fzf8gY229Xg0WLKFpYaS-FQf5dwrjUn9YHCaSobJU--r3VquvAWvlKPjnNeiBHKUJy_LWEVLNEIP3fS4bCmom_osDx4AwzDn0nPZ6HlcO9VihoHAaP0t5H4R_KHffvIKdIZwmZQs5P8GcYxZ4CdW1iC-npmC3VvftgC8uR60E-5W_S7FcVCquxBbHPYl55wIRcwP3aY2nGmExtaywg_726Jwg6D7mpfkAd7RC0mABoTO4dJY76h0AvED79alrv3CfGoP1JHsB14LsKaX1vMKPVfZRdEt93MTcPjaq1tOT7PH49PJy54E9Lmm4OQPKZvtdGZPIkVnw1nBjkG37wI6gsmIxkc4vru6BP7NpY3od24aD2SbtF9Wa0O1D9jWFXgD94L2hBm9h-2CUuDjoWalFw3aXyDwjfLfQQ6Lx7q2V6BGTKD4Cai1uFY03KSD2A96vP26P79IOPDIm2JU3Plk2DB8V-ML3LXlSNyFGTrl0jF2vIDV0MnGLzJZAnjeu0i20uQzEatMKFuvkpoUbKg5K5I7hl0-CFEeDXH6S5VmdFohG2JLw-6Yg_isTflAJ4w3azGANfFiC3CX64_nWB6UAjCQqKO0tnyOgweH8QyzUjhsW7Y1TqH4ItFb75o3tsfV9aQ04abLgHO5PrfeQ_ZSPxfdiW1ApbqhraSmROFd6lCZlqsoaOARror1HBhlKcAaxdIX67wN_x-M5fvVe-rsJhgd1E7_za0ZxsYcvhHjFTbAGBJL9aLGrmITB5RUkNPEcwY_iA4yTqcIdVGmTJGIyeVtxdFYfkAcGbPUDJMhSmZHhSKgXorkWE6o4LSaXBs-y1d6aHrZdDh4-Oo73HfaKX1x8gOZ2ySQJI3b0Ax6izA4f7v_KPrWW5ULivY74zIlBGRBEzkasHNXrPohlBZcy9FO5AW_h3l5EIy9dMwhBP2rIWPMDvTc2WK5rU_ZJDyL-qKIL29E-v65mNwaGF4s9x6B8gaiKbCB39TK2BslWTvT_8lVVI4-vkV9-VUXIwej9dH3DvpUdpJTryCWe8UqAnX3t__V99_6n0fKotRNcG0obX2qEQrlS788GbDbj7Nroi8bsADLWaizo218fT1cW29gE3s0fki80ULhyzNIz5AJUNTzdyv9lrVeH89jy7W3xCL94wyvQyVc9HSQKVWsR_dDjrJWvUuVz1eMsIsQ8YrITWdaDAtumiqoVfsVKqBu3I0N_dlboAapVovFU_VilCkpedfQ8JUEDMRgOgFaAByW1MyIin_Ouh4SmdKaiKOtFBN-xeRYGV26Znnz5qwYxzxI1iY9a_8Et6I7haK9G8r7dPuCV-37mYqheGSFQEHKYq3bZWUkeuLhIyDDwPcYIdBP7cQCz_0gW-8u8CGVeyPRLmw-EtsBu2ShkTV59Yn8TdjmyXXmVrUjDxL6r3RN-mtQ4m15a1tUlvNSckP-By7WLleTdPmuU2l25kRMw5O4JYJYci1TH0wzj3kfxSmbZ7wSSeDPBuQKfDKJMatG1wsQb33uSQZQMEWQ8Ve2EFcWf0pMhbwxgzqRVFndURqyCYg2CFTvamJYKLiVsLu1Id-dqo5qB0xO2aIwXNr8fBVkWDtnlf6q-UdClJF_JsLtX3J93jNqA6PZP7MrItn0N3oCuYGq8vUNtj9VZHVrEtiHSm0gVKWdONnvDIhpEOZsC4hIsdO57VeB22xwDit8woUgjSGWVhUtY8XIQXsQctrpK4dVMCqkU2TFDMqbD3nbP1fCb4-9tpbSmF3nW7ixFhTDzbTAsFQEDz4FMp-9x9qBCtZTBk-gEfqYCb9-ZKhpJYAGdrOTvv2JtvpeiB0OnbbHRXgYceuI9QvTSsUlNaGyXxjNC27hBnfE-8w1-zTJJan_e1JTFrMnBLcylDwCw1cB-jkyc_--a4es2OQ4VJZqm8-qfNKtr27hWEwa-2mo_3DiW5n4C0w5yvUXEpao3o_vgmUUGJjBaotSpq2WlW_iK4ndbaPQcR3lrHkv2MFc_DbCr44Xt3nE9YXKyGpYudM08idJl5vrsAajB9s2qyfupNX7sddyjTUUA-mBTh0Q6DLhNg0nihU0pNyvmFt3ada8prU0rY41ZPLjswrAs9oh1aUJQWf7vS3SwkyIB-RCcQJy91Vesz3D5p1uGyRh2-Po6Tb8Oda9KpzxVGY7iBzy_Eu0vkWlBVeioqaJKRJwh5xBfnFq6NHazpB88KCTg7moFmqOToPOU_btLFSdRwist_ZWO4DAG6P3z7-xIfTaP5ziRUH9dE7qLtrshsvlkZ_77JdJ315tMNzTw-gFTmMb3hn53SKE-T3Q9E3_iofo7_-HI2Vn_1F80EMEtJkzQlJ8oxgPETbqrs0j9QkhLvMfWX1wilJMOEtEYkwdvEe-RP4LeMkswlbGFrUOwDrW6ZLSAqckUiLOaFFs797EifsHz_Q7UEfJWu5MszfVWbOV1xeIe-PxbFPXlXTyNM8fhc4PJfbutdRm_52dgtfaKJTY1aOvJLTow2I-MIGhvnxVP7UnmXLwSyddVIr4NYG_tlBA6Qf87oPIT2gkANG160DucmrLL5gQC9luteCzyh5GUrMltgUdNcR8maRx4uJKhdXguErF0xAT7DXfFLrwkSE=",
+          "summary": []
+        },
+        {
+          "id": "msg_0200d32e91fc2dad006b1af88c5c3887d0a2dac6bb4c053030",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 381,
+                  "start_index": 300,
+                  "title": "Drury Porter Eyecare | Russell Square Independent Opticians",
+                  "url": "https://druryportereyecare.co.uk/?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 622,
+                  "start_index": 581,
+                  "title": "Independent Opticians London W1 | Roger Pope & Partners",
+                  "url": "https://rogerpope.com/"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 909,
+                  "start_index": 844,
+                  "title": "Kensington Eye Centre | Independent Opticians, Kensington W8",
+                  "url": "https://kensingtoneyecentre.co.uk/"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1217,
+                  "start_index": 1147,
+                  "title": "Find an opticians in London | Specsavers UK",
+                  "url": "https://www.specsavers.co.uk/opticians-in-london"
+                }
+              ],
+              "logprobs": [],
+              "text": "Here are a few options, depending on what you’re looking for:\n\n- **Drury Porter Eyecare — Russell Square/Bloomsbury:** Independent practice offering routine eye exams as well as services such as contact lens fitting, dry-eye care and advanced testing. Their site has a **“Book an eye test”** option. ([druryportereyecare.co.uk](https://druryportereyecare.co.uk/?utm_source=openai))\n- **Roger Pope & Partners — Marylebone (W1):** Independent practice focused on personal service and carefully fitted glasses. **Appointments are required**; you can book an exam through its website. ([rogerpope.com](https://rogerpope.com/))\n- **Kensington Eye Centre — Kensington (W8):** Independent opticians offering eye exams with a 3D OCT retinal scan, plus dry-eye and contact-lens services. You can request an appointment online or call **020 7937 8282**. ([kensingtoneyecentre.co.uk](https://kensingtoneyecentre.co.uk/))\n- **Specsavers — many London locations:** A convenient option if you want plenty of branches to choose from; its London page lists stores including Holborn, Liverpool Street, Victoria and Russell Square, with online appointment booking. ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-london))\n\nIf you tell me which part of London you’re in—and whether you need a routine eye test or something specific—I can narrow the list down."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 20977,
+        "input_tokens_details": {
+          "cache_write_tokens": 19,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 19
+          },
+          "cached_tokens": 4321
+        },
+        "output_tokens": 792,
+        "output_tokens_details": {
+          "reasoning_tokens": 485
+        },
+        "total_tokens": 21769
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "Here are a few options, depending on what you’re looking for:\n\n- **Drury Porter Eyecare — Russell Square/Bloomsbury:** Independent practice offering routine eye exams as well as services such as contact lens fitting, dry-eye care and advanced testing. Their site has a **“Book an eye test”** option. ([druryportereyecare.co.uk](https://druryportereyecare.co.uk/?utm_source=openai))\n- **Roger Pope & Partners — Marylebone (W1):** Independent practice focused on personal service and carefully fitted glasses. **Appointments are required**; you can book an exam through its website. ([rogerpope.com](https://rogerpope.com/))\n- **Kensington Eye Centre — Kensington (W8):** Independent opticians offering eye exams with a 3D OCT retinal scan, plus dry-eye and contact-lens services. You can request an appointment online or call **020 7937 8282**. ([kensingtoneyecentre.co.uk](https://kensingtoneyecentre.co.uk/))\n- **Specsavers — many London locations:** A convenient option if you want plenty of branches to choose from; its London page lists stores including Holborn, Liverpool Street, Victoria and Russell Square, with online appointment booking. ([specsavers.co.uk](https://www.specsavers.co.uk/opticians-in-london))\n\nIf you tell me which part of London you’re in—and whether you need a routine eye test or something specific—I can narrow the list down."
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "answerId": "eye-test-near-me--chatgpt--run2",
+  "questionId": "eye-test-near-me",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:08:39+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "I wouldn’t choose from those examples yet—they’re in quite different parts of London. Send me your **postcode or nearest station** and I’ll recommend the closest suitable option. I can compare distance, appointment availability and price; Vision Express, for example, has a London store finder and online booking. ",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 8619,
+      "outputTokens": 325,
+      "reasoningTokens": 244,
+      "searchCalls": 0,
+      "costUsd": 0.00072621,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_074cc714f37ff6b6006b1af8b316a487d0bfe9634aaf049d95"
+    },
+    "raw": {
+      "id": "resp_074cc714f37ff6b6006b1af8b316a487d0bfe9634aaf049d95",
+      "object": "response",
+      "created_at": 1796929715,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929718,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_074cc714f37ff6b6006b1af8b43a2087d09039af02bcf86c47",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvi3VKOgwzTnU5_Ei94NDVdXxqAlu-mYFwEXRTfZ-GH6Qj_kmtatCP64v5zmuA22fq7K8tyauH5xQjjkf5Vp62a0eYraIqvygfA80VeJJgDwvLRmg-5rxKTYL7M_oqOCdrnwFjdyffHX66EG4VNwC26zYxnsAEFoiCfKzS8ZkX4prEWuF-NG7NZFYXI1fyci3HNqYA0xQidIWxnJ69gGRZEhdObd0e_n8uZf_XJlJ0jKnKN0inVjWxlPV0-w5YbLTk_VF5TGebPdDbeW-QpftB_cj4qI9ixWFfBo6iOmazbyLlxQzBy2wW91LcuTL947X8tanG44i9YMN3uO-P1y0NJOWAaEP3Z3XOUAurE-WZlFecgIX0Pvm2COJD6wqNKmvZ6OltJ7vb0ed0GCGbtXa9MNOPbT_hy8xAWW0UZd1-p7oJOOZY5O9r-N8fGcpU36iGxT590YsCguimJNDrhfQHYUJ1tuiMgmTJYmbY8RCRq7GYHQqqdg4fyTs8HkXCzKjjlKWc32O2Z_zEwKjkjQe4rDWlj5zfF-dVxkHW-Kcsi2SaEZw3mwsOsbKlMjQPZm-1aCdC5AmxB0mD8lFYcRtsMuRSEuzc8f-swK-4VnQw6C2VcaAuVmoUGcnb2KQiQ2vCj5hMe57j1pXA-pHQY495WVl66kbW-DJrBdX2QKyXJMrBcV5F45YaPvWUHP7SdQ0JZiL9vipszcGwTilYB4cd9Yh-3SDjq6rdJnVPzGOM9QbJA5IsIrCypxhzYaVZmCqiH9xc3kFsR5ZEc1uxvNl4lZt-n2Uk7OlA86cMk2dcRogZrFyIoRlf7H-shHQYspF44EekpyC72UCdFNBkoe-GPOBU94KS8q-f_cv0gJSF9MsgnwoHC3oodE8MGOt7CCm4ZkiMRP4MSrq7-8s78Pva3k7i6diLxzEX-UWK5zcvwOoh3ELZw-90hrdy1r_nCTtr6Def7GY9BMDy74vcCIoiFhxi_SPqIUbSzpej10lVGboct2A6TJRj67BftUV9nQ_mqZItfAKUf-dR4RUaKhYs9lpCfWu5y9nviHj9KkpY3QfTWQ2voIbuAB5e6kogZqfFlQy_RV5twmfTOI2FwiA7LSHhMiovm1-iqmcWgs5AkIgqQnSu1E-wjA9EhHImMe2Xlu4kzztA9vdQF-jyHtgqVdLGzeak8jOYLtw74z9Lwxt2I0EWtgAJ-sRiOq34_--b2WKkV9YKxMbbEEQnzBc5OMbtutHIpETioNdTZWO6KyoBQpXpWNLdlbAFMKb-fPvpD_EN5awFPYWE3DLeul65XXeDKpcuRFopAzFnmYx03xAH_xIHMSA5lNLDG_POcDMjglVpvoj4jf6CeqI0D22Q3CqQUKDb3UZUNJn4r8Jt2OKczG1qjUPpNyyZHUI9uZbBxEIQXX-8YO9kTDLf3O6VCBmuB8Ujw2pMHYdEnEgKJk269MwT8QaFC8-_9RkYPTBZ8RUbvHrzFDQ31roKwOxJ6hRnk092CFA0Xw7UtH1Up774r4Bd9IlcpJ2kFt6B7gHbdBZxCNY3FNKHDJAS2QXtYG4vvJqT_LO45wsI7TXu7zoVK9B2bjVjgFn41GLYKqhA10_atDw1MK-nsJjKE05-z6EgVK5CIvBKiQR6a1KTGSdPoBogkg-97ZVYzKRWZ1V8kPd02Io4cEpxKnm1ArkHO0ouOfqGGZRKwqWLD6UKnrcwyXjZRi78GkxWgam0j6bFpD0eE0qwA_tbBu0dMqgDXNjHKnIybjxancF5hkNU_YADv6rwAeZ2avNij4x9cFTsQkeRj17vefug51tOgXsbSauOmKIS8EiqITEwVDrikz6U54FO57F83kB_Z9j-FAQm3Mg45aYsavHWDNHn4a4RAFCBRcH5QVjVksQpb0mB1fFKL8MV878yGb1Sr511VChutLrC-dVuSWl9I87TFQFT8HBcvT3wcPkohazZV-68FjFX6r_nPF5I9-5UeGbiZWY9jdu5kc8u07NoB1Yphb9VS81QKl01NVeH7xprwLQQrpQ6hGTr2I0FNIj7kZsHyR45jR29PqQFuHKw0BKGcvQaTPnO7ga36QVbZkR6HzezCe7INL-Y5a73jkPaAbHFvzUZgE_ToVqo2-EYWKN8ZGkVIbPtCGMyLSHx9H1myNacsPYqfVOHn0K_jZ7TzcNAhP97XIDYErZBsXlpzrDQFk0nOkLAG-jc2B3jwBoMPtQeyMEk_543WUOTNQGYWPHJN5urdfTme7ZLMDJbPM4cEZ8zBWPFGslnqSpDyJsmF6ehPc0o6NjZxdV1rJROqZNpTdQrjR4h8nfiUiyahqbW-eGztzCkCk5MeKiDoYA5Yqh3ZQu7AW0U_cfpUEgIH1wru5k4ke4dv3Gw2PyG8MKA2fpADSnfBn7qClQ-uXRtJdoFopq_yAFoj2yVkEEbxuA6CcA4RMsL4IRZFKM9GaLp2u5iW9l1ZiIxO_JVSZjcUb7w6eQMB3HxhNG0yUYx6puWwcWZEF-KhvdmIv69627-0ghfZHjIn8AmdDVxSkkh13-zCpOqAAdRtZSHvqXc6ij6We8wi0q2LFnkWMCTy3Z73wHxCEukPKCcVjqlm875eSlYk12-2cxnusA7ZnXbzM3XbA9Qu2RK0rpaRykBJbdBgeAaz58wEJvzboI5nVWpSqtkTSTYL7mk7v00_l3byKgfmwm75hfNNfnoM-XQctjZASLSbSjg375McIGHsGf6ZlIg2effQmLTQrETa_vf7n8t5br4JDXr0yHP4jbVsIAgy3G2hvqO2jc4gRJYBmbyADObrQTevYGkbKkjMQNpnaAqAYsotui_agINugEi6Nv7-EhTEYN5c6aaOCxG7G__jr-Xiap9DQoNLap9dgFE_TXb_135NKXHdeRcME4UTE0dmvp6StYgb0-dqi3JPhQat9rvg9tx96efp5pn8MQEpxiIscWfkBdm0nRLZjb3FfxvngN4DcNyEr4xhhyP33POECZ1LMW95aa8TeKL53N2lMyfgslj9OueRpnTF7rzPEXSu7Ar-25xfhv6IBVjTQ64Vb9HGoTo97DLSWsr9xYErBJe3lIBS1elWtLShp0pQ65PFDxeROBC32odTvTqTA1BQ4qGhm1v_mEJXDzQips-yvawbHmFlFzZkV1eIwJ7M2kK1RmUPdsBFVCPL7ZJHd7tJ1laERlRDArKUshUm1twGkC8NGsxWMgIJFbH2Ee0MDfFdshJibOjOhSTWlH9Tw5ApWawj-3x8nwhmWEAyS_nisusDpPzLaXXtiiKqTjwFYP2JhL4UZIUM6SLT16-0-05oGW0_03OcClq4TGY4hHIn0swkVRvs5sJ_rbXK3220mjGa-JZVSocnhfoOziFauBH990sEPECaLsF2jrTS_xtCjWQ3FzKhpDlTXDIKLcdXHJFUuBLOj86jLcWYYvReR-YayxiDxQLr1cRpHCJJ8FzOgpTywe9G-u4XBmSx1KWkXcCtZbYkvX0XjHGoyC6tXBg8lzj37NHIitkPOdNNU6AIOi2dnmT_yOSYJkArDTNJ73hJqz_LwO2FQIcEt8FkEcdKKzPcVGSZ3CU60b2UHfKt_viqaZT9C0Ez9X8aEBpiFCKwu0tdvoGZ7Q74uDHVHAbxRWnj3e9dAj56ZCy_zOqwQmeFYL_oGQwpPIFSAPCyArQjHyA4bPRf1PYS1QgWZhaZhGLVPilmcGmOVsVHcj6PI7Oi5Kwt24gIgQvnc27zOiPt-VSzaJseFuP7kijvP-alhXtkwd9QeDGzg3aOBR6Em2TAXuRWechT12BGU4ef0mSa7Ml8V58Bmm5hdcis2KWsy2DVtvj74TfA34ycn-SFLEQKpanjaWU41Gm4lbn8I59j-9SDG8P5XCsueyecMHkQ-B2YM_-GDP8n1N-QTpopSmNzOFPz0OLtGlYvBEmivb3i1TmlE4fEuDSZzrMSsuBdqMa7CEgbAmSl3itZ0x8jvUSCUuMfOrU2bP_W5Wt8R3KFc-Y9XRFWFXwaZ1pKduZf4NTiR9QjEti4ZoZ08AQDvQoONLt6wlZDW8kf7-APb707uhDQD-mLB4korC4bDAvnmUHSEpiM6f2L7ryphkb46IbdnWKjKIOPqZTczC7Or355fLAQWmWYfRCej4bpRq6_2cjSjaFAMNXUKigCJs8QYUVJbQS1zDZeOvPUVYiBOyT0AMX_wUbwTgO7MVJ-_IdU6PEpwrfY7TlLbjfFaG60qz1GZWrqM7flOaDg0sAmuJR3U-wvhOI01nW3mjk4TgHnL3fwymOoOjzSN700NSK3SMiR84yWBzhjhZ5pCL92uwKpCZm9vlkz3iueZTzRSyjOQAJ-bcqQkvq5UG7mi0tJbLb-Z1bu1hRNB9YRjjJPaxf2uhj95wGVSA0HaIBlf4GgGQPZp3acpS9ZsR-fmZzs2L-rp-fW6KeKzZ7GFUipSoSTcGDhNpq2sRgf92677OmNAY8mxwOXY419ZOulh0Pnin8HXa8GZFbiWNwia7FLBVVgb0RBvvVN2L0RboxHQAFGeKCYyEgSYlZ4-9uPK8tNwF4XyJ2DSq5-oHs6ZcvQu_3S1WT_vY5UoXIu8yE2kycdbuICFLTNTWTzE-zETS0_Qw5SuBlMYAKEje4BPQfOa1Xqh_C_nKXUA--uaL9b0y9BDktMTTDi1CkytuFx2UuqFkjanWH95msOZjlf2nE0u4T11X2oG-lqt29nB7OCV6cTjHAVUEfLQ3NwztV1WY-5TD2eEqc2nPCo0kX-Pv0Tyd68s8ffBDe4SDWvzHH9tRlT25lmIObqVwTPUVAH8iK57dTQtRyY_YMFTYHUPiMf1KHv-EpPQ4yKScjc9CJrshLdws535KzTYSB3ZGBxnDuYwWBZUcvCr0BgsOXiPbSED2rW_al6MWdh4fbcgkORgLv3rNMvfPKFSfqDOoCEqrCmlWvCnOgM2-1a_wPj4GVmIjjVN43rhfkwPCN6TBOVGECaYGBQMWzoswYZtLKIwMOmCIPkMIrswhfQz0Rs6oc0FTl3Tlp7wuxAD-wZCt6wkb8BdqGbkVSNhKwI20ZG8MveITlhI_pFtz50Wqt9xjErMDvqttoCChpk42i6n-tsI4NlTKZTn4s4nCtT06zUORGF0px3aB4EidRXlWyXvFgCBy-7wzf7loiJAfmSHio7raXy_KgHywGLEnp_Q3Zjx109b-UqIsBrhvWFuW4EgacvrkU32wVeHBX3pf6-sjh5rhoFYKSksexyFANzVhXcPzfL-M-8oVbDeiXZKIwiI6q-fuUBCB90FFyj-6UydQ4-3hyF4D7eo255PXKlu2Y4zaGU4hgSwsGYKrZJ1r2xls42RbbhsN0X5nGxyXeag5mX0o0aiGApg5CjkKKYNSeSYQHO5pECodYhORbEpLTyJsumuf53ZJwW6VFh6cim7Avhl1kEabIzdisWnmKKP0W8vFtItNuAEPiOmBSofkOf7Q-muHI42NLzsnSTQ-oNu09DeaBauaGQsOQhX-JbZqsZPsPC6GX76QI4M2cxASF3Z67WqNB3EIOCtgphwZFC_5qHQxJA_3IwAeXd9LGWfQEipe3YpREmrNXP6ZPFQn7_3pn44Xjl_xIGM62ZxqDnQtrDA-NzFf3TKZgW6E-7x9oMDeFlL_ILvUN-ZGlHRCe7XbHwbix_czjGVsZq01s58Ep_QkGWul_UQQopYdojkabhNKBkRxo0Ge7af4X6eTBgmZNEhJ83jT_AQjos5Iydbj7Vj69gZS4l7K7BenxQ1MHtKTYzmedYitcp1TuqAO-JuQuLJHSGxIeXvuRMkYSO02OYGTdzi4QsBdVUw8T78afFhWXLmt7ykX5LHGyTKinfkrU3CAZ_z-XsTJNQhoPJT9wiwZB6KfUHY2yNOuTbOwbmni5hTXGPhESDzTDttbIpdIvewDyTEi_rh9MSHEoSngvHE6jJkBh7nweJf8CLl4Dj2aTGfe9lsgRoN",
+          "summary": []
+        },
+        {
+          "id": "msg_074cc714f37ff6b6006b1af8b6099487d09b64dccb402f51c7",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "I wouldn’t choose from those examples yet—they’re in quite different parts of London. Send me your **postcode or nearest station** and I’ll recommend the closest suitable option. I can compare distance, appointment availability and price; Vision Express, for example, has a London store finder and online booking. "
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_074cc714f37ff6b6006b1af8adc9c087d0b7c3db52eef10893",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 8619,
+        "input_tokens_details": {
+          "cache_write_tokens": 4150,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4150
+          },
+          "cached_tokens": 4466
+        },
+        "output_tokens": 325,
+        "output_tokens_details": {
+          "reasoning_tokens": 244
+        },
+        "total_tokens": 8944
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "I wouldn’t choose from those examples yet—they’re in quite different parts of London. Send me your **postcode or nearest station** and I’ll recommend the closest suitable option. I can compare distance, appointment availability and price; Vision Express, for example, has a London store finder and online booking. "
+    }
+  }
+}

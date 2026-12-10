@@ -1,0 +1,64 @@
+{
+  "answerId": "contact-lens-check--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:11+00:00",
+  "usage": {
+    "inputTokens": 1701,
+    "outputTokens": 341,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.006812,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Vision Express",
+        "ASDA Opticians"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "has branches across London, including Holborn, Liverpool Street, Moorgate and Victoria",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "If you didn’t buy your lenses there, Specsavers says an aftercare check may cost up to £30, depending on the store.",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "branches include Cheapside, High Holborn, Oxford Street, Canary Wharf and Stratford",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Aftercare is free for customers who bought contact lenses from ASDA, subject to its terms.",
+          "kind": "price",
+          "business": "ASDA Opticians",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "offers contact-lens aftercare even if you bought your lenses elsewhere",
+        "fee is up to £30, depending on the branch",
+        "fairly clear, practical option"
+      ]
+    }
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "answerId": "eye-test-today--chatgpt--run3",
+  "questionId": "eye-test-today",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:13:10+00:00",
+  "prompt": "Where can I get an eye test today in London? I'm hoping for a same day appointment.",
+  "attempts": 1,
+  "reply": {
+    "text": "For **today, Thursday 10 December**, these are good places to try. I can’t confirm a live slot, so **call before travelling**:\n\n- **Camden Opticians**, 32–36 Camden High Street, NW1 0JH — advertises same-day appointments; Thursday hours listed as **9:30am–6:30pm**. Call **020 7383 3838**. ([camdenopticians.co.uk](https://camdenopticians.co.uk/eye-tests/))\n- **Creed Optics**, 474 Katherine Road, E7 8DP — says it accepts walk-ins for same-day eye tests; private tests listed at **£25**. Call **020 8548 1155** first; its published weekday hours are **10am–6pm**. ([creedoptics.co.uk](https://creedoptics.co.uk/))\n- **Specialeyes Eyecare**, 100 Green Street, E7 8JG — offers NHS and private tests, subject to availability. Call **020 8923 3148**; listed hours are **10am–6pm**. ([eastlondonoptician.co.uk](https://www.eastlondonoptician.co.uk/))\n\nIf you tell me your **postcode or nearest station**, I can narrow this down to somewhere closer. If this is because of sudden vision loss, new flashes or floaters, a painful red eye, or an eye injury, seek **urgent eye care rather than a routine test**. ([eyetest.co.uk](https://www.eyetest.co.uk/find/same-day-eye-test))",
+    "citations": [
+      {
+        "url": "https://camdenopticians.co.uk/eye-tests/",
+        "domain": "camdenopticians.co.uk",
+        "title": "Book An Eye Test At Camden Opticians. Free NHS Eye Examinations.",
+        "resolved": true
+      },
+      {
+        "url": "https://creedoptics.co.uk/",
+        "domain": "creedoptics.co.uk",
+        "title": "Creed Optics | Independent Opticians in London | Eye Tests & Same Day Glasses",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eastlondonoptician.co.uk/",
+        "domain": "eastlondonoptician.co.uk",
+        "title": "NHS Eye Test & Glasses Same Day | East London Optician",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/find/same-day-eye-test",
+        "domain": "eyetest.co.uk",
+        "title": "Same-Day Eye Tests — Find Last-Minute Appointments Near You",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "same day eye test appointment London book online opticians",
+      "London optician eye test same day appointment walk in today",
+      "site:boots.com opticians eye test London book appointment",
+      "site:visionexpress.com eye test London book appointment",
+      "Creed Optics London address Creed Optics 0208 548 1155",
+      "\"Creed Optics\" address London"
+    ],
+    "usage": {
+      "inputTokens": 33467,
+      "outputTokens": 940,
+      "reasoningTokens": 590,
+      "searchCalls": 2,
+      "costUsd": 0.02342574,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_06f0e6fb793cf43c006b1af9b84f9487d0ac864773dae74ceb"
+    },
+    "raw": {
+      "id": "resp_06f0e6fb793cf43c006b1af9b84f9487d0ac864773dae74ceb",
+      "object": "response",
+      "created_at": 1796929976,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929988,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_06f0e6fb793cf43c006b1af9b9012087d0a4fff82eb40f3168",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvnG7Y_TzmnIm66QknwCNnLECamZEztXzpTVkGjX0a1wkxDqJ1wNe3hn-k39AlZcCiuTUp8YBynsHLkCgeQNF1lGhnf1nAUFfFsvp3fAuHMFx7YmHCj_mqF56Jr6dT6TeiJGmIdLHtSj1_Cz2KYcRg_ulgV8mPCecZvv7EoBBWU9W6UQz-RoFq-oGcX4iKPqEm_PrDpCMrfnlGF3TVix8cAwXUEeXiritL1_a7Cfc5V88IVUyhzV3mJi_3D89_e1oV1dJuTTMfLDNsPQlqdHWMLvew3Gzy4H1MTC9xs7VatvA10iQ6Pws-XzJt0LKgh4vsTpybdtgCtxujMnBpkVsVEDmsSbhv2AWEFVXUbYJU5jJUIPU7qW57RoE3lbLQCAIArUXuRkUZdA1Zrk0NVCFLJubQC3vUh3CcuguNf0deCNNpUKHweTB8DxHiwm_pD31jfcgbYWOFVs8Rxu8TAWs0m-27d5c5W-ONpPqQFPil4M3K7K6II3HkB5w_aRGZ50B4pYxLNg0ZngudQHH9ftWQQeV7dpP10usSdJTqn9OqshdhQdlbB2kr8FteWI0GzJkWPZnD8mOam8gaJZgysHaUTYOpUVvXy510j6UXrFsFfxWj8hdAYbu-uA8Fy4-n06FChDpGKK7mDDn537mBN4sLVaQRrL5eqiQMZEvpE3zL2WE7XEHR06Ql0QR_Y7HKnrG8kIc0cvOgwQ-p4JxDSpiLhNGPXFMrWBY040sPDaGfKLXNr3w62GtN9eb2yts3oleoYNgYwnQIbfYDLEB8MC9FEQ9A2m_PeopwNWVG046CpNJR5lbtKmOdcGg0Z_r2KoJomVpUIXEeOq7GescVVo5rQSe4sSbfhFyODGnjn_yvz9pe9lSxKIKx4M0KIhBk9nt1VEZhf18QkYPiTTLmoIpejULgXNQih_lAOFB6nfPbWHhl1LVrmARZskqCAeCwCZiwmj5TxI4qLiyPAQtcyDnVfY8qysdYdJknivsNcxkXgq8n4Mch6RXh9j8B95TjB-ed_Pc0XwWU6MzmG4LG3W6G3gtT6eMBmOVGoOlFPiJ3FBECmo6Q-WEEOzd-VQICocWSyn4nWNNuUcmZ1-SDSMuHZwR3Coe-56x9XHO4PCuB3cnk0tS2JRs4x7S1jG4UofqXAMnpO4PHSADxGiVaAc34wCs7SsnjH0baBwrouNSeYYMGwRMGj61ZSPar2lQj11WmAE4nIoQzx5f0NfZm4wLCnYgAJamotluNnEGNIBuy-D735E9drP9KzPqMjZp4ghzGMp_VgHcWwJckyWBUF_z7iOH-2dW1HKvo00Ia30DEUMS8auHoNp6FesH736dxtTOp0SdSb8L1ZhFTbz7P1g9Mp1inxrxqutwfPxXVjehKH879qj8pvzPPYVv__tLcMbn5mM8IpbUFUGRowdWl_kGF5ufr1Q0GtaYJdYQpPXSAAT54dT0-yGdWhFa6KEnG9BGiDshds6O5CJYpDQApDzPjnYzGoMd1L17LNQ3gGRv3X8Xn3l-DqQRWk1tZAPgyppEfewTtMtragaCXZnGb6hJR787zuGHLRbgfeUI7qGR8jyCw3Bxaf0-ekVCDtlzI3vqIKI7y2mOqLHYhTockenNKQayXuyuqnZltizdVfim4lHSmzsr4uHRr2OUuZY1ZjI8Wm1MbXvbrF7pxn5LfyJOhOUZynJeoqaZXJKQl4-x9HHAhgRTqb0OD-W3OZPjzK3xYpJmaGfnGjgd19XyvIoKaOdz4hN_GQUcUSTzh_zT8ZcIOwFP1HX_oFq2g9p0yp_kNJR1sndVHr6nsf1ocVSADCLMPNb38EDk3F7Kx35Aio7I8eYvw9Nnc9YN3EuLG5cC8bApqksaGAEmoiecDVGTffBKc8Oa-sBIJTY6Ybwep2EB95AFm4DR4jb75YflxNON9Ne_8SRA4y9bqKL-SSlq69-ixRgpPVcC2ERmdYbh-9dOTKOWnXvGiSRPG1dmqxUw5U9O7OnVFoz7BwGlffWbm2Hovcg-RuLIBgxBKOlSXu7xgIX5o7CzewUWFU13CK8I8zVuWJdCySt3kSiBaSOSUBamNkmIgVSMXW50_KqhWiC9um-aAqScXwjH86lF3-hX8PY861igKilIlzt66HkMI6nqD1JcenxL2xyLFJofRUx-20h781K_daUK4h2TjqcO5sXuJE-VVljHuOMzMtzrEwL8hu0xuveMCAXUItroU_Ia0DgrFmdTcHxxNp8bgpXr59ksRsplpoa6_sKgBEU_aVywmKq_lTT2mmuoPrr9uqCx29wOtpLLHI4fyTLlzB4VF_sWwMOBW3w1Rpijlz5rt7aHNOrSBoZdG3hkG899hOpmEleG6HjUsra7zMnGE_kzgwIf6tblsQasIzNPprlc7FoxiDqdKTGvOiAd1ornpU8QvIOOC_pxM-v9J_PxgRUS3qOGTAQS_awY-dDGTqQ5SfMt7wLduxpq6Ojo0ZbSzu4BIv0VcMQMIiM5pFGas9IdA9J9Fc2Pv-jFKzlXWxPiNbfzheNe6ORVGi1KcYMNLDTBAKF3Q8WAxcZQql_HnOCMaSJFS8JuWgT0PdBxss8CeGDY_MPGAFsE87lJNqtsSCQdBoSDTHZ8Rn2n6s7CYee7yy9KS-2hcnfOeT2Itk_07CRmG-pp4aNnQXU1hzv734c9gFlsAGAZhkGXF-piGgNMf8aoN7MtDALP9fzdkbMqJmdD66nAn-KyWBU64KDAOsyL4znzM9TRVnxUr4RIgh-K4PpdNs004U-QEja2m9kfjQjEXpOJiIMXQMgOkWbg93dUeRtnG3L-3UiGXWyE6VZKup4Bf7cbxudlQj6e8UkI-pxk7i4U79GbWBsAdaYrcQniLoaPipCh-JFpQOB7CBWtzwyA4sA9BV9g_4mqQLUJQ36dn-OC7J0Pa-MCarebU0VY_YrPXCDfr8btvLmrTXMXo4SLzTfYhWjoqoa-B8m6iSdsnAuXPNxKd8yoBOVw8VhwouXA9gqLCZONB80gUz2wyIDjrIAGi9w499VblMsjBcyk4uKZ3CynaLxFuYD4Y2bubqjrA5V0xV1VY6jO2ohfu2SrFwhMLS_N6d90as7fy6ptYl5Us0drFSVQPIVhhyE1DXAQd4ES-AaPRsXwz0LEteIK1DOEOqnqvg-24PEAbCO8tliWnx98Ykj7S3ML_qy2Mes2k6RTM4NZj2zJur7gAlVp1M43szb2ybpPBu4kyEfWxQm9DIW3I3k_d1pGbz6cCFolNp49G5Q2xsxuqqiQHj0OqRkd064sqWSll7e000BLTmrnBqC7pYMUjOrzuAYquBInEi019KbL8-7Ld1bKyv3",
+          "summary": []
+        },
+        {
+          "id": "ws_06f0e6fb793cf43c006b1af9b97d1087d0a5bc5ffff6348dde",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "same day eye test appointment London book online opticians",
+              "London optician eye test same day appointment walk in today",
+              "site:boots.com opticians eye test London book appointment",
+              "site:visionexpress.com eye test London book appointment"
+            ],
+            "query": "same day eye test appointment London book online opticians",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.eyetest.co.uk/find/same-day-eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eastlondonoptician.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://camdenopticians.co.uk/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyetest.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://eastlondonoptician.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyetest.co.uk/find/walk-in-eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyecareexpress.co.uk/book-an-eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london/london-cheapside"
+              },
+              {
+                "type": "url",
+                "url": "https://www.davidfaulder.com/book-appointment"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london/london-oxford-street-east?cid=yext_GMB_website_london_120&y_source=1_MTA4MTk3NDg1My03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://creedoptics.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.uniaopticians.co.uk/book-an-appointment/"
+              },
+              {
+                "type": "url",
+                "url": "https://practice365.co.uk/uploads/sites/1077/2025/04/City_Hackney_MECS_Leaflet-v3-2.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.harleygrove.nhs.uk/wp-content/uploads/2024/08/TH_Minor_Eye_Conditions_Service_Leaflet.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://practice365.co.uk/uploads/sites/960/2020/05/MECS-About-the-service.pdf#page=3"
+              },
+              {
+                "type": "url",
+                "url": "https://agilio-prod.altis.cloud/uploads/sites/960/2020/05/MECS-About-the-service.pdf#page=3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/kcwhf-loc/wp-content/uploads/sites/16/2025/02/NWLondonCESpresentation23.1.2025.pdf#page=22"
+              },
+              {
+                "type": "url",
+                "url": "https://www.parkview-surgery.co.uk/media/content/files/Minor%20Eye%20Conditions%20Scheme.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=EXrjadmRNJs"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=219TIUeHHXE"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_edouardarchipel/comments/1x5m9sx/wheres_a_good_place_to_get_an_eye_test_in_london/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1rwyrc4/anyone_know_of_optometrists_that_are/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1ggd898"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/MovingToTheUK/comments/1y7sfhf/how_do_you_buy_contact_lenses/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_KieranNanaPinkSEO/comments/zevygn"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/HENRYUKLifestyle/comments/1gx4st5"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/qoqmx3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.wallpaper.com/design-interiors/cubitts-manchester-store-opening-youth-studio"
+              },
+              {
+                "type": "url",
+                "url": "https://www.livingetc.com/features/new-design-destinations-london"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_06f0e6fb793cf43c006b1af9bbb48087d0b9d903bc8afdd78a",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvnG__wNyK1iOvMGQeRtgufi7fwDQ0SUDE7Rcc6vZ2JTdZVWGRX7HuP4Jvnf47OZLB26k2B37Ym-VRY7DhCNZCWsJyWp8PlIs2G7TozTsAUIQMcXt897Y8x2DBvNvudJbLDp2fTjSl7HWXGfWk3gSU9-VnVYaV2VV79oapGbm9W8zV5sL2ENwjPzuewPQxUIjwUdO9WafNakJYpwAlQR4IZOa3RASadZ3vj0_iWVd49Ob3q9l72vCK1wfBkVvgNvO5lXjjf90DX-oYXCbqDwq-F2eFQdyLJ99F1rUVVO31WR8KA2MNhQu6OuCRYK9nuVxmjg-84B_bRiz5BcpzTiJ6o6ATRimD7uoOR8TUqf5wQcpVLWSftUUlT3hHWwgu0kEBHdCURgPNKY5L6d8cdVLEigqXZb930AYVhUwzb1DfyeTeEgKhm1pCngf8ffgqoxrnnlS76fOyBOD1ehLGFYWLxxNw2YOwEMIwhV_GE46qjFHK28hND2I_-uLaEFfmD9uapcRXs7j6JqviIpMLROhPPjYXXY2iK0l9Xijz5V_yVTlbGVS45-89vrcQ0Hs8kLRdnzCv2S04khTKG8VTGpw_KDijbsNKF6uppV9JAzx7HCwz13Fvp2hmYpO1Rkldv9oh7BERRd3Oj5mOdqBTyIQbwnH7TjcXumDBrPlaYKm2NKc4NSpynkMDwBxlJ5Q8Eu5sMqGuntYeddntJWBjt63SFZV1H0PkZUf_P0lII4j3dBs148NHm3HDpWwzgpeI1H8i6UmIywERyNG6gET5zSrn6tRUqYTMHaQkHwmTc1x90VoQ00OCQUuY2o_GpmzFNUu9Z9a_IWdtgvonw_MzhCT83gZVlgNvYZA2ZbGmFe5XDYxlJFSINX7GBu2qvg1m-MlUpuwlBEYG9q3WK2yecviCT05P988T5eFa_Y1pDM-_6ruYymFUqIi662U_DZtIGXxTqoN025cmq5TyNOG7sWClNoa0CO_ngg95ofIwMIwuLqbp-gpeXH4LEff78nkNFt4A0MUfQWA0tmm5Bi14tWh7WL8Dg5nIfo3rqzBiwoSbUru4HteawBoFtd8DiCiPrZPbVsywvoXwOyZGCkz-Zb9vayRK9j0bQyAf7TsNPTcZTi8Q2nJ6-DYZ__2L7hso2nMhkua6ChEJs7fyFWEsnciwYzJzRh4LjeW726lCrTLnhmqLHGP1ipCCmEJPVCn8nMkv_DqN6_2K20W3EkXymWo8xj_-eSGidtkpSTFJ2-l4wiP6VObAC9A_o93bUvNOG_WHt5-VbLgOfIlB6ekPBxKUq0vfgZGx6Z2wfEVlX8VmCSbzboMIF5y66wqNjODJVu8hVWQu85cThRbxHXOnknF5N60mMpoUuX2hOah4NLzOo8TB11QmBkOzi7pLq970syCM22qEI587FFLILnSt7R_6woxxV1QBwVC3GjgX6JBeuFi7VayG2kuQX_d_14l9ehyMPicl6xNCOizZAn4VQY6nr1V1S_DD60DMs9swbjDqaNipQ34heDuLCFuFx8tcGgTMfLsIbP6cGwbP8NQzb14Ljkv6Q4wHVmdlVXJs5gSdZp-kG-1NUMpmfEfpF1yNCHAABGi06v2yKTX90lvSZbymA6tCphncVCd6LpJVvKotBgppFIjPohp91CVN452Jc5gQBIhc5YjeUNzWjZuETbIEPMCGL7qovcNAtBUSosuunOR1ysHwPJCAa5YRzu3qWZD0MI-YyeyB8gpe8_EAkb9Z3pJWDIaIsLdl-FYpX4NkYqsKPAw_ijnwZpIbpVbl7A2LTfENMcMt_hzjzg6VDbVzkNccHyzCZoHsI2O4DG5kxK3cUceMGYWbvLs63RVmk_oS3piNVh-XIoPm-2lRd41c-n0mu77IfGXnbgcSyMVJCYoWC7OLdjo7g6EcH8OJnopACvzIU2ZcEzo5SrYFhZoVjH0UQ3a7bGQcQHa-PWv56Y_IjInlmRDXNyo-rKxG8d74TqlsHysJu853OffMeS4myT3FxUcKNGgwsoE_jMhQr5jQ1e50Zm5LOCTV75cImhOeuMlCnsDF9cxUsly4L2aYoxn_978mFi_5Fqj8XEEDbTWVDuvfy_kxqrRSm3DdJBygGVIGDfbb_VA6fvcW5LTF3iYKcyWzCZTyN8UZG8flI2yIintgKxR_dvRt5WicdmGPQu-07FrYNAP5sQmhJf21SnYlmdnOr1i85xKTEDAoWsIK2SzAX_N31LPDf8IRV9zw-sWkhZPLZoMisXWhAQJ05I1ergdIkcH85E1PnkfcozRjwnJFnNSE6I2vXy6YQ6qnYWIuML2LVB35-cUMwmnpjGphsqlonhksHrNU3vf2n6ULs310hBwEYe5l3pTXPMNTyX5Dvxqy8384x04eMV9YvdbbIvf_JleOa9wr_BfB-4R4mAqjyIjyoKdCYO0Qn6_8AEkJJRu_y7XTEjQbzzl20T5c77nT6Fg8MKA2bTHd13fE3Bh2e_qLK-DqgqBZnHasROrsZtKD_nk0NJCpcmB2XYcbRCFt8Lqjcp3fe-96f-_991_vC6jnadVXagwyZZ6l5xABaublbu8EmRg2MCPtuYffgCyyLeg7yPWMk1x_xMu3yy1U6f3L49xYOui3EkNZ_arL9ItfjkYPTby3CUUgekeAvnIp6OZp4oWlApCEk038-1XUMnpDsKiu91QTjGfNA1lP5NVwk0qlVt_7Kpjt0nzl-I9POPVPbqrx-6iHN-DqChastCkGKucnFMZbgobRP2E0s1F0n69sv_ZXUMJmqOR9yo6iML25qed0Zytq6z3Q61MZzErR203E8iIKqQHYO1z3kj3vcPedCs2_d_p9rZ7iTaaDTKiAkfk7pp6RNB3uuuB_AuPWr3sO5nTxetzp4lsE2O9d2XKI2huBrI3nFvA20rxXw-4Bx3YK4gZ5I9WJNQB3QhyVgShigs3GBBLqHo-qFgsBUI6znVW9lMV3lmcsSA6Ab8PopRxb1s5MFSipfgsRED_rbwvZVXpY1N4bavOPg-chNu2z4l2DMnGAz3ebs8GLwdfLt2xsLoxb9cYVdRsq4roU6NZxCZBC-qFDAN4krxuAuOb-9pW7CbHFy_gCGajcz6oBTmbeX4kxrLQW4gnjh41JLy4Wb63EHO1fSJr9J11y2jOq_HASUBTsNjBMDF1VUqWgcJypqGJ6u96he6UbLeX2_y1RTytB8VvnEXFf8VaTINFFfzGCd2Qu4t5iUqqXySh6tx7sV8T-aVaN_C6tpzFLTG9ifi61WQvj9DSoEkP1TowGFj1cZzQ_PEskMjIB89But7m2fZZ5qz_8EaQxBrArZNfPbXxfEnd4kdUXCDl6fNgRm0zUnzfWPb1SlVkZ6nvCjUW9kQLPuql0FqchDJq9HW89RmQu2XVOyS1PZMLLQlWqVPx86hYSg4LHeOhe-bZ0W6rgn0ceD0bb_4ZJjUUVCD_GzF7N5GJAVIfQs9eCKL4M-8SPBUgtH63w==",
+          "summary": []
+        },
+        {
+          "id": "ws_06f0e6fb793cf43c006b1af9bc3b6487d0a2d33665c4813669",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "open_page",
+            "url": "https://camdenopticians.co.uk/eye-tests/"
+          }
+        },
+        {
+          "id": "rs_06f0e6fb793cf43c006b1af9bdbd9087d0b73797f7bef0218b",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvnGgdE3iGKK5Jc1pr7o5q0gS8x-Nv7zMUJ-3rm5QRkxfwoTeY8mFg7BSgM6luDWgITLA_OVhbcRcY95XSQyeKrL3XNLyKhoSha2HcaVsm3NqCDdoEmFtcSplcYcTmSE-AQxNKIOH9z5EbjNVW9-XmiujVcljl4bFN_2pgmx6uw3OfhiDA0CDMWK1_EIK4hMOeal6gRsC2TPlqKxidlTEUNkLaWl2f7lpnjm-zt3-5W9taZEoya_wSbpIoB9W3IA27nugHp_DnPpHJyHBhhqSWlYEyfEY2BEPGlAUspfIrRoTeTjd4p-iTyzdAX74pEmO9QXYo8bjhwIbFTtl-Z0p84HcLEGo4zFLLZYy6jxinJl9opkQ4GDcdoBbzKleVWUMg4VUrmTM5Qv458aX_5BSVDCFxcqnnxaVIGOzA6LLdjo6fG_kgUImJiMxz5Mkw4pJHu_IcxOtJidyJJ-4EUoP_mBwzFvAZYO0XuZ1jt2Gv0rFfSep5aSN7Kg_ltETM3ymBb4R1oL_mh4KlNBFncPYQGMpKpBG4m6DZ6p6eZm3QPaXOxPjILkJXWcGPO2F2Rve6_7n6eRoOiXnGAy5neogrNUe61XZRYWNvlKhi4wOgKScEf0-6kwhF4rTWN3tFuHM6G0wKVoTEpxRZkuIdvTRh8de1P9kJHflLNLwkTgR4hb5Tamn8R7H58IPeiTJ645r6JWCVaxrLc6K7GmFSlTtxjTGCjr6G7Kdh-U1HrJsTCHZD3Bmugq94lHm828ttUdqXLe9wX1KYf4g-ssFRg7eGpnFVuXctxr8KVG7AC5mGT6EwU011rf9OuSF6bb7sziH3H_-2-c5kTYXqSc5ErrWru6Zl3wO7lZS_xezolRZIktP9GmAZ1ATOvUGacnJegZZzajzB2VoPRNbS6Zca5QlgNmU1QI53EL_Fa22AMjbj8ZNauAD-hKomN0y5QeiPDdlgr7MrCtodDesQDGbsoVD3mbErAxGkmTce5nUK8Pp3IANv4emZz0ECEK9WwTqdwI7RrZrU88XrytaKt5vUaBLctX3UN1W8noykdV-cv6fOIXS103cqkVJY7zXygWWmaqR8Cnq-qUTNoZDhh_XGDkmboqm-qQIUr2NgIaG2a-YQ9nlC9TPLtHK3ojD9U4zFlKE_ZlP7CfLqyA_L6oauy1wR3_stjX2uz5ibsMNyhUkdjTF9HBB1Ho-1uimObZOYkyQ3z18F2ytkcdQQOtHk_dFfjraHDsjG8M3xbyJxNFk3YjabCLuZr1-TAQ2xw99FglCPCT9uSbWgQp60OD0qp1FRj3IQzhgsE4HiZUycisMniYpu_sXhDrzeJ_HWVUOtcqap4FzPjsDZLmWWGMhoDB-_HgB3NG7x8l69F67NYFIcHkIxM29BUOvAdVJnT7EKSli56H6Y00BuHqJoZmmZv2HnVlOKrridkS-dqodc9gBAr8Duz16HURproNOJLxwFQzth86tgYevCl-aIk0Mez5hC30GcsRxeE_ycN89n8zdxD35bXywrI4BcHqEyRC_2Jlev3g2uEtlT9zIU9GQ2mrKxofTT54Yr0ZQfYyS6iiy_HjOZWYgJTeIgSPpoaZYoOOushdRrx67_g-it9Y0FkDj9ZpNxh3yDW6owu69jzRypM_-ydBIaRN38d0wLm134dbNAwlgRrNQxX1EhggOJrnNJwAHM8Y79wus9C5MH4-1ew9qMPkAGDsoyMPzbK8HjVpwxKQ1K6y9MrvcLKFRU9iKxASXQgWtlMMtN3OmHGCt-DuNrNroypWeawlV3yZL6aMmFIZFUk4o2sw78tSu78idDiAHCigGEG1cpYsvZ1Ha5Fi__2Wo7hox-45jNRqSXs0sL4_d1H4Oh7yhfZV0z8E2cS0JMt2ZCcXoY0J2xUO6p7Jw3_Dcpb2rtOaUOEfXjd9zoun_utN7GlCXAjwvPAoW-Oql7dd70sJitd4764c8Jt6rs-ri_FvVJp5enMYzAOxcE7yLg5fI68r6FazjJB73fgth7GhJnK43fCw9W_3mWOL5U3gRSvpN4EOGD4uU7ugOnC5SyOFqD8f9ODgmnY9UMIMy8YO6swXyjCmZBDCE9tcha1bmLQ6Pn4oLKJv7x2G3TtJ8nMzX_JFFjCB79zBt79KVsTRuxpXhSftstO8B1kxYYYrLy6l0N6df7gvhYMSyGoeCXVWWOAOjaIdyYjp_FSUniovS1dCvWOacb45UrRgctZD0b_JPi99SpUyGZW_hN_5sqmVgzGa4ensx40aL4Fipl2U841KeEEnT2mypKT3j_HNjlDUQB9qjridQwyGbLLwsUWsFH8JdzHHP2JcHvGOiycYsxTk3DvhUauD4j4hZZM_wZZs7z7I_ujLOoEPTsNuwpNFr3pXafRFI2E0s88mkOCGcQFqwlfnI5HdBg0y-mQWcbnffZgdQnL7WLz7Vb9akoFze7l_gG7uRJNPEJUV8k0aGaT2crUd0y1tYeUNWUS0OCq3CYaYvsU3vyHYZ5XHoSLSuepS-RtsSTAxmYzb9X_9rBvp-UVXH3fH5I3xYP64_H-pjogKBm92o4uJfKuHTBD1UIt22AQKJKHA4fFed3RBI0jZVPm8auMIIIo_mnfsscW9Df_0O1D06lLr97AYI4y7cXW5MjLjG4YwQi1SntaMtDd4wqZmHj0eFHsvdOW_XMQL0qF-KRfLwgeBu0qbTZYgcSHtVJYZceN3cNKJ-T4L8f4b3Ht9xSG_0JKXTheTBgTWpD9UDx4H2kjpMq-qP9MZOoDUhVr180nVIrfZpacvE9ZJAwXBD4eB7BX7mES-XZZXUskC1sMLq-albcZqXZBJfdqz-n8VkVWCAuHghOb3qYHOH9k5i6IpQfVrVkOecyrBhdZ-obdI4gklTmZdW6ET8EnS5cMwHL1aRZ4TyoNlSOfE1mksMAl0pFYXlnU=",
+          "summary": []
+        },
+        {
+          "id": "ws_06f0e6fb793cf43c006b1af9bde02887d0a7ac09947e2419a1",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "find_in_page",
+            "pattern": "Address",
+            "url": "https://creedoptics.co.uk/"
+          }
+        },
+        {
+          "id": "rs_06f0e6fb793cf43c006b1af9bf6d0c87d08314215296921fee",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvnGId4lUlk9d40gjfOqhhKGSmXI0AmB14TngXqPAa4w_nDOrGtyb7wB1buAHiCqF0Xs8r_sxF8J8g7b-GH2GsND8Bb6i6qRKdVI_-QjOHBuZa__79Tci5B_nHZCkx4DPSaVXJDThHKu8UhO8gpwISPieWzmnVsNZ4zyy8-5ZfEC0Z1M9sSroVniF0oZa56teFsA7GCwDqz4INvNOjftJjnTE4RVeaUj4oAtBKL3hqS0-6QvXqjHiNBgQ5Ikj2O6cXyNLbtmJ6Px_AQx0KDTWAC-0p-fMN0JcPjPBaaxBbzYjxB4TtTm-2LUuLdYeYr-i_BU19Uy9_ZOj67M-BHO_4hqMng_bYMGt1B0SeQYovmN0CP_VyXzsx1RbUy4EmZFtD-hR5rORdWO_IDPPu-8ELXlG7jMT0MKOyhSwBh0yN0ywcEb2St9wq0l6mQTvmGsSBQ4DSU02GIm_ENZm1Tc80YxpejmbfT9C9pEVrFpZSZM1aKiXxmgdQWQSfy82IpqtVr0FWtyCayd2-OYpfftQ5oKRLLICSwUSIUkiVeSukTe0q9WBiiaEDj4mzWNcESREG5krPB6gqevwIWl5lW6M9Wxu__ugq2tBkY-deYcFkKvdDfPNFRSiJzRrFuQS6Phf75hbhZaIhfSbGwAZOAhOL9GxVqFIUDmefB3YaqwKxgIL6XWUR8LL6w7y4SuvOffkTql_rM5kYXTXJCHot6i90xMHYEtCUp5m0I56OV9AZwswlEY_-JZ-4pj5jRsxC63nayO-algukG-bxBSYLFQ0EkRdqEk1q-WSBoZdBQCJEg83TNNyFk-VE8hv0PjPjx5l8XxC6-QRy_BwawYkdwi3EAGmBKt8i85hc8izntHI9tfc2PZm4LDueufgK4iUfqA2JoScyEFiCBPCKDhGVI8IsZ_pRDVOQ6vHyuhILIkM2fBCEaNa_iWlGY-JqdoqbuJQuu1lGqV4tLV4I5JSs90eM3M42nB13WuH6D1TSs6FHGKBT9Q20wtUirKqOjILl_Lrkf8tjhXFEpSbKK_exJShBNh04WjloOcT4fJmhNh89D2zUmpEvY__47VtZcStCUJXIFytdjl7kBWDn-ZpvPsaBf7Z24vmIo_D0_Q9BofdW3solB5o-K9T8ay5vPvVEwnBj6Whljom8VikZXI5xhKbCGmLByv0-vZPaKZeDVmf3jSWq1k0F84xqSHqTmZj1Tx8Iku7h4H99OMVJg0vmiPQ_bo7ViMkUDzpbnCz_cQR6cGAb9LQsimRXPsuSxDTdXE0rfN-ikK-8xsol1MkdaGc7vM0O2CqcxIL5CMTTWhL5W27j9JY41CL4GnLhowZYkHC7ebmz9P9JuS8HrGXPy2QsI4LP8NY275F3DISJ676kIgSj_lFnaXrTaqH6VSKMA3UMkJSCuxpBK565QBIQtTpIHIydT-F4_Ha4XbXakGKFjY-z0Op7IXHiVmlyeViPj-Elaxqi6x14_ERQQ1eiKBUSyRe_LZ_upcB7tp4oXy7pjswNnXdrEjyoVheMpC06HWUlL9eRmhAEmj8uLMEf-XWvOUMpBybEgeLPqLEdhx3JL6scsLphdii1S3voBy9aLT1tNNCd21MclmVy_T8sLpcuxqDkg8HMPhP9Us_hnOcWr1K95JmLnkOO3vF2llyh6_RIQ8mT6xXlWZpEAWFsHuTGDVFqfwoRYcsMVlF8_7PoMwuR3yLjRAQLTYj0nwluZBwhnukHCyAjMK6whfSIF6Xk-JjANTLxlW_druycZmHGZz0LYguO_jSehd-kCiAOgx5Vkem8P0ZaGXyI9nx00bSz2eZjOJkLK4Iy48xNzbi8OQyvnWnNiCBrajE7RT-cqRG5ogwLLn-NhTSHzTkh9jcwKoP_7GkazK5G4gK_r8jD73ftvGHSp4sLNrwrSxIVR-T_uZY3wwZkjGzbRKp5dmE9JTUnVUZNRj-vB9gDH2_APfUPCy9fAb1OZY330rkYl1RymVJLxUWCsk3xrAlP6wxGpZDHuGO9sR7R_os_lkRcTIP0CGDoL_AKEjY1UswQoG5yIXILwAFKdXHMSDJgLA9yNDVHQGcIgxdwGLJZ6mScYjFCf7oYXRHL8Oox64AzRkfQYe8n1Mjeq7cTg9kNFm6pdWU-vZjI43QfGpmWnfy2SgruHznXW_IL2EiltsT2lgdRDfAexQy2b-5uuUjYMTTWUIma6iKo4p8_f7JxDMOVbtpnqstJlDgW1HIsxdjK7dybhSu6IVzOXcPpFG0ckDs-ON3a0_nklIBWM6hW-6LbV0AMaPLHz6U17_L-CPflK0-5wdjgE3PD1we2MsHUnAlKWBCjT52M3faGnFyzG3GUOtlKEfHG9SYTVnxh_SmWMSk_KpFl-Vi1eCdx33qkjCh1GNh2tVQGyd49iyn_06LrGa3y4-jSmL2wJDI0q7JZA2zviPuBssCJ5xLb5xAcLWVABJJmf0JlpgRTxFuiu4yZqvYDb1tn98jLGDdBbMyVULZZYkx9hLv8RRoC7E5A6zyJ_oExuxKxcxlEd556n8zJAt8zMPFFqq-82mc18bALpmpyoUkBBEv1gCk94JbOVfak-YW2EzOTcLPIXF3t4XRz2o4KxRMGGs-dcOXwW3GzcmsGkma0KGGmELmQK_daDWrf4-YniYhVzXbeoAw-LjvUutVzJcpbns3XsGTPeZ2KUVad8kklsN-VSbjmrYvBsZ5elQ-r5zpHll1jewYqom0BPsvJRw9n2xF_Arkb6bcCAfJy_uDS5HmN2S1TaL_0XmquF7vIY5hsoty0gcMBX09pEF7vzSuWA_itTPyHcA5Zgm715fb2LWs4eEEYqRmNL3Nf_6LxdmtamntyY-LNz3OZdBGHBBOPgwFMte3bNPIrO3188-sqh-AtlHI0-2XwdvHWhtYVK8hvxvh-Nw238z0hajeO4rHJuIqzPLW3wIQDOjW8eopOy02eJVglEtWlIR2nS1EOMucsEb7vrssLJbQbkKLu6KMO7sOWUED5oRN3C2Ivbwe9TMJxg6kgGhM9UVf-D_tlVtfmyjAaS4kmjDJywXYe6smQ85z-DKIYCYC-7t5xX9VyjDE8r4pefchStS9AFb6D9rWT7DEmulRUCd17TW7Ww=",
+          "summary": []
+        },
+        {
+          "id": "ws_06f0e6fb793cf43c006b1af9bf8e6087d09039f41795f8c2bf",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "Creed Optics London address Creed Optics 0208 548 1155",
+              "\"Creed Optics\" address London"
+            ],
+            "query": "Creed Optics London address Creed Optics 0208 548 1155",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://creedoptics.co.uk/contact-us-2/"
+              },
+              {
+                "type": "url",
+                "url": "https://creedoptics.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/creed-optics-ltd/N11004229?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://find-and-update.company-information.service.gov.uk/company/12826788"
+              },
+              {
+                "type": "url",
+                "url": "https://creedoptics.co.uk/service/designer-glasses/"
+              },
+              {
+                "type": "url",
+                "url": "https://creedoptics.co.uk/service/free-eye-test/"
+              },
+              {
+                "type": "url",
+                "url": "https://creedoptics.co.uk/about-us/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.britaine.co.uk/london/opticians"
+              },
+              {
+                "type": "url",
+                "url": "https://www.allinlondon.co.uk/directory/opticians/256083-creed-optics"
+              },
+              {
+                "type": "url",
+                "url": "https://vinsights.co.uk/OpticianDetails/10975851"
+              },
+              {
+                "type": "url",
+                "url": "https://www.yellowtom.co.uk/opticians/forest-gate"
+              },
+              {
+                "type": "url",
+                "url": "https://www.npn.org.uk/local-optician/opticians/creed-optics-ltd-474-katherine-road-london-e7-8pd"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bt.com/content/dam/bt/a-z-directory/londe-a-z-directory.pdf#page=21"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/nelondon-loc/wp-content/uploads/sites/17/2024/08/PRJ2014-ITT-Document-2_Service-Specification.pdf#page=27"
+              },
+              {
+                "type": "url",
+                "url": "https://optical.org/static/b63b2566-b451-49b0-aead80e8a95a35cb/Monthly-amendments-to-the-register-May-2026.pdf#page=5"
+              },
+              {
+                "type": "url",
+                "url": "https://classified.opticianonline.net/media/nv1ouemm/optician-directory-2024.pdf#page=32"
+              },
+              {
+                "type": "url",
+                "url": "https://classified.opticianonline.net/media/nv1ouemm/optician-directory-2024.pdf#page=27"
+              },
+              {
+                "type": "url",
+                "url": "https://classified.opticianonline.net/media/nv1ouemm/optician-directory-2024.pdf#page=29"
+              },
+              {
+                "type": "url",
+                "url": "https://camdenopticians.co.uk/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eastlondonoptician.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyetest.co.uk/find/same-day-eye-test"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_06f0e6fb793cf43c006b1af9c17a3487d08a9013f3d17f7c78",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvnGynh4r3xQ_hiMSgcdOUgPwy_A90OosodOazyWIVxrPnTZ6HxOGVgRmmsxxrjtoWoOE5G0BTMeTNX9r9PzuyMSrbxFKEboZlexOQnWrYVEzVFY7WuOdnqDsSmMFJEwY1FOkSzs8B5UHb6qnfaKEany48p-MDJxbdQaVlumYviXZkr7luEb8Ay2K3U6zPTxySuHFdKFbe8mwkDXyAIfbGxjwTeCZtPwhBzHPa67CYy1kmg0x9H-_JVVlKZrvuPJv1XHVV6FIooObptLYwJIFw1iyummodiMk3GoU4jyru6h5id5HKVYnBmOhzl1f_MWlpP1D6wyEtNIl2g_BshFPcKX4FGod5JOfvv10URtLB4_mP9EVfhPyyZfV3BH7CufdaM3J1w-LbPPzFiaf6CRQaaDYfw7pedLU61u8Z53ehddhb04MjOwYOa2_2hjC8U32hbkYMUV_LT17O9_gjVKtBEv_lbJ8E0b7TrTK6sDTtsXiPXM6VMNwuk3Vvp9P2OJTjktyHXRVfvvxsbR9b2Q-cHU0HMVJbDsBmUgGOS1NmVoz-Y6VStkrUWw6xmLjkJjTOTAfA9e3csL8m_qnaOhEC0smaVN_vcxpun1PKA4L5jGSNXZAxHNAFE4mHXem83kCK1fGPtRolBp-n71oMEuYUqNsj10fKVaMCXyu9QBBXjGKfRz_ejTW5dzlzkHTAqN5Jp5moAuPjo8I0qtwJkRBpZHjYC3MtT7XJ1D5J9YNHtbyZpCpMNZfXZ8yeY9ZUqza-XVY8iHFBREn4-Cun68wr9lCa8WBF2ixQvNhFy-b1jGpXynLXYXJfET6IuXnxuOupPNS-WkIUpHqtq0JfPkleQ0p99XQwA4koULYeqatEucw0aARsym6lumFamISujFd8I6Vl5C-rpzQPPeuOAI-fU9zx4BoVN1oGlRNh5R2qEEcpngisqVGtsroBS0dNhfOmuUctw1RHbhrpGgcJNuku1YyO-DvzhDtRRuwarRNpsMeYVCEgH6SQL-8w0JymItrAy1xvQ3rzws1oqf2txRUYu1JFkzGxJvhAiU4DSX_0VFpKkvZ-iZJz1SVeg-OdqdzzC55_tyzi5wa_6y1vVjBQlfTr66xOZpap4IDgmG3dA0rhC9kY2AptY50dQjo9GXIwYO0nOmGMOLPbmZfqJ6PygoQlmD5oFm7gnxL221TI2IDW6K6LwNvMlHg5BSTNBBCKeqsIRdGoeD5_5XF68jSJu_Mz_JkcjCd3Tfrd73UKicu58PjqSYIHeA7BoYMmuGQxwRIlaSJ7gRQKn3lYBgN-oQgEkG-6pR0IqZ7ZkN93rCPdor8enzQAgsYAATzaDJSSRB_BSYXbHqoywxF4Kq21rlzLRVdEN9RrVXwTaenRU-ZLHTg_oNaJlrP9VEtE00UlB-h40rcXqqHUBGeeqtG_QMMn7nmyFB-3eyd73DzuRkOQ7uqgg0gdvgKP_gWqZGqP0t_G3j90S3ppGydqG-YuL1RXxy7U5N2Khp4tWe9FqvVrR4xb7LQG-RE0Ht91-e5JBodPyKLNp-9kfrncbLfHRU_kzEoC-2qEI1gnQmYx8DiekgGmpuq9eqY1KIgSFrVWDJch7QKlUmOhuSODsL1e0QGm5X5jIApRKGnOirmft_UQ_ylggymhtlq6cU2CqPEMKXOaA6vfhttRSmwMQdE6bWTJ9pYbamDmaaU473KRoVEIeamvhE6TxJwrk5-uN2vaGsn0FTnwX1pzBRfVw6tkS5AIYh3Qw_DekUkSHiCWNgdGvoLAtMqKPaC1RiExWL_KbbQ3IR62VlNL96LdaG0VEXquR1Cybw9YejFhCXZg4qf0Bn9FPAZsydRVE_kGvXLzM8o4DMhdBHun0oP5HR6TNsrVogqK9EuZPLN7Pqu61t4nZ1Oqou3yT49NUzDMGpRy6M-G9Cr7j3VRmO-SKj-KoljQjTE-leYqCqP6sTmjgMJ4FFYpESO65_mXdHDYzHbYVV7z0yZJ-oveNJ0gNVj574Fc5rojrmvrpAm_k7wx48mkXMAgMPrYnBl5xpePtEf7gKImSUvd9TcBS-0wUEYm_xR42Z7PD0SOksJee5Zyl9I4oxF6atRBSn8vusqYApf4TeNZs3N2jSgWvq1fC8txxRes4dofsORDysPmVZbsATotN06h_aCgY0vSR0Lf0j4j-UM9B7a46q4TLNvmXLpybAEOhxlvSALJxy8_qyB2dB8ah-fr6Ia8BqUBDqEeaOgP9-yHpea4esCUtCjH8Rq2ncuE14bRA-T1KXCfHmbXAeHDQ2Ufky-JYPthfHTG7NBEtuNQvUv-UF-6LgVf-5ArsnzghRSX6G_9juIGnvmdBy5kAhLN3v69459I64LudydvKcaCAt24FuUGc8V_ApYbqbFeQPICnVA7NvS2Cc8sokYPnGdH42Gwv5mrErRKEmlmUP-y4ilNPdnO2lchjWmduy1C2hPzylefVd3hOMlyJNnSvvBy7-WIiYHo6uuppz-3ISQ5Ds84w-RVxWPQA3IUyKbHnV1AJXfMy24NhlCGS6wvTZaVB1EMjOzRSQpsaeBdL_02sV2cExWcfGlmlUn0H9nKCnspjBv6V0zs7AyMxy-5IsLhmyhY4KjAMI0OZczuSs2kipSJco2KH3PRwNcdt29Gc4eiVH06VWpp11Ep7noH6PuiSKP21JI12g3WNcTQDt6ckonMOccLUj81qcX5eiMjXAIFh6S3WfrG1T7ZSa-6sibwRfQ6mF0lDyLhKp4kZQELsswDZoMpZ0Qr4OTfkrEZvYxLr7X4JIAq05YBBv2vJDFHQnQcqRGVcQlqg7InHbSKw-7EaIbg--Jb6mCDzxkIhRb1X9fPQzaMuKWgTOj2SUcsaa47c5iZKIHLn2TAOwVZZHbuk5Nf2zrn_J48XgkAkzSdo9cojKn1b93b6AB6CX3xWOH0HuR5eMHP85SdgIjH9LOlCrGFeeUvivRwoTRGstab4tymPxTDxxzAB1s4qKnFXMYh6PJd9bwsNS1JZLI2jU8gDk4CFz3-k6wJtU60fICDquZOlbJRHO9fA3mOA2uSlOhz7bD8cu1iHrU9hM6F5Sg34ikGMI8FrTWr7zv_Ide-6P-P_xC1GqpABupWtvNLO3UmJwmRHtQqgzT0I8oIgoX9P2o-E60cINJ_ZKTVKmWA7i2LyDcTkKA4wl40N9FqKEiss1RqsnuAg_ja3Eg3fPXX4QIBMLRzzceSwdwd6tvy4IOhT9euZmMhr8i9mYiz6ybAvNx05KRxKLzt7QeX6M9e0TUOSUaYNKjhuZQRhUPLZMfwtkqLGOOUzSwqJ2ZyPSb9vAe1f7X6pj1Skop5C0zeDMNqPrtNDrmhntS6i5nC0ZByM0SFmumAWeIkfswrleSeujDs-mRnuy5eRo0GLI0kUWZ8IrHCEQRebirA39zVyEEfHSBGRK5tfsMQ9d1807QQPGMyESwpiiMaU07Qr0WJ3rc7EkzKuq77LcS4YgxiRMy6p1E5bGE_IoNvbidZOXhHMogkOBc04DfqrJid_2uKKbZG1_BGSCzYPTe1NVmfZDLOy7hv6vr1-IBbzbmWo9BBk_aQejwFLgW6H4uPFCl-43_fmf5Xv8JBcWGlFWctaYATBie3DRuLOwXxw8BJih0PCXDlXs-gNlqwffawsUyd6T7a0LeeONNBK54RmwnX6RZbFEIK2FA2ureDBwXi6v7h-B9jM72_G5x4UTrZ3CtpHawwaVIt3gdWyvYIzNwytl9m64nqbe6GURLZ_nWLFinPgUubGQ8tPvkHEJt-XYLZOHqdipkKPU-O7TsLbC9pt_Ziz-J3DE6KQn-0HkUTBbPWaLbSwTes3RgoaT48cdRPWZfu1nzPsScazpJq6CflPcfBmrimNbv_XHkbYW5kOWvdZW7OQWT79al68R0pFgz22xXEGq_AkEEPKtnvDvLma9X3zy_AIVGNdttQOwi-vzGcpCDfOHkgI9QNdeloJUnEYXGAjl1mBKZlv9chK1qiDOgG5rtrhEVfyFOlyvkHIEGRGzoTFR2IOHHo1LpgxdCxiVDmz1pN97JXRfDYKma_k_ED2SqY8EJNr5XVkiuSL61kxg4uwmHKYhZm9fOd-_qTzsJmdTPAhPAftBB7wseww7ASuNz6kcNk4Q0t7i7ZjOBQ1yTWvDreaTAcrFUnFYnMDqSMH0WynLF5XywEWjBsq2neUkRSAaLoweGlfXptnpkGqPhy8_zvMW3QxULbcg9s9T85TN0J4x7kR2mpgmbkxIH1HGs8kvXzvXNiqrZyOCt2dHrMbCrRILPZb_W8KzXDLOMGcKU2Xucry-MlyIIg-CIzVUQm7DcZw4pzT3HXMmaxMUu8wT8hgpHSiVlGS18yzFrt91ZCwL9KFvN5tAaMYquZLXV4eS8mqv7X6u-tmpCS30Ij-UXPSJhYMyKqXeAlsO9iMQSHGv-iWRpSFh-5QQmwIbk_TCVlhF6MC7Jt5w04vPOGiz02A_Mji31IZ_oX-iiGhBbTMRJm62xn2Guh45tZf3dsyGlAEwOUAd9eCKJ9K9Wz7j3wkwPeVQr4eq6WK4MW06AsWwKW6V3_t4QWfY-nEvcTgEidc8hZeOwDDS6S1yOZkLwreFf5-bI6f19pLuKR_QKm5yEXvwj6FwAV_OCAEPtsv2ptMrrRQ=",
+          "summary": []
+        },
+        {
+          "id": "msg_06f0e6fb793cf43c006b1af9c24fd487d0bf961b9e6ae26ceb",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 357,
+                  "start_index": 290,
+                  "title": "Book An Eye Test At Camden Opticians. Free NHS Eye Examinations.",
+                  "url": "https://camdenopticians.co.uk/eye-tests/"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 614,
+                  "start_index": 565,
+                  "title": "Creed Optics | Independent Opticians in London | Eye Tests & Same Day Glasses",
+                  "url": "https://creedoptics.co.uk/"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 846,
+                  "start_index": 779,
+                  "title": "NHS Eye Test & Glasses Same Day | East London Optician",
+                  "url": "https://www.eastlondonoptician.co.uk/"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1169,
+                  "start_index": 1102,
+                  "title": "Same-Day Eye Tests — Find Last-Minute Appointments Near You",
+                  "url": "https://www.eyetest.co.uk/find/same-day-eye-test"
+                }
+              ],
+              "logprobs": [],
+              "text": "For **today, Thursday 10 December**, these are good places to try. I can’t confirm a live slot, so **call before travelling**:\n\n- **Camden Opticians**, 32–36 Camden High Street, NW1 0JH — advertises same-day appointments; Thursday hours listed as **9:30am–6:30pm**. Call **020 7383 3838**. ([camdenopticians.co.uk](https://camdenopticians.co.uk/eye-tests/))\n- **Creed Optics**, 474 Katherine Road, E7 8DP — says it accepts walk-ins for same-day eye tests; private tests listed at **£25**. Call **020 8548 1155** first; its published weekday hours are **10am–6pm**. ([creedoptics.co.uk](https://creedoptics.co.uk/))\n- **Specialeyes Eyecare**, 100 Green Street, E7 8JG — offers NHS and private tests, subject to availability. Call **020 8923 3148**; listed hours are **10am–6pm**. ([eastlondonoptician.co.uk](https://www.eastlondonoptician.co.uk/))\n\nIf you tell me your **postcode or nearest station**, I can narrow this down to somewhere closer. If this is because of sudden vision loss, new flashes or floaters, a painful red eye, or an eye injury, seek **urgent eye care rather than a routine test**. ([eyetest.co.uk](https://www.eyetest.co.uk/find/same-day-eye-test))"
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 2
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 33467,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4344
+        },
+        "output_tokens": 940,
+        "output_tokens_details": {
+          "reasoning_tokens": 590
+        },
+        "total_tokens": 34407
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "For **today, Thursday 10 December**, these are good places to try. I can’t confirm a live slot, so **call before travelling**:\n\n- **Camden Opticians**, 32–36 Camden High Street, NW1 0JH — advertises same-day appointments; Thursday hours listed as **9:30am–6:30pm**. Call **020 7383 3838**. ([camdenopticians.co.uk](https://camdenopticians.co.uk/eye-tests/))\n- **Creed Optics**, 474 Katherine Road, E7 8DP — says it accepts walk-ins for same-day eye tests; private tests listed at **£25**. Call **020 8548 1155** first; its published weekday hours are **10am–6pm**. ([creedoptics.co.uk](https://creedoptics.co.uk/))\n- **Specialeyes Eyecare**, 100 Green Street, E7 8JG — offers NHS and private tests, subject to availability. Call **020 8923 3148**; listed hours are **10am–6pm**. ([eastlondonoptician.co.uk](https://www.eastlondonoptician.co.uk/))\n\nIf you tell me your **postcode or nearest station**, I can narrow this down to somewhere closer. If this is because of sudden vision loss, new flashes or floaters, a painful red eye, or an eye injury, seek **urgent eye care rather than a routine test**. ([eyetest.co.uk](https://www.eyetest.co.uk/find/same-day-eye-test))"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "answerId": "book-eye-test--gemini--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:14:43+00:00",
+  "usage": {
+    "inputTokens": 3243,
+    "outputTokens": 1832,
+    "reasoningTokens": 1044,
+    "searchCalls": 0,
+    "costUsd": 0.024806,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "John Lewis Opticians (David Clulow)",
+        "Optical Express",
+        "Bloobloom",
+        "Ace & Tate",
+        "CitySight (City St George's, University of London)"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "A standard eye test costs £25",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "with an option to add an OCT 3D scan",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "An Essential Eye Test starts from £29.95",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Advanced/OCT scan options from £54.95",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Their eye test is £30",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "many branches include an OCT 3D eye health screening",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers a Premium Eye Test with OCT 3D imaging for £45",
+          "kind": "price",
+          "business": "John Lewis Opticians (David Clulow)",
+          "aboutBrand": false
+        },
+        {
+          "text": "They offer free eye tests with no purchase obligation",
+          "kind": "price",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "they only test for glasses, not contact lenses",
+          "kind": "service",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "Eye tests cost £25, which is waived if you buy glasses or reimbursed as a £25 store gift code",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers free eye tests performed by third-year optometry students under the supervision of a qualified optometrist during term time",
+          "kind": "price",
+          "business": "CitySight (City St George's, University of London)",
+          "aboutBrand": false
+        },
+        {
+          "text": "booking is done via phone or their online enquiry form",
+          "kind": "service",
+          "business": "CitySight (City St George's, University of London)",
+          "aboutBrand": false
+        },
+        {
+          "text": "Most high-street chains and independent opticians accept NHS bookings",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "a standard sight test only covers glasses",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express",
+      "pickIsBrand": false,
+      "reasons": [
+        "best overall exam value at £30",
+        "includes 3D OCT scan as standard",
+        "includes dry eye check and UV assessment",
+        "cheaper than OCT add-ons at other chains",
+        "NHS-eligible customers get a free sight test and can add the OCT scan for £6"
+      ]
+    }
+  }
+}

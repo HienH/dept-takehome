@@ -1,0 +1,105 @@
+{
+  "fixes": [
+    {
+      "rank": 1,
+      "title": "Point AI answers at the booking page, not the homepage",
+      "detail": "When the AI named you, it linked to your website 28 times, but never once to a page where the customer can book (bookability: 0 booking-page links, 1 answer with no link at all). A ready-to-book customer has to hunt for the booking step, while winners are praised for 'online appointment booking' and 'can check appointment slots online'. Make the booking page easy to find: a clear URL, linked from the homepage and every service page, with plain text saying 'book an eye test online'. Do this first on the questions where you are already always named (book an eye test, children's eye test, contact lens check).",
+      "horizon": "quick",
+      "evidence": [
+        "book-eye-test--chatgpt--run1",
+        "book-eye-test--chatgpt--run2",
+        "book-eye-test--chatgpt--run3",
+        "book-eye-test--gemini--run1",
+        "book-eye-test--gemini--run2",
+        "book-eye-test--gemini--run3",
+        "childrens-eye-test--chatgpt--run1",
+        "childrens-eye-test--gemini--run1",
+        "contact-lens-check--chatgpt--run1",
+        "contact-lens-check--gemini--run1"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Publish opening hours and same-day / Sunday availability",
+      "detail": "Opening hours were the most common reason a rival was picked (8 times), and booking and availability came second (7). Vision Express won on 'open until 9:00 PM' and Sunday hours, and Creed Optics and Camden Opticians won on advertising walk-in or same-day tests. ChatGPT never named you for 'eye test today' or 'eye test on Sunday'. Gemini named you every time on both but still rarely picked you. State your hours per branch, including late evenings and Sundays, and say plainly whether you offer same-day or walk-in tests. Put this on your site and keep your listings in step.",
+      "horizon": "quick",
+      "evidence": [
+        "eye-test-today--chatgpt--run1",
+        "eye-test-today--chatgpt--run2",
+        "eye-test-today--chatgpt--run3",
+        "eye-test-today--gemini--run1",
+        "eye-test-sunday--chatgpt--run1",
+        "eye-test-sunday--chatgpt--run2",
+        "eye-test-sunday--chatgpt--run3",
+        "eye-test-sunday--gemini--run1"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Build a clear free / NHS eye test page",
+      "detail": "'Free eye test' is a must-win question, and ChatGPT left you out in all three runs. Gemini named you every time. An estimated 1,200 searches a month (about £6,072 in equivalent ad spend) are at risk on this question alone. NHS-funded tests were a winning reason 6 times. Vision Express was picked for 'free NHS test with OCT scan add-on for £6'. Create a dedicated page that explains who qualifies for a free NHS sight test, that you offer one, what any add-ons cost, and how to book it.",
+      "horizon": "medium",
+      "evidence": [
+        "free-eye-test--chatgpt--run1",
+        "free-eye-test--chatgpt--run2",
+        "free-eye-test--chatgpt--run3",
+        "free-eye-test--gemini--run1",
+        "free-eye-test--gemini--run2",
+        "free-eye-test--gemini--run3"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "State your price and what the test includes",
+      "detail": "You were named in 62% of answers but picked in only 28%. Vision Express took 9 of the picks, mostly on a stated price and what it includes: '£30 Advanced Eye Test includes OCT 3D scan, dry-eye assessment and UV check', 'cheaper than Specsavers or Boots once an OCT scan is added'. Creed Optics won on 'lists a private test at £25'. Price/value and OCT/advanced tests were each winning themes (5 times each). Publish your private test price and exactly what is included, so the AI has something concrete to compare.",
+      "horizon": "medium",
+      "evidence": [
+        "eye-test-today--gemini--run1",
+        "eye-test-today--gemini--run2",
+        "eye-test-today--gemini--run3",
+        "eye-test-sunday--gemini--run2",
+        "eye-test-sunday--gemini--run3",
+        "book-eye-test--chatgpt--run1"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Get listed on the sites ChatGPT trusts for 'eye test near me'",
+      "detail": "ChatGPT named you in only 38% of answers, against 87% for Gemini. It never named you for 'eye test near me', the biggest question by search demand. An estimated 1,440 searches a month (about £9,706) are at risk there. Across the audit, about 2,640 searches and £15,778 are at risk in total. The most-cited sources were nhs.uk (22 citations), followed by cost and comparison sites (eyetestcost.com, treatcompare.com, ukcostguide.co.uk), yell.com, and review sites (trustpilot.com, doctify.com). Make sure every branch has a complete, accurate listing on nhs.uk and these directories. Then build up reviews on the review sites.",
+      "horizon": "long",
+      "evidence": [
+        "eye-test-near-me--chatgpt--run1",
+        "eye-test-near-me--chatgpt--run2",
+        "eye-test-near-me--chatgpt--run3",
+        "free-eye-test--chatgpt--run1",
+        "eye-test-today--chatgpt--run1",
+        "eye-test-sunday--chatgpt--run1"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Decide how to show up for urgent eye problems",
+      "detail": "For the emergency eye test question, neither engine named you in any run. Moorfields won 5 times on 24-hour A&E and specialist cover, and NHS 111 won once. If you offer urgent or same-day appointments for eye problems, publish a page that says what you can see, when, and when to go to A&E instead. If you do not offer this, this question is not one to chase.",
+      "horizon": "long",
+      "evidence": [
+        "emergency-eye-test--chatgpt--run1",
+        "emergency-eye-test--chatgpt--run2",
+        "emergency-eye-test--chatgpt--run3",
+        "emergency-eye-test--gemini--run1",
+        "emergency-eye-test--gemini--run2",
+        "emergency-eye-test--gemini--run3"
+      ]
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "promptVersion": "planner-v1",
+  "createdAt": "2026-12-10T19:18:35+00:00",
+  "usage": {
+    "inputTokens": 16575,
+    "outputTokens": 3398,
+    "reasoningTokens": 1340,
+    "searchCalls": 0,
+    "costUsd": 0.13426,
+    "searchCostEstimated": false
+  }
+}

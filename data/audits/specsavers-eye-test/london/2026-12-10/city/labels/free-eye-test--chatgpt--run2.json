@@ -1,0 +1,42 @@
+{
+  "answerId": "free-eye-test--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:27+00:00",
+  "usage": {
+    "inputTokens": 2233,
+    "outputTokens": 184,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.006306,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Eyes London",
+        "City Opticians",
+        "The Sight Centre"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "Examples listed by the NHS include **Eyes London**, 130 Roman Road, E2 (020 8980 3872); **City Opticians**, 75 Chancery Lane, WC2A (020 7405 4875); and **The Sight Centre**, 78 Deptford High Street, SE8 (020 8691 5500).",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

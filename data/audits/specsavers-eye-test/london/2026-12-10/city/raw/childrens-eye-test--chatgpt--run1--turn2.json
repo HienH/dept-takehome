@@ -1,0 +1,164 @@
+{
+  "answerId": "childrens-eye-test--chatgpt--run1",
+  "questionId": "childrens-eye-test",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:06:20+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "If you don’t have a preference or a nearby branch in mind, I’d start with **Specsavers**: it lets you book a child’s test online and has many London branches, so it’s a convenient default—not because I can say its tests are better than Boots’ or Vision Express’s. \n\nWhichever you choose, ask for an **NHS children’s sight test**; it’s free if your child is under 16 (or under 19 and in full-time education). If your child is very young, call the branch first to check it can test their age group. \n\nTell me your postcode or borough and your child’s age, and I can suggest a nearby branch.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 19431,
+      "outputTokens": 480,
+      "reasoningTokens": 295,
+      "searchCalls": 0,
+      "costUsd": 0.00215521,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0170e85869eb2e8f006b1af826dd3487d0a6f3a84a853a90d3"
+    },
+    "raw": {
+      "id": "resp_0170e85869eb2e8f006b1af826dd3487d0a6f3a84a853a90d3",
+      "object": "response",
+      "created_at": 1796929575,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929579,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0170e85869eb2e8f006b1af828023887d0aaa7938c7ff876b4",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvgshvFVfecyOhwgT6OKV13wfdBJfeAj0dycvzux9NdumY1n38t8bJoMHhZvMgeZRtM_j1q0UToO9YwFXzPFCzs8_yUjeXCXavRXJ1TGv8nlpmfAGmWp2-JFQUEYC3cPW2_xccNJ92O4-rf-XikXp7wHZchJzmHs5R9R1nbUC9-uS5xjHn6m_tSdq7_cngU-qm2_nnG3KtVcuGOtw1vqmGJcHVT_CJ-4MaKIoY3OM0LU29p0jkoWNT8quiLxXsdgJNSrKT18hKXgovKPKMMP4Xs6v9w6nKjwqlwKGkscZ-8ZejehVKtyEgpv69YJt6FS4F3i-B-0LhWYWIkk5cEb2x1mgYD15sZtwLcaBseqxNYysHoD0GKwinjS9DYrRXhchMxxlzA-ZnPFjjmdXHr-94mWzxRNao0Zp2-pDTnofv84Bb2k5IlqNIUMFu73J7BKbR3ghdNU9t8VwVkC2pVKXsnHQNUPpsSLYgP7Ic1X3kKPDkqI9dIEX6ugpZV-EiBVj-ayI2fpoGOVKEvZhIaF3VyY8-FCarJeXE6hdCLjDfOhvILJgFgqHDaaV11WhCat8CcPgZ7FDEFK4ARI151KV86C68RwgQBEeq_4ghRQxpD3mQPUEgz41L0cihvhYiGo1r3PkptAKTc4-oRJzyZHcFT1V_OI5c2Jk8xwh_HDTPtCQeyqf7G-VdvvYeBCWtoHKIRSXfq2stZ3eDbbI6rFZCZeIDoU4rSUm3Or1Tk7m0Jwu38uL8U-RO_V2VShmmKyNNxWrHnmgrzmnrdOwXfw48fLDjCrpCz6DPJ2V1verWoadpLGM_fqN9JmmIE1f_oaQMcvNYjWbZp-LDfqI-04_Zq5FYwwPweGtcZLs2JcgHozk3Bybr5vSYjXWoSGSZcgOQel5ugxGG5i83r_bnrSFgv7xhw72CEslf93CMAQq4M3g2ofk7cxBhiBUc6DYO4ZYnvjRpf6dz-21Xo_nCIcrcSrGvxCl6XNrzfLdi5x_3pBS7VbyKq2y0RKFQMUEWYCmm42biFp1hHUcK_2QVXcfbBAa2yVycpluvHeHcsVsU3vv-krxITWcqrJob0bPDolTuQIkUurTeWb2n3jmbVsKbO41apstb2dHVBLitUNTZaCmGaZd-qvGdrFVvZiENLkWtK2CGEIUQ8x0SrM97oIG_ffWA0jObjsLHASMQ9mUCuctlERQIFOi2zin8fCc2tiLy9RYKmVV7fNgZAG3gHc5aksFrHJqQRcuJGpSf_ht4YekeGf46GHrB4mzcra6dwnbyqe_AOmxUHKgB4e7NaSuChYTb-uYbUYZE9FyaoD30jVKPIpHa1-Da5GdrZFoogAbOyfLtN9EhRzZ6i0CrOHXDzydS3xRZoMuO0y5avflvUbuNVJNfvuMXqcNOqP-W9ayxT1NDDrATM42J9IMk38utghCDTetEnmq6q6Hg8oUy3VeVFD_Ia0SBImrFBIT0l2C3srF0pnGm1JZnvlp-DtHgAzc7SC7tke4jiAGEcKtcsbu7ys0tVjzzKpPuwHyc0ZsJyyNr4LAY9Yk6N141m_mfHww-5b1BlgCqBs0hxtlX8_-4bKhYuf6i0nf9rv78tjJd9x8gXUeOFPcGLbNerjnmr1P0gQSWXlUN1tnvUOtdaMG9UA0e2H5wqnLaeDj3Wf_ge6zziLOK1rHGm-LWg4b0VgG1uGGBPHrdEoutQnhEU1EfU3f0bbVDzrGIgrSdgJ53YVN59yxkd2r6YGgg7APaNNnrDW65Zt5VFQI6jXIWPuMQcsdZ3Nttlibz6olWU06O4_bn_bL3MQ2Y7yj94gvYCinyMg1PZ76SBjhDHU0CyM3F5_EQ9lCLrAh7EFrNlMWtsMmsUbjKMi66wX63DnV0LMuyIVle7-hq0dwQbHbxtUEzaowww0E0E1Cu3Yw_4MTgV_VyIoDgqLfAP6oe6xNIEppdcvRK40Y1w5MvcZjnR7wGw5ZmyyDJqX1GeIaSFp2GnAFVyzNySmL-tUWScNc7vhGX5kl3VzTZ3XbyeXtmXHODiAOCXD-7vz9dsa2zgqsmNjV5S0fRm9Yoiw2F8U3RE-lYfDxZU_JU2YWc1-FAT8S6SugC48Zt_jNwc9qTMsTcByGKlqF_r4dNjZh1qKmtdTUXp4Sg9yBPmc9D8j27YtZkz4O3Fp9nw5C-0iQIHrUlHbGoG-BMKA2DAXr9gHWGhF41mbNjUNDMBudK2PTLkf69F1U8PLV1-uvqytXAAZz-jUaw72ZcwInReidLLSrVShkdlLqVpajj6A21Dt0rC5Z1DEM1BNgPYHJweHIQ08-UQEcb3K8v2Dr5cUccSbTecCpLGRcyCuEgElQFvupHixTezdzW6FZ4q2sDEPEaVEFaswfDXA8YtjVWk7jZWO1GYK_50pl0xxeRFBq-ccv95ZhLEGeufWc34XvAsDpdsea1H9Ix2tMDxVIXANlIenlhhjd-fj2Ovz1N54cay4BsBBoY4M5GhNWDeMyJHFG6c2RjpEpuStBDcgmQA85NbOin_7aY5_QAD-FrXQCD7_-RVx4o8GYkKWTy97IkzMjFqxLqRLO253-RBObkCuJ4_wLFZYp0___81ciKIZWQM2VsQdJAmreRpvPdnx03c2eAgEw3wv83tJJwh1-C7-jIf9Y1tVPpanZm2_enX7wyk057l6Ooz1xbvSUu9t_5zuVBZZDGn-wl4z2O3xYJp-WBrU8HuqelTA24OPPUx6bcYXxToBwLhrJwMVVyTPLYWAyoxKzo3TWukXr1Doj0QDjM05JSGNsyAVTOE7A4BYZhOB7NEgwRNCgrl0YaPhlvfAwNIIb7Ghi4PL26m6TOwz4c5JmHSdp0ZVJ1IqnM8gvgR-hychCGi63-ItatoCSYX33Nafg0FWJFhytpR7Nt76aTZ78cP1bFn19G6LVI-dLsHpMZxFbTYIsCCE7Jf0LWFRToBFJ2RDAKSFNfgalDTMRhzZoNOVq52HndzEwdeoWAUXF5Tg_ZbDATQ-c5zwYF9pciNbqL53i7mFBgmbIHmPIVH9o8HXvfMygZ6wP6vTOCKN6b_LZ78fk6t4SY61rr1twM7Ph803hn4J2G0ard2u8WgRr_vlGTIYZHWfF-H71Ic2PnN0ECq2hL4eD_iS4zyA4ZMo5ud7vfUaGvRjJPpRj5thhR5RkQhPMrOkMxluCXSliJiNOhpMTMh7eJpadOw_i00UDFtqiMSmiCA5dnsE68SqaiAMH4_TJzWPSFHeKgtuzSoXUx0z2oGza5SDTBJ1zzk0DPJddP3i7SxD02llWhB30i2Aya6qpZPdKWe-XZVPou9QTahqyJw7FhWOD7VUdVtyWByiC6kbhIp2pq3DiBkHg3_qpky9DdCGN8QPLPzz0sMZql-GwagILyfzU2OSgmIZ0i3na0gFK_xXY_s30ilKe_UWkoLV5f8jOV06dx-6ghMmN_x5WcGbMuBYE_1R4TpKvAeJkNnLpZ_Do0t_UeTNDK2FohN3NSjXFv3BIWQW0p6oRFvdCD1LxaIWfZWoWv07V9tiA_-XQnWDaJLwUr2gWp_tRouAXwyew1-cFBFqJsEtezhFNBjBYou_r7sQb5GlqUTQNBSW_hO-vfNKUZBpTdZfsmAQN58mpdbbcrSDUCiYVXie-zxSf3qYzosi755nOYjoVcgd_5aoeksJTHfPFD8ErI4j2zKERLLLNBO1fSLX-8FfxddFalJaiUntLhuCZlF2BpqdAeYloYWStQ6LqoTvhvEa19nCCTYvwd4RN45cnIl9p_1SDM_sFV4uRtRU1eCxGcCtnIo5k4fs7DG_dP9M8Kur6Puz_JGQozMHD8koqajFZbyjLVtzj2FrkCQ_gg9Kp487k9_F9IFz5IEt8srgtqMge3tygdfKUHMLDsL_0SLUKhJls1Y5ouwN87YcockalyBOLNMHR_NuLomETAQh4n5Kv2l44R2f9tuxcDGpTM0eQtwlOgxsgSmvyawQajcQmHw5f4A_FVUZzOe6Lg9UuyF9p-oonoVVTrYLKm6ZaON0xEnvgK4TDMqhsLPrDoJOkr1uDMUQQtilO9HpLh4KuvnM8OUbBFqYuu-2j4jTR_KgcEYKfPaMNEXqxG7wBtjN7ShVqpYbnmJSJ57HNREQ0KUYx8H7fYTWdnE5yXJw1NnmeAYqQDLGazKGpuMIwK_ZvBpnC0qutdUXtZEFAMkLMFZusTufYAlDdUuu2sRo8_mm93QDQxdrOTqm4VuGkkjSjiRDJQfr4S-ceACfwLrymdNlOQSeJ75PsiGdLtmby-up3e94NY8OhY9F0O09TQmRZ9i1Tv1t8fLuozYmkSbtNaZViw9F9V8tYQL3hXdIudZuBvsHvPvlaRwBeGo3XSW8LsVZDu6TAJuymgEjYvf0tqEtRKeb_5qekCifuX_yjYr010aHkuLo88tBIrKTS_9GGyfGWIXBGQtpk5-vZI6a7OwlwhPXJXSA3ycrVDwomWqE2hjEcqgJ1tW9Wu-lKkYexkLeLt9uDOnLOzWTqcLLbLHtRz7cXdznHTiC3uOQNnKH6AazOZiWJN0Grqz71TJIUTsHdR0TwVNSA6qVHYuU0wDCdYipum67UdDBzvR7R52YUODhZQBZe5NX1H74whDBxMzO_TVQzC6JbEvngMR3kCuklVxi-zonAqhCpRWaoEE0iRtxoieN6GZLtMD1XAs6qmO8Ho6M_FJQ3LK5IBYOG2fVKy1luFZs3ph1eizwy0XYDiZKb09zI_SJXfbVvxHHGeI6ks4Pm5431rqPfqaXzpUL0fmkOL8srgz_-J7tB9068Bs4K00e9DJaG32Dl9Ety4LLkG5MvQQPW-xp-OLF6qBjpwRBDYkhZYiGiOxUdBpJLOFyJltddjmEmn_6wELgcuH9MoAwa_pBOJfNZmPgehYUACPZPb8BeORDJyBhSCYSPFawinHRQKEmypzy-3TSLfFbc9_kQtb-DRTZKwXtzjBBCrBFkbznkPeGSp5MEa6TT0bxHbDzHd3MDNwGA2vxSe8P70x_3fTgf3aks8Uq6ST9hRSUl1ZdGN1TjlIa1JkuJ4cLila0YD3jmE5XDieQW47wk4GLXT5B43XBaJluiQSllJCXwrLMjlcM6MG6F9mdytIpAkRPdqVHyXxN5IUcUmFXG6dV9prt6OE7ZwdHcN4riRCXUZZIMzl4gFjnZrsiHkZXOykHj_PG04zVke89cQfSQvI-9jqZmFvYlbL4ljvVHmEUHbCXVC3of5EX9RZVXZ6p21HJqctEceJjafMkR0iNJhZKxeSWGm6wkMMLM6tfCqE60nH2UH7M8u8kU7fKcUu7YmbjpBTKmmMsvlLYTeNVLahKv8F_I2SWmb-0PjrhCLRLeBwZVmGbGwbr7RpT2HO9Is7qrGnKkZVQoCF7XJJn5EBLVoqnAEjk05EP11YUGPJpaWX38bQ4BTS1fKVfPx5ZYgA1U1nlKxnEPxknXQQRiDuk7rRS_sXZupIaEo9lrFRsDb6ofUW031_5gUCVqoPKmjpO5QEEN28ISNDJl-LFccu4Ozp0OGo34qHZHpzS7cjBcIYcqUcMy923IsnwU4NPdplb8RRhldLS93WfLswBuIJ_SnZ367dvnESYGT53fo6lz5DOinLFg_aWnwnUoEWUnH3JTj4XJ8S_cD9sM1MjDH27OS5nO73gmasj2-z4TdE9UcyK1UbHURvC4tNLwrQueVDOpxWrQl-yB9NIcxdhSZiWS7m6VZlNwHirs4lUjxu2THZK22YXSXfH7w65Po4efY_o29n9dCiiuUIIGSMyBBC-QovuNYe6xgQGIZOwvD9n3GSUiuIBwj5vujguhTwB8hsDLzE6xhEI7w3PtroH8hQ-8aigy06kEkC1He2W5yaeQX6QuiPFi7Wsf0_qr9F3YY2p6mSk_j2sbJrE3laY7Sj8hTQJ4wa9eXfSw9py9rtBDb_6fWza3kqZI6rQ7b8k7YP4-NuA-QMYvuSMV4Lbd7K4KiUH2ROk2vZEIX60jQ0fFiT9iNCgT3N3YXgQOoh0dQG1EkLN8eHIM0FQ5cKCzpKRqyUOWksW2vc4IZK3J4U3WyRVPdLFrgecvR09LSZQm3U4sxUC-_MfSMcRR5WTaMa8tlL3WQTfxXJ0btnwg-2-WIR2WjME9lKq8wbOaJYY2pYLGZZ12Me_9rVNCUVmoy5wEbEVcTXXF4rnWbv49Z5RLMT3mD4IP58R39CW5tYFi9GuhsL7QxgvdqjcN4TlZW4qyyjEVVl9XJgRDYSliZ4eWoTJ8qMxnOLbZn3--_pkfbH1NskEuiS5ZjsOCY5kpcANVSYXZd97UPsnrQjQTHyBsjhGcoKZtzY6Pj74vQs19wCfyiTwBWWqBoTsJmt34cqvvAdeWUTIAfsrJKMuGiaqMjTwQ69EFrEgVE6mqQOYl57xD6RgGoUDNOACX48ZWdMFFmyFtJq4MWTaGTavyMvDSQ52V0vXTkun_QVeDkRO2WaPFaAm5zgAvFZr-hMxECNSObgJXOeMajaIBC2br3kou3pjATSZHCxuXpBmOjscboDm_HNkGeZ8BbEU4hHcqZM0UEMvGIwe2wUL66C3XGqUJ7vNfr2_ODiBzAP8x7HTlR5XHM7BR4fS3rbW86TDVSLCdwCj-aw_ABBfKGeY4zK_JXCz13OC_Iflf-0rYLMVssfZIvdCAcc2iUnWsdLSC8kQQW1VY5iW4UtzrtfoTfsA4d8PYw0nZvqTGrp2JqP3ykpq_etArlmIQX4qyDSSFdqSCNdLUhFEauQf-v6k61BBol8CjrJDxQH8cokUgBNZQnd6pC1pfQmY6ycLXQ8PoU0XfIcAcFUw9FmUWFW_GkqsWy-Vk3h4sD8UPcrjZoebdd138UroDEVLfGh9FphI9CIdbPLbzApCvUAOzA==",
+          "summary": []
+        },
+        {
+          "id": "msg_0170e85869eb2e8f006b1af82a2ddc87d08af7b615a70245f1",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "If you don’t have a preference or a nearby branch in mind, I’d start with **Specsavers**: it lets you book a child’s test online and has many London branches, so it’s a convenient default—not because I can say its tests are better than Boots’ or Vision Express’s. \n\nWhichever you choose, ask for an **NHS children’s sight test**; it’s free if your child is under 16 (or under 19 and in full-time education). If your child is very young, call the branch first to check it can test their age group. \n\nTell me your postcode or borough and your child’s age, and I can suggest a nearby branch."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0170e85869eb2e8f006b1af81a8b3487d0959a7d619324a3ff",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 19431,
+        "input_tokens_details": {
+          "cache_write_tokens": 14962,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 14962
+          },
+          "cached_tokens": 4466
+        },
+        "output_tokens": 480,
+        "output_tokens_details": {
+          "reasoning_tokens": 295
+        },
+        "total_tokens": 19911
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "If you don’t have a preference or a nearby branch in mind, I’d start with **Specsavers**: it lets you book a child’s test online and has many London branches, so it’s a convenient default—not because I can say its tests are better than Boots’ or Vision Express’s. \n\nWhichever you choose, ask for an **NHS children’s sight test**; it’s free if your child is under 16 (or under 19 and in full-time education). If your child is very young, call the branch first to check it can test their age group. \n\nTell me your postcode or borough and your child’s age, and I can suggest a nearby branch."
+    }
+  }
+}

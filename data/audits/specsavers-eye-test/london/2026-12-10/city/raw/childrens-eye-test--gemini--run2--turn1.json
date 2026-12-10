@@ -1,0 +1,572 @@
+{
+  "answerId": "childrens-eye-test--gemini--run2",
+  "questionId": "childrens-eye-test",
+  "engine": "gemini",
+  "run": 2,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:09:39+00:00",
+  "prompt": "My child needs their eyes checked. Where can I book a children's eye test in London?",
+  "attempts": 1,
+  "reply": {
+    "text": "Where you should book depends on your child’s age and whether this is a routine check or for a specific medical concern. In the UK, **all children under 16 (and those under 19 in full-time education) are entitled to free NHS-funded eye tests**—as well as NHS optical vouchers to put toward glasses if needed.\n\n### 1. Routine Eye Tests (Free on the NHS)\nFor a standard check-up, you can book directly with almost any high-street or independent optician—no GP referral is required.\n* **High-Street Opticians:** Chains such as **Specsavers**, **Boots Opticians**, **Vision Express**, and **David Clulow** have branches across Central and Greater London and offer easy online booking.\n* **NHS Optician Finder:** Use the **\"Find an optician\"** tool on the official **NHS.uk** website and enter your London postcode to see every NHS-registered optician near you.\n* **Independent Opticians:** Independent practices (such as **Leightons**, **Visioncare Opticians** on Baker Street, or **Chakshu London** in Camden) often offer longer appointment times and can be great if your child is nervous.\n* **For Children with Learning Disabilities or Autism:** You can search the **SeeAbility** directory by London postcode to find opticians specifically equipped for enhanced, accessible sight tests.\n\n*Tip:* Your child does **not** need to be able to read letters to have an eye test—optometrists use picture charts, shapes, and lights. However, if your child is under 3 or 4, call the specific branch before booking, as some high-street stores have a minimum age policy unless there is a specific concern. You may also be asked to bring proof of your child’s age (such as a birth certificate or passport) for the NHS paperwork.\n\n---\n\n### 2. Private Paediatric Eye Specialists (No Referral Needed)\nIf your child is a baby or toddler, has a squint/lazy eye, or you want an in-depth medical assessment directly with a consultant paediatric ophthalmologist and orthoptist without waiting for an NHS hospital referral, London has several specialist private clinics:\n* **Moorfields Private** (Central London / City Road) – Dedicated children's eye services with paediatric ophthalmologists and orthoptists.\n* **Clinica London** (Harley Street, W1G) – Sees children from birth to 18 with consultant ophthalmologists and orthoptists.\n* **The Harley Street Eye Centre** (Marylebone) – Offers specialist paediatric eye examinations.\n* **St John & St Elizabeth Hospital Children’s Eye Clinic** (St John’s Wood, NW8) – Private paediatric ophthalmology consultations.\n\n---\n\n### 3. NHS Referrals & Urgent Concerns\n* **GP / Health Visitor Referral:** If you are registered with a London GP and suspect a medical issue (such as a turned eye/squint or persistent vision issue in a baby or toddler), your GP or optician can refer your child to an NHS hospital paediatric eye clinic (such as Moorfields Eye Hospital).\n* **Urgent Symptoms:** If your child experiences a sudden change in vision, eye pain, an eye injury, or you notice a **white reflex** (a white glow instead of red-eye) in photographs, seek urgent medical attention via **NHS 111**, a participating NHS Urgent Eyecare optician, or an eye A&E (such as Moorfields Eye Hospital A&E or your nearest hospital Emergency Department).\n\nIf you'd like recommendations in a specific London borough or for a particular age group, let me know!",
+    "citations": [
+      {
+        "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/offers/nhs-eye-test/",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/eye-test/childrens-eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/eye-test/childrens-eye-test",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.davidclulow.com/eye-care/children-eyecare",
+        "domain": "davidclulow.com",
+        "title": "davidclulow.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nwlondonicb.nhs.uk/your-health-services/opticians",
+        "domain": "nwlondonicb.nhs.uk",
+        "title": "nwlondonicb.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.wellnewham.org.uk/advice/opticians",
+        "domain": "wellnewham.org.uk",
+        "title": "wellnewham.org.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.leightons.co.uk/blogs/eye-care/when-should-you-take-your-child-for-their-first-eye-exam",
+        "domain": "leightons.co.uk",
+        "title": "leightons.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://visioncare-opticians.com/eyecare/childrens-eyecare/",
+        "domain": "visioncare-opticians.com",
+        "title": "visioncare-opticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.chakshu.co.uk/pages/childrens-eye-test",
+        "domain": "chakshu.co.uk",
+        "title": "chakshu.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bromley.gov.uk/send-health-support-2/send-vision-impairment",
+        "domain": "bromley.gov.uk",
+        "title": "bromley.gov.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/eye-test/nhs-eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://clinicalondon.co.uk/eye-treatments/childrens-eye-tests/",
+        "domain": "clinicalondon.co.uk",
+        "title": "clinicalondon.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyesurgeryclinic.co.uk/news/private-paediatric-ophthalmologist-consultation-london-uk",
+        "domain": "eyesurgeryclinic.co.uk",
+        "title": "eyesurgeryclinic.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.moorfields.nhs.uk/private/our-services/children-paediatrics",
+        "domain": "moorfields.nhs.uk",
+        "title": "moorfields.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://theharleystreeteyecentre.com/treatment/paediatrics/",
+        "domain": "theharleystreeteyecentre.com",
+        "title": "theharleystreeteyecentre.com",
+        "resolved": true
+      },
+      {
+        "url": "https://hje.org.uk/paediatrics/childrens-eye-clinic/",
+        "domain": "hje.org.uk",
+        "title": "hje.org.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/urgent-eye-problems",
+        "domain": "kingstonandrichmond.nhs.uk",
+        "title": "kingstonandrichmond.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/eye-test/childrens-eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Boots Opticians Vision Express Specsavers minimum age child eye test",
+      "NHS children eye test London how to book",
+      "\"Find an optician\" NHS London children",
+      "specialist paediatric opticians London children eye test"
+    ],
+    "usage": {
+      "inputTokens": 239,
+      "outputTokens": 2393,
+      "reasoningTokens": 1369,
+      "searchCalls": 4,
+      "costUsd": 0.074306,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "My child needs their eyes checked. Where can I book a children's eye test in London?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "Where you should book depends on your child’s age and whether this is a routine check or for a specific medical concern. In the UK, **all children under 16 (and those under 19 in full-time education) are entitled to free NHS-funded eye tests**—as well as NHS optical vouchers to put toward glasses if needed.\n\n### 1. Routine Eye Tests (Free on the NHS)\nFor a standard check-up, you can book directly with almost any high-street or independent optician—no GP referral is required.\n* **High-Street Opticians:** Chains such as **Specsavers**, **Boots Opticians**, **Vision Express**, and **David Clulow** have branches across Central and Greater London and offer easy online booking.\n* **NHS Optician Finder:** Use the **\"Find an optician\"** tool on the official **NHS.uk** website and enter your London postcode to see every NHS-registered optician near you.\n* **Independent Opticians:** Independent practices (such as **Leightons**, **Visioncare Opticians** on Baker Street, or **Chakshu London** in Camden) often offer longer appointment times and can be great if your child is nervous.\n* **For Children with Learning Disabilities or Autism:** You can search the **SeeAbility** directory by London postcode to find opticians specifically equipped for enhanced, accessible sight tests.\n\n*Tip:* Your child does **not** need to be able to read letters to have an eye test—optometrists use picture charts, shapes, and lights. However, if your child is under 3 or 4, call the specific branch before booking, as some high-street stores have a minimum age policy unless there is a specific concern. You may also be asked to bring proof of your child’s age (such as a birth certificate or passport) for the NHS paperwork.\n\n---\n\n### 2. Private Paediatric Eye Specialists (No Referral Needed)\nIf your child is a baby or toddler, has a squint/lazy eye, or you want an in-depth medical assessment directly with a consultant paediatric ophthalmologist and orthoptist without waiting for an NHS hospital referral, London has several specialist private clinics:\n* **Moorfields Private** (Central London / City Road) – Dedicated children's eye services with paediatric ophthalmologists and orthoptists.\n* **Clinica London** (Harley Street, W1G) – Sees children from birth to 18 with consultant ophthalmologists and orthoptists.\n* **The Harley Street Eye Centre** (Marylebone) – Offers specialist paediatric eye examinations.\n* **St John & St Elizabeth Hospital Children’s Eye Clinic** (St John’s Wood, NW8) – Private paediatric ophthalmology consultations.\n\n---\n\n### 3. NHS Referrals & Urgent Concerns\n* **GP / Health Visitor Referral:** If you are registered with a London GP and suspect a medical issue (such as a turned eye/squint or persistent vision issue in a baby or toddler), your GP or optician can refer your child to an NHS hospital paediatric eye clinic (such as Moorfields Eye Hospital).\n* **Urgent Symptoms:** If your child experiences a sudden change in vision, eye pain, an eye injury, or you notice a **white reflex** (a white glow instead of red-eye) in photographs, seek urgent medical attention via **NHS 111**, a participating NHS Urgent Eyecare optician, or an eye A&E (such as Moorfields Eye Hospital A&E or your nearest hospital Emergency Department).\n\nIf you'd like recommendations in a specific London borough or for a particular age group, let me know!",
+              "thoughtSignature": "EsQgCsEgAVjVB3sqdsLDhTiFKtmplkrLnsxNxe1i39ThWNlMbUkHw43gITxt22kSkHlXJvhW8h00SmUHLFDKs2NG6vxicxt6F9qYL9qCXKFU/vMYk22Vi6oKEKu24yCdiWDh1rFEAwc5fgwqCmlHiJIeBEuQEik+aLL5AYAK3YNAe2R+lhryAIQHqNuvesMM97DSMDxoBQHVY0iLjsHRJo5KjqKdXJSiR65OocjirkG/l9AVb0Hfe15L2JV0bCwi3W9bJSTc6QwApojxDpBM3r/F0uZ2BuIbvvt+P+ZcaOh7IH18lcmEfl9/4+DD18W+W3kAZMsNUL5m2dIbnvzFXSTAOZlI+B+F6iEf3VQp9tqKjjL6nwE8ArgdcyvZiTAWVBV+rDk4HVjwIWA7fBazDCG9G8tobO87LHriLm93vH5X/UMWeRyr/IaoZxMg1zBn1DxyI45KNYZH0K3wsVtqNxlRrGZk//Af7B2BUuTLFoq/DP9EyNl7z9MF4I6p7qUokvq2QLuCXSMHDs8jJpiuEeCRXTZo26nFBzMTWW+qMW0yV6g6KDwGc5xUSEoRA7h7Vxz5L7nijNFIXTyjWYDuqRx3G6KorhNzuGcFssFd3ePiE90CjkncYxiNqm7l0rotAqPzWIKQ/MXx20/XZ/rVWLOrngimZY2M84GrmSVBkpNBYfqZA6ODclg3MzIqAOJ8+DxlkcjnP9zWS+PpSUsJLgJoyGSBXm4LkOk9YDxQsHkIDQzna/m28ufjSHO5dNcqU1HTQdekCJcEJvoIDz6yQRDOIB5Q9d2XE+45nVBCZczYQlMiQeTuNq+mReCMpVUAOK0WtZfHkIr/wmlpq4U5fxpU5rXaOFZXGHSpZtku08ZCHM1rt/6ra950aY4YE0or2r97kzpaq0HiObBg9GpLIffmmZPFjX24uq1/wY3lrhhL+3Sxr+6IGuVw/lgi7I3jPSqt3RHhpl6UzC/j4lF27YFNL7gAq3ZFkHuZcPQcVP67/c2U3nq7/rbP/BDhBxaySuXOtUGSEGL6qVwUv5F4STEhixYIBGXcJDfkgQfXa+jlJZBgqVGVaHKZaGUjUWA3RAsHxuDy/75kveBsU2+BbXG8BRvsybc7eiJ0+DQ6c0+Me+2KRz4BBVPzIH4IipiV/h0FEkMN0GI6gj82He88AKezCOIgc5Jz5RhG/wivme0PkPaedOpz/uBfF5w9r4PzK+w3OjZGW55TRfRR0hseDFm5w69hQU7J9qbM8bZkzxdSollKsxEaKdu2b86G6evD22M34coQJwqHXQlyu3MNLbThCgz1Ga1pCI2FtqZ8IZ3R7aAlkqpbJfxzCAiaJ7B5fb4bDvqQE0Qi5ErIyjmHp9lkFUGU4Ic7FbUIaBOkLsMyfwpnbiSohpohWlwH1JzQkdo7Gqj6TIgKJ0vn+cuL/U8sDBnhuR9xo6JBFX5PGQqEKFuwVKlZtv9cZumNOpsu699w4w8VyVPQtejKaPqqt6ykf0kje8y2zEkSlGuufYu32Mr299TUIU2w/f8h3tXnI/blUPShgcZlMTMAh0AK32clWC9SOx2wYyoviJjySjLo90VxfBSF6MFXDxJ1ykRdK25t9CroK1NYNdHC2iOv6SdvG/QzW7cm9vsCncd6PzRMVgLDGcJbyMyTSYoiXSK3nVp2jcDrcR0ST4sBOtVx+zCAFPi9f7YZuEqrqyXjUBanjZw5n9vK93qe7G6nG6dALGi7E2nlGQGCOvy4mXVGmM8hHqsDStCoQDWMJ8Im/WfaPhq8JeyEuPD4pMmlNdkgwSwHpvfdCPXD3f04rpo/ak8stFDwt5IuNcipfC51s6IQUNEwpxRt8/Oo+y81Fv9NbgQ3y78A2YlWS4OXfgvOYxJGFkWvlDv8AC2kNmcIqfAJNVwOm3ACfNQz602W48jW6bWaSMZwPom8kwSSamfwaV8BVtbYjO5ZYNJXa398wPb7T47jdcLyje/cYoAClPaNCv2LnzHx7IiND0z7ia/aNaSVO+N55EdT4otuNNwuoX44iNQsXe31yT6milF++nbKit0nr05mOOTSdjY3bpQ5ntwgs11zRUczY8dLfxfEqrQ+SGe7NA6PE51aPGIR6wWfzoI0YQWxNmkFAa/bZ+xQsV0pLl60E8fCsEKc9dAny0XxkU3Wdg8OjYsgrZBx5VX61YM2cbTQKG7dyCtmyKnUairASufJYDddmGvPHLeW/BBGeEsSGZ1tdCKrWX1aJk2o7pZ4kftcKe2WSbzWY+uk4gezdHkP52BJGHyGDy5mCSvrD0wVKpZ50WwDHKEw8mqtOmAyAsISF6dpR4tPZgpMGNotmucwbgw8z8FarUHjduqv0YYCodV9vhy2dLzu2yJ+7ebBOyeBBDaS8fqjKGsKmQuU91ZahXtdsA87aBVjWXdqPWCKm3mJp+XuyrT7RGrriW12UTGSbJ01nQdpRf3Ggmem3moDJ1PjhQ6Hwi3bNEpuGqd7ENEV4hDxLunvdvA6H0WYORfFXztL5mLCkuDcIIkMVmpLZiFFg9xh4R54hai6eZs81xC6i7UDd8xvCpOCrAvRcJC4/A0GEUNQ3SOIwPqv+DtyQ6f3+S3RKlhmvXnJiHgd/wpbX6byShUbWYm8M+dvwLLjptIt/lu3sTAGj8JLMwNQQs4zACV5FcbBttXTHELv8/NGNhsywIWjJh/W0to18a9Yr30Hgx2f36aUzlvW3RIB1bWPFoDkX62x+qD3OBnHHyETqUDjDo4JtIy+hIeQut4KBH5jfTsngHQelH9Kr0VQcuIdNBs9V8J0j6vj5Trr4Te1/zMTMgb32Yhx9P4xP+EFi4FIBXV1LtZVJAKu3gSX8OpObcENyR/p5iaM8/5BPE72JYoQ9WqfvkY/ZngWZJPU8Boz7rVL0DNMvKS/xTM8KTHncIsg6aXOsAyqd75TDy6D+zcPX9ahJTJevaD8AssjoO83E9O2G+ij9RKJJE+wKQzk5BjsTz/xI5luh1AVp2OwX/j9hpBCLK6qAiVazgJyF8OTxuYTWPDFT1AxBmTvVFB7vzpVWOwtBKOoqZsVs59zVYSyw3UjBQpXOsp/4thrvwqcwsLrnMfWzhKUfaGMZp7u3Qf65xUBmcbWHik9b7z32jWEt6jF4yIydb0OBhqdQ5Fpc7BIgr9fS/cQy/RFG1w+8aM0Fw3q9/dIFhmfq1qi8IeT2SdzcVsT948k7Rs6m3z0/xXKvtBetQRass4hwQbjpOe7XvQpfQRuSseNbIFoxUyOyMokZGy0OxNpjkzu6iSFJ4xMNPLguC2PNBalPR41fmBr38G27ao7fpZrzlhn6y0pLgCV/U9qKsODRxapq8u8fiZOm78uMTUr0/CKikTtA2KflsvEwhbX6AHecvmoJFdt2gaFdewvxbuwW+50XICqd8DmfVSHlffrKS1spW8eWJWJLZZ4RcSbNySFOAOiGJg+0it65sXVxA2EF6HhDrJlmGHrtF+/Zy9CIfpYRiUfr1F0DNwTojKdOeMyS1UaftzT145GHlQ9aADV+EsYmaj9P3aNvDMrDIIIRaE1ESmJERPN/m++6hARaSKd1zZKCfPEhNabY11LZG9/OKa4MkmtTnA884+HPPYUsZSHgetJTzRdbkUd5kLzjAOMy126o+k60SsWYHtUSOf76pYceRetc9YdcMsBrfwYqXHBTlvw1zOgIUhzs6CoBDeVn+0UIFEnckz4FaiabnW0IHs/jWr+p7lmjkC4NQvRjErMxarJ2kOiBM5YBfi1XPnmA0ZqRdVNzkCpmBxkb6klkttNf/AVlOW8cvO0f+ZyrDM0jBGvyPg4BOpPiLkWgYkBNo1IL50UUD5OUxZCmzTs9Qlj/7qoo2Z9+IiZSS3t3CnW6TMgx1JaLn3mON3/dSJuAHfWcORNF63rgO95ha47QTEaHoA6dTbWEgiidMSJSKffjZ0OvrZXLikt19AOKPihblBrbwon0FqGYgvyUygiLlfbl8iE0P+UcGVuoFQzpVhjWEWdT+JzD8fTHQbMAZEqZA8S++E+VrTDbDurnM6m7b/3My5Q7yfOuaT0w8LH2h2BowtVP3YyR0TjKUtLXzc0GeGjljg9s27nBY32aO1GSfAIVIZJrg4sMQs/FOcVEeQOzcZY+8MsQH86BNP1pYdTNhKA5QbZZvGmd7Z5WNR4sjbLHS3NfqKI0bSjgJJYIckatwOr6AuztUqDpGA/uVzRoi6PMoOwqApr2t7EZ3D0shYS6mV5BrGedANjGkPoWrIk+eI2S/+ebeKvosVCJHSiUvq0WCoik7peYV4+GBYcmjMyzeQ6Nj2Tty0Fts3XCoWGd5kU8LrYZlJcqarKVqbRyHicspwoGl4826/r4Ew+Yb7m+KomVXwP8ufbsQcW3Cj9DaiELyJEYtnpHzbg/ZkOPf5HTpii9GsWYtKN1VK/drGY6BMLSlIQXBhoyRFvh4mreWnNY2D0ZwJoRBR15ydmb8n1I5gzx90Jb8d4KTXy6o49TExIVJM5lQh9dPxQ+mghEx+riDCktdhgSHTEIB7YKmAqz7PT2A3gP7ZEU5J765p6Osp78eHhxej69ZU6U8uP4aRYph9yl8i9Wr3ulUO9V3JpoCXlnL1b1rDO9bZkUnJTMZ49hGGaeVfpxtHkgzoNizOAfWA33+rteRZm6wAUdAqHDxqo6YXawlqzTd8N63w4QNvNDRgbrD6cs3bVrm3imKj3ocTuF7xujekmwu049gJlfK5dNTDkeJ972aFjbGCAcWH3KHFUwlwkK2EUJZxJydilo4waCjZEycVJ8kV/rlUPAdsLhIsGh8RZf/zSZnW1p1Bx3T4T3/YRPyWdCKyddsgjIXINpyD/tb1q3YtEwMC8v+WcOzzurNAlnJ1sKK1i53XLYad63IhJbTODwlUlBPBMx1kfsHGW0BxUaKp5PLnWZpfdPpDOYznp6dJoa5Bqt+z2MxtTvLVMCItKjr7tXA6CX+shDNxB3p3vOtL643cOcqISaaWFmV4u9U3ss8f2n6IDOTXBAtNxEc0qFAmUlHusMxP64B+a8Fx+EliIg45PJ6tqBbQKQanFUqT1uA8Najj3210hro+ZQeQlrTQj4fhRvK1ie2SWXCgcEdvUQjcuU7MZmHZ9ZAU9aTjcWmqmC0WLXHvChRObGz+pvnJ9M0wP0jkQ3D2TiNBI2+wCGdmPAWqRgyBWqEZqyw+oEFsswKZTG5v4HzMXEv5E5JCIBQufRxoyrudYJA6r8k6d94FwXVJ1bncaKIoVIRiQw+8+vaHBzbO0d6Nd9LAxNbpjwB03AzRZCbKj9RLqcQsaOdygwoEPEuamALTeEs9FyRAtRMV/SKqMae1PgcOd+ENiEpLhxE6LeBI9Ou0qBEF3cc5mIfm69KRP8Q4n1nqpOUl7U3BKK+Dew1uMRRN4eFsRZvAEflcTadwTJIuOCj5cCkbv2dmiULwbm7M7owj+MvzFlY9AU21MDxoLqDMmaqRr4fChMXYdWMKN3jbg0jfoPQDaBf44tDm6gHjnqmYsk2G1GbNzIDoZ+69PrLs63oFh06u0l5GrYjAFUejR5j20bcQJ"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:09:39 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=14052",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "Where you should book depends on your child’s age and whether this is a routine check or for a specific medical concern. In the UK, **all children under 16 (and those under 19 in full-time education) are entitled to free NHS-funded eye tests**—as well as NHS optical vouchers to put toward glasses if needed.\n\n### 1. Routine Eye Tests (Free on the NHS)\nFor a standard check-up, you can book directly with almost any high-street or independent optician—no GP referral is required.\n* **High-Street Opticians:** Chains such as **Specsavers**, **Boots Opticians**, **Vision Express**, and **David Clulow** have branches across Central and Greater London and offer easy online booking.\n* **NHS Optician Finder:** Use the **\"Find an optician\"** tool on the official **NHS.uk** website and enter your London postcode to see every NHS-registered optician near you.\n* **Independent Opticians:** Independent practices (such as **Leightons**, **Visioncare Opticians** on Baker Street, or **Chakshu London** in Camden) often offer longer appointment times and can be great if your child is nervous.\n* **For Children with Learning Disabilities or Autism:** You can search the **SeeAbility** directory by London postcode to find opticians specifically equipped for enhanced, accessible sight tests.\n\n*Tip:* Your child does **not** need to be able to read letters to have an eye test—optometrists use picture charts, shapes, and lights. However, if your child is under 3 or 4, call the specific branch before booking, as some high-street stores have a minimum age policy unless there is a specific concern. You may also be asked to bring proof of your child’s age (such as a birth certificate or passport) for the NHS paperwork.\n\n---\n\n### 2. Private Paediatric Eye Specialists (No Referral Needed)\nIf your child is a baby or toddler, has a squint/lazy eye, or you want an in-depth medical assessment directly with a consultant paediatric ophthalmologist and orthoptist without waiting for an NHS hospital referral, London has several specialist private clinics:\n* **Moorfields Private** (Central London / City Road) – Dedicated children's eye services with paediatric ophthalmologists and orthoptists.\n* **Clinica London** (Harley Street, W1G) – Sees children from birth to 18 with consultant ophthalmologists and orthoptists.\n* **The Harley Street Eye Centre** (Marylebone) – Offers specialist paediatric eye examinations.\n* **St John & St Elizabeth Hospital Children’s Eye Clinic** (St John’s Wood, NW8) – Private paediatric ophthalmology consultations.\n\n---\n\n### 3. NHS Referrals & Urgent Concerns\n* **GP / Health Visitor Referral:** If you are registered with a London GP and suspect a medical issue (such as a turned eye/squint or persistent vision issue in a baby or toddler), your GP or optician can refer your child to an NHS hospital paediatric eye clinic (such as Moorfields Eye Hospital).\n* **Urgent Symptoms:** If your child experiences a sudden change in vision, eye pain, an eye injury, or you notice a **white reflex** (a white glow instead of red-eye) in photographs, seek urgent medical attention via **NHS 111**, a participating NHS Urgent Eyecare optician, or an eye A&E (such as Moorfields Eye Hospital A&E or your nearest hospital Emergency Department).\n\nIf you'd like recommendations in a specific London borough or for a particular age group, let me know!",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Boots+Opticians+Vision+Express+Specsavers+minimum+age+child+eye+test&client=app-vertex-grounding&safesearch=active\">Boots Opticians Vision Express Specsavers minimum age child eye test</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=NHS+children+eye+test+London+how+to+book&client=app-vertex-grounding&safesearch=active\">NHS children eye test London how to book</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Find+an+optician%22+NHS+London+children&client=app-vertex-grounding&safesearch=active\">&quot;Find an optician&quot; NHS London children</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=specialist+paediatric+opticians+London+children+eye+test&client=app-vertex-grounding&safesearch=active\">specialist paediatric opticians London children eye test</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-k9ygn2VZyKrbi2cDsLsaxcGhnQ2u4pNIQgn1G6y-YlwuQFUbJ4ZmkwASykB7FO0qOwjW6JxuuGz1ySg0oCRhJo6cWkOPFa7CpJy72U2opAGpZETgGjQiINi7dzY_cxHDwUaKr2ENNPAoV1WfTTYtKOdCMZyt0HRdmV2pV-gUcJZWwzmenebb",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4NgD0-huieVFoAqNpkigGld0tVscdXkDPgJa7k9A1jbgNS2LXd7-KCBQRsGr0CFWvFiyh700ogA9FH-ePAohyCU-s0AboC1QJdDZFndf9Goei99iIra5RS1By0QFJQ300mrDqY30aEN0=",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF67iKg4XTtxfi7FvXa2ik_VUWjjB9SGX5TnJJiQQgKgVcbxorl6g7HNnKF9zWuxAor6zCuXmCXEx1c5dl-W4SOAO0A2yMavxcD7NRMVdMVLvCuM2pHNiPK3DDWeJYWqV5RqSGHkAhn41tF8uzGoA==",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdQxz5XqPOxhKjwKV3pp5iIcT8_uKC34Bb_fOE6oW_PNBfk3c3NRJ2vo0VTxR3mS0YAXBU_GA-LqNt9sJB8k6lidJjG9Ogm6os2h_y6rThLj0qOUTuZZpcvypzzzEA-ALRLzvQUQZ_zmpV7UvDa_Y=",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERNTRWGOsWPs0bw7X8j-j5F7KPY6tg3qiRby-HchEyI1Dja_dOo7RqnYv_V6VtaJd5vKeyfq_6WmdPC35sbec9vwAgB1cl1dhOL2r_QB7TNhhWoTL-J0QeQr6GmrCMLKuKMKdfbOVGmVpATw==",
+                  "title": "davidclulow.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf2iOwLg03rTUPv5OzwqrFNabRAwmZLGZmHqZ19s59GJ_rxSa_j_EAASc-awmLNuF4vfeY5c9VtVNDdCTOVyEHw8fcePCluy-8zyWb-b-IWARrrhVTmdocuFcKZfHAawSvJ13c-q4yUPyrAnccZ0QFdVPO",
+                  "title": "nwlondonicb.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA18gv4SfQ7x74-FhcaU7i8NF8zFMukCm4ltagtDTWJTQn4ynnP2J6nefedsbQPklIAf9oNfaCU4dzjzUHYbInyz71ZlPczUyavsYc7hCfLm5tHbX0_uvXmhwOosbwpm-SQEit",
+                  "title": "wellnewham.org.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJhCUwlpqr2skTfsW8jmsbaS1qApJ1SSYe87k43TcSDHL_lVUx8mBlOnTwDfzhxg1V_p0rL0_NofTq3eTs-1R0vd0lCKRFCtsxIVViJreMZU5VRvKHznp8nisXVuYPKDrSVDJQDQJdE-JFEje7uDY4SX0BinBmQrX09l_sgWZ3mCCkMr9GDpQ6drIQnXlQXCBfD2nn8poN4t0=",
+                  "title": "leightons.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQqr3oVvop-2sInqkQ5tFLRsxLK0uTJ3dnayGgVpEbNZNE8vrrOR94Rb666avyvq7eKzQ66YQoIo_p6m6Jt5ccfRjqE4YclcSk6MFE7onXwlPfql8O8HziVRgNUUDLaAXBxgiSIrl_ZIXotxaaMk8R1w==",
+                  "title": "visioncare-opticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRXIT2EBW-Kt0asDdEp7X8qW8WJtlm6iouy3X5zJztOKndUvZPpU24BzUYo3ngXZ6SHsT2bPF517f8gGAc3du7ZxS_eQVrJr-SjR62_LUT49NdDj8uXuDHkRYNS4ajEPNVVmXTdrCYoQ==",
+                  "title": "chakshu.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGyED95XtgSWG0DoxiRITYo0deN_PGrtnZyRUCnlR1QagL-_XdOWPAmfzhdFoqjFO1EU6tlOL0ENXWsqfMvPp5L107hgzbXM5hNU4oCuO-YCSt_FmfNBJgI7F_EOdiDnQpXXFv6Pi2_C0Votqj8Efng7_vofbrsCTPjIsUSg==",
+                  "title": "bromley.gov.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhFJ2slVuGQYkSTsZ_pfbOBB-8QiIgPmxtGWrgTrkzxOPyGxHR6MKUxnkLc-gjCVsHxjU5VBNmhP6prVS0kCCnUUVSEtO_zKgASY0tga-yjrxD1ISma0R305T0Q-wtf2fTpH-lwAD4Qg==",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvUlJnBa8gGTWLoOVweG0TIOyWQtGHBsiXGyFnBFRXaS6toRG2nM85ko171TaBm2i5Jo9jCDQQFRA9vbXi_H0ScK3dmnd6C_zzE3NY36mBBDz2oSlCQt_e2z8wwe3AgM8JsIZuuI7aohYSBZLgatZVnu8bVPk=",
+                  "title": "clinicalondon.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN3-E9DeNlXWdL4PVFW8I4WIEzQxTD4NmdQCoJVIN6U_m590lAXbAdXxFvAENSxUrl22OEXRAQDtnV34P_zALS2jXqO4vwZOniEGb1soazIzEIpsQZI5EqvdN5pabvmkD5fKlCekgoaIy_RvMLWP6-NJ7Gt58483SCxMlUZjcOM-UJ5TtiWtvejOeMSpoR5udksrtv0pEp",
+                  "title": "eyesurgeryclinic.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZW2SXPRHFDj3rm0WRxnTsOXbFuFSFJL52TlClJMPFNUfDoMEBQi4q8SSC4JszLVnXLJdLq53QI33LPniYzGz0-W8Xugda_im271c9VOtbLMvP5FRdvsC-R3G8nUgFqkJXPk4dMqDxgUxnH80f27zFBMA94sWh6VCyiQFIPw==",
+                  "title": "moorfields.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFltXCf5eP55ASKGhsn8PLY6zLBVCXbu6xg03AXT5K13BLVCDc2v4H36OBias4pWH0ey2zdzFRw2B8ZWyYh2w1q8hqYFWLUcXQeTKhU3ExTfvG092zdIEmucF87MsDKrEzxcj-HfC41Zxj9cMzbhlr54g==",
+                  "title": "theharleystreeteyecentre.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoobW1oGCvifaBTeOdnI0wjH-IbmPDdw_o9l6-7IGTYnEapRcD2oGWe9b4Xibqx02pwtQB1I5S2vUD_PlseaC7HVNw3ite7dWJlW4K5EMSg19moxoYeVrFgS0ShLhzKthwg3tCac0jHtJL",
+                  "title": "hje.org.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDZ_9UYkA4ghp1hfO5l7AR5wMS04TOLkc6bitH1g6yAl_PuchkNx7wh0UJqy1vuqjpgQhX2aCp4kNJFIwRJFsUvin9hc7KQx0g8vRSro99aF6TDSbZH5vikA7SVEUOqI0NMr4--En1CfII5_jj1RODksx-7w==",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN5Ftolxr0_KGf5_PHiwmMytwma-YOef9fGXRAbQ_OQ-nmN03OD2CqgbONmLtiIt8QIVXNvE9a7205d6jKMg70B9CMycekYPOLLaQVmPHlgNVuImC5MloaxGBZ7cX7Tuj8mrY4vY6pEGJBoqG1E1obKUROjw0gh05CCeSQH5CnPR_tH2ZvIYF-WeQ1WTr6XAWNsSrcDkYh",
+                  "title": "kingstonandrichmond.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_TXHqKrx3LYlUUjnE8zdO6WvENnZE09DrWsnXE4orlkvbOzYeEIW5W30rIX5H5boL_-EtIS4X3e6nrAEWRwxb9XEIg7KFhQDbn1xsddwxd-mV5bhyD_zhDFfKsSC-zXcY7ep3UlQ-lwErL6PxBw==",
+                  "title": "specsavers.co.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 123,
+                  "endIndex": 311,
+                  "text": "In the UK, **all children under 16 (and those under 19 in full-time education) are entitled to free NHS-funded eye tests**—as well as NHS optical vouchers to put toward glasses if needed"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 488,
+                  "endIndex": 544,
+                  "text": "**High-Street Opticians:** Chains such as **Specsavers**"
+                },
+                "groundingChunkIndices": [
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 488,
+                  "endIndex": 565,
+                  "text": "**High-Street Opticians:** Chains such as **Specsavers**, **Boots Opticians**"
+                },
+                "groundingChunkIndices": [
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 488,
+                  "endIndex": 585,
+                  "text": "**High-Street Opticians:** Chains such as **Specsavers**, **Boots Opticians**, **Vision Express**"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 488,
+                  "endIndex": 607,
+                  "text": "**High-Street Opticians:** Chains such as **Specsavers**, **Boots Opticians**, **Vision Express**, and **David Clulow**"
+                },
+                "groundingChunkIndices": [
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 689,
+                  "endIndex": 861,
+                  "text": "**NHS Optician Finder:** Use the **\"Find an optician\"** tool on the official **NHS.uk** website and enter your London postcode to see every NHS-registered optician near you"
+                },
+                "groundingChunkIndices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 865,
+                  "endIndex": 936,
+                  "text": "**Independent Opticians:** Independent practices (such as **Leightons**"
+                },
+                "groundingChunkIndices": [
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 865,
+                  "endIndex": 978,
+                  "text": "**Independent Opticians:** Independent practices (such as **Leightons**, **Visioncare Opticians** on Baker Street"
+                },
+                "groundingChunkIndices": [
+                  8
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 865,
+                  "endIndex": 1011,
+                  "text": "**Independent Opticians:** Independent practices (such as **Leightons**, **Visioncare Opticians** on Baker Street, or **Chakshu London** in Camden"
+                },
+                "groundingChunkIndices": [
+                  9
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1095,
+                  "endIndex": 1289,
+                  "text": "**For Children with Learning Disabilities or Autism:** You can search the **SeeAbility** directory by London postcode to find opticians specifically equipped for enhanced, accessible sight tests"
+                },
+                "groundingChunkIndices": [
+                  10
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1292,
+                  "endIndex": 1428,
+                  "text": "*Tip:* Your child does **not** need to be able to read letters to have an eye test—optometrists use picture charts, shapes, and lights"
+                },
+                "groundingChunkIndices": [
+                  3,
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1430,
+                  "endIndex": 1598,
+                  "text": "However, if your child is under 3 or 4, call the specific branch before booking, as some high-street stores have a minimum age policy unless there is a specific concern"
+                },
+                "groundingChunkIndices": [
+                  2,
+                  7
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1600,
+                  "endIndex": 1722,
+                  "text": "You may also be asked to bring proof of your child’s age (such as a birth certificate or passport) for the NHS paperwork"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1793,
+                  "endIndex": 2055,
+                  "text": "If your child is a baby or toddler, has a squint/lazy eye, or you want an in-depth medical assessment directly with a consultant paediatric ophthalmologist and orthoptist without waiting for an NHS hospital referral, London has several specialist private clinics"
+                },
+                "groundingChunkIndices": [
+                  12,
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2059,
+                  "endIndex": 2197,
+                  "text": "**Moorfields Private** (Central London / City Road) – Dedicated children's eye services with paediatric ophthalmologists and orthoptists"
+                },
+                "groundingChunkIndices": [
+                  14
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2201,
+                  "endIndex": 2324,
+                  "text": "**Clinica London** (Harley Street, W1G) – Sees children from birth to 18 with consultant ophthalmologists and orthoptists"
+                },
+                "groundingChunkIndices": [
+                  12
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2328,
+                  "endIndex": 2423,
+                  "text": "**The Harley Street Eye Centre** (Marylebone) – Offers specialist paediatric eye examinations"
+                },
+                "groundingChunkIndices": [
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2427,
+                  "endIndex": 2561,
+                  "text": "**St John & St Elizabeth Hospital Children’s Eye Clinic** (St John’s Wood, NW8) – Private paediatric ophthalmology consultations"
+                },
+                "groundingChunkIndices": [
+                  16
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2610,
+                  "endIndex": 2905,
+                  "text": "**GP / Health Visitor Referral:** If you are registered with a London GP and suspect a medical issue (such as a turned eye/squint or persistent vision issue in a baby or toddler), your GP or optician can refer your child to an NHS hospital paediatric eye clinic (such as Moorfields Eye Hospital)"
+                },
+                "groundingChunkIndices": [
+                  17,
+                  10
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2909,
+                  "endIndex": 3280,
+                  "text": "**Urgent Symptoms:** If your child experiences a sudden change in vision, eye pain, an eye injury, or you notice a **white reflex** (a white glow instead of red-eye) in photographs, seek urgent medical attention via **NHS 111**, a participating NHS Urgent Eyecare optician, or an eye A&E (such as Moorfields Eye Hospital A&E or your nearest hospital Emergency Department)"
+                },
+                "groundingChunkIndices": [
+                  18,
+                  19
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "Boots Opticians Vision Express Specsavers minimum age child eye test",
+              "NHS children eye test London how to book",
+              "\"Find an optician\" NHS London children",
+              "specialist paediatric opticians London children eye test"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "5fgaa4WQHs644t4PrJv3sA4",
+      "usageMetadata": {
+        "promptTokenCount": 239,
+        "candidatesTokenCount": 1024,
+        "totalTokenCount": 2632,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 239
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1024
+          }
+        ],
+        "thoughtsTokenCount": 1369,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

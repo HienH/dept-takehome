@@ -1,0 +1,47 @@
+{
+  "answerId": "eye-test-near-me--gemini--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:44+00:00",
+  "usage": {
+    "inputTokens": 2332,
+    "outputTokens": 176,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.006424,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "major chains like Specsavers, Boots Opticians, and Vision Express have branches located on high streets and in shopping centers across almost every part of London",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "best value on a straightforward check",
+        "hard to beat on price",
+        "2-for-1 deals on glasses",
+        "branches everywhere in London with lots of appointment availability"
+      ]
+    }
+  }
+}

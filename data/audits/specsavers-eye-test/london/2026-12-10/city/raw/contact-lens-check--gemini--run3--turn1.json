@@ -1,0 +1,648 @@
+{
+  "answerId": "contact-lens-check--gemini--run3",
+  "questionId": "contact-lens-check",
+  "engine": "gemini",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:13:03+00:00",
+  "prompt": "I wear contact lenses and need a check-up. Where can I book a contact lens check in London?",
+  "attempts": 1,
+  "reply": {
+    "text": "In London, you can book a contact lens check-up (aftercare appointment) at high-street chains, supermarket opticians, independent practices, or specialist clinics depending on your budget and lens type.\n\n### 1. High-Street & Supermarket Opticians\nMost major chains have branches across Central and Greater London with online booking:\n* **Specsavers:** Standalone contact lens check-ups typically cost up to £30 (varies slightly by store), or are included free if you subscribe to their monthly lens plan.\n* **Vision Express:** A standalone check-up is £35. It is free if you are on their Complete Contact Care subscription, and existing **Lenstore** customers can also book a free eye test and contact lens check-up at Vision Express.\n* **David Clulow** *(including branches inside John Lewis)*: Offers a 30-minute contact lens check-up for £30, or free for their \"Contacts by Mail\" customers.\n* **Boots Opticians:** Standalone contact lens check-ups are around £50, or free if you are on the Boots Contact Lens Reward Plan.\n* **Asda Opticians** *(e.g., Crossharbour/Isle of Dogs, Leyton Mills, East Ham)*: Provides one free contact lens aftercare appointment within 12 months if you purchase your lenses from them.\n\n### 2. Free University Optometry Clinic\n* **CitySight (City St George's, University of London)** *(Northampton Square, EC1V 0HB)*: Offers **free** contact lens aftercare and assessments performed by final-year optometry students under the close supervision of registered optometrists. Appointments are available Monday–Friday (9am–5pm) during academic term time (roughly October to April).\n\n### 3. Independent & Specialist Clinics\n* **Independent Opticians:** If you want a more thorough consultation or wear less common lens brands, independent practices—such as **OPTIX Opticians** (The City), **Whitby & Co.** (Fleet Street), or **Eye Contact Opticians** (Liverpool Street/Moorgate)—offer routine aftercare appointments.\n* **Complex or Specialist Lenses** *(e.g., RGP, scleral, hybrid, or lenses for keratoconus)*: Clinics like **Moorfields Private** (City Road, EC1V), **Zacks Eye Clinic** (Central London), and **Barnard Levit Optometrists** (Golders Green, NW11) specialise in complex fits. *(Note: The NHS contact lens clinic at Moorfields Eye Hospital only treats patients with a medical need and requires a GP or ophthalmologist referral.)*\n\n---\n\n### Helpful Tips Before You Book\n* **Check if you also need a sight test:** In the UK, a *contact lens check-up* is separate from a standard *eye/sight test*. Opticians generally require you to have had a sight test within the last two years before renewing your contact lens specification. If your last eye test was over two years ago—or at a different provider and you don't have a copy of your prescription—book both appointments together (a sight test typically adds £24–£45 unless you qualify for a free NHS test).\n* **What to bring and wear:** Wear your contact lenses to the appointment so the optometrist can check the fit on your eyes. Bring your **glasses** and the **boxes or details of your current lenses**.\n* **If you have pain or redness:** Do not wear your lenses or wait for a routine check-up—remove your lenses immediately and request an urgent eye care appointment at a local optician or attend **Moorfields Eye Hospital A&E** (City Road) if symptoms are severe.",
+    "citations": [
+      {
+        "url": "https://eyetestcost.com/contact-lens-check",
+        "domain": "eyetestcost.com",
+        "title": "eyetestcost.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.reddit.com/r/AskUK/comments/1ugz5ez/how_much_are_you_guys_paying_for_contact_lenses/",
+        "domain": "reddit.com",
+        "title": "reddit.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/contact-lenses/contact-lens-subscription",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.lenstore.co.uk/request-your-appointment",
+        "domain": "lenstore.co.uk",
+        "title": "lenstore.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.johnlewis.com/our-services/opticians",
+        "domain": "johnlewis.com",
+        "title": "johnlewis.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.eyetest.co.uk/find/eye-test-cost",
+        "domain": "eyetest.co.uk",
+        "title": "eyetest.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/eye-tests/contact-lens-free-trial/",
+        "domain": "bootsopticians.com",
+        "title": "bootsopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://opticians.asda.com/aftercare",
+        "domain": "opticians.asda.com",
+        "title": "asda.com",
+        "resolved": true
+      },
+      {
+        "url": "https://storelocator.asda.com/london/leyton/marshall-road/opticians",
+        "domain": "storelocator.asda.com",
+        "title": "asda.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/services/service-directory/asda-opticians/N11002978",
+        "domain": "nhs.uk",
+        "title": "www.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.yell.com/biz/asda-opticians-london-5952183/",
+        "domain": "yell.com",
+        "title": "yell.com",
+        "resolved": true
+      },
+      {
+        "url": "https://citysight.city.ac.uk/contact-lenses/",
+        "domain": "citysight.city.ac.uk",
+        "title": "city.ac.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://optixopticians.com/services/contact-lenses-assessment-fitting/",
+        "domain": "optixopticians.com",
+        "title": "optixopticians.com",
+        "resolved": true
+      },
+      {
+        "url": "https://whitbyandco.com/contact-lenses/",
+        "domain": "whitbyandco.com",
+        "title": "whitbyandco.com",
+        "resolved": true
+      },
+      {
+        "url": "http://www.eye-contact.co.uk/contact-lenses/contact-lens-check-up/",
+        "domain": "eye-contact.co.uk",
+        "title": "eye-contact.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.moorfields.nhs.uk/mediaLocal/gwsoyypy/contact-lens-faqs_1.pdf",
+        "domain": "moorfields.nhs.uk",
+        "title": "moorfields.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.moorfields.nhs.uk/private/eye-conditions-and-treatments/speciality-contact-lens",
+        "domain": "moorfields.nhs.uk",
+        "title": "moorfields.nhs.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.zackseyes.co.uk/eye-examinations/contact-lens-consultation/",
+        "domain": "zackseyes.co.uk",
+        "title": "zackseyes.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.barnardlevit.co.uk/contact-lenses",
+        "domain": "barnardlevit.co.uk",
+        "title": "barnardlevit.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/offers/try-contact-lenses-free",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/help-and-faqs/how-much-is-an-eye-test",
+        "domain": "specsavers.co.uk",
+        "title": "specsavers.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://eyetestcost.com/asda-opticians",
+        "domain": "eyetestcost.com",
+        "title": "eyetestcost.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.davidclulow.com/book-appointment/what?storeId=9453",
+        "domain": "davidclulow.com",
+        "title": "davidclulow.com",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "David Clulow contact lens check London",
+      "Specsavers Boots Vision Express contact lens check London cost",
+      "book contact lens check London",
+      "independent opticians contact lens check London",
+      "Moorfields contact lens clinic London",
+      "Asda Opticians contact lens check London"
+    ],
+    "usage": {
+      "inputTokens": 241,
+      "outputTokens": 2301,
+      "reasoningTokens": 1192,
+      "searchCalls": 6,
+      "costUsd": 0.101619,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "I wear contact lenses and need a check-up. Where can I book a contact lens check in London?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "In London, you can book a contact lens check-up (aftercare appointment) at high-street chains, supermarket opticians, independent practices, or specialist clinics depending on your budget and lens type.\n\n### 1. High-Street & Supermarket Opticians\nMost major chains have branches across Central and Greater London with online booking:\n* **Specsavers:** Standalone contact lens check-ups typically cost up to £30 (varies slightly by store), or are included free if you subscribe to their monthly lens plan.\n* **Vision Express:** A standalone check-up is £35. It is free if you are on their Complete Contact Care subscription, and existing **Lenstore** customers can also book a free eye test and contact lens check-up at Vision Express.\n* **David Clulow** *(including branches inside John Lewis)*: Offers a 30-minute contact lens check-up for £30, or free for their \"Contacts by Mail\" customers.\n* **Boots Opticians:** Standalone contact lens check-ups are around £50, or free if you are on the Boots Contact Lens Reward Plan.\n* **Asda Opticians** *(e.g., Crossharbour/Isle of Dogs, Leyton Mills, East Ham)*: Provides one free contact lens aftercare appointment within 12 months if you purchase your lenses from them.\n\n### 2. Free University Optometry Clinic\n* **CitySight (City St George's, University of London)** *(Northampton Square, EC1V 0HB)*: Offers **free** contact lens aftercare and assessments performed by final-year optometry students under the close supervision of registered optometrists. Appointments are available Monday–Friday (9am–5pm) during academic term time (roughly October to April).\n\n### 3. Independent & Specialist Clinics\n* **Independent Opticians:** If you want a more thorough consultation or wear less common lens brands, independent practices—such as **OPTIX Opticians** (The City), **Whitby & Co.** (Fleet Street), or **Eye Contact Opticians** (Liverpool Street/Moorgate)—offer routine aftercare appointments.\n* **Complex or Specialist Lenses** *(e.g., RGP, scleral, hybrid, or lenses for keratoconus)*: Clinics like **Moorfields Private** (City Road, EC1V), **Zacks Eye Clinic** (Central London), and **Barnard Levit Optometrists** (Golders Green, NW11) specialise in complex fits. *(Note: The NHS contact lens clinic at Moorfields Eye Hospital only treats patients with a medical need and requires a GP or ophthalmologist referral.)*\n\n---\n\n### Helpful Tips Before You Book\n* **Check if you also need a sight test:** In the UK, a *contact lens check-up* is separate from a standard *eye/sight test*. Opticians generally require you to have had a sight test within the last two years before renewing your contact lens specification. If your last eye test was over two years ago—or at a different provider and you don't have a copy of your prescription—book both appointments together (a sight test typically adds £24–£45 unless you qualify for a free NHS test).\n* **What to bring and wear:** Wear your contact lenses to the appointment so the optometrist can check the fit on your eyes. Bring your **glasses** and the **boxes or details of your current lenses**.\n* **If you have pain or redness:** Do not wear your lenses or wait for a routine check-up—remove your lenses immediately and request an urgent eye care appointment at a local optician or attend **Moorfields Eye Hospital A&E** (City Road) if symptoms are severe.",
+              "thoughtSignature": "ErQbCrEbAVjVB3vPsbRbtcj0gRT0ONSSRbCctCBdNmKx9qRksXL6yKc65BYT7z/bTHkdL13FZS3diijNDDXh2AH1jOXVV66uzIu1t8AIoINUOgWUde+2lSCT9AGlz8l8qZnooePA+AU6/grgvP525hsWQSYQNi4AQkRcqS4Kg+2H9w0Afvtniw4/cWXbr/GJYDN1Glenz7hJndiJYQ5VG/eu4uZJ4itOF23KQKTfW/N/0oQjbsjQNpgrBYSZUYDoz1phqQNM0F6svmZVj5FteLumC/Aci0eNePUws+Gw/3EAaVKnCo1r0d6JeynW4jTRd5LsMhWY+GLgRTEUs/Ko2TXXl33vn1j+TtpAOEpYzuYfMYpmp+3tpno5vsW6Z4p3OHXTYJtgVdIk33te3umZzLKJFEKg1PRVSSOv84smePaTuERlSc7JcwaGYUAjkOhG6o1GQANFwP4l1YwsPfGm/cBmsNP+eigafWYvcHeTiRTBoWrN3xTDR2DnfMwkXY1FIYhAosrOi8Vycgf4I+3UbCeammUfd2rXRVbq97OkV9LXIxO/DMed8zPgzWVdGYgq0SAeQ9qhJxGni7YQ29aSEX8GzuzeCmooLggwSPkT8mHqYdl0Tj5A/U0N7IPNAMkRPfNUYlqSxnMMKgKTWYXDv/8ZG4kxN21b9I+Kry5ZsdNwTwl3jY3k+5Wf3yuj6LymfyTA5XB7CsJVb8fYfr7GY14rj9W4Hc1vAjblQNQAEvpbumovu3hYNvByLz4/I1UwuONX2uFa5/eBuhPRjuSUn9yJX8JuF/aujPtJjeIpFYT9w34nWiSQMVipcn9Az4TVDfFn8iYaoTpV4HRYdj2gT0Kd+6yGLK0K93wiKsOBpAIjlgOfqsnH/dHG/oBWNHuR9DSDfky9Y6icuHQ77HlYetqlhcv9vY5l20cSZPWg9EveSF+YXXYPTJEsC+6nM63XDLi0NJJwdHjddCUHJLkm2ZaYcNIs4B8nLjwBRQqhX2+xY53r57E4GVK5m1hWFCF+ofgP1z27zFIILAXb39QrmhgmG9xeJ4hyPyKCtzKNPQEtHBdx+CDfLAPACwRcqX+M+DP5bipEW40DInzFSqSStpVNdiojYeOJqAogZSD/ZmsRINLmJgekr1LBMgAy5efsPbkO40NL8PXPHKLo6QlJ3e9OZG6eCarXqeBd/sv61H3yy/hjxFswhdWHM5k7tCxDXt8i22yw5vLBnID4zQufsEHLeppWdzMNMgfGtIZ9W6RpleNR4LuFBA8GeKFW1kIWZTxkkDbZ6Q9iMgb0PDY3x1ZJSlT7IYnUEF8lqZt9PUKdiGZsPTiu10QLdp8k03o/Xo2HhRnStbKzdLO7qY8MqrfONbRdK+pfxe+PzNoEeQRef7onqjMmyKvWldIuG09743CGc1GB23rlDUXTgbbjwSgvxbpZoruHNzxiYe1fE6/cs7KU3KOJGieDdKR9c1bKNExM7TaDpl0dwBtItnOwM+eeABWMJWxc193qCAtvj/e2XXV2WWemnjwRoF2896Suc6qNE3UqDWRYI74aJ53yjkwvk/bqAfJNLEOZ2cHrdUuQY+C6BGpMdZLMe0bh5haTS+NqM9Be3HnIsk/HYtyhf54Ed5EvziE7Cbp9iaual5T9NSTV1dkmyR7SSo3QSRoMvjCJbEUTr8M2F4m0DAreF45Dx/WtsdzXWawLitmmRm4f4yS2CaNB1duNGH+gdUiPfJBeRPn1wp0RH/jXLJGI2J7ycxV/qIkn4aIgLYJls/OsPJqsFOUeE1JB5w5mnu5GLWx14ThdR+n02LkGEgy8fSq5X7K6XLYXXqemUehikPZpsSi4CpkehrlnmGsQSyP7+pFUGWO+P/HrA/XSebH2i8n3AUnkwRyZrjFfX+wM5CkwV9zF9aTLjw0bcRVyrBUX2XUj4hWOrt6DcbWLL/ngofsMSE0Us16eq8wTXJGEvU9sp1zMiUWI+TcECuN1s00PNAh+aa47FdRd86yZLh5KA6P450t0w5CQ+sLu+bzAoWN83yKjWsEphU60Rej9vnUxQEG+rbzW0cjEgOpjOFMC9IFMwdHDNz92XmO8257IT0cpJ519XFUByv0g3IiMeI4RoBvKk6lLRzWYvOKTM8lYP0rmCJeXHXNeJyDptahnGeHT1PLPgfc1pb5k6cGPSOVSXGq63KRuIlNXERGCOcjHRu/9I9dVwdd9jXv4XNxaMWipWS0CIC5ZE7xTLqjB1JvHYNRWvjZmK6coSXFirxwqWlqEVa6J+FIRc7tDKIYqmYFDjnI3so6FJmpHmfz45tMMvkd7XPw17bCr7PHb1x3D0YdyCAUTay6ZOHI489PQnUrVi9m+nPZTWohmLejqwXir7FG1Ob4Sjv09xO7La6cQV0h5PMlakdGklEWFYr4+vidHp1hBQlIUwd3eEd5gq9kSD6CtmNyBE053CTX5EJA+vSkxEbtluIp8muk2uI2zGH9pHziloBBvADGeEiUcKOUmOJ9Wj6jbKWjeYVvMLIQOqXmewq03Vv+Wsw+ATS/dwg5bi0HYDF1tiA94a1cvPBBVDKu9iE52pdCtPcMTcYFbNULVmOZgcjvyrNTL00vV0oy7gKTEWvRxO08mbECVtH/M47LmMYpgPADaT7qT8OqGn6YDN8Y4pD/PejcR7Px+xulGoyyCkmP9KEknVElPCzebV4JCaHH8Y2q5lq7Q845s0blHi3T17KpyW5Y/yAIsF5S6Strlyox5llgf5ycLDDW5ItE5/FJu0iD3yC64l8KFLXaqzbtAc03mQk7t9rklGH+L/HuVH6WohKFbm3wBZHtiR6UpECcG88SZ7F4iXxjw0G07jJUWLzVtBctVOFliBFE4RJDZ6Jtphe+pcWsCqxD6VlUtyJvMtqEX9TsRiCVL3ws4yKhkQYnfm4D+Qamjm84yUDzu6tUPlqHFcDF40Tkw4FWt76qCFuOlJzOLQos2yzJ8bNAP4shhlS9XCgbmsc3ZLt9x60qPdE9nzcOT5tceCtrqA97beUjvkftp9uIMpz7SwhaXyKrZKkt3R4mGNsi5rRvqS9nSjdksdoRo6EcN3Ia8jILsoQSciXed664xBR/aUIxrw3CnKNlmEE9JWsif0Aa+CHOYa6QRFkqx46GRjIJaGwl0hdbquXQc99erYUVUvk8aAD6dt3gCsktl38lTfeLYhLeVk0dm/F4aC3Zqtyv5QLrcuJGHNFGZ0diK9Saw8x3FQND+KRKRX1AyL6A6SiZg0wTNC26l7u5sGpf6CPlR6eynJRcAphadnbX6xweneh3j8kDxIlBoroZrdcBljQHmFEWWxmTR0qa+DIutIS/qUm/e5PtePSvYmzQbDiAdBIYPpu+dGWjykGIYv6il4LV67mkSJ15ZBVoiQblsGDE344a+UjVt1BGKNNRHvZdSc2F8bqSk9r6qG0jy943JOPY4/l7XleuSW/fd4hcFgeCyEphMXjG5uDramHNyMKfELmQYGgOKfOyHMHu9yJiFQcUO/iEj5+54EXzUPaR6dtGEWj2xuxRBVCAOcu6AuxgCU1Ciin1iEFD2jAu+OfAVUF6zWSg5bqHpwj01msGMUKeSud03pnTpNBeHdjueC5RoGX6T4cKQOJP4kRsp1YU9GWCpo7zCYmRvPhGgjZ+0+kpIH8qYQC4m/T6O7Z4Y4G3IPJgkLnHCU5uJlCmaD0NVd79tRDlI9OdP2UWXmJltD2PPKtTH49zLV3O6OP1DcxnnX4YAxYPKqQgqA34AGOqzrofAYeGeIgW9jQ6DNRK2unUV8LKjyvdGwDzxBg1PlZEnC1ratlk4ccniAkASaryt7tYfDHunPirJo7pgoMOLchEGZq/Nux9NayF+Z8U9E9n0IvA6p0F/VOXP/X3VPnN9bIUgtyQIm1l/wfU0FOPewVxrTA4oX0Ti6NNDe95b3gJVCHQaucxJC/KATe0djN0JigEXdfQaSWDd0YTzP0Ia8R6PwugbShIFNr5/CJ/2E4tQZCqOrKkBmF0+CQeRgK5MDKSCt4YDnDBfTjcc5oKnl/m7acB/mgGJ851H2Rr55Uf6hnVTzsl8ntm1YHXyM61xHdGIcF18FsbzMvvKMWP19vjVYJZx61A7X7yR5pRTnc0fCZJQHxJbMLy4SEosJFr5U6Wk9bzM77v8j8Zx1WOkT9N2m90BzR3EeIY/iszLdWVcHHJLrIpiyTtPTxerptCmB0wFRoCiHZ8TcH2WGmYrBOY3Yo1KbMJAF5WONNzI3hqABmUNnNu89Q8/bAg3Yrl8ABVgnngasLPkgmywSEgJpPjtoZOnR5p1/5swfRn/Zwn4jsB0Cjfj6m26HvRHipJo0uW2q6mZq8LnHBEG8JDaksmn8qeonvAVCiAQmJMKb1ZXmf/6iDjKUvXr6UaPSAX98VAXf+C6dckdfv6LOlJGjNz29TAJGE1aHy0D/gawQ4dPKfALVVvSu/Wa5o1A2vqGaNXFt2f9cf8X5+ummLhmmdRU6/5++a1pE03tbnK84dE/gUfqpU24ura8EIZ1lDeCO8zMhC2AL/4c9yegUizHCi9PryBv8PeYiEl022axFVYI6VS9/bRNJj3OwAUnN7xyNWIg+JnSxDFRsjREQUc187SGW4V97gAlB3WZ3I5IdpWkiMm93CssmjYg6TDcBUSB+mrW08giUMMn7FwrpI/mxt0bRfSfWw=="
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:13:02 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=19125",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "In London, you can book a contact lens check-up (aftercare appointment) at high-street chains, supermarket opticians, independent practices, or specialist clinics depending on your budget and lens type.\n\n### 1. High-Street & Supermarket Opticians\nMost major chains have branches across Central and Greater London with online booking:\n* **Specsavers:** Standalone contact lens check-ups typically cost up to £30 (varies slightly by store), or are included free if you subscribe to their monthly lens plan.\n* **Vision Express:** A standalone check-up is £35. It is free if you are on their Complete Contact Care subscription, and existing **Lenstore** customers can also book a free eye test and contact lens check-up at Vision Express.\n* **David Clulow** *(including branches inside John Lewis)*: Offers a 30-minute contact lens check-up for £30, or free for their \"Contacts by Mail\" customers.\n* **Boots Opticians:** Standalone contact lens check-ups are around £50, or free if you are on the Boots Contact Lens Reward Plan.\n* **Asda Opticians** *(e.g., Crossharbour/Isle of Dogs, Leyton Mills, East Ham)*: Provides one free contact lens aftercare appointment within 12 months if you purchase your lenses from them.\n\n### 2. Free University Optometry Clinic\n* **CitySight (City St George's, University of London)** *(Northampton Square, EC1V 0HB)*: Offers **free** contact lens aftercare and assessments performed by final-year optometry students under the close supervision of registered optometrists. Appointments are available Monday–Friday (9am–5pm) during academic term time (roughly October to April).\n\n### 3. Independent & Specialist Clinics\n* **Independent Opticians:** If you want a more thorough consultation or wear less common lens brands, independent practices—such as **OPTIX Opticians** (The City), **Whitby & Co.** (Fleet Street), or **Eye Contact Opticians** (Liverpool Street/Moorgate)—offer routine aftercare appointments.\n* **Complex or Specialist Lenses** *(e.g., RGP, scleral, hybrid, or lenses for keratoconus)*: Clinics like **Moorfields Private** (City Road, EC1V), **Zacks Eye Clinic** (Central London), and **Barnard Levit Optometrists** (Golders Green, NW11) specialise in complex fits. *(Note: The NHS contact lens clinic at Moorfields Eye Hospital only treats patients with a medical need and requires a GP or ophthalmologist referral.)*\n\n---\n\n### Helpful Tips Before You Book\n* **Check if you also need a sight test:** In the UK, a *contact lens check-up* is separate from a standard *eye/sight test*. Opticians generally require you to have had a sight test within the last two years before renewing your contact lens specification. If your last eye test was over two years ago—or at a different provider and you don't have a copy of your prescription—book both appointments together (a sight test typically adds £24–£45 unless you qualify for a free NHS test).\n* **What to bring and wear:** Wear your contact lenses to the appointment so the optometrist can check the fit on your eyes. Bring your **glasses** and the **boxes or details of your current lenses**.\n* **If you have pain or redness:** Do not wear your lenses or wait for a routine check-up—remove your lenses immediately and request an urgent eye care appointment at a local optician or attend **Moorfields Eye Hospital A&E** (City Road) if symptoms are severe.",
+                "thoughtSignature": "ErQbCrEbAVjVB3vPsbRbtcj0gRT0ONSSRbCctCBdNmKx9qRksXL6yKc65BYT7z/bTHkdL13FZS3diijNDDXh2AH1jOXVV66uzIu1t8AIoINUOgWUde+2lSCT9AGlz8l8qZnooePA+AU6/grgvP525hsWQSYQNi4AQkRcqS4Kg+2H9w0Afvtniw4/cWXbr/GJYDN1Glenz7hJndiJYQ5VG/eu4uZJ4itOF23KQKTfW/N/0oQjbsjQNpgrBYSZUYDoz1phqQNM0F6svmZVj5FteLumC/Aci0eNePUws+Gw/3EAaVKnCo1r0d6JeynW4jTRd5LsMhWY+GLgRTEUs/Ko2TXXl33vn1j+TtpAOEpYzuYfMYpmp+3tpno5vsW6Z4p3OHXTYJtgVdIk33te3umZzLKJFEKg1PRVSSOv84smePaTuERlSc7JcwaGYUAjkOhG6o1GQANFwP4l1YwsPfGm/cBmsNP+eigafWYvcHeTiRTBoWrN3xTDR2DnfMwkXY1FIYhAosrOi8Vycgf4I+3UbCeammUfd2rXRVbq97OkV9LXIxO/DMed8zPgzWVdGYgq0SAeQ9qhJxGni7YQ29aSEX8GzuzeCmooLggwSPkT8mHqYdl0Tj5A/U0N7IPNAMkRPfNUYlqSxnMMKgKTWYXDv/8ZG4kxN21b9I+Kry5ZsdNwTwl3jY3k+5Wf3yuj6LymfyTA5XB7CsJVb8fYfr7GY14rj9W4Hc1vAjblQNQAEvpbumovu3hYNvByLz4/I1UwuONX2uFa5/eBuhPRjuSUn9yJX8JuF/aujPtJjeIpFYT9w34nWiSQMVipcn9Az4TVDfFn8iYaoTpV4HRYdj2gT0Kd+6yGLK0K93wiKsOBpAIjlgOfqsnH/dHG/oBWNHuR9DSDfky9Y6icuHQ77HlYetqlhcv9vY5l20cSZPWg9EveSF+YXXYPTJEsC+6nM63XDLi0NJJwdHjddCUHJLkm2ZaYcNIs4B8nLjwBRQqhX2+xY53r57E4GVK5m1hWFCF+ofgP1z27zFIILAXb39QrmhgmG9xeJ4hyPyKCtzKNPQEtHBdx+CDfLAPACwRcqX+M+DP5bipEW40DInzFSqSStpVNdiojYeOJqAogZSD/ZmsRINLmJgekr1LBMgAy5efsPbkO40NL8PXPHKLo6QlJ3e9OZG6eCarXqeBd/sv61H3yy/hjxFswhdWHM5k7tCxDXt8i22yw5vLBnID4zQufsEHLeppWdzMNMgfGtIZ9W6RpleNR4LuFBA8GeKFW1kIWZTxkkDbZ6Q9iMgb0PDY3x1ZJSlT7IYnUEF8lqZt9PUKdiGZsPTiu10QLdp8k03o/Xo2HhRnStbKzdLO7qY8MqrfONbRdK+pfxe+PzNoEeQRef7onqjMmyKvWldIuG09743CGc1GB23rlDUXTgbbjwSgvxbpZoruHNzxiYe1fE6/cs7KU3KOJGieDdKR9c1bKNExM7TaDpl0dwBtItnOwM+eeABWMJWxc193qCAtvj/e2XXV2WWemnjwRoF2896Suc6qNE3UqDWRYI74aJ53yjkwvk/bqAfJNLEOZ2cHrdUuQY+C6BGpMdZLMe0bh5haTS+NqM9Be3HnIsk/HYtyhf54Ed5EvziE7Cbp9iaual5T9NSTV1dkmyR7SSo3QSRoMvjCJbEUTr8M2F4m0DAreF45Dx/WtsdzXWawLitmmRm4f4yS2CaNB1duNGH+gdUiPfJBeRPn1wp0RH/jXLJGI2J7ycxV/qIkn4aIgLYJls/OsPJqsFOUeE1JB5w5mnu5GLWx14ThdR+n02LkGEgy8fSq5X7K6XLYXXqemUehikPZpsSi4CpkehrlnmGsQSyP7+pFUGWO+P/HrA/XSebH2i8n3AUnkwRyZrjFfX+wM5CkwV9zF9aTLjw0bcRVyrBUX2XUj4hWOrt6DcbWLL/ngofsMSE0Us16eq8wTXJGEvU9sp1zMiUWI+TcECuN1s00PNAh+aa47FdRd86yZLh5KA6P450t0w5CQ+sLu+bzAoWN83yKjWsEphU60Rej9vnUxQEG+rbzW0cjEgOpjOFMC9IFMwdHDNz92XmO8257IT0cpJ519XFUByv0g3IiMeI4RoBvKk6lLRzWYvOKTM8lYP0rmCJeXHXNeJyDptahnGeHT1PLPgfc1pb5k6cGPSOVSXGq63KRuIlNXERGCOcjHRu/9I9dVwdd9jXv4XNxaMWipWS0CIC5ZE7xTLqjB1JvHYNRWvjZmK6coSXFirxwqWlqEVa6J+FIRc7tDKIYqmYFDjnI3so6FJmpHmfz45tMMvkd7XPw17bCr7PHb1x3D0YdyCAUTay6ZOHI489PQnUrVi9m+nPZTWohmLejqwXir7FG1Ob4Sjv09xO7La6cQV0h5PMlakdGklEWFYr4+vidHp1hBQlIUwd3eEd5gq9kSD6CtmNyBE053CTX5EJA+vSkxEbtluIp8muk2uI2zGH9pHziloBBvADGeEiUcKOUmOJ9Wj6jbKWjeYVvMLIQOqXmewq03Vv+Wsw+ATS/dwg5bi0HYDF1tiA94a1cvPBBVDKu9iE52pdCtPcMTcYFbNULVmOZgcjvyrNTL00vV0oy7gKTEWvRxO08mbECVtH/M47LmMYpgPADaT7qT8OqGn6YDN8Y4pD/PejcR7Px+xulGoyyCkmP9KEknVElPCzebV4JCaHH8Y2q5lq7Q845s0blHi3T17KpyW5Y/yAIsF5S6Strlyox5llgf5ycLDDW5ItE5/FJu0iD3yC64l8KFLXaqzbtAc03mQk7t9rklGH+L/HuVH6WohKFbm3wBZHtiR6UpECcG88SZ7F4iXxjw0G07jJUWLzVtBctVOFliBFE4RJDZ6Jtphe+pcWsCqxD6VlUtyJvMtqEX9TsRiCVL3ws4yKhkQYnfm4D+Qamjm84yUDzu6tUPlqHFcDF40Tkw4FWt76qCFuOlJzOLQos2yzJ8bNAP4shhlS9XCgbmsc3ZLt9x60qPdE9nzcOT5tceCtrqA97beUjvkftp9uIMpz7SwhaXyKrZKkt3R4mGNsi5rRvqS9nSjdksdoRo6EcN3Ia8jILsoQSciXed664xBR/aUIxrw3CnKNlmEE9JWsif0Aa+CHOYa6QRFkqx46GRjIJaGwl0hdbquXQc99erYUVUvk8aAD6dt3gCsktl38lTfeLYhLeVk0dm/F4aC3Zqtyv5QLrcuJGHNFGZ0diK9Saw8x3FQND+KRKRX1AyL6A6SiZg0wTNC26l7u5sGpf6CPlR6eynJRcAphadnbX6xweneh3j8kDxIlBoroZrdcBljQHmFEWWxmTR0qa+DIutIS/qUm/e5PtePSvYmzQbDiAdBIYPpu+dGWjykGIYv6il4LV67mkSJ15ZBVoiQblsGDE344a+UjVt1BGKNNRHvZdSc2F8bqSk9r6qG0jy943JOPY4/l7XleuSW/fd4hcFgeCyEphMXjG5uDramHNyMKfELmQYGgOKfOyHMHu9yJiFQcUO/iEj5+54EXzUPaR6dtGEWj2xuxRBVCAOcu6AuxgCU1Ciin1iEFD2jAu+OfAVUF6zWSg5bqHpwj01msGMUKeSud03pnTpNBeHdjueC5RoGX6T4cKQOJP4kRsp1YU9GWCpo7zCYmRvPhGgjZ+0+kpIH8qYQC4m/T6O7Z4Y4G3IPJgkLnHCU5uJlCmaD0NVd79tRDlI9OdP2UWXmJltD2PPKtTH49zLV3O6OP1DcxnnX4YAxYPKqQgqA34AGOqzrofAYeGeIgW9jQ6DNRK2unUV8LKjyvdGwDzxBg1PlZEnC1ratlk4ccniAkASaryt7tYfDHunPirJo7pgoMOLchEGZq/Nux9NayF+Z8U9E9n0IvA6p0F/VOXP/X3VPnN9bIUgtyQIm1l/wfU0FOPewVxrTA4oX0Ti6NNDe95b3gJVCHQaucxJC/KATe0djN0JigEXdfQaSWDd0YTzP0Ia8R6PwugbShIFNr5/CJ/2E4tQZCqOrKkBmF0+CQeRgK5MDKSCt4YDnDBfTjcc5oKnl/m7acB/mgGJ851H2Rr55Uf6hnVTzsl8ntm1YHXyM61xHdGIcF18FsbzMvvKMWP19vjVYJZx61A7X7yR5pRTnc0fCZJQHxJbMLy4SEosJFr5U6Wk9bzM77v8j8Zx1WOkT9N2m90BzR3EeIY/iszLdWVcHHJLrIpiyTtPTxerptCmB0wFRoCiHZ8TcH2WGmYrBOY3Yo1KbMJAF5WONNzI3hqABmUNnNu89Q8/bAg3Yrl8ABVgnngasLPkgmywSEgJpPjtoZOnR5p1/5swfRn/Zwn4jsB0Cjfj6m26HvRHipJo0uW2q6mZq8LnHBEG8JDaksmn8qeonvAVCiAQmJMKb1ZXmf/6iDjKUvXr6UaPSAX98VAXf+C6dckdfv6LOlJGjNz29TAJGE1aHy0D/gawQ4dPKfALVVvSu/Wa5o1A2vqGaNXFt2f9cf8X5+ummLhmmdRU6/5++a1pE03tbnK84dE/gUfqpU24ura8EIZ1lDeCO8zMhC2AL/4c9yegUizHCi9PryBv8PeYiEl022axFVYI6VS9/bRNJj3OwAUnN7xyNWIg+JnSxDFRsjREQUc187SGW4V97gAlB3WZ3I5IdpWkiMm93CssmjYg6TDcBUSB+mrW08giUMMn7FwrpI/mxt0bRfSfWw=="
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=David+Clulow+contact+lens+check+London&client=app-vertex-grounding&safesearch=active\">David Clulow contact lens check London</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Specsavers+Boots+Vision+Express+contact+lens+check+London+cost&client=app-vertex-grounding&safesearch=active\">Specsavers Boots Vision Express contact lens check London cost</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=book+contact+lens+check+London&client=app-vertex-grounding&safesearch=active\">book contact lens check London</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=independent+opticians+contact+lens+check+London&client=app-vertex-grounding&safesearch=active\">independent opticians contact lens check London</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Moorfields+contact+lens+clinic+London&client=app-vertex-grounding&safesearch=active\">Moorfields contact lens clinic London</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Asda+Opticians+contact+lens+check+London&client=app-vertex-grounding&safesearch=active\">Asda Opticians contact lens check London</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhiGL--SJKcPYUMZozZiBsF-hj9mJc0R8idd7N-WSDebhDi9_80c0ElMVJ1s_uC859Ct6CdbO9XkgyB5f6cG4c3ZQP2mjnsvZkDoyAp_HAZM2Ndm_2zIQKcWj5ESxD8dQ=",
+                  "title": "eyetestcost.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFzbvY6wE9KFWsUCsGq303qwCT6sC9bgy56E-uzeiwZsRkY5ks5iYXWeQyS-TYgd7_mmQFp8WzZExzOuiX3AWIsmYBxd60rqSSiFAMsEviH11KeOMu-9yk5a_Lxu9qTVEYrpCk4Zu5OPJT37S124Pgz6Lqxn7QRTlZw4soUsd6h0sXiFCXQ-XHu06rv_3Vb1HoSPE3VYc=",
+                  "title": "reddit.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEU_ynmG2aGURbD-TqNqQ0G5SPI0tfU8H1k3dJLpdGj36RMuAPO22fHU-HKspfcmQXL_ibVQy_fdOW72vcjRW6gWu0Cd-89VJI4HSa0SDDI7wIssP9oJpFooeREaajp4mg1xsJw0QvEdKv24_P3H3jS3Dka1kvNXW_KA68",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6433K5THhCbSkilvzyD9Mi08yiFMML9zA2gDm-TfHwyingU8egvAJpDFl9RfOjwcpI0-3GihQ0avrJH0-eAkDzgsMdX2P5FSlirBj760qfnDZlgGOeMKFehT0aeB3xfdkM-hrShqwXAQ=",
+                  "title": "lenstore.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLQqdCZmQy4wutyUVNhwZU-2Uf5drEWBYRKBW-vFGSRaCeyVqzjFQN2rkq8F-RbsG8f1elpZXHuNAz6uW3Nwt0cmx5349Y-zO-dH5AfjhKoZRZlATD9EWwdvlTDDx_YJp2zgy-8w==",
+                  "title": "johnlewis.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-d1DQ6ImXy_z-tPZ5PSfHWMwdpcWWj2QGiU71DJec48ESi3pLHUALpSeCKsWw6vdCQO63wlrEKsBRR84Y_HA42CfmPeNpivDPRsXeDl6pFWhr3wmABonPYgQYepO9VU_iiA==",
+                  "title": "eyetest.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZUkanTw9UNIPZOAqCJvpqccP-3_YKo0Qj3SythdixwbewLNTEPYMlFDyCZe2ga6cSIZOm1U83H14ScWn_SDjNnKj91b1znm73ji4F-vn-am9Fvj8jeNAE1vg1fZ-18t5cASK-s02YHee00N3MsKSlPUa-eYXWMA==",
+                  "title": "bootsopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf3inbAfw2NTCaAptOpfoYfLcSxARbNQ1FgZhLGMg1BPYouQMlJUIzWJDb-kQt4_8El1w3WAZTqUJDr7rPtAcW2pqOXhf3XSu3FHo7cY_sMzFzOz_KxUQ4S9k=",
+                  "title": "asda.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZlv7nVjJksptdFBja3ZhLXK2mlmNbB3vABHq5TYDyE5pXd6xT3qd80PjFlR1bvPYfWwfE98HK47DfsJkrH02nmMvBpQ6o4NoQn1Ocyl5pw5d7jVJGdp4aOABTVRaz04tHDqRw7SqarOsZFjZYiSvqbm5Wn0y-PXrk",
+                  "title": "asda.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYFgLxNV_Qiu5o3GlmAGkwP2LgMfc2epvKXzJkEfPaYg4_B21UHMR3ee14BN_C4y8JOCz7xhN3HcWP72NVM_Br4mb8bQj01D9dIK-PT8OXrZ9eXfH0k6qhd1uA8TbzXkEq390hIJ8XMHTw9PdKMG6qk8EO2Ms9poSGUPbV",
+                  "title": "www.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0HwS5pzjXIfd5OnsZvE-Hv_PhfWCQ-bOHTPrOstd1gwoop4DpSvl-a2b-yfX9KhhoUPT2piSmXkaRYOHsgUeAVdAr_ivhcbYRGe3g6Lvdh6MyEqb9YgmzDDIRDRzrTdag9P2dadK5D_kYskKP",
+                  "title": "yell.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9EOv1tAW0Vkv9eg-CGtaSMFZXbfloy8B78ZvDAhxHI9X_c6JkNJ-mrJPLCw8gUIirhY8M8rHHH9Mt_SHfvyvLo9Q9yuV13obaJGFw-SEkL8u7TQLrNYpfJDZL40jyNhoN0w==",
+                  "title": "city.ac.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFWsz8Wam9rZYNrQYmfRTy8cq_I_EQIfEcCSRsirclOFPqsbrBbQVsXMUkeI67OhCO_yxLm_VLRspWZNQejOA5V3vxZsaTcA-Vgqn5UCF0XlCXOgmMQhVSwhXbvJvdup29_7_8KTU4MKMJTmN8KF3hfPMzG7c2tW-NIHKk",
+                  "title": "optixopticians.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbwhCc_yfyk_8C9uOT2YN-JTUePcOmn5gKz4sUi0j-tjcTqDJ0z_IvMu0xFGwaaXfhq4ADAaL3_AuGeswROsrxhgt7Gi2Dc5dyWQfwt7_s6pn8knA8kUayHak3Z98=",
+                  "title": "whitbyandco.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFoRymmxD08n43Z-sSSk8Ex6EuP4fqoArrqZ4AuLuYkoYXt9Qs94HyJlZAuIt_L3t-1Mz7j0oq2F6c6-RqvznExPkRYOD2XHTcDIEjYbARdyO7-B6EJRCypU_PUMYRIS0ArC1KB_ihQMxyMr0i8uXzVbLxJmQ9xpc=",
+                  "title": "eye-contact.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDFd2adgIFytVEAHwA4GFMvQ5XIQoN0VAtpkAHAn7Fpl3tExbTT05Avnbfnc-nAY1TWYQWG_R-rbgstAmrM5R4IL5ZYXu6X3ON2tuC8V9-ggWhDDbO_xtqcO8r5IqUlTmee1fLMlB5Gzqq9y567r4SkfSBxUE3XctpneU0wrM=",
+                  "title": "moorfields.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWZG47GuCLAVgaG-KnxpzyueSaVWBF4XGx-B1HDDQtIkVa7eUxYdX6yuLwC3BjYpgK4PwSNZgOYJEav-cplUU9XkxJ0dVltQCBBvYb0_Eanm8gtljkFb86k62P4fb4Ds29HbTyn474ZWE_d278D1yIx9nPJppZRVzZfwzm3qX_hmb3j5HFLevdUmsh5pNeJs8=",
+                  "title": "moorfields.nhs.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIdbijmzlf9FyiQKpH7JpGC3hHY1Q-0oFhttMO3dAtlp3a-Qv1R20ascsVZhZNBfqGAqafCBB4HNcasjw55gYEjYvrpwyNDuU8lZy679GHU7GQM_dJct9PIO8IW1TRMeRKg-sSHdQSEmRrKCuHms23RRfxAcC2zH9_k1ncxw==",
+                  "title": "zackseyes.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPtNKTes3OiKQGb4bif2aT_w5Z1F7Ge2RV-LNYgu029k8kCk9-kJpmMPWPZr-kWHk5r3NyOoyhNhxfdZE6dRelnZxZHZy6kQFH5eg0lQ_piiy3soKebY6Wd6b8RwkLAgvrniA=",
+                  "title": "barnardlevit.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3g0peu0mwQ275poxCU0_aZHUd1MOZSKUxdxchDZzaQBV_TXNdNw_QGtJAbtN5aGo2ghfUjnemjSVnb0JX20HeaJbAmHFpyLBUU7B0vFhQlX5uq18MGmHC_MXTsr7ECqXF5zz4E5NKcG3uycT_kYAnGfuhOj_Tmtg7mmbafQbaQ5s=",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1vOCbEYWJ9L4l6IlY-QYj35E4y5PfbpPItY_iavalzq1MxxAjbkvKzGjWdm6NyRCdbZAALwILOgPd1VliP05DxnN9Xdlt2Cm54cv40mT4naOgBtP8j3unxjemP9IGTetAkpyhhEeT-vZSg3pfT4GUOQ==",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwWrsW9IjIhj3YIpXdzTxPxg8HoU7qXG2_f3FaghE9Je2MiLd8O7LuVIN-88ztFfkv0vgMfGKHWG9EYQRhtTMTlEKWCQanGr3HRkknBGoYeDx327YpidYFteuPNydHMc2M7N-9Z6-8Mu8dofT6FruSMzA2ze1odFk=",
+                  "title": "specsavers.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzRGHsJyY5p_4A45gyAS8BOInEcZC9IRIsCiwaTnx5kXfFRenA1U3GxlWLNW42QYdjoQpA8C7_xTg_BTvZPgT76UFRlDM2mVQ4a2Ugxl_c-egXkWdpVcQekKRBXw==",
+                  "title": "eyetestcost.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWaCD9OX0h31gzCvKCmnxLR1EZcIuEAA4GfXb-or8K7jFLHvvwoQNLn0c0-yvM2prpiEtb59OGQTxDXGSGez7_ENpQRNJd4-WRQ4cP6FwCU2WGZJIPZWfz48tc0p4dMDN7_eX3-oIp6kg67JFfE8yn1nil",
+                  "title": "davidclulow.com"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 336,
+                  "endIndex": 504,
+                  "text": "**Specsavers:** Standalone contact lens check-ups typically cost up to £30 (varies slightly by store), or are included free if you subscribe to their monthly lens plan"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 508,
+                  "endIndex": 557,
+                  "text": "**Vision Express:** A standalone check-up is £35"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 559,
+                  "endIndex": 624,
+                  "text": "It is free if you are on their Complete Contact Care subscription"
+                },
+                "groundingChunkIndices": [
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 559,
+                  "endIndex": 735,
+                  "text": "It is free if you are on their Complete Contact Care subscription, and existing **Lenstore** customers can also book a free eye test and contact lens check-up at Vision Express"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 739,
+                  "endIndex": 895,
+                  "text": "**David Clulow** *(including branches inside John Lewis)*: Offers a 30-minute contact lens check-up for £30, or free for their \"Contacts by Mail\" customers"
+                },
+                "groundingChunkIndices": [
+                  4
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 899,
+                  "endIndex": 969,
+                  "text": "**Boots Opticians:** Standalone contact lens check-ups are around £50"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 899,
+                  "endIndex": 1027,
+                  "text": "**Boots Opticians:** Standalone contact lens check-ups are around £50, or free if you are on the Boots Contact Lens Reward Plan"
+                },
+                "groundingChunkIndices": [
+                  6,
+                  1
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1031,
+                  "endIndex": 1218,
+                  "text": "**Asda Opticians** *(e.g., Crossharbour/Isle of Dogs, Leyton Mills, East Ham)*: Provides one free contact lens aftercare appointment within 12 months if you purchase your lenses from them"
+                },
+                "groundingChunkIndices": [
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1263,
+                  "endIndex": 1504,
+                  "text": "**CitySight (City St George's, University of London)** *(Northampton Square, EC1V 0HB)*: Offers **free** contact lens aftercare and assessments performed by final-year optometry students under the close supervision of registered optometrists"
+                },
+                "groundingChunkIndices": [
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1506,
+                  "endIndex": 1613,
+                  "text": "Appointments are available Monday–Friday (9am–5pm) during academic term time (roughly October to April)"
+                },
+                "groundingChunkIndices": [
+                  11
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1658,
+                  "endIndex": 1821,
+                  "text": "**Independent Opticians:** If you want a more thorough consultation or wear less common lens brands, independent practices—such as **OPTIX Opticians** (The City)"
+                },
+                "groundingChunkIndices": [
+                  12
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1658,
+                  "endIndex": 1854,
+                  "text": "**Independent Opticians:** If you want a more thorough consultation or wear less common lens brands, independent practices—such as **OPTIX Opticians** (The City), **Whitby & Co.** (Fleet Street)"
+                },
+                "groundingChunkIndices": [
+                  13
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1658,
+                  "endIndex": 1912,
+                  "text": "**Independent Opticians:** If you want a more thorough consultation or wear less common lens brands, independent practices—such as **OPTIX Opticians** (The City), **Whitby & Co.** (Fleet Street), or **Eye Contact Opticians** (Liverpool Street/Moorgate)"
+                },
+                "groundingChunkIndices": [
+                  14
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1955,
+                  "endIndex": 2100,
+                  "text": "**Complex or Specialist Lenses** *(e.g., RGP, scleral, hybrid, or lenses for keratoconus)*: Clinics like **Moorfields Private** (City Road, EC1V)"
+                },
+                "groundingChunkIndices": [
+                  15,
+                  16
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1955,
+                  "endIndex": 2139,
+                  "text": "**Complex or Specialist Lenses** *(e.g., RGP, scleral, hybrid, or lenses for keratoconus)*: Clinics like **Moorfields Private** (City Road, EC1V), **Zacks Eye Clinic** (Central London)"
+                },
+                "groundingChunkIndices": [
+                  17
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1955,
+                  "endIndex": 2197,
+                  "text": "**Complex or Specialist Lenses** *(e.g., RGP, scleral, hybrid, or lenses for keratoconus)*: Clinics like **Moorfields Private** (City Road, EC1V), **Zacks Eye Clinic** (Central London), and **Barnard Levit Optometrists** (Golders Green, NW11)"
+                },
+                "groundingChunkIndices": [
+                  18
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2226,
+                  "endIndex": 2375,
+                  "text": "*(Note: The NHS contact lens clinic at Moorfields Eye Hospital only treats patients with a medical need and requires a GP or ophthalmologist referral"
+                },
+                "groundingChunkIndices": [
+                  15
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2420,
+                  "endIndex": 2542,
+                  "text": "**Check if you also need a sight test:** In the UK, a *contact lens check-up* is separate from a standard *eye/sight test*"
+                },
+                "groundingChunkIndices": [
+                  19,
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2544,
+                  "endIndex": 2674,
+                  "text": "Opticians generally require you to have had a sight test within the last two years before renewing your contact lens specification"
+                },
+                "groundingChunkIndices": [
+                  19,
+                  20
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2676,
+                  "endIndex": 2911,
+                  "text": "If your last eye test was over two years ago—or at a different provider and you don't have a copy of your prescription—book both appointments together (a sight test typically adds £24–£45 unless you qualify for a free NHS test)"
+                },
+                "groundingChunkIndices": [
+                  20,
+                  21,
+                  22,
+                  23
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 2915,
+                  "endIndex": 3036,
+                  "text": "**What to bring and wear:** Wear your contact lenses to the appointment so the optometrist can check the fit on your eyes"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 3038,
+                  "endIndex": 3112,
+                  "text": "Bring your **glasses** and the **boxes or details of your current lenses**"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "David Clulow contact lens check London",
+              "Specsavers Boots Vision Express contact lens check London cost",
+              "book contact lens check London",
+              "independent opticians contact lens check London",
+              "Moorfields contact lens clinic London",
+              "Asda Opticians contact lens check London"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "q_kaa_ONMqjO4t4P6c2ywQk",
+      "usageMetadata": {
+        "promptTokenCount": 241,
+        "candidatesTokenCount": 1109,
+        "totalTokenCount": 2542,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 241
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1109
+          }
+        ],
+        "thoughtsTokenCount": 1192,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

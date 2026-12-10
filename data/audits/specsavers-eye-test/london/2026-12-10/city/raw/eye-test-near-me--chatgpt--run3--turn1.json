@@ -1,0 +1,303 @@
+{
+  "answerId": "eye-test-near-me--chatgpt--run3",
+  "questionId": "eye-test-near-me",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:11:35+00:00",
+  "prompt": "Can you point me to somewhere in London that does eye tests close to where I live?",
+  "attempts": 1,
+  "reply": {
+    "text": "Sure—what’s your postcode or neighbourhood? A nearby tube or station works too; no need to share your exact address. I’ll find eye-test options nearby.",
+    "citations": [],
+    "searchRan": true,
+    "searchQueries": [
+      "opticians eye test London book eye test locations official"
+    ],
+    "usage": {
+      "inputTokens": 8687,
+      "outputTokens": 273,
+      "reasoningTokens": 234,
+      "searchCalls": 1,
+      "costUsd": 0.01061433,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_03fa0ab51fb6ad19006b1af960caf887d09ea1cefd4f40b294"
+    },
+    "raw": {
+      "id": "resp_03fa0ab51fb6ad19006b1af960caf887d09ea1cefd4f40b294",
+      "object": "response",
+      "created_at": 1796929888,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929893,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_03fa0ab51fb6ad19006b1af961ad8487d083f62b120b4b94c8",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvlnqIbXVEUD1cOJFODxOwj6QCzdr8H6-2yz-J2Vtj3ZxST4CE0NMgJIjD2QS6GfT1AWnpfa7Lrx-5xAJybUhAC1orSOkMqNbvvCE2qba_ZR5icLSws8nkcl33rZ-HKIoMAO7jCw3sCdzXQIDFudEEaKovIkDwZkcar4HfjhPUB4dCDHrCFQy0FKodyXD_vZ3G_EFkZy-4qjHYaQ1HLdLVDa4tiUNEs9tlwmJWL4p9O57IWXnx3R_dN6_kZNMnyYjdFadG0clc1sRu-nPWzIUnFOssgghiyi5LYFsuhgoN9kWX6wxTYIIXqvsHKtEg0AZ7nFC0oY5ZKoMtX5_I4nzOicqFx56XPqZLB-5f6R5XczTSnGXhZDGxYdLNl55qBxXjjLKGGLxr6uoF2Teo6o8G7LbP7BkVt15bz_rn_zL6r9uUTUQF5Fym_qWScVHoCwc5hA41EsW7bk53SMqbnEWzlM4FIMRJffFooTHj1_zAbMeCPbd7a7ooHd4LyQZ-RiNbuj_wk2vvCfw86f8Du14Nrs1Tb0hJau9xyhYB69PTb6M4gbJyROzn1stIfLOvhzDLrQdqoPzoHtHSqsJMDah5zrVhtPaPbosQ33NaUqsaVhGP4LzYB9Ky0nF8NpogBwRonY5LszuG50aPqUcbnoLLxSzJTRjhPTJcbGOTMeVS6VzX4BTWUJMSe7c-Fy2GrNtJmn637sRjSVn3QMsCGer1YbUphh0AULaJaDJ0_zQb1vU-EknRg_FRyxZuz0X_uxE3Sm76paX4a7eA5B1nNeAYKfvS7QD2K3p3eAEXyIj3ck0YHvBNaGPFG7xInYeccfvxzTuSKiaNeG-tWhLpFiPRcE2zI1k4H_DqIYCV2dTExyfXIGxqOXD4zxEpvVgCOyx1kuPeLUe2lDSmz7ue9LqX2nhozMEIw7SSA_p2hv_PnXMu4JTO44crEu2vkjkNx1ghlE5rkPWIXnIMlWvtUipdTRIBXRm5mpb4WZL55of0twmZIOTCkYilfSFNXB3roip-Xnz4Y1qQTEzkpDOXFoWVkKDoZq4X1O2hkcXK9uuUtL2mbNhFdd7hUysuHHdEVtSlYS5RBOv9A6LVWPcgoav9myN7eR36GKqa6eq7_qmaB-uTFXksrFQIWHaq3ZdVoeWhTJbZv7LtpO8xpWHJllCDHRvn4gkj2oQPtK8o_oHttIhm49vW-KbYDx0OkV5i1hv-pG7dxf9R4M6F2tgbewOm78-JD60bF1UewFacr-Dw9-jZMPHq_FcA4gTLo7Dy7BKNWvl0oH94TVD4iDfy1GANi9663ekl2CUort0i4AYhSLCG3g6JejSwgoOiQ1srP6nIxDgGfWAUPvf-eotD9SYq3Tp_J0B614MJo9kTZFDTwk86pJmQDSGIi2qbN70EOyOFgm90jgjwQC3DxPsK3M656uhnXymvnHguSLmHMf3P0owVsxZDb034P38BD8dAHvY8VX_HcW84rCEYSyRvx13WSTXb1bC6dJZ7UAtutVWk3kXTfrz2KrtkU-F9x_XcbtXIC3j_TQRWBBTtp3kff7LfazVrnBJjgwSH5_R6akXwBQOmzSqmQO1JhjYtbt6s4gZ8IieKUj0Hr7F4Np6ojgBt3n-ShOFc0EUjSEp-Ab-EBSWsD-1aeEJbtXKu2a4-ILkUbndNdvyPj70wPISLz7pKj2PBj0YvrL8PhfvdmotW_-DhQ6gHQpA5ZpuPy2lBJ8zPkBhZ7kV0NUFvFub1n0vnpu6KI6ktM3MDklImD11UOn2fBfx2Xx4_BpC4pkGyH4wEoI4LAKC4o6jIQaPJmGpdaKCG7Vq-6qXxc5sl81gyVDXyI7iO28u4_htmnmoiR98rTVkhxr_X1GTGoRuzZxQQtK3DRy022h3ZFT6gTiOUwwngm0L5StriXhmkPSkoorJyQRfkQMeeQT-5Ubpi6oYEGCX34aen11Cb3qkE-ps9Rsw3zY6TbLkk4eMD3gaYIwSxvTCNs6vXJHZsS81ya4SqJXSR9cNjzbzxHyx5W_z8yqnPEdWE4gplvPHcmD8UdKKEP2SQ7gN0xvRV6-pspSohIuE-kakfKm7m-MpdUdrKdN4IUiaHbT2tXcD6gKNqmDIOhlxVt3EpWhfqn1TmONqwo0Z4u3B-KAbVjxUisA8ENG7yHhr24_rZtepTQcqAZ7uXBIK8lie0YeYH8kFP1CzLLbWfBDdbeNMF9u4_CMtK_QOOd6PT68G1eNK5aWzPkF1xVqEyc9NMtaZoIxKJDyEFwYSvFpLPB3OB6ISXoqB51IWbhNR2fa3UBfcCNHTi2t6M0ns4Tgy5rVeyLtvA5-jacfK3yG5t_r5ocjL66nsVAXJmLEUUvL0zxhr84qGv1WEyAtv2An0QbDk1tBOHj_Y7CSZvzBEnyL7sOKh6MMbI1BPRT3P3GTp0xMf9z2bULk1q3XSS0f5QVzxhk7t-1LVY2YLtbMZwDZkn3SP9XtAypjFWoWxeoljNsSBSaTTkxhw_JlsFmBS74ZF30hog3HV6rlWo2X3sRBnIL3l0792lSXIYkCgbEF-PGqVvqUZXebo_qzzoUUFw6e7_VxXKnU2BAUe4isAJwxiBWspb7mp5aRxSdu6qmTCr-KyhhsB56h21dIyj80jYscllZaJOV1H_9PJoi0SrGBmRIPeN_-aADywasWGXtAWEFSCu0WQCM1edEH86nBb7-baDUfdPq7ZMsRgrz396aU3_u_Qg6wMl5KcPbUuMwb9lKBydnQga5UL7Vd4g_jgJNM6tWHmGmMKzxvxpDKOBpI9DYk3lelXgLNn6OBmPTW4EPQScekxg2l35L9w5BtL5aITgZ9LAdv8EE0OChuzO3dZzb9WXPi_49eYLo3qCnQXSyCKwWc5dWYifShUG98y0uOiPL37D5xu2CVQP_vT-_KH3WSm4ngWXDfNqYCL5bGEL-gDa4jGaWBgwBmRTM6H0lIt73MLyx_BJSbH_sWPMsqI_5FpJU3uE_0HCzzcBsfvfdiZ3EopfPfB-NFsolT5D9LA2CJMshX2PYh9hntwJDmyrsPKG8vBc9ywxF8bSk9CnVNBrJOjay-lhuYRoP4V7UpwMgATOei_vAe67dCG_XNMGOlq37OiQuTXTwsmUW5nFq2D7S-O8O1B5GfP7gupZtqw5ZHLW58_uhYqq1MEeOMpLx2HujC4oEsWVx20K4GdN9NNtW_b5MY5IeEafiIzg8UcJ0_tU3SfBLbGGSoxYRQNk9G9IqNNu3sEgpS0jsMiaxJgLwDnnPVeLWMiVOP5jszRj0sW3jwO7Mu-uo8lYnwHH6HpsnQQWfaiVxGoHL3W2MwzACjRiaX3ZDyO7YqBAQLtNOGaflBZ3xBN9FNGPqMVXJPPQS2SvaSRXTGnF5Y_Xe4vewySh3LhgEimPoh4BaKd6jBdNdIUUiLubWsEtR2Y2F3i9HMgDUZ5NZhMY-7btTMjFDaUdsjoGdGOVdOeJsnKLdsDmdyP22sZkp6KSlgAGBn9fhTIzL37Bcyle9CBC-QTvGRNUSvQv9iG6d_8ooYlL8dM14gIkyBCZ8FAPkStCJOaO0W5crzPQIYX_ANl9pcmsScdJkvu6Q0i-WJdMxoS4tshdCxUo2rzILZHaZGIoRp4I7rOGnUGI5I1kdt8H3T3LjyK6JmvlXe6qOW9Rgl3uYi0l--vtXQb0jGt4yV9tvkj0iMaxR4iv8=",
+          "summary": []
+        },
+        {
+          "id": "ws_03fa0ab51fb6ad19006b1af96283a087d08c731abae3221e8e",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "opticians eye test London book eye test locations official"
+            ],
+            "query": "opticians eye test London book eye test locations official",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.aceandtate.com/gb/stores/united-kingdom/london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aceandtate.com/se/stores/united-kingdom/london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aceandtate.com/ch-en/stores/united-kingdom/london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-cheapside-ec4m-7dx-3543"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyediologyopticians.co.uk/book-an-eye-test-london/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.leightons.co.uk/pages/leadenhall-street-opticians-audiologists"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/harlesden"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-kensington-w8-5sf-3373"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aceandtate.com/ie/stores/united-kingdom/london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyetest.co.uk/opticians/vision-express/london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.woodlandssurgerysidcup.nhs.uk/_common/getdocument?id=318018#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.starlanemedicalcentre.nhs.uk/_common/getdocument?id=308532#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bexleynas.co.uk/uploads/3/9/0/4/3904704/easy_eye_care_a5_flyer_sel_specific_pf_v3__9_.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.harleygrove.nhs.uk/wp-content/uploads/2024/08/TH_Minor_Eye_Conditions_Service_Leaflet.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://springhillpractice.nhs.uk/wp-content/uploads/2024/12/City_Hackney_MECS_Leaflet-v7-Dec-2022-2.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://practice365.co.uk/uploads/sites/1077/2025/04/City_Hackney_MECS_Leaflet-v3-2.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=219TIUeHHXE"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=EXrjadmRNJs"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_KieranNanaPinkSEO/comments/zevygn"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1rwyrc4/anyone_know_of_optometrists_that_are/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/qoqmx3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_paineandhunter/comments/18d0bss"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_paineandhunter/comments/174qnoh"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_edouardarchipel/comments/1x5m9sx/wheres_a_good_place_to_get_an_eye_test_in_london/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/HENRYUKLifestyle/comments/1gx4st5"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1ggd898"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/u5khj7"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_03fa0ab51fb6ad19006b1af964921487d0ba527ab407676798",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvlnBVMOvMvsyrkJ_nFNCZdpTX8j7D8Mzf6a3n_oiR1VTGqyCS-CFz6DILxgevZwlPx-YSDH-QeFwBxY7gT8H2ASibc4qKQsJXkoNjG2FKRVQ99VgAMvSZvkYD2tJT-vuLadRSgOx3mte3qT_MSn6TWyjaQuZ-tMVA1ycb_0jYUKq_aBEIQG7CCrVhHXXczJMwRhgVnF6Z0NdyrzHrUZtbq8l60Vw3VjPldUPRw9VdjwI_6t60PIgj23gtO_e7lFt1voklS7hY08M-Gnc0Z51CUu8kJvYeZ2RsR3yPJYvlZpa2eO0w4v3Xu5b-fenc4z2mto0addYq0fKWaKjfvdT8piP4kol8R2P6yNMEz7TyzF2yD99N2rrmfvATD6BWIqHnJvTDsFCikYLcGV3rVM6PM1SDDZH-6E3n9og7f97KnC3dLKVIH5jfeRKhjP8DEdnZ5iUn_6NDcKu_k1Sd_UWjkYZDkxEKpfWYJqJTZEJVrDvPGNpyp4eLRDRcrDlYtCDaSHZL9G3OHRLohgzQM3uEpJ9V4OQ_R4Zsjq9XksMtVYvB7TMI0qkj1DT3pMSicjSUZYtVYN6JcNN_FXRb1dDPnG50xnRj5lIIZp0aPANuxwXz9PHMKt9moQio0f_Jd27oxTGfU-t4lSEPyA-1KIDMfM_HIMWLef5DQjCUpmIgw4249SiP5vyQT0wvXdjpk81x7n1sEuQziROHAKX60gGcq0491cWhHdjdt3D1WzIEMeoaiqM2bt9Xjh-m9e2zI-INdZFcHYxNYx8NLMFxZNhIfFEUgtYrT2zKUrukLQL7FDkiqAMkdQYlWiDDOgn1Vj3SBzjXhbGbqVbCpgOQLgac8L7XdL_ifyWfOZBUhjhJhMv6vHrVaUzJGMblRQ7CHmo8YEgbGDf-F_x7rFIdAYZVdXIIBx0dGFEMPKnPl3P4C9aWcOrKtyxUe1jvLWciFz92QWS2G2BeNUceX33ABJIKRCJscEC-GC_FCNcIGnTFZzZ3f7PFGMsrsuSc5oYBnnlvcDFTpq1ge07qqY4y0EIJQzc0bH3BIlOyuabiwzdCWBfKCdqERlbEiII_a4oH7vPrmnB1uoSqtC1229_p9Rqfv5j1KU477bj3oznkO7NtQ6oesvix2nMRepgU0Kik9s85yXbC7j2SLkwNb-ddr4K0TQhoFsSzgTpCGgk2naAtc8eBELj1vrMW9gW54H9PQ876JELxX5N0yO137GqwXqJJDU_FkLGDC6_I3xFTvH015_93C-Kg_JRXaZqCjZjYTz6DsXzNmInexUGXdEZkqnxDRvs0kPRi08IYloFZVkByKjX3YhlR2NLzTn1lOKpDpxWImIXcYipKu53Ppu-ZPMp-j7bwPxdKWx56WJEX0nTSEbnqmZleB3dph37cGBCKS6xbQXwg6LsD0TH4vpieseNulUV2pq3qZ54-bOAp7X_J3j4CzMlPJo1iqTfKUWICYOvV1CLynx-vCkBnzwKeW_Cp6Cu-cCfR1APOb3SnZF5JZ01kw2h_C3ctPS3S0CYAUv_VmrUl4-Nt-apCg85SNaDT63aTaAS5zNKkWlOsIx3OSbXuMADKJN3Qie8TxSyUZXyYTpfFe-nd3IIkhqCK5FEODc131XR5sn-83uy4gYE7Yl3ybZBTRsjcVE7XJ5qI4PG1J7b9de-AoDIIwrYUfFqqnqXD-SQ3_hLwg9XXutUf6uTGExAM28-XcrqQZNp8GWPkOivP3yimgfPIMFNcOox7jDpQ2Vv7OaWC6P0eEBxXvvNciThP4l0g3uKH7WjL9snO6iA02K5qMXF4BOslRUl4IqGTZA3QG6JkDraVAqhP8FgKbgtChcXF2N8mlr1g4V-tR7ZbzGxSzKx5WfIYmeDgVPOaea5QfljIemRJyaLpYngc1SaAwhWPe6b2wPP7Xea1tVDq2TtPWvTY3q9K3k3qNPJlNPTJTpgC_PDvU7uQsjyGwat1lxzkiRL6dh2P3vllojrfpl0LaROoytFlJURDImdPnBxDiYPjlfrpT3mFuYlnnifKwbIv4h--rsrFqm0UYoaKCOIWPKbRfyGOPO9JweU_AWkMK3_XrWbXCWXokH8Gq8cJGJg4vd5whp2xUcoOIlW4zgGFfh5IO_plEX2wloMVUhtgrE613rzXpQ1tdMe7zf1js96_A1BzVWd6gpbfp3TutkEmbDSUW-lUKh3xieO0j1Z5JUVyMO2IpHGDEOfbS8RgvZMzsyjIDn6DvlZ4atBkbmbx-iO1MiS1mS45YUZ_Qky56WrjdMHd7GfG1NLUZgEFKU6ptT7P7Ul8MHkZcCCdWBmAvF5qxk12xLMMLYtCB7wVdotC6847yvyvr--fmrisHxXAW5jNwr07deTcUJxF1jzQdjCnyaq7o4xrNMGhy41eL_JiH9bWftpLQ0I9FqEYXuK-73sPVp_d8tssyJibZEVTATLDadk76X97YQFccBFy0KLP-Ex1MGtskSYYJVGvQOB5YaHY8ughTCrN1DUv6sZBSmZ5kvb6xqLQMNlpBUmG_UH-gy6-V6BrfrtOBduEXVbvPUGJu_7WITQ_hK3_JuLZ8eSNg015Q9Ue8du9Xz0BuX59YxuEcK39Ba9RfDvDOYYbJLPlGQcX9-OANNvmuE_O_uEWYGTatfcINWse7ixb4ShsTGfzmAuqzv5IxTI1BJHFnVBeBkG4k9GSeMK_IAwOMROWbTCzEeC9lzOiO8v9rSuzsJ9UlyTfHC7G8hxcpmNyvOOv7wpaHTIgosW4T9E-1C3shNZBVN7krjO-6vM7XHiDhGU4Uu4M2CRC4mbplvo9I7Sw5uEo6oIMZoLoUO9d6Yanzwu3liWIWQXbifVVQ8KHfOp0W9b4hlMB4e84C3bE_HsaDBfQatrRVf2PII7lEa3C3DA748KrhA0uVcQBjkxJwJkFV31Q9oBjWZ4FQlQO2lGsY1V2tXN_E5unvnvQMIyqGteyx8PbW2V9X4iZIOFJ5A0IA8jRxIxqqLsyXrMJiV3knuUUxXu1wH2v-hMT8fKnm4Y0MKWtYIi4mYI7TgPJ2k-W2b-xaTwXNBFn27pS1tOKAlKjooN2u7nZJVessCUkvuwhKPZVDxAtn6-AV4KHxJH4hgeqdeaNLVC4msMt-NbMQFiRebDWpxP-Y9AWN1Sqea252zIHSNTt3wNKzXwtq5hpetEwbkggNRiwPtothYy6YN8GYsmVprlWUff3iJJywmRLy8THsiOdLx8pDiNwsUaVFjNkUE18m8UZBg9fB7X02k2PhZYmKlTj9qsgBpbVHhpjUy79jJxlzO-kkn7fjYe4KLuTpFcDtnwpwyWWy7OY0ieyUv2CxQLiQtHlJkcFW09QigTiq6sGzkxSqnSjzGJy5VO3EjKkAbCzw2FJdK21NXeQSzBmqPl06YkwGeUJa5vM4ugCQx7BoL24MLAngCOZrjOV3WytYvJDtxZoItJXyUmxih8xUk_aObOxHfhYSUTBT6N_oQqYu1jVMNDQkaQFfLd7FFTPDlqH6DDdP0ICWv1RjIAHE3psbnDDiD3RpN3-kn8meMmWiJvIBne-0TCvRyNplstzlcZ_FemtkIx7P4TdSbQm8EVUVUb7iXhHL77x0umDaFqmnzsAsXxqnP4BtHPxwSg-iTqdkj9LCCYWdJuvPiC5J1ASzPAMJ6hvl69dbescraWhE1Ga2BL5ixppZnXeKdlVUVz68vokJGHSprIPKD_fm6hqDgfgLYqjqj4dgeUKj3gaoXtzA2O5FZ0FOC1TQhkU36vcGNZprIqcdn1yD28RtRP-l1b-gd9URy_KE48J4VRHEohowVwwD4bkBigUp27Fwn7IYVwwCENOauPjCIaGGVGY0QDDqLcRFIGLjiFA2xCJzsW0UAVmGngQAAktNdw7PSsn_h-PNHAIlbk0aSl-P2LUgh9lUJqS3fCNGmmsNR2UUqkuhbNXXmHrcosISqIxBKEtmTSP4FLYae2oNTVgWC",
+          "summary": []
+        },
+        {
+          "id": "msg_03fa0ab51fb6ad19006b1af965b10087d0b4627ea41b411678",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "Sure—what’s your postcode or neighbourhood? A nearby tube or station works too; no need to share your exact address. I’ll find eye-test options nearby."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 8687,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4343
+        },
+        "output_tokens": 273,
+        "output_tokens_details": {
+          "reasoning_tokens": 234
+        },
+        "total_tokens": 8960
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "Sure—what’s your postcode or neighbourhood? A nearby tube or station works too; no need to share your exact address. I’ll find eye-test options nearby."
+    }
+  }
+}

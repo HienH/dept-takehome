@@ -1,0 +1,251 @@
+{
+  "answerId": "eye-test-sunday--gemini--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:54+00:00",
+  "usage": {
+    "inputTokens": 3929,
+    "outputTokens": 2847,
+    "reasoningTokens": 1047,
+    "searchCalls": 0,
+    "costUsd": 0.036328,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Vision Express",
+        "Specsavers",
+        "Boots Opticians",
+        "David Clulow",
+        "Ace & Tate",
+        "Bloobloom",
+        "Cubitts",
+        "eyetest.co.uk"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "opticians in business/commuter districts (such as Moorgate, High Holborn, and Victoria) often close on Sundays",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "branches in Central London (West End), major shopping centres, and busy neighbourhood hubs are usually open",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "These chains offer full clinical services, including NHS-funded sight tests (if eligible), OCT scans, and contact lens appointments",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Oxford Street East (West End): Sun 11:00 – 17:00",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Westfield Stratford City (East): Sun 12:00 – 18:00",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Islington – Upper Street (North): Sun 11:00 – 17:00",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Brent Cross (North West): Sun 12:00 – 18:00",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Ilford (East): Sun 11:00 – 17:00",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Stratford (East): Sun 10:00 – 17:00",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Shepherd’s Bush (West, near Westfield): Sun 10:30 – 17:30",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Surrey Quays Shopping Centre (South East): Sun 11:00 – 17:00",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "East Ham (East): Sun 10:00 – 16:00",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Beckton – Sainsbury’s (East): Sun 11:00 – 17:30",
+          "kind": "hours",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Westfield London – White City (West): Sun 12:00 – 18:00",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Westfield Stratford City (East): Sun 12:00 – 17:00",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Wimbledon Quarter (South West): Sun 11:00 – 17:00",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Bishopsgate (City/East): Sun 11:00 – 16:00",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Covent Garden – Neal Street (Central): Sun 11:00 – 17:00",
+          "kind": "hours",
+          "business": "David Clulow",
+          "aboutBrand": false
+        },
+        {
+          "text": "John Lewis White City / Westfield (West): Sun 11:30 – 18:00",
+          "kind": "hours",
+          "business": "David Clulow",
+          "aboutBrand": false
+        },
+        {
+          "text": "Eye tests are free with a glasses purchase, or £25 refunded as a gift code",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Soho – Brewer Street (Central): Sunday appointments available (typically from 11:00)",
+          "kind": "hours",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Covent Garden – Earlham Street (Central): Sun 11:00 – 18:00",
+          "kind": "hours",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Islington – Upper Street (North): Sun 11:00 – 18:00",
+          "kind": "hours",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers free eye tests for glasses",
+          "kind": "price",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "not contact lens checks",
+          "kind": "service",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "also welcomes walk-ins where available",
+          "kind": "service",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "Covent Garden – James Street (Central): Sun 12:00 – 18:00",
+          "kind": "hours",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "Carnaby Street (Central): Sun 12:00 – 18:00",
+          "kind": "hours",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "Spitalfields Market (East): Sun 12:00 – 18:00",
+          "kind": "hours",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "Private exams only—£50 routine / £75 enhanced OCT",
+          "kind": "price",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "does not offer NHS tests or contact lens checks",
+          "kind": "service",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "Covent Garden – Monmouth Street (Central): Sun 12:00 – 18:00",
+          "kind": "hours",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "Spitalfields – Commercial Street (East): Sun 12:00 – 18:00",
+          "kind": "hours",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "Borough – Park Street (South): Sun 11:00 – 17:00",
+          "kind": "hours",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "Belgravia – Elizabeth Street (Central/West): Sun 11:00 – 17:00",
+          "kind": "hours",
+          "business": "Cubitts",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

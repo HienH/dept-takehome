@@ -1,5 +1,6 @@
 import {
   hasWeightedVolume,
+  WEIGHTED_MIN_VOLUME,
   sumVolume,
   type KeywordMetric,
   type SetGroup,
@@ -35,7 +36,7 @@ export function searchVolumes(
 
 /**
  * What "Ready to book" does to the score for this group: weighted by its
- * monthly searches, or counted unweighted when too few to measure.
+ * monthly searches, or counted unweighted below the weighting minimum.
  */
 export function readyWeightNote(
   group: SetGroup,
@@ -47,5 +48,5 @@ export function readyWeightNote(
   )
   return hasWeightedVolume(monthly)
     ? `In the score, weighted by ${formatWhole(monthly ?? 0)} searches a month.`
-    : "In the score, counted but not weighted: too few searches a month to measure."
+    : `Counted, but not in the weighted score: fewer than ${WEIGHTED_MIN_VOLUME} searches a month.`
 }

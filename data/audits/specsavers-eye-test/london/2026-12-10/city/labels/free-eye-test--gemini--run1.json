@@ -1,0 +1,149 @@
+{
+  "answerId": "free-eye-test--gemini--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:28+00:00",
+  "usage": {
+    "inputTokens": 4278,
+    "outputTokens": 2603,
+    "reasoningTokens": 1287,
+    "searchCalls": 0,
+    "costUsd": 0.034586,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "City Sight Eye Clinic",
+        "Bloobloom",
+        "Ace & Tate",
+        "Jimmy Fairly",
+        "Specsavers",
+        "Boots Opticians",
+        "Vision Express",
+        "Optical Express",
+        "Asda Opticians",
+        "HomeSight",
+        "Vision Care for Homeless People (VCHP)",
+        "Crisis Skylight",
+        "West London Day Centre",
+        "Doctors of the World"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Free comprehensive eye tests and contact lens assessments carried out by final-year optometry students under the direct supervision of qualified optometrists.",
+          "kind": "service",
+          "business": "City Sight Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Only during university term times, Monday to Friday (typically October–December and January–April).",
+          "kind": "hours",
+          "business": "City Sight Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Term 1 wraps up in mid-December, with Term 2 resuming in mid-January.",
+          "kind": "hours",
+          "business": "City Sight Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "A free 20–25 minute glasses eye test with an in-house optician.",
+          "kind": "service",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "There is no obligation to buy frames, though they do not offer free contact lens checks.",
+          "kind": "service",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "Retailers like Ace & Tate and Jimmy Fairly advertise free eye tests, but only if you buy a pair of frames.",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Otherwise, they charge £25 (which Ace & Tate refunds as a 12-month store gift code",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Retailers like Ace & Tate and Jimmy Fairly advertise free eye tests, but only if you buy a pair of frames.",
+          "kind": "price",
+          "business": "Jimmy Fairly",
+          "aboutBrand": false
+        },
+        {
+          "text": "Otherwise, they charge £25 (... Jimmy Fairly lets you redeem against a future frame order).",
+          "kind": "price",
+          "business": "Jimmy Fairly",
+          "aboutBrand": false
+        },
+        {
+          "text": "If you qualify under the NHS, you can get a free eye test at almost any high-street chain (Specsavers, Boots Opticians, Vision Express, Optical Express, Asda Opticians) or local independent optician in London.",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "services like Specsavers Home Visits or HomeSight provide free NHS home eye tests across Greater London.",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "services like Specsavers Home Visits or HomeSight provide free NHS home eye tests across Greater London.",
+          "kind": "service",
+          "business": "HomeSight",
+          "aboutBrand": false
+        },
+        {
+          "text": "Opticians often offer optional upgrades (like 3D OCT retinal scans) for an extra fee. You are not required to pay for these to receive your standard free NHS test.",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Provides completely free eye tests and glasses for people experiencing homelessness or staying in hostels/shelters.",
+          "kind": "service",
+          "business": "Vision Care for Homeless People (VCHP)",
+          "aboutBrand": false
+        },
+        {
+          "text": "Their main London clinic is at Crisis Skylight (50–52 Commercial Street, London E1 6LT) on Wednesdays (12:00–16:00) and Thursdays (10:00–14:00)",
+          "kind": "hours",
+          "business": "Vision Care for Homeless People (VCHP)",
+          "aboutBrand": false
+        },
+        {
+          "text": "They also operate clinics at the West London Day Centre (W1H 1NT) and Doctors of the World in Stratford (E15 2NE).",
+          "kind": "service",
+          "business": "Vision Care for Homeless People (VCHP)",
+          "aboutBrand": false
+        },
+        {
+          "text": "you can self-refer for a free NHS appointment at a participating London optician under the Community Urgent Eyecare Service (CUES) or Minor Eye Conditions Service (MECS) without needing a GP referral.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

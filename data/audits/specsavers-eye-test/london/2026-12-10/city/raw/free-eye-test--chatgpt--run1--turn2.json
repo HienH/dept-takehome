@@ -1,0 +1,171 @@
+{
+  "answerId": "free-eye-test--chatgpt--run1",
+  "questionId": "free-eye-test",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:06:19+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "I wouldn’t assume one has better care than the others from the information available—the NHS listings confirm they all offer NHS sight tests. I’d choose by **which is easiest for you to get to**, then call to check they have an NHS appointment and that your eligibility qualifies.\n\n- **Central London:** My Eyes Opticians, Exmouth Market — 020 7278 8480. \n- **Bow / Roman Road area:** Eyes London — 020 8980 3872. \n- **Dalston:** Eyecloud Opticians — 020 7923 1852. \n\nIf you tell me your postcode or nearest station, I can help pick the most convenient one.",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 19249,
+      "outputTokens": 793,
+      "reasoningTokens": 603,
+      "searchCalls": 0,
+      "costUsd": 0.00228873,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_047931b9ac5436c5006b1af823748887d0a3710f717106ed62"
+    },
+    "raw": {
+      "id": "resp_047931b9ac5436c5006b1af823748887d0a3710f717106ed62",
+      "object": "response",
+      "created_at": 1796929571,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929578,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_047931b9ac5436c5006b1af825263887d08a965595fdff8524",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvgruoagWVp4wIwPstAZKTWuN4LwTbt1w7uv3-iUp4IdtDHmWyyKetGTRqVyCgAbc1gIAH9VLZV2USd6a_eZuQjC9IVboJTTvrlUjeBHKXWsroSApdYxokarXgaKAX78IkaGBhnNfzaasdTcutCxPPLypXErTjk9FhL0fEhpE6LGsB2lzrnnlAgO-NmOZBEzv-eLvw7upPnQZOIEIqP81m3qHvRfP2IfVRVUanOPHDtpr_o1CSl5qPR22XnGX8p6e2m425X1MqHP6UKkQ0ze03ZSuZ_il-1PC-_7j_SKrUua5GRMoOj3AGBYRj391QOsTlqVc731chMI5YmYJ41T7Jg_09RaZT7mVi2OpMGli4G0EY_I-j6FCQOyK41L-NtJf4OVjMN3oLjeJwVk6TJfTsLFbU5_YZjFT5d3OuB2fCUv1aJopO6Iec7QGgrr7qDiNmM2NQBLE3obSuGmL6irLJsfROD-DR3T1QUttcQEyMawSIjM486tH5nwJJyv39Sd_TVw8FFpVstuZtQTs1lKZ6DXYkwNLeemh12VaKknXgWZd4z7LAE26oq9Kmx8DgwiXW83eQLTbdtKYsrnnbpuHH1Z1NbXWJWP1JzYjpO0bd5YvjbOp__WjmoZavuSj67-F-iiBvoEkPEIaqfxAdUFGBLGhCbtkGjyyHjd669LpcR3jCDTBLA6lkUi-5Jvde0Qa1dRuFL548_cG21XP7WNYHbiHud61bmrRjd4nPyhumEtzP0AXjiZhYzUS-lLZ-dnj0BUYFOCgBqzthGeMb722neaixHXHzOHVleK8QAhBYHcm6fituTyIEq6NjhxlmyinlxC3ou2prtPJAAdhKskKxlCry9a9CSiO4LMbISOPXXDmamfoXmv1HEEtC3lk5_PLpAEo6_h8UT5bnElwL9KJ5QUEoo7rzihMTi4Daagzs3jHSv4-WGXkoWQEqwwTkCfwQOXnDnnDIeIvPDy_MUAPSLAdQlkM-4NTnQIevqgsYKODdW_NvR4tIDf7zRI-VR0w74B98YNi3ewyagvcY48-Eat1hNcOKjd5fs8SAh3urXRF46z9qf8p6yMVTN23Up1Hc086o8R2KsWlKK1iNNHkJwp0PtV9oPH3k7lWgYfi4HCO_iBN2uM4GsfimQ164zHCAvRciV7hTUpM42DBUkckOS82mAQVuDlatabwJ6p_AZnec-Gi2R7ygpS5LdXLE96va1pWvUYU3WthW8n0UPWSf_APnoboQY4tMIymKVzKPOIhqBFqmYROBLC9LMEf-a6IvI_2PFTaMLjtNfKykRPw6ScYm2oJ2Fav6LJucBgjV5UhnUP0WEYOSbmwYe-NudKvt3FDwfwRev1GAOBaCaBTCyk1V-uwqXUfCjndJLsVbmyxvFWf8-GhD-qghjpdoadTYDr00KDiy75jAMkHXZIXuuYFfPHElJk0RXl_BCiEP8kirvyRcMolnfJYbzflqJbz4BufmENUhd5WRqU5JkMw5M7UlaB1C80IC3nQ7Jo_mTmGtY_RUnxuSXbYoGnLgqXwTQy_xp7TSeROJgNUwujamCaVmJglqiEpZGSyYroKcE3UO9FCNxsuGFOkqWa8dJ0lK7UtsIkxfLbNdE-AJNvzK7IoE6-vcJYIiv3QJAZJy5HicdA61g1CM74aWjUfXABVQuGU9yT4dDD9KyRY0FXYyDsnyybQn_4UCNVTZWJoSd6U6MjoL8wjukOCi6UCs9oK-D_vvNCyRVXLC_uE88zdFOWYo3sU1V-OyuR2-Jkm6Go_zfNgQpV4CDBG0ekD_LswzE8EPBQQrFqJOr7dcEoGy-3Q_zwmKn2Vgzponi9yUaUgw0dfR02ETj-nf0CCqR6r7AwSdWf7N6opNTINONnGxnKJHLXD_1IvNTGaqa0YTVkxeJnwUL_UYLpLk6XDI7kPJlNprQEaEbTKvfem6NnswQOc8jDK9T3cdwxyN3gF6J5lB_0ya14TEnqcjs55qpi_fBs2M25aAwPIh-9_eyyDRJleM0EjlHJhLobmHUm3PgURNDxEv6qP55UGust5Mbymf2iVSyIaIdwQGUw2KURg2Q7TBvB8xblS7evt_L-7qY1VBMe32glGwoSg0MKjgvTXuYBnUOfE6KLxr-YHX7edMC0MdO1peOzae8y1HFBSv9h16UEuZRfXhKKlRS8Ba4Fu5PTcRN21TdpgZLurV6I5ZTMFQkGRX8Tb7QrPbFKIEThDHDdZRoIQEPI1NkBEUa5MWPTAJqJF9J56Yo6_IIl3s2rr8Qj1DcY8xrp9HvIiwmH43GR7DV9_KSUD0QlwHclym6BE0tf3zE3y7dck_jFRKJAnZ8yyDPLIL33ANgyBefeS-Aw4nok2Jf6ko5idWa6Q0tB4-zPRxN6wnwo6DPCmFHRiAhaoZSUBDn7c6I_FTdLSZkk71RHcVtSicyVLeLLvk4bJFWCmr118aT-5mCjIxt-oO1Y2TJrPSjEfLnkOQZjGDVbrgg5CDpoVe2sUO5rFMZwJrOkYCTdEvMN64RWZB9SAfDc8U9bH6OQRgLHBRwpSs0KDQabJ7UhxAoBvES_8jUjtTmYY0yXcpyP7fJXl7yzmMT--5MTMatAe5Tk8Y1_AM0ipVG0MVK7uiIaJhJH4nsgq1t_CZSzFVmBpD3DUczyN7qH9Sk3Vv94HwMy4b5NrROa_1KQxxSpDsvHBtirePhA6f7TniS5IJeUYJEJnk0dh2e5G-OCOHNEUvfVDGkAhyeAew3C9vR1aGQye2xLETk5UdYPj2XdG2Gr6RjB8a1Y8s-It_qdmqiivYbK8aXsWHc4USjafNxzpCsIyDvnPtHuzk1QT03T0yz1AS4Jt7EVRfyHitz9y8jWYNWEflTXr2RaCnxl3Lq68yaOZ6qlf8pwqDaJlC6N2lnobJE1k9NRcbLTvvlIuoF7mFGXW1e0nSrQqegona6e1GnrPgH_xh9AOiWmzctk8uInqWM3VhLGhEs-JVM64uFuVhOKGuCx2R3tehhsGmI-4wa16orEkn72FUc66bbEDyIGH7HRviMqSIPsO_DVp4sLs73zlRwMozCi_5Uup4prFIssDfRnKHSbf6r47x_K_nR9D5ajkBkQaCjT9eSQMnqPxG8Efpo8nABcsTSc88HsIbFco4fftWCZSEx-08KvlG4I-V9M71LQGC0Cv6KfG_nJ2b2hGhFB8fKxCoLqVCRqR51jJv2ZrDEHIX1BtJSWeIjvJuh7WAWxEh6FLtt55mA_RduekfSX4WVKpBDJBHstwU7XSIqHbzAcVox35fYmituMlBuu_IdZpWsS-54smiZ3a4Vq_FFh9ZY7HHigmTvyQUnyihFbtSmvTfWBBh50tq1ci-f6QkjAbkxoHF2XfVMFc_Gu_oQrCC9R1HaDVoTOMzmGVLt61sPd1pH9RFBk59w7PUbShUcllb1mO6i_ZlrWLSJ2Nv5mrEyWu_drrAIXfItE8DhfpGmKDy02tFqpirbCqaIeAPYcuyDM7Tk10xYyYnmTKEH6tNMlLKW1CRpsoFPjX_NBSr1OK0HKjaeoB6Zp3k56X77xUcunNPQn9GYQAlnsu91MowmGED5mvWyhvR1Hkb5yUpZqUjj90iNmEK-NSeDsmt3SicAtxU4zV_kEStUVMeUoQc97gL8-9QVSgLF6PW7mU_L6x4fgi63BZjLjj_9f4m7O2IKJ65f412siXnarEQ27G_8luShOGguOcajI495Y9I1cxewRRqTJ56S4YoqSLJiSnXFA-OEwMdkZQHSZcUYY3Dd107Ya1rVTiHbvXrveZF9Uhf7K2clhB-SmJDLod-Mu7aJEKKhMcEanUjoqB8DjCfRkfpENsOVlQpTxps_fEWckISuaDc1tfCAuf5OHURB9DmDN206rALlUnlLpgXpKTK4qa99jURG_hk7vnJqmw56Mi1fTtVu4OdCGML3BfXyO1MBXyioLMsCRrbjetiFe5ZmUJGIKYkI81qpEHHzT-vLxA1wtAkUFYyyvYHsVOc69vlIPa7tWGVvrgzMLIyPUNcr7KikbSEM3H-AslRLzrw-CMInXVWkshmLTHjXJvVYJ2z58Tlu_O8c6l0DjYXDnO_EkQMUVCqjhc0LSOu10DmCCm6oN2eeE6slFsKlw9W--FLPJ3Q-baUVKE30Cv3bmRpd2tNd9wo8Y3BhOKeBd28b6zB2Bhga980hnE_UTVa15a3cgvZ_aOXGmn7340FGAG6pC6aA9izo8tovf1bhRaFjuiha1873oe3egJTNyvqVHtLb_Xp_v0OCOx5wGKIVW-PBsBLyuExJouQCl_5IRn25IWn4XP6GLkZfV3nx9RRtknBcQos9TiDwwagQUDtYCKcixYHQ-A0ntpiJT6YznFF9BraiArcWH_ZXkSwhuzi2eQ7bN-Q5CZKzH6la-MnzlX5v-pUNjoDK--FiQLFOcG-Fh4g3m4dbfZdGqw3h8OXgwsCs0hsMuKMNhGakiZAUj5Y3PAGn9GhFiBtWAPfzg3iGE17Vs8HM4-ndQ8284qtiCkWCcfDmsfXgOaIzpzo2mhX04fAOb266XkOh3jzIkiQQzyAwSs1NN94RvsKYye3fbJJGK64iLsjjS4hWtydShyp-aOjJLQP4wIrGeR3FzCyGpZlxC1seraEHaHfxN-q6AyykR2EXwCPg7TiW8acvjxdzDTyKEq6J_D8Q15VBx9KRkH3QnDgf4BnYxuz55zoyjh4Y9STjhLB_4YPOM6wu4_U890nA0uZ-akELJ5gDymgCF7AkXlwicn1O94MgYYR3KcE0NJk7XpWyUUGtbldpSJIRRCZhQSqM4KESYMAMzfBKuUUwjLXMsOFh1mL-oOUeJJZqYBq1YvFAmU-_mRQUeJZRrvv-draz9vaWU9QOIgt2bV5UHmnFBRceYi5Md1d65W1AncDvrj4uHGkFNm8ns_yltCsY_Kn-5COnH-EOVgxvAP25Fh94afu-jEzQ2Ght3jW4YJpK7ld-mI_eDbmG1HoP7t1z6DW3Kn_N4dgMaG_7ps8JAoe_-ARVAkkgPWsqZwRQov6zjJSrrjHONWOnFeB4wKJEs18-ncI0v5LEtdvHdccT8O5_cqg2xAkUE6_bDJF13Cr5g9Rn9H-tAqVDVdLwnzq9GORepNrK2i6HrkmaRyiwfKESxNr_D5Rt8Z9i_6pFGR6FZD3rvBm5eVsiU8qivYDxYUujoIw9IhBXJx4vPyAnayJyzVRJZ58zixjqlLRXyJqJn57ntScLdPPD8i4qss7fbqCAuRPmWsHRo6t-iCxg3QWuhQBJPoPKQJqDzdVHMoGCe49fl__TRxiX_TgBr-PAkZWvQYIY6gB-Fns_YSFoSEJnJKqu2bVKCahf0Fj8-hEpfqCcGEKA3JAhtA5NtoluI0MZDzf6T2jigNabhvBVHPJAJvpROFiOqX3AIKZwbl2sdtJRPoqFLugWwD6AMml9J6D7iMfHZBR19n7N4Up-46emsSPjQlRE07WOVGgYLG7-SJ4iUT8i26gzH96vzIXUNWQRC-E9YY3JZvQo_AWx3jiLqtvfsHntsFt6XlMZpB7_4WqX4_PjEmRKgYKHnaAUyCWyvk68donsxQIA1YW1CLdYyWUf6N9GAhM7n4vRQSxmEeRQYfioetNI5no6tzdKEWHNzEAYx3rC5qhPoK5qWL97LwbMnfaJhaNWfKPZid9kJEBM0Ei4HprQqu6CrL4agVrKEaGFrx7B79EtDtLTqWK4Yg50GIwhpekZ_-JSsiCbFO24CE1iRHWf_BCdlwHQlt_HU0WFrxqjPUsd3IyR1QWZ-vZjoFpb9XgC8RESUPi4V6SgP76IsyEnaEV_tHThA-Tiw17dxgZz8VVEsIuD0vyx-I5CPh7pmFogl85YxjZIQ4WJe_-tVOdQkf1eG8t5UsXAOwz3HP0zjcTrsq5y7JWldmhq5z7zbvVpyeY3JoXCD-D_QnRWCEc7ZM3id4ogoWqkaNk84SAWHNGyJU1H9fecQwV6SHRGPq1ywSdhAHkevfP7qUYQMGejQyF7C5rBLU_YM9wvfZ2Q15YatFL4S5AnCMBL-5FSB75sqBnQce5AtGosJ-ulOCbuMx0LuX1HLzovrikKfdLxJ4Or_v1jn7q8tEcrKkQyfRnWLkCkFlpNPr78ZM86_OYXVtMcfXferhyx0Ap8A4AnFXlqefPjonna-d1_rqM8WBxIW3kjvgwACcAWFjzYXZN-v3hkvlfsnfEGgX5Q2pvCwLYooIAtPGBGRALgMEhtvRElCbQmkQDwkRBXg5i_GnZwkMlMSO4BtbvLcQuU84iuGgUqbSFzrTBapiZ6Ue8JFDnW2HoDvxx2LGatVjXeZocZFAxgsaPqAqz4qKXT4q2peFwhu8Qf4XgMFTUUAsCAGSkM2GVA-eZpZiyk55b5Lpb2k8p0BeJoMm7DbOOpsB0txcmCnfqqWztVLei9z4Z3srDq4vAh5ZJmECQwWtkfOGXbjI9qs-fRV8TKYREqHRugtWPO4OL67oKQFmOOU9Aor2Qib33T6OdjdZBvf673oCvSYi0fb8DkFpMEO3tCf73X0nUduofYpzSpF6Tx-_4LeXTgrur9Lc0Ba1N_0R-3tsPnKU8-CB2UmVMvaOo_F8cs1hPj0C_jo-3ESdomcGD9rODKFrEHoyZy4m6wrGB8LuODhE0tIuoIXsT_774MoCSD1lUcrDMm3CMwhQRSIFjPe8z6l85MDMRXQDB_6LZxihws-xsJdtL3KVQsmYxAIKcUeRSNb9SkNFC2wNcx5WUUQp9cfIBe2AaH4B6kSCmHufeLnICARWjg27ZaGc_XGtUZLUDAdW90rLunaR1aQ9BngFQFwl8AIi2Z9nVeJr21k8EHnnXxZ3ey18Lu8sVZNmap2kxwx9cgpcyajNNhDaYt32ws5RZXB_rVFEIfErpa56ajG_jfpdiMpl0807VwR7Gk9-z0m2Ldjni1CpLE1u3ZzVBGjLlcwdiOsxCr_7WZ1jL9Hoat0DYxNUL7ZF95p4SIkjvPZ4X2vHjb-Zo0reiYyI02Fsoo4A30SdOqxvlQjrajiG__VujQ73RIi68Cltil4SySHuQzODn9QxyMyH_6SAYEUllHAl4LDXooALjHf3V3-EtC2undfVRVyNpA1wB6Ku83ExOC55dH5NGnTisxRvhuzgamNSbiUQWZ6Fll7noGMFkokhp3G0TXIeRuCo9pw3c_GFAI5VpJQ-uy6-TogRgpsmXwKnbjVlxmi6pyEQ5MCSeVYrfjnlgxPT0crrb2ONjlFXQ3PkPcbm959sH-P9ZI3zqzQE_0OPfLiG4fHXlBiIJJE86R9A2ExokaqFvEtrNfe5FxBFph27YiaWU0WAvc1mXHJ0TQj4MeyeefKeSYeMBCmvW7PB3C-Bxkq-gsY4xwzG6b9p6JlLtREPNCQ2w_XpDd--ohUlrFm6IndAKXxBndjctbFQMWiJqQpLawA4klumiiYkPPzOu_DknuNdDZbQQWK04iy5E7moz5NfVqY7u_lHgN1M9HGDcw0ao2lEiJmsVUTzTpW8pOwGvtzRkTaT_du3BHN-gtUbvGqP77oEJ6FU-XlrihiwxNQ_h56ERetPxNHTYxeCl6nDgdX24ED0_UzH4Uu05Inosd0_sQaIMOujpSk0svjSlGRAmZY8gj_k45SDDhNiF7BwQLUI8hZREvi61fC8-XzSE91NBxZLYFJTi8HUx--bMcfyHXq_iUxcb6WVtsXOLBeKCcxwGcM4fqpLuS97sIIGI-gEsCG4AzHRg_89R6NbnnJS9OGcAer-xZXEQp86QsdAAZnW0wXJWO1cfL8QuI3YeQDxZSKbbvKcdSexexdOZWcFAz7LTvItDKzNbJIT6G9mQsQEbKUGIRwGh1CbKdYzWVh8k6jXiG3-iGmlfZwRvak7aqRFfseh26eRK0_RS2Ep-d_6IPHYeiA9DkXBMazmVgSkm030If08mb-HgaLwerw7Hrm2WXhEX9TDZEsBQxUuhfIu1FcNcgw5hfmUvykzyvGKVKzqbaaU7dkixJ3uA5f5KvehipdrQnAnpYEchk8WamNBt-4f4OWqlMlFpqhDcykbcPZIGmKtaBpeyGBOFYWnmFs67KbSO51fy2BhrlVS2D1wkniilDd7doYEdixacXDSvbP2LfgvtFXCOXu07LZysJh91fqzCoBH6SnMzxIkmrJPHe82Q1MamE-f5RPP3NAioPAzE5sVoeUl9tXlH2B7T9t6RnNOrCRTMaXUvETQ5xPJ5pevn3R9C18T9bIzHfOpM3Ms8llWRQfPdvLHEH9bpoFQpkrgDyngJIE71ZAmvefAiMMDxWAXxH1zXCXYR-_IsB63oiwbxMOeQKIXUMYTXaWb400uiAA65ye7FCoqWkcCly5a_AWeFsjftPK5VZn70PZwzM5hl6gxHhDwuQMoX-wkVDzkkRqIgS7tnIUEHXwIUkAc87NHxOjweYAvG9lX7OUYjTYVhSWokbvihm1Lkj27QgQA3vDasZ6jVG1I45vKucXPkR-y_w5nHynR0uYV_vKNihDWb0fxKFZ3L1p_bNpFW6l4ImCRblwG7OUT7C58BDGvi-lH_xuxHZzCHiCoeKw5MWgVtxPz4XuIwdk05tiCHOMvnjBwhOYMPtytJFOFpV56oE7Dk4wM3mHZ0o_ZRZaQGIB4VoBHY3-tVsMiL-87CGTbLLR2Co8EHvSZ5M-u7yUsAJ8fC5OFLqCO9Xqke-pqJjT0UV7gNCVIbZfpf3hrDiuYPMOsQSLHtUSIvO7NzbbnzgkfQIFf2zXfwOMdDMgm9cQLaFlitBvZRo5ZGds1MvAkNVkCC1jLqhVJRFjeqpIiiXykm1LQ2wdKs7MsLz-6dMpgJeAGfpMoIgyJECXte0W_SyAssT4RImS1g5mcYBF0qQUc6kGnrv_bUJa1OWU9TA8kSe5THkGtVv1cKe2OdwH0JMywwXPPFaFFhKUIUd_trZ5GzIGdw2PcDWGR9kyhOQ4r_hD8pHwJ_aH2aiU8y2EQtq6iLgAywwTVqC-3h-NsxnfbLB3682iJK0umTbeebFg-zqJWzhbE-gtJ0loOb67FzXUtiQqFOzH5sjCA922-jCkR_Yao_Tv4q60nPF0IGSU05_gYug_qFFJ-ZKEUqZHTL_VlDxjOy90FjE6DWiNzFL0bvjDBpJ3nSFGyCCJNH0HUHRa8YWyYvy18JIEZLYg9QrqJliQMSzk62uRErt8g3Fxw1yXbIo0pSsf41wuCr2R9vj0lUrK8Bg7zNCMnxH88SmSAX9Xwd4Gy1z0-72kFTWJNdAoRTTVssfig-IhnY08Js6aPTrkZXOBPWe0ksuWwrUt4gRBuJkttwbSSZG9dg7ZDm_x0bDw4jr_YPv6K7nnGivn3UKOl8odxv3uv6TTVhpY7NoZF7ZXlJg1UwgOc7MZDZ2Sl0L9NDaIr0ZvDzm0CCULy0HrTglYyBK6_KSylUaS_bhXBMpb4_5vIuVo9waZ6eQLniJRgEquY8mzxwAPJxIqmAvpKXhHt2YGWO5KvPf6YsBQeZX7qDRpAtFtqJXMjAEk5jHgRwlA22YOQhIlpySijLVI8mDgJTnsseoeUpd7P2x5lARTX80t_RGQpur6KT0gN2gsUs-0rcEkqftpNuG6Ojpq52V9SGbhKeILJmH0hx3AGtBZdt5_nwkXFDwUYV3L5hR1i-tT-1SDkgVwAZWP5ebLc5-aRohoHvX1rzU5Ga13leWg7nZYNVT7U3sa5E7zvYLKiJobicqxedsq3sSaqwUlpCruSO5pLx1mtsHeKraFeNrtmS1a1OQ3dd3pmpgYNh72Ja-Bs1SsBCcqsroU4fSgpOLUPlcDur5f972s_2qH4Hb1y2emi1Rw7o2-rL1_sblQrbINOUaWGQU18pXItx196gJtu6oKh9jNPsdRIvfWq6ScpI7HqkTPkfE7Pmzv10GgcGJ3fglHiyY=",
+          "summary": []
+        },
+        {
+          "id": "rs_047931b9ac5436c5006b1af828bd2c87d089a133e4bd3e0502",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvgr5b2rCdekYKULcj9-_ocYxx_uF66IUcQi4Bgmv8OfRvE_Uh2a7fBRwdxodhtkTzeHGDxBaJsBtlY1UUI5ZowAY-GZwBVML7oOb5ymgFZL9xJQSIBNuSoUX6c1xNfSVGIFMpm5O1mtP4MwbFAxE4s6-6GazG-nTkq8_gr794lXHnemTgqRk8YY23ACyFMl-ku9TbBIbAYyc_2k91vAFNR-TI1ibDgxGhoC_xR4beUaG47l1v63n4KJK8M23evFEkfWCckfteWvetFM5h2fNtvS5fShO4nif8KD-54DYxyQ2iH6ViRqW7cqA-KT_mLMsFpn6n25CX9V9GqoKg69q4dEOq4LNtaz3OeInArifVOgCbUQdyQQ8fU_6bmBu5I-af-BjHC78Y_x2g34dp1XsPe2Rr4Qd_DDlcNG1N5e8GV56X9MuqcUakLzafdjZ1FU9BmPf1x5OEE0Qfv2OowKs4wyp4AD38QM_8C2e0JyaxZPC3932awY_kF0bE-ES6AxF6e1rZjanUGM72qYAdfbjpfwzDlFLbkVq2pDKanhV2daD8_GKIomttF6pGFhU5F3_Rez6ziZuZC-ncj3eTTX2O8-xvMCUEJ4Pxu9rsAmDQXyUl6yG1SC2whaJwwhGpG5EEsPBD9DW00wov3__p_LaZRi55Lfqg2yLWTHlro65DTmn7NhK-VjKdjd0Sm2EBfUf9VRepStXOFi4YI_0VPjYkXb--q81tNrY3rPoct-PkVFVYUNeGJkqEXHBRpJY_N_UvmzejMcPmMkvsivl0bQKg9rqZtwR08HqV6Jamu7QpXFA-XOjpHDY0Y1ZNIoEBod_bNNFDpIr1h7bZk0uXPDPTARyFx7LL8JHisNiy6pm4WYgKrpzXkynlizXjdsBMKQGHYBm2ckkPb6DfwbbBq3t00atkSQpcQ7CNQsXRGUArwXeeRnnjEypv9bRmhGT6D93m0rOhiVAEzwxasPst5TWWC6ic_X-8ME3pq9pY_St2EPSjB7I3wceFsDpgzIZ_FLEk_sGe66yPUuMDvEmcP7OeDtXE1sr9-ILP03R06iuT7PB_6IozgesQX1drRcuIn7TsnXkzRQ_-7r68MI0DeOrzo-o5r0qAB9qjpCRClGsXv1xolKSO3z0a1q1syNRD956PJMVBHau072AUBsgKZ9wMsD9XOpmUKq2VcYnZiIzsS4q1IvI02RLGe_dlvS8QtRhWD--TZz54RDfZrIqrt9aGB_eeqzWYzho4m8vlaUnEIFzMO2PixR_3gQvUYblO1ffAWpwqOJO7rJZKtUfxXFlTn2SpE_N5U4aDosXMP6XrnkfQ-8m-tmoJwg_jx77O_RQvXOQTMDLgOmOxxDQhk98_Rmoeu_Lm7Klzfh9fr8drYwEzEj0I3dRuJWhtwDTFXww5WCjU0ENEsKle4ldRymAS-Qe-nzmsmjMwgyf8TOn2Oo6j5nxVxbJ56pgRnYY5oqvoMOC_OdmBnNFYnYQ12ZgKDm4aNOcQHiyuV_PiNrUxb7DyUqPwIvzEwUi-dVnoMjUKb1wUGaRBQhD46FhYNpx_8Vtkc_HemUmDgJx54GxKnW72ehPt-C2Lc-4IzXkblUE5CV1zNDjGzA21RzW5HyJ189PCcnqwu-zLV5eVGLgO4cc4UNXPyV1PvNxhGT9YdOluz4DcX0OlELb8hdq1voo0SvfmR2i_B1t1oCglyPgA_zpvJKHdxqsZU9RU_Iaw0rIFZevvbFARZw6IF430xpw7DIOJ6yvX1VbnbEWKv_4rfHUiQTQTBEicftgPXTvwPPVZ_3MkVeKXo4Puz8i1Swhp8Hk-Pvf-qG-7Ci1MjdVhVscq82pdaAESQufsNZ3kh7fhF5-vj9u0XlWeJUwCPNp1PNpygAgwks2q8QUDK6PxxQG_X94tDqr5dd6aHw26afsAx3yTwy6Ztsf6Q_iVQ5LoB9stlpJTSa0H3unFFGujeCMPUwv3Y1IiBps3iB0osQcgwUaTSfFknH4dvyFoIBmsRF7hOk77Dpd-Byt54F9q6e6OWzl3cxQL9Z8hwghO2UrlPO0TehZHhlX747LiESUeJ8szvU52tv-h3nTk777opFu6sQNxq_PImUod4K0O71xXtp0uIAIS4EiL9MF42Jxuh48s_0bFN8nUYmgLduq60ydo4Vnykg5RlmobZ45s-aBYqQm5zf37FCN5FxLbhhgL7bSThaf9OAiAyre4hJmtd1_3b0pZbCs7njgiYun3vw61OjVzi36b5JEI04f-2aGmr5k3qt_MC7NqEhYYJ3S_xWRNDbIV77i3szPms2-5CIc3OrbnFh4d2s6g_KtJ65p7T0OndxIupohacobw37SYe5phoE_V7f4Yo2piZgrg939vMgX6s7bzF50qK5urOImk9n6yD3_AryMRxSoG15h1KZ97mYZV-sT4ONFlqcKhQC29bDd3Nus-Ikgv89vK3dvMCR9zY88_o-_sDo6mtIlxALceAkKcqfY2hg3foizXSPFeqrP_ohsG9m7UuD_dYkBHCgbPWhNiPw6mKOXsAtIE5OynFwjRgYMGDLQYq9ursAQrOpc0ER1xl9hWDrOJYuO9XZfPkOQNnWDOZF21w1k6xhUjhDid9UawJssI6sWxzCEpN8vL06NNO9yFQueJwLndRUIox-ijohTwL2koFbeL7DJJkAcUwjEf0g-z83DGHr_HyHuS28N1So78ExAE-8MUI4aHknK5ImjJBReBau_H5MLKJgzIodZn7mNq9kRcCPjhe0S-V_nBuc0zDkXV9w0jf4hvmc9ilK0it29QrbVmdbVyH117TNc5TvN6SeqkpG5BgSxAFw0gEDvply11d1x1iSUzNIqqQ36lxGC8_3UzwLzq21ItiChZh9UqDLxlnIarFlDmj0g1w1gcyT-cwTX--WalWXd-aEj48bS8BoaJ_HU_vqPShpy-ii4nK2RuLmZ2r1MotBA921lnIpdzDbKQp4WYmKQw0j35yjq2k1wnmgRfW5DNxgOKiUEavi6TX8o_LQR-k6w--v6eTrcNR1Qg5IHs54rC8ARBNj6r-E8KO5zlAw76d0y9Ja43EOVgzIyZOQ9y8tXv-UPVRwN6v1EL2ZrP6W1rSOxg4uahh07DKSRvderXtM5YohCKWYOClzoyKhiS3BgFZcYkuZ6DLh91L2KMgltUx9YviKbugGRQQvj7snQMDfWu5Yg0VDs-cUfC9ZnDB5N_cNsK15l6_aZ_5iKCNyiDCYZ__0ce6C3MuDBDcnAm1pLRseCo37Xo4386qc1o14ODMW7ejUZCXShj25_G5UYOnrvcqyedTtiRrSMttdkj38RvR340vbEq2fMbdVSRCHqAWsc-B1KJCZDapEjh2iILF8rb4p5VjVMk9NJDEC7F1CQuzEF5-9bzw0-mJnAVa7ej7JbuWM45k5ZFBATtSnmTU6ngMmThSdbYIsXRsvI54dcJdQZtz6NJs3PnxHzBGAhPWslUVl2Yg4b9ESlrFzRJy2UUuj7837YCxTQbO12LUHPTC4a6t_sVIUfRt39ckHXuUAjFUipfXlRSci93fh6AZMh3ZVOnrwaKqnoLrphnjoNK-_RBShowoE7SZBox9ZmVrJQzCNMOuHD7xQvjWbSDI7hwA1bAN_AcJVMFOL4fKOn6UdTbjBF4etXlv3ssXkpBUWroHkngOxqJZkWb8FobzYUDzJ1vT46kU4ZZ9I8aY7CZ909tifhbar9NoB_nLUVSkAa_O1sfl3WuAOgLnswNdszSKSMcBX6wa-rMs3az9SlHLsZgi6O8okPU1E_KTb2QQZg1MWRAHdWie8rWAwke71PTLNNs90-q97WLsrqYWTbgefYyr8ABcoShp1CJi__6NjkudRC5W_xyAKtI9016zDBcdNx_PwQpmOQTQWs4HVN03VwisbE7jyR4d4CrNVrMn3qId7L9PLLcMqGJqCHYLYugUDvseDXhBXtufnXnAkosrTjU1yRdjjvJa7KFLx8XA2dVTu7sgBJ9GaYa35wyOWlbPXBMJhPv9nGHkx9wynPsDGilyAAWJT4tmuoRwNNtA0XDi_UH-Hu-79y97LncwKTHV0_rr0NaH73DU=",
+          "summary": []
+        },
+        {
+          "id": "msg_047931b9ac5436c5006b1af829474487d0a81be74807b4e66f",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "I wouldn’t assume one has better care than the others from the information available—the NHS listings confirm they all offer NHS sight tests. I’d choose by **which is easiest for you to get to**, then call to check they have an NHS appointment and that your eligibility qualifies.\n\n- **Central London:** My Eyes Opticians, Exmouth Market — 020 7278 8480. \n- **Bow / Roman Road area:** Eyes London — 020 8980 3872. \n- **Dalston:** Eyecloud Opticians — 020 7923 1852. \n\nIf you tell me your postcode or nearest station, I can help pick the most convenient one."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_047931b9ac5436c5006b1af813700c87d0bce0baa3930499e4",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 19249,
+        "input_tokens_details": {
+          "cache_write_tokens": 14778,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 14778
+          },
+          "cached_tokens": 4468
+        },
+        "output_tokens": 793,
+        "output_tokens_details": {
+          "reasoning_tokens": 603
+        },
+        "total_tokens": 20042
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "I wouldn’t assume one has better care than the others from the information available—the NHS listings confirm they all offer NHS sight tests. I’d choose by **which is easiest for you to get to**, then call to check they have an NHS appointment and that your eligibility qualifies.\n\n- **Central London:** My Eyes Opticians, Exmouth Market — 020 7278 8480. \n- **Bow / Roman Road area:** Eyes London — 020 8980 3872. \n- **Dalston:** Eyecloud Opticians — 020 7923 1852. \n\nIf you tell me your postcode or nearest station, I can help pick the most convenient one."
+    }
+  }
+}

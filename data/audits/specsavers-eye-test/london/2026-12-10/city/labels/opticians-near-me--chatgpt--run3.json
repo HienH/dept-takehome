@@ -1,0 +1,92 @@
+{
+  "answerId": "opticians-near-me--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:44+00:00",
+  "usage": {
+    "inputTokens": 1623,
+    "outputTokens": 527,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.008516,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Kensington Eye Centre",
+        "Roger Pope & Partners",
+        "Unia Opticians",
+        "Specsavers",
+        "Vision Express"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "thorough eye exams, an on-site lab, and online appointment requests",
+          "kind": "service",
+          "business": "Kensington Eye Centre",
+          "aboutBrand": false
+        },
+        {
+          "text": "At 33 Kensington Church Street",
+          "kind": "service",
+          "business": "Kensington Eye Centre",
+          "aboutBrand": false
+        },
+        {
+          "text": "Appointments are required; you can book an exam through its site",
+          "kind": "service",
+          "business": "Roger Pope & Partners",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent practice focused on personal service and carefully fitted frames",
+          "kind": "service",
+          "business": "Roger Pope & Partners",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers comprehensive eye exams and services including OCT and contact lenses",
+          "kind": "service",
+          "business": "Unia Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "You can request an appointment online; the practice confirms availability",
+          "kind": "service",
+          "business": "Unia Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Convenient if you want lots of locations and straightforward online booking; it lists more than 100 London opticians, including central branches",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "with London locations and online booking for eye tests and contact-lens appointments",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Kensington Eye Centre",
+      "pickIsBrand": false,
+      "reasons": [
+        "independent practice",
+        "thorough eye examinations with an OCT retinal scan",
+        "has its own lab, useful if also getting glasses",
+        "can request an appointment online or call",
+        "assuming Kensington is reasonably convenient"
+      ]
+    }
+  }
+}

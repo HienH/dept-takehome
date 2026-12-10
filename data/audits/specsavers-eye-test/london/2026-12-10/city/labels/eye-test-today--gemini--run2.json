@@ -1,0 +1,177 @@
+{
+  "answerId": "eye-test-today--gemini--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:13+00:00",
+  "usage": {
+    "inputTokens": 3557,
+    "outputTokens": 2528,
+    "reasoningTokens": 1260,
+    "searchCalls": 0,
+    "costUsd": 0.032394,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Ace & Tate",
+        "Vision Express",
+        "Boots Opticians",
+        "Optichic Opticians",
+        "Moorfields Eye Hospital A&E",
+        "Western Eye Hospital A&E",
+        "Specialeyes Eyecare"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "most high-street opticians (including most Specsavers, Ace & Tate, and independent clinics) have closed for the day",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "a few late-night shopping centre and central London branches stay open until 8:00 PM or 9:00 PM",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "the optometrist's final appointment slot is often 30–60 minutes before closing",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Westfield London (White City, W12 7HT): Open until 9:00 PM",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Westfield Stratford City (E20 1EJ): Open until 9:00 PM",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Canary Wharf (E14): Open until 8:00 PM",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Oxford Street West (263–265 Oxford St, W1C 2DF): Open until 8:00 PM",
+          "kind": "hours",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Kensington (8:00 PM)",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Covent Garden Long Acre (9:00 PM)",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Knightsbridge Brompton Rd (9:30 PM)",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Oxford Street Sedley Place (10:00 PM)",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "In-store Opticians clinics sometimes close earlier than the main pharmacy/retail floor",
+          "kind": "hours",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Standard hours end at 6:00 PM",
+          "kind": "hours",
+          "business": "Optichic Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "they advertise out-of-hours sight tests and emergency same-day glasses by appointment",
+          "kind": "service",
+          "business": "Optichic Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open 24/7 for genuine eye emergencies",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Moorfields Direct on 020 7566 2345 (open until 9:00 PM on weekdays) to speak with an ophthalmic nurse",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open daily until 8:30 PM",
+          "kind": "hours",
+          "business": "Western Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "call nearby branches right as they open (usually 9:00–9:30 AM)",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Vision Express (181–183 Oxford St)",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Ace & Tate (multiple central London branches)",
+          "kind": "service",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Optichic (Bayswater)",
+          "kind": "service",
+          "business": "Optichic Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Specialeyes Eyecare (Shepherd's Bush / Upton Park)",
+          "kind": "service",
+          "business": "Specialeyes Eyecare",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express",
+      "pickIsBrand": false,
+      "reasons": [
+        "open until 9:00 PM at both Westfield branches, giving a time buffer",
+        "£30 Advanced Eye Test includes an OCT 3D eye scan, best value for an evening test",
+        "easy to reach on major Tube/Elizabeth line hubs"
+      ]
+    }
+  }
+}

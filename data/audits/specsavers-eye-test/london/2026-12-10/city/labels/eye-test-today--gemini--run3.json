@@ -1,0 +1,143 @@
+{
+  "answerId": "eye-test-today--gemini--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:13+00:00",
+  "usage": {
+    "inputTokens": 3405,
+    "outputTokens": 2419,
+    "reasoningTokens": 1348,
+    "searchCalls": 0,
+    "costUsd": 0.031,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Vision Express – Westfield London",
+        "Vision Express – Westfield Stratford City",
+        "Optical Express – Westfield London",
+        "Specsavers – Strand",
+        "David Clulow – Battersea",
+        "David Clulow at John Lewis – White City",
+        "David Clulow at Selfridges",
+        "Optichic Opticians",
+        "Vision Express",
+        "Specsavers",
+        "Boots Opticians",
+        "Moorfields Eye Hospital A&E",
+        "Western Eye Hospital Eye A&E",
+        "St Mary's Hospital A&E"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "most regular high-street opticians (which typically close between 5:30 PM and 7:00 PM)",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open until: 9:00 PM",
+          "kind": "hours",
+          "business": "Vision Express – Westfield London",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open until: 9:00 PM",
+          "kind": "hours",
+          "business": "Vision Express – Westfield Stratford City",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open until: 8:30 PM",
+          "kind": "hours",
+          "business": "Optical Express – Westfield London",
+          "aboutBrand": false
+        },
+        {
+          "text": "Listed open until 8:00 PM on Thursdays",
+          "kind": "hours",
+          "business": "Specsavers – Strand",
+          "aboutBrand": true
+        },
+        {
+          "text": "Open until 8:00 PM",
+          "kind": "hours",
+          "business": "David Clulow – Battersea",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open until 8:00 PM",
+          "kind": "hours",
+          "business": "David Clulow at John Lewis – White City",
+          "aboutBrand": false
+        },
+        {
+          "text": "David Clulow at Selfridges on Oxford Street stays open until 10:00 PM",
+          "kind": "hours",
+          "business": "David Clulow at Selfridges",
+          "aboutBrand": false
+        },
+        {
+          "text": "it does not perform eye test appointments at that branch",
+          "kind": "service",
+          "business": "David Clulow at Selfridges",
+          "aboutBrand": false
+        },
+        {
+          "text": "Regular hours end at 6:00 PM",
+          "kind": "hours",
+          "business": "Optichic Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "they advertise an out-of-hours sight test and emergency glasses service",
+          "kind": "service",
+          "business": "Optichic Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "branches in central London (such as Specsavers Strand, Tottenham Court Road, or Boots Opticians branches) generally open between 8:00 AM and 9:30 AM tomorrow",
+          "kind": "hours",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open 24/7 for eye emergencies",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Moorfields Direct nurse line: 020 7566 2345, open until 9:00 PM on weekdays",
+          "kind": "hours",
+          "business": "Moorfields Eye Hospital A&E",
+          "aboutBrand": false
+        },
+        {
+          "text": "Open daily until 8:30 PM (after 8:30 PM, attend St Mary's Hospital A&E)",
+          "kind": "hours",
+          "business": "Western Eye Hospital Eye A&E",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express",
+      "pickIsBrand": false,
+      "reasons": [
+        "open until 9:00 PM, giving the widest remaining window tonight",
+        "8:00 PM closers like Specsavers Strand or David Clulow have likely passed their last optometrist slot",
+        "standard eye test around £30, or free if you qualify for NHS funding",
+        "also handles contact lens checks",
+        "can check live booking or call before travelling to confirm a slot"
+      ]
+    }
+  }
+}

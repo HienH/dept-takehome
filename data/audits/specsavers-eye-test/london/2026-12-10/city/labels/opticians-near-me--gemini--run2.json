@@ -1,0 +1,152 @@
+{
+  "answerId": "opticians-near-me--gemini--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:16:49+00:00",
+  "usage": {
+    "inputTokens": 3932,
+    "outputTokens": 2645,
+    "reasoningTokens": 1391,
+    "searchCalls": 0,
+    "costUsd": 0.034314,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Safarian & Simon Opticians",
+        "Whitby & Co. Optician",
+        "Zacks Eye Clinic",
+        "Drury Porter Eyecare",
+        "Cubitts",
+        "Bloobloom",
+        "Ace & Tate",
+        "David Clulow",
+        "Boots Opticians",
+        "Specsavers",
+        "Vision Express"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "They offer advanced eye tests, dry eye IPL treatments, children's myopia management, and express same-day glazing.",
+          "kind": "service",
+          "business": "Safarian & Simon Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "comprehensive eye exams with OCT 3D retinal scanning (£120)",
+          "kind": "price",
+          "business": "Whitby & Co. Optician",
+          "aboutBrand": false
+        },
+        {
+          "text": "contact lens fittings, same-day emergency appointments, and designer frames like Moscot, Tom Ford, and Lindberg",
+          "kind": "service",
+          "business": "Whitby & Co. Optician",
+          "aboutBrand": false
+        },
+        {
+          "text": "specializing in advanced imaging, complex contact lenses (including orthokeratology), dry eye care, and bespoke/designer eyewear",
+          "kind": "service",
+          "business": "Zacks Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers OCT 3D retinal screening, dry eye clinics, luxury eyewear, and NHS-funded eye exams for eligible patients",
+          "kind": "service",
+          "business": "Drury Porter Eyecare",
+          "aboutBrand": false
+        },
+        {
+          "text": "These typically do not offer NHS-funded eye tests or contact lens checks.",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "classic British handmade frames fitted with ZEISS lenses",
+          "kind": "service",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "£50 for a 40-minute routine exam, or £75 for a 60-minute enhanced OCT exam",
+          "kind": "price",
+          "business": "Cubitts",
+          "aboutBrand": false
+        },
+        {
+          "text": "stylish, mid-priced frames (starting around £95–£99)",
+          "kind": "price",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "a genuinely free 25-minute eye test (for glasses prescriptions) with no obligation to purchase",
+          "kind": "price",
+          "business": "Bloobloom",
+          "aboutBrand": false
+        },
+        {
+          "text": "Their 20–25 minute eye tests are free if you purchase glasses—or £25, which is reimbursed as a gift code toward frames within 12 months.",
+          "kind": "price",
+          "business": "Ace & Tate",
+          "aboutBrand": false
+        },
+        {
+          "text": "Their John Lewis concessions offer a £45 Premium Eye Test that includes OCT 3D imaging",
+          "kind": "price",
+          "business": "David Clulow",
+          "aboutBrand": false
+        },
+        {
+          "text": "many standalone branches also accept NHS-funded sight tests",
+          "kind": "service",
+          "business": "David Clulow",
+          "aboutBrand": false
+        },
+        {
+          "text": "Their standard \"Essential\" test (£29.95) includes a dry eye evaluation, with optional upgrades for OCT scans (around £25 extra) or combined Optomap + OCT imaging at major branches.",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "A standard private eye test is around £25–£30, and adding an OCT 3D retinal scan typically brings the total to £30–£35.",
+          "kind": "price",
+          "business": "Specsavers & Vision Express",
+          "aboutBrand": true
+        },
+        {
+          "text": "Both offer 2-for-1 deals and NHS-funded exams.",
+          "kind": "service",
+          "business": "Specsavers & Vision Express",
+          "aboutBrand": true
+        },
+        {
+          "text": "paying the extra £10–£25 for an Optical Coherence Tomography (OCT) scan",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Cubitts",
+      "pickIsBrand": false,
+      "reasons": [
+        "longer 40-minute routine test (£50) or 60-minute enhanced OCT scan (£75) than rushed high-street 20-minute exams",
+        "high-quality ZEISS lenses",
+        "branches in great central areas",
+        "feels like a bespoke boutique rather than a clinic",
+        "seamless online booking"
+      ]
+    }
+  }
+}

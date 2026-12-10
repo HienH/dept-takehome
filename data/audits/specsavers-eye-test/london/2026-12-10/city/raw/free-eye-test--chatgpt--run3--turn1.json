@@ -1,0 +1,350 @@
+{
+  "answerId": "free-eye-test--chatgpt--run3",
+  "questionId": "free-eye-test",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:12:06+00:00",
+  "prompt": "Where can I get a free eye test in London, and how do I go about booking one?",
+  "attempts": 1,
+  "reply": {
+    "text": "In London, you can get a free **NHS sight test at an optician that offers NHS sight tests**—you don’t usually need to go through your GP. Use the [NHS “Find an NHS sight test” search](https://www.nhs.uk/service-search/find-an-NHS-sight-test/location) and enter your London postcode; then contact a nearby practice to book. When booking, say you’re looking for an **NHS-funded sight test** and ask what proof of eligibility to bring. ([nhs.uk](https://www.nhs.uk/service-search/find-an-NHS-sight-test/location))\n\nYou’re generally eligible if you’re under 16; 16–18 and in full-time education; 60 or over; have diabetes or glaucoma; have been told you’re at risk of glaucoma; are 40 or over with a parent, sibling or child who has glaucoma; are registered blind or partially sighted; or qualify through certain benefits or a valid HC2 certificate. There are other qualifying circumstances too, so check the NHS eligibility list if you’re unsure. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block))\n\n**For your appointment:** bring evidence of your qualifying status—for example, your HC2 certificate, proof of age or student status, or relevant medical details—and tell the optician when you arrive. The NHS says eligible people can usually have a free test every two years, though it may be sooner if an optometrist recommends it. The test being free doesn’t necessarily mean glasses or contact lenses will be free; optical vouchers have separate eligibility rules. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/how-often-can-i-have-a-free-nhs-eye-test/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf you’re not sure whether you qualify, check with the practice **before booking** so you know whether there’ll be a charge.",
+    "citations": [
+      {
+        "url": "https://www.nhs.uk/service-search/find-an-NHS-sight-test/location",
+        "domain": "nhs.uk",
+        "title": "Sight Tests - NHS",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block",
+        "domain": "nhs.uk",
+        "title": "Free NHS eye tests and optical vouchers - NHS",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/nhs-services/opticians/how-often-can-i-have-a-free-nhs-eye-test/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "How often can I have a free NHS sight test? - NHS",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:nhs.uk eye tests free NHS eligibility England book optician",
+      "London free NHS sight test book optician NHS eligibility official",
+      "site:nhs.uk find an optician eye test NHS England"
+    ],
+    "usage": {
+      "inputTokens": 19293,
+      "outputTokens": 793,
+      "reasoningTokens": 416,
+      "searchCalls": 1,
+      "costUsd": 0.011934750000000001,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_07a898af38d3541c006b1af97a172087d08e4e157e0b0bdda8"
+    },
+    "raw": {
+      "id": "resp_07a898af38d3541c006b1af97a172087d08e4e157e0b0bdda8",
+      "object": "response",
+      "created_at": 1796929914,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929924,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "ws_07a898af38d3541c006b1af97ac7bc87d094365f58449a5c67",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:nhs.uk eye tests free NHS eligibility England book optician",
+              "London free NHS sight test book optician NHS eligibility official",
+              "site:nhs.uk find an optician eye test NHS England"
+            ],
+            "query": "site:nhs.uk eye tests free NHS eligibility England book optician",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/help-travel-eye-care-wigs-and-fabric-support-costs/sight-tests-glasses-and-contact-lenses"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/how-often-can-i-have-a-free-nhs-eye-test/?trk=article-ssr-frontend-pulse_little-text-block"
+              },
+              {
+                "type": "url",
+                "url": "https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-25774/en-us"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/nhs-services/opticians/visiting-an-optician/?ContensisTextOnly=true"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/eyes-london/N11004759"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=33"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/opt-a-vision/N11006081"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC12%20%28V24%29%2004.2026.pdf#page=5"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/the-eye-centre/N11007773"
+              },
+              {
+                "type": "url",
+                "url": "https://www.england.nhs.uk/primary-care/eye-health/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test/nhs-eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/optical-express/N11006115?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=17"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/HC11%20%28V30%29%2011.2026.pdf#page=34"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=23"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC12%20%28V24%29%2004.2026.pdf#page=6"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/nhs/comments/1ezfmg9"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Eye_care_in_the_United_Kingdom"
+              },
+              {
+                "type": "url",
+                "url": "https://www.womanandhome.com/health-wellbeing/money-saving-health-tricks/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1kmlcwb"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/Optometry"
+              },
+              {
+                "type": "url",
+                "url": "https://en.wikipedia.org/wiki/National_Health_Service_%28England%29"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/BenefitsAdviceUK/comments/1ybzxqb/free_eye_test_frequency/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_07a898af38d3541c006b1af97d008487d0a69c9b51c000fc6c",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvmGt3tXBOLy3Oid8IGGQWKuBvW2iMsOj-mP2yhTCovWZx4gRF_4PV9gINDKu46ZiaeknoG6ZomnlFKfuQ9EfEHCv2icLCQTmAZ0nMcDECp6rSy486ONSn0KWNYdsW-g1kgCvk9mMV1o7XC9acRQDZd-x9yGSB1qFxLsvvQiRlMzQsUhL1ibvwVXUCeivnVUDS94Fb0ZTOjkWgpKj_PW3b3OgJraVzeb6FhNGyRLxdmQimuEYU6hVeVYx3u4TvRkFCqXnm4D-kcQhCSGNxF1s3yB6K-We6ZV8XWhU3gVwrrYE8abnH62oePX7r38YssiiP4BSPvY_eukeXPou6Jscx7KLh-8KZbpqEWF6IwE3kr7y5UtkT4QGcT3sbe2Zp82jQEp6YVBqGQ4l4sNydr4v3qEiZvNpnOgnJUAs5_fbS7fAa0tAQ_WYXRajOISgAkQy-EUY5BRDpujU79fz9r4NryLnJ8ak0-MlIgbjfpkAs1ffz_v_oT1yvbOtLA9IXt8zRS5k9qkusv-3IQs_oHKsSI68Y9t5or-6eeNp7D9kZAY8K_EQ0hyEeyIcFVodE7s88qt1_u3Brwz17ObDJhyfmAu3fu2qXaO_6Hgc78GLHz504NdvibUgL0XKWI6tVPKS8VcYZ1-qi7CE3RHlSnwuNGfoRSh_kJXNB79l6OSBfyl4ZZo1L2pU-1n6rvprAgFB4-CM9g1zY2swQMCeYvRAsPBJ8hiEioqzkNgnJG6vhcP2icgOdMaSSq-qOnrk4n0e2PmsvEx46F91Ryh_TxAMuaoDpeO0VBvuNhlDlvhu-IRvOLhqiTLHxUuzD3fqkUulSg3k44E6eZMWTRXRKZiUJIyxs5U0SlyW24CpCRgFAzAVibdoEfbEcEmXarslu8zAYBxPjELS-l_57Nxvd6Fx1POLB-cr0Wv3N5FIR0CLfXMicLTfil_ps_hzt4itnb0AEdJBFupBS4PyWYhfofbBup0sOl4MvoBFL6VYoSzA7_3KvUImW3-qEdx5HkQY8m3_V6a1uZGn7zaMOC00xsa-4e1Iw7do8MxvrgXwP8Mvn9eV0Fu9qm-626kADWbun8EGPv6zQQ9A8GoDlqwrlre81NI6srvzpnxOsd5LuzaAX0uJtt1s9bRImcTKjOQ0Lk0WlBAG659U9RKQ0xqc9sMxduXycQw3_OyKr9CEsA34Z_afDIS2YX_zk65NwcZe9iwIcP3qEylK2I6bttiQJ1W4VveM8Ks3zDGF7ps5GVmdDvn_-FS0CAEUaRnLY_kzHK381mI0ytSaRrA7gQ7j2vT5qEg5WY9kIt0bfD44j2MVBJTyCmSgQkUY79Yjso1FCPESTFScQZzLhaQOLBnSWu91Hf8_27jCVqm3PAHmjGMT7iycdDxcRZrysYLYkCrtA75r4zS-avEMT1WdqrZSGjUz_VNtyv23gz243d9fqrCcd0UMfEJGy2j7Hv-2S5qBmKfIEYSTk_tOiij8JCoEKPSpdndjCOucoSyl1R4vshw2pGuztCbSdqYViYApk2kfWcgKlfOigqWAi7HoWYB8Kgt17CsYNyUT-6BE2T_kKVZq9HCbnwBJbvMTJ4IeSY-341jdvzbq9M0pIpoeoU1cAYZoZSSQwKba7lknxQ3iXrl3RUK9wDr2EAsSt878-NF7cOqlQTllncVWNnZMB_puKLcVQIKnz-oiBYPaNbp0D1DFovMn699u0yXG3jaSAn7xytuY3pV2hnpW7TwKKV9a0YgSZTueEmqeIqXCGztyq58MkmMfdyEWXQPxb6WK8Qnv3sebZKYUSaM3S8wNDgK7YDs7CECE86u5UETu9YN1to9DGjj2-FGf_dUlBjwV_CcVx802-XQiepULiSnuw-FvWcTUytcX8vK1xCk45RwqDPenMqavhCK0q5fbpJoH5YrgtIFxJ4gIq6hII6QwZN4sLLvppSYE-bGvoGjtuUbDwLUTZGFkQJrmG8thnN04zasHGv91ip03HInwrStM1k1kTddBK9PyxJ6Sze5jZBeLkn0a7YbXNr4WORabdrqd450uozeRF60LZSXLEapXm1OElmenPuy_PDuxIE3WPnbZWCy1HAQp84W1UYo3FLLexzzumn2r6w_sjZYcJdyPA84IxINURV1SenoMTFe6ALBnZ6s6lfpcD1YRX9_D1RCYduvpacFYhCBgrxPYjuhb7IZKZfKDH8KBWnL8k4f9Gpa33Nw37iP2in_AYU1nfKLpTv7QA7eOrRrq5QTFWBnjQ-3T1yQnoTZwyQBZ6UC--NuqwLJGwY-pZWj3y77-D8osRXWY7kFWXa8i_iKwMurMKfFMO_lmDU1YDKnvd4ahXhf2L_6fvKft7rQw1XmucYVgibkr9GzhjIZO5hX184x7ascUm5xLG6YynoFIinJ92SzMs1FzacjJK5-YAC8ejUMs9MZe-UHgiWUEL6FC327BkZ4L9gVwJi16FhhzYW4Ie7WEWzns33x84h9FV5mdoArXTKbXwOFm9C_x5IK-QRFYkI0LP-dtP8MbPqkyUKfrbR4LnE_eMaNFULBOGT3-ceVfHg-2DtQ9FeHqx5ooxjwfwOOcwslTAcyf8DcRbq8xZLHPt18_l6hSLgq2eFktLtuCBrmMqUJQm9TLlaTvv-bZdnYqz03lyKL1j3qBMwQf9Gym6jlYOTHhx1S5ahJluFEyzxOaCYwYYHQOJzMh9FWhxg2yWYApjJoX_6-rs-SYfSw3dQbdkJP7sI0wcHSY8reDkkTO3iOWifli1qJqqVISqW7IdbZJPA-8PBROc9utduNnqs-P5DTClu2R2mGHJkN4GPQlJDgGYU4PPeecd1h9sHzgUpfm_50tFtskUYTtiDPoOYcnti1K9c-TEn7kZ78zBDmfJiUZ3ZIdxfikrF3RkCRJXuGvCQXe8POCG5K4Q4Se8WCQKxngVfMwu_HWQc5125DBldwmFOqF_advqcDhCPJi5DknByKWWyNEslyEzf_InC3pHtpRYhdtN7X2nKi9ws-fd7A0twejk80z34WpeCdE7f-lxmS2n8OZK0avd5PDgcB4htvu7_igr133xdINAc1zJJysSpvCF1ehuynWIQT6eNvuXvtV-KPS2kaBC6fPYUtlesgbExMfGEbMAMVzVGqni5XyU6aPc67OPPChqvKBZM8qdY973TKKirJ2_WsUTE--NmTYdHiRqmpyK1BfyS9ReGjo8vVWCXC6BA7C5wa2CjGy2b8qrKhNZS0JFDbDxYyMy4GxgmXc951XyS-2iqUjvKxsNV1jdmkErHZHcTsdKgv25uVkzIRNre0rEik2Kv4GLij4KnUSlcHJbGOuvUtQYhV7ZGWuyE4hV_5weHhZo4SNnABAkx79CvZCvVAReWviazZDumiXBjDL4FwnnJdc9dvOiR1Tk0nPVsNpvlMKQlIQgnLXWSMh7Ur0cxpNCg3hsXulTCXQNI1o__dweZ1hx_I2L8DbWRkWEZH5SA3ne-1HouBvfwcCeappHR6a2X0e_9sb4fyN3Q8hhNNda_UmFeytUbkUNtYBjFYZZTbMFXZoEgasTRmiU5vJBpCTGUYEMJ6c11BLzO8Rmn_Z-MOEMiDBEq7YiqROhCdPhnxM6Lgp_zXrfZBX-P0adWQCEI_TDnMGGIR49R529bEYeylN7r2O9SH9PMCM_7FtIWy6DPcKwsS7F9HHlL_lc8hlNtr0eB9ieg8suCHdAVCXtaRHXtdvbFyEhPXevQE_fN02aN_65XjpUGwuxpwaOjxfRi0KmDAFNV5oB6Fo-ifi9oMz66el5l7bnHZZSeMFawD-F8BJQDsNLPdwnvtxDvBZiZGjp6q7DaZLKXEbLbL5mPza37AxhX3PcZEF31xQa504KS6FA4NVmBtwfnx2xaNYC0zA-CsS0kAR4IdKbGL049B5gVDkyWzw8cfUa1uKKuMLda4SMCQm8ubXTnnr23Pux_e30AeKL9IUQKobGp0sTsrWXAENUQ7vbzpb4DfX8IcZQCYwWhEHXPIv6_lMWEnNVUf2oE4VMhee9AiRkHG7KbllHdG_Bim7zMGq0oZ9x2ITTxo63JY_KBqsoeRvRBJvc9enlnWfcs9CYMwMoe_WNUqYD4v-leAE55tEDM-crkJv4Qsex2hxflvbQzAADD4PBcWySh1002CeOoBz9yjmNseD0VhLAceS78DAhULCESH0xxkYkzRjQzTi7aZv7ZxbiOgnqn8nmowy0FOo7eZtmo9eMAKuNe0xEhmxY4cvf1dTYpEt62zlqTd1EdAtHEFm-ZIb62Vf-LeRiHoTQjLXxk3Z5rxGURzqnImkD9ohWAzEQS8OYcSVFqYkUtpTkDlFV74J9yqHvnR-_OLDo6YJECVywVsMBjF-pDynIR0VKTg-IPNGOmsxrfu4CfsYOu0bqdOTYJuNzPSBYNnMiWff0i_qsRhy5UhW51zQDgPIwB2Pt90ith81ze3ZhJmjePKux8RNRdeaOxhViTUtCH3B1x4S0MY9JXsTuNMV4_LHuWaBA-XHo_qcHV0lPiSvRSPPbsMy4O1trvn2lo6bViv0fZo8YJGnA8Oo3_jSUsZQkHnBSVpy5rn4JXR569qeB_3s_eueHl2ZvKgtESRLOD8_8AAQQPiQWClPvP75hlihXnoAvGQrq2m-hs8UIICsTgiFih6oF-b3diZ8eLmArllfl22WlN6JBFchNeeKAufCRxmogijdH08IwgdhU919RNKIWV5VW84yOmPcjEtqkDa2TRUK_Ouwv9UVv-O4Ps4xoOGsGgscEvZ3V3bAN2ngMERkdnzRxyFYp65IDIpuwfPVR5qvFUjNBwBIioaXFgB5oJWgSA9xJhHFs4qut-ufJ1_sgTGqVi9-KlwbQmHnqtpHj_lDDvWM7bEU5uxMUNAqHXvh2oM4evtEcQ5PwF_fQwLpUtDYdQycJqGLuVohCi3MzZoV-AA2dVzAujc-PVU9g_OU20oVSr59xqVLw7-2JNhbgr330hcniz3VrbVi3b4-n2gPxTne2BxJ7PHgNPKWEfMq_4_2IlqAwrKxOvVbYqoQJHjteIzAxVcVKUjrRAroSRZbCJd3EM-HbhfbyzWtediBrGYsJ3w5rmH8iyadrGc3pesmVt-wD-_CyT6WB2Rm7kI7TS-81BSuuatM9PZwJ1KdXfcpkSL6XdX_nRPrCw2M1gK-4748KJg1YaEqoYGHnXyvNc248c_ay2E_PGkDEPJ0OJQeKmVmeI5h0w41-f49xXvrOHUntlQX8Q1Luvnt7z51Yfjg3H4xMzUZ5iu0w07HEiaDn2KeitZ71zpZ3GG-7ZUKEeIvUBbe58B49MYLq6GvM9Ra5FAMz9jjYj4XP8_JD1KDpPXB_kRWimErDVWcFXG-y-mEcFGRKAas-VT91b4Y28rtYXe-hKxwhG0kqeJ6oQB6PMYR8N73qy4OMGFg7683PoKs7ALeWDVFzgTotkzWkLUWFxMbbvEkzY-SbEX-esA_ko6MzKQxNn4vTFBEDKQsxPUno5hFXHYhZLsHRGALa18x7W-TjCzzm0Mg37z6MrwGHAlktFGTAz7GXX9Pf2BojTvIe_jJXqne4Bcma0TTQD4Vqoc2vDqFKxu0BLIS-MIi9KBpch9IFzXydaRBcgOMzEOEO5FpAyS9k9kRYsOHT0p7Kx02iSYJvPcqzZzvGiPxwd7QrzPdkMKChAlyh7G_HGpp2mMm7JxqgLP-BJ2BAXYontSMmcSKd9DJ6ILJk_839JQPvjbTinmeuqDxYVcQhkxWybMIgy3vVL421JbmYIlMtf8",
+          "summary": []
+        },
+        {
+          "id": "ws_07a898af38d3541c006b1af97ecdf487d0b574e1bac2e43bbf",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "open_page",
+            "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block"
+          }
+        },
+        {
+          "id": "rs_07a898af38d3541c006b1af9800a7087d0b6d2c5f6b579fc29",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvmG4a_Qeed_AdjQYgtlvTF1zYEjG368YfSrNTcNjqppxCR0vflYsMK-wnK4kH6A2IB_c0pCpLQKd4ZhQU5C6gXa_bvX9it3gD7j_SLQ_5PemaKLaR8hnUYh8jbiBS0T2imHcOGnNiGuUe2oCzseeMcoP4BQXF4uIUoOoIk0BPhusrpUsSqe4x33Fn4Ugi1rwTGFx9vTiLzPDJuQ_l2XUd25psQ_6KduZl9ZPpAAMwqoF18PSwMhGjpw7_QrHmAfWm4mrtIQPAn-bTpHu2GwHGiBrlJ5p6bo26mNC6ZIxesa1UinJIjTzV8KjsVg7O33t17pvG4keQ-J42sKrSwWcA4yn6RiASY9c_2Q08A4_5iuhzOH-qCR2v-6fSiytnaxPZnicfZCElFaM2hXu5zk1DjAYR_t0ynfh61sQzJ9RgpQ1hN0-B92sK5e4ibUqeIMqdmbmyyheCF-QT82Do2y-9T0G6XPPpwGDM-cr8sD6DcEoBzuaBNhuALYPgzvQO82rFZIbCsn_swTMhxRiWS9rkJ-YW_aFJn49OPnYJ-US4armatiGciopLtvwaf3A171srtqhkypyzsQnJutnirR0njWE21FC4bspfxTERkGpZjR7ZTEtcVUuufatGpfaRr4XiioK8yF97mergmOpzEQUjSVSHzihKQIc4w0fKv7aqNFQgahCSCOssu3o2_6ZLv7neG71n42xGX5ilHL_bRNPRU_ELQYkLbFtBiFncI3vCvLPrQ83KWFUDhAK23h5YUmHEMIz_lDStXSaugmyZpjE0-k7dNph9qP2lsWKg_Qu8_IrSao2DBgZ1ziB3jC7mhKxZQQxLsQzP5aW1mARya9rGLWJGxIJow5ShnsqVsWE_5fd3VqZn1tDab9fU1px5bLn_tlJqw8k_8tB8a5cbbmEnbyqVwkA6Q4ZcazecM7o45GNeY9kM1bGTypNOtlDGFbcupIslXWNkAxpYlhEMYkNnalGN50gHVabTQydvEAfh04atbgZbqOC7HLeehWNCI51oGK8PpuN66FCd8ro0bZ6yM8G0F30VIQQfJWL6XZWzLf_We_RiL-YrT9YMQHJdhBGgkEPmEfjG9hhriCujz-FtLpksa1rA7iItbTTtUsknoZhXX7sHQ4GRelAfm-hZodRpmbxGDQotZl7ivuuxlKNbCXfhYyBHDhnlhrLeY6OnbR52GPDtQwOVnptKj15keFlo6T60yXQN1h1ly5c5YTnv9grZrluF-xl5ssR5fCS1Kb5rj3wjXtsXWZykudXrSMONOv7HfLBQ_Rr-EuWYcqY3mxBEDnj0NxesUS-XHtBw0ewvvfCgFs98aBaK3lctlQe10WIFMlgIpM4u-qT5pNDnpK6gJ2yEf0xGurk5_6iIk6_VG61MCip3kSK7Dpggs5DvVyz71kJXpQg_bkP1iV-B6CGmmDNmqIJXVSuCtUc0OGcdrhdNj-hbwS5QnJReNpktjqQfSfwZuEpAYhnpjvXCOAWqBlT-IUH65-nwS-BRaG735fwosUVwcy42WgyviRpcneom6Qe3_n0sFAadg9GVMmLWc9tNd5IObQAP8gZ0ituEYrbDyXEIWYVvPbNhARn_bGM7KA1CmEeMCSJuUqe210VDfIeaVjsgrLl_B3L68aTCGRBeEtVfCe3qPrC71ITMfpVbBaisj_sC0rZiTOhZT_ARCaVmi9RfNsqwTOwq4WmAAJ0LWEy1MtY3TW701FXT7QDWQJg6JU7aqeZWet_hpVa8vgwtTCeI_6iVFjCNzxA4tqDQGkm_aUtbMLw5Q0pAySA9HRQlCuLVMUQHPJTpZpwRmF6aH-zRr2WI1rhwYGsRAmj56d0hayRzpGCQMXFzUPfMc0XJV2HzCZtnLPQjNieBKR9dN97ynRSG2-EbHzKifKr4FsJFzJw4X-IkCX3h4XNl2PZFpBVt6RjgoNTCVOIML0RxP9an0Wr5SPSTxmRAi5u5X9_uk-GLK9iTFp8DIgZ-WRf2pm_tnig0b3MbztRQPqYscokVp5DWBB9Vl6hfbcs6q6_sXsCUNpO4n7FNhuN0pD3MqWddwUIyK4vxRQUocgYFLlzepZBn-itfLBwy_RLFG1Lbk46nbz4fRBl-8b5ZTXdWw_ROvGq2f0Jzd-c-GTXJTfYs9_nLQCBp_3pAwmRFMapdz5K6oCiPyj40oZfF7zw7CtvFHaGNxKp7daFeJqMJFALU5taSXYc9o7TY7o6RAg7SfFVuIMW0Wm2nFN6nCDkrl0ocpF0o-c17dzGp5JZPFt79mT5r2PabdgW5TNYamgvkNv5lxVEBUufPZ0keguOfOvJNqMC68bUSR4qS36Uo3VmidAMjuEemXrRaVxhUFsP0WrGafgArhMbWJ63fP7PwigjniebjyPJkiT7aodsStZgg2EcsPE6-6ZqvNq7nOaAIUWbOjD8WAKBHyxxOLgg-Ar0tQ_xzXocsbfpSDOwuYvVWRYf3j6JCHgywPV5DJYges4YDtn8VrYWUA_U3l2TZCI5TaNx5A1_uUTQ8-KOCy5ihw3ekHYIJn02sBQfxPWcaczBzS_GGk0Ax2iV-NhsfIi9SQIAsfq7W6L1XjtsDyX-kwg3sJbdh8KPsArBkHvS6-_wrkLDFLzOf6qZiNDGwjdXS3lgg119NEh6aYOrUK6CjTLrFySpW_y_V5KHwMWm8tfu4LlwYzviVJFjCmyo7UP3yTm1t_E3onkf1gPNqkRHW0wl6dIadog8sW_cqnaA6DnYojtFxfyMIvcB7YxFbGdSyFcO-GK5-Hn6n3Ka1tALxSF13mCCf26VoielUx3DWgihY-lF70LL9Ss7Te-KynHc_Qu3lA6PIOJvVqoUdknnc_SATFhBcwbgf2Tj8IvkKyHykk0GDh9o_MzUkQq1p2rl1AklmAkDfdA4g==",
+          "summary": []
+        },
+        {
+          "id": "ws_07a898af38d3541c006b1af9804ae087d0a4938669ed7c10a6",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "open_page",
+            "url": "https://www.nhs.uk/nhs-services/opticians/"
+          }
+        },
+        {
+          "id": "msg_07a898af38d3541c006b1af9818c9487d084a8d01f8796a35b",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 510,
+                  "start_index": 433,
+                  "title": "Sight Tests - NHS",
+                  "url": "https://www.nhs.uk/service-search/find-an-NHS-sight-test/location"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1087,
+                  "start_index": 944,
+                  "title": "Free NHS eye tests and optical vouchers - NHS",
+                  "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1719,
+                  "start_index": 1557,
+                  "title": "How often can I have a free NHS sight test? - NHS",
+                  "url": "https://www.nhs.uk/nhs-services/opticians/how-often-can-i-have-a-free-nhs-eye-test/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "In London, you can get a free **NHS sight test at an optician that offers NHS sight tests**—you don’t usually need to go through your GP. Use the [NHS “Find an NHS sight test” search](https://www.nhs.uk/service-search/find-an-NHS-sight-test/location) and enter your London postcode; then contact a nearby practice to book. When booking, say you’re looking for an **NHS-funded sight test** and ask what proof of eligibility to bring. ([nhs.uk](https://www.nhs.uk/service-search/find-an-NHS-sight-test/location))\n\nYou’re generally eligible if you’re under 16; 16–18 and in full-time education; 60 or over; have diabetes or glaucoma; have been told you’re at risk of glaucoma; are 40 or over with a parent, sibling or child who has glaucoma; are registered blind or partially sighted; or qualify through certain benefits or a valid HC2 certificate. There are other qualifying circumstances too, so check the NHS eligibility list if you’re unsure. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block))\n\n**For your appointment:** bring evidence of your qualifying status—for example, your HC2 certificate, proof of age or student status, or relevant medical details—and tell the optician when you arrive. The NHS says eligible people can usually have a free test every two years, though it may be sooner if an optometrist recommends it. The test being free doesn’t necessarily mean glasses or contact lenses will be free; optical vouchers have separate eligibility rules. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/how-often-can-i-have-a-free-nhs-eye-test/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf you’re not sure whether you qualify, check with the practice **before booking** so you know whether there’ll be a charge."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 19293,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4345
+        },
+        "output_tokens": 793,
+        "output_tokens_details": {
+          "reasoning_tokens": 416
+        },
+        "total_tokens": 20086
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "In London, you can get a free **NHS sight test at an optician that offers NHS sight tests**—you don’t usually need to go through your GP. Use the [NHS “Find an NHS sight test” search](https://www.nhs.uk/service-search/find-an-NHS-sight-test/location) and enter your London postcode; then contact a nearby practice to book. When booking, say you’re looking for an **NHS-funded sight test** and ask what proof of eligibility to bring. ([nhs.uk](https://www.nhs.uk/service-search/find-an-NHS-sight-test/location))\n\nYou’re generally eligible if you’re under 16; 16–18 and in full-time education; 60 or over; have diabetes or glaucoma; have been told you’re at risk of glaucoma; are 40 or over with a parent, sibling or child who has glaucoma; are registered blind or partially sighted; or qualify through certain benefits or a valid HC2 certificate. There are other qualifying circumstances too, so check the NHS eligibility list if you’re unsure. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/?trk=article-ssr-frontend-pulse_little-text-block))\n\n**For your appointment:** bring evidence of your qualifying status—for example, your HC2 certificate, proof of age or student status, or relevant medical details—and tell the optician when you arrive. The NHS says eligible people can usually have a free test every two years, though it may be sooner if an optometrist recommends it. The test being free doesn’t necessarily mean glasses or contact lenses will be free; optical vouchers have separate eligibility rules. ([nhs.uk](https://www.nhs.uk/nhs-services/opticians/how-often-can-i-have-a-free-nhs-eye-test/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nIf you’re not sure whether you qualify, check with the practice **before booking** so you know whether there’ll be a charge."
+    }
+  }
+}

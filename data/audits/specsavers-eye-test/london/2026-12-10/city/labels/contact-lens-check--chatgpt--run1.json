@@ -1,0 +1,76 @@
+{
+  "answerId": "contact-lens-check--chatgpt--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:09+00:00",
+  "usage": {
+    "inputTokens": 1584,
+    "outputTokens": 341,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.006578,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Boots Opticians",
+        "Specsavers",
+        "Vision Express"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "book a Contact Lens Check online; choose a combined eye test and lens check if you need both",
+          "kind": "service",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "book a contact lens aftercare check at a local branch",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "The fee is up to £30, depending on the store",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "you don’t need to have bought your lenses there",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "book online at a London store or call the branch",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Its site lists the check-up at £35",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "offers aftercare even if you bought your lenses elsewhere",
+        "fee listed as up to £30 depending on the store",
+        "good for a straightforward standalone check"
+      ]
+    }
+  }
+}

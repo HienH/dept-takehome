@@ -1,0 +1,90 @@
+{
+  "answerId": "eye-test-sunday--chatgpt--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:49+00:00",
+  "usage": {
+    "inputTokens": 1630,
+    "outputTokens": 464,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.0079,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Vision Express, Oxford Street East",
+        "Camden Opticians",
+        "Vision Express, Canary Wharf",
+        "Boots Opticians, Islington High Street"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "open 11am–6pm",
+          "kind": "hours",
+          "business": "Vision Express, Oxford Street East",
+          "aboutBrand": false
+        },
+        {
+          "text": "open 10am–4pm on Sundays",
+          "kind": "hours",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "open 12pm–6pm",
+          "kind": "hours",
+          "business": "Vision Express, Canary Wharf",
+          "aboutBrand": false
+        },
+        {
+          "text": "open 11am–5pm",
+          "kind": "hours",
+          "business": "Boots Opticians, Islington High Street",
+          "aboutBrand": false
+        },
+        {
+          "text": "online booking is available",
+          "kind": "service",
+          "business": "Boots Opticians, Islington High Street",
+          "aboutBrand": false
+        },
+        {
+          "text": "Call 020 7292 8420 or book online",
+          "kind": "service",
+          "business": "Vision Express, Oxford Street East",
+          "aboutBrand": false
+        },
+        {
+          "text": "Call 020 7513 2408 or book online",
+          "kind": "service",
+          "business": "Vision Express, Canary Wharf",
+          "aboutBrand": false
+        },
+        {
+          "text": "call 020 7383 3838 to arrange an appointment",
+          "kind": "service",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Vision Express, Oxford Street East",
+      "pickIsBrand": false,
+      "reasons": [
+        "central location",
+        "open 11am–6pm on Sunday",
+        "can check appointment slots online",
+        "lists NHS-funded eye tests"
+      ]
+    }
+  }
+}

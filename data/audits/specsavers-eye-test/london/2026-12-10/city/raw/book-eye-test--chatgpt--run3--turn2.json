@@ -1,0 +1,299 @@
+{
+  "answerId": "book-eye-test--chatgpt--run3",
+  "questionId": "book-eye-test",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:11:28+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "For a **routine eye test**, I’d pick **Specsavers** if one is convenient and has a slot that suits you. Its standard test is listed at **£25**, and you can choose a branch and appointment time online. That’s a straightforward value pick—not a claim that it’s clinically better than the others. ([specsavers.co.uk](https://www.specsavers.co.uk/eye-test?utm_source=openai))\n\nI’d choose **Boots** instead if it’s nearer or easier to get to; its standard test is listed from **£29.95** and includes a dry-eye evaluation for adults. ([bootsopticians.com](https://www.bootsopticians.com/eye-tests/?utm_source=openai)) Or pick **Vision Express** if its available time works better for you; some appointments include an OCT scan. \n\n**My rule of thumb:** prioritise a convenient branch and a good appointment time; if you’re eligible for an NHS-funded test, ask the branch to book that. If you tell me your London area or postcode, I can help compare nearby options.",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/eye-test?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Book an eye test at your local store | Specsavers UK",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/eye-tests/?utm_source=openai",
+        "domain": "bootsopticians.com",
+        "title": "Eye Tests | Book an Eye Test Online | Boots Opticians",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:specsavers.co.uk eye test price 2026 £25 book London",
+      "site:bootsopticians.com eye test price from 2026 Boots Opticians",
+      "site:visionexpress.com eye test price London 2026 eye test"
+    ],
+    "usage": {
+      "inputTokens": 19566,
+      "outputTokens": 802,
+      "reasoningTokens": 572,
+      "searchCalls": 1,
+      "costUsd": 0.012179365000000001,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_074e4a391ceec509006b1af95535cc87d0904b95ee67bf3b81"
+    },
+    "raw": {
+      "id": "resp_074e4a391ceec509006b1af95535cc87d0904b95ee67bf3b81",
+      "object": "response",
+      "created_at": 1796929877,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929887,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_074e4a391ceec509006b1af9575f3487d0b5fa60feaa14d5c6",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvlggLfH3A31zX1IHZOmD00Dbs7qQ6ZfCanUoS6oGpglZh94FmrBV0C3WDM1dOLkHbvleI7tsFyNYLFgTTYL23yW5fesX5RiHkElKTwdFpPFcU3p_daaGZi6ipiCg0NyxiVrt0QJxMPo0pw8ZmkzjqLooq3gSjEDM-3arMLpfsJoChU8p3ccLh4tDe7AkH_X4huLQ7dQ81BKKj0OQ6fsC2ohRbX-PbxKcEsTS-eMs4_0NGKJpdy8nnT2xwVi611u4cf0q_QOSrJZrpvHey0INxTbZduaqJ_onz-SAtT7y6HRg2Tdn0Dbp3nI6GYySZMzJcK8_IR1mug9nNeVsf4UcIoXfAQXDDsWSZlikhexuPJ_Oh42efdhK87RpMPEx_3CZEV5Gtq12fFAyOitKvZa7dNg3mthNu5njCaLj0D-JxlUFRKjH5_iVZr99UzKJyqXXuuxhsAFCAyu7DMtYtaXP3qpsSfs-eq-JZ04cleNvMFQlSZtmklbIDlqnM3HT_Qn6UFqmM1b1p1Vz-zAnmBFFQTCz-rhp1HC0PkKbGPOmcTdcxYIp_dLN2kXDS9UUWTf0N8dgImFtxUdn54wFCQejKh0G-B0b-a9g4zKXUF8GoGOMKftYSG4QirmxVd7YLvMqTBEpOgALWY3S_Rdt22UWJptm0L_CKegGPLB2OXTFruI4ltIjvpcA3dJa9okH8JQ_KNtJNf9s9RRxn_JgwYctwz998hy-qxrPAie6xxWEDizzThIF_RGt59RRZOpgQ8BfvmkvyR-6kcOlPzGlRaz5Vb7IcgvM42zIKRnf_0YIDP3BhbEpE5aPugw0dJxuLnyr4w8B94x66L_UMPS0KQF0-gpxgQbQz1mJJbXpH-Ty1sPe3dpkjta-Ek2-eUrPXKHFjSv14C-7niWM8_LtW-x996JFGZXYG3pWsu5kj22h7CF3Sx3BZlmdLLa-6RkZRmbC9VwvuRPnLLxpeM9RFJfOYGqtzjW5S-CQn0fVZUp2s2RWZBgkpGehymGW6EUt3Ear4f5Z6ro1mYO1nu5HlpOBQxA6BkCmuW7g-IxT3-hY6Ji5_9lgmNbaxNIHsLbK2QWMquPTij7EVVxOtIbRiKySdww-YSUl2xnQM2S4SxtblHwcnEb3NLZYx7L2LDqnCbkicZ9YCQLRzKTeBRwslz41dP8WgELmAhKmwxfwpj3prz8FM5u2YwdK53RnX1jcX1iC4SbgyJsJWkm77uYIgafGCN1nseSP16_S7gqA1pkWOKjlZGxqK5Q0dyJU-5Q8tBmEuTBc8emdbc8I7KjzE1y56kWZiH_oISp20QJPKVJQGlwUoA4sYdHthm_oQyXEjAdzfWhkX8Ic368aEo7scMw4m5w40IRjvIPuvryUUsPP2ZnSdDklzpGHQbLMNlITDVhuEbm2fBG0PgPhuvB5P9ZhQwVFH1eQUL7Roy-QYgEMaCjiLh-ydv6MMV0ysLME05PecDjwcvFwTQO-ALHFqQWr_Df7gzvTcn5C2bWJE_qfkl-X-8R-syzCHikP7gJEWkao0sFCfkE28v3aMezrd8E9VRrMAgj8TlGyki3MCiY42yV1Z0MTFlfZPstW6vws1HP-gJLOa1bDYnErfCvC4aHQoLpP0bLbgP34l1he32LT9stWkCUlKZ_urgA08icZrLJoliZe1Z3Wt3XoZoc-yW_m7voHOg6hm9bHDrV1ncfN78LOTRB4dX8dxQOWuZgs_LF9GoEPawxELpNkOkhgjKEMDt4a6vkplxTvqz2NeJkAXxxA19zDnj8sXvVreljJ0EApudgV23iUx3jbtlh70FhCXMqhqqzktSI4pDl-Dcm5vrziYHlLWTzHzPM59mrKbwz6crXbyJDunjsXw9cvie5QE0xq3T8m4hGffjoXWLoffgrn-DJoYoamDg0fJs-RtY4JHYy0p2VJtrdh33YY1zzUJh57AHitIvvymFK6AHRmTPYesj1uWCMW0F4M74VnTAFTHlOdtMfQi-y004kkWZQD_Peo5MhegrjxtJV6EQvECDFEo8HFF_CSolWaQUYaOa5e_qs34x_99zTvo_CUFfgKTYXciUeIWyqsM04zRCFXtYz0GdgdEIFq0sJx_jTc1lRthEtDoAnB8mMOuhtmDckVZrZ8QtzRpL5NABq3wgv7igXXTWijtw1dCCsU1Wo9inTa-THHY2o4jL8wpbws1piqMbD5fdpINJ5LID03b7OkfytpHLCo5jL01OCMBJ157D0CHYMPCFDa7NAiQeeARqe6hgdUh6PNOjxwIm7OoJKQovzYq-siRClf6YreuDPXdfq-Ld8MChvlOlX5k3c0chBvNnSdFDSAjN4hJsj9ZcFdh7VEBOH3mJ_lWjdbR9WSlmNxIZgwWTOjsLzrWLX0xAi8FYm1y4ROcDbfw4TXzqIpAgI-ZE1EmmwerxSTN8kIElIlxGUp_bpP1nVO8HW0ZSN9SCAm5fHEJSvZgHlAe9pENij8bu6ox5dkga0wjIhqnqasVyDWKNAo9dTaLKTRT2OYwNuqESoD4sjmERztP23PwPrqiSItG2Q7IzU5618almDYHsqWr2ZZSvH5fbGCD6xUPyWbfbKh2suXmq_qRUxnzNmBlmiYvq513f75ORQ5_85yumf9r0uaeY3UzIYZhEZeP6bV8IoabO49vassx4rr5YyFYW7NhImYgW_d5Rnd8BppMk-UrOB0h9lt83NXP0v9BhSyECoyCyyOiC-bw80rrsS7_2X_1XqypY4EUO7SuLa0F9drIWRIcHhEP1L91X5xWoFk15lLbaY40yYwSxdbzV3QCtpdRzzU_f9MzqxpqjOB1bQJm674b4a0UOC1tjCm1tqmZqy7ZkJ0ktQAZMPuZeYFzEW98AV7LTQeGCgUhJ-d6i2JfP2cefJSh2shrkjcfXeAo1fi05Y1kH7GyLYpoKrzqAuRTY2q8k53HGH5Ji2VhSAOFWx-TPcZvgryF0YZs6xiJ8_pZddSInigvODMymnQD7fihxN8yI0dXksYh_uP-xiy2JXC35ZpHpeznJLc79LCXOBdJNuPduWArSa8ZBuvZvsTzM1EGcZ6w-p1NGUEoeAkfjSqBq2pkvM_reup5B1a6h4afvFoqILd5fpgNSHHWSU0ATcojawBvMlxh-bCNJaKGR0xHNfwamJI45tBGVatJDVLo-dBYo24cay2A3D_3qQPPzaa72kVcmxYSVWxsdqeglYT2qgIc6DinYtREh10a-GIftpmwog74jq-RXc7wK6FlXLKn_s_2wQjdvrPGCVg95904kWhsh2Fe12EMyNljowK7yUEwm1lqK-DK9COTxPpcbyCNpwebDE289-s-Onzl2L3OaiyuDFZ640Bp7y1I4r2PI2mR7SyS-bo7OpK7R1guh1RppTOZwJqmz19lFvnlWOPHBHYZnLdUSpSWMMqMZl7BKgQR3wPL6_VFNbbBSG34in43xhPQydOJntkBrh1Ykbnr8lf-p7KgBqiitfL_ou7Z66GcJNdX8YJQVVvJui5F9pC0Xg62FDJhha_PlF6xPTi9bKnXcZj_UC2CZLw_YsY-gNDBOuFTMwJJ9T0FxiGAWuaEvtASlUhXOuOkosDwk1TvKh86J8hF5VENAGFLlKlHC7YpBoNNk_k49tg9WyIeCVUMvcXV9XVYuRoaQhXLwSfE6O-fLeVQdx4Pq5ZNyD1AsX6jvT5mJyqboHFQy7uwPe_tAPzJQwOeyFNKS8vn-HvaZqZYywih1D7GtQ4AT9QgQ-jjeJBP58xmNkd02d4mi-SQzKGTiZzGJKBD-nBkeNsotB3qraTvmQD0lDwJVAxLwL104sQPJL8YH9c6jhnoljkYcJXV80onsn4niv6VElvZ2DpW_XN_pzm98RtO8GR_vQm1Ddg-Fnaa45pj5243-6DEiVOFVRIUVkGEXR3t6b63rB5XLAeMQlTtJS3iPQ_l2CpOFYCSXZ5jn2pw8LqPAAplx3AEd5E3ZqFeY4hiw8ZbFpa24EscbpQGO7jEBkWpyPIjKWmA9wzXy7A4H3nJyKSuo_Op2X7hiP4llYFSuoUu82NS-xDhi0wzy_24qHrhq5brOVMlybrvdeD_xCjVpd93o0BWLH71mMwWMWK6AiB0mKKjZYAyLiR4w82YucJplDOCp8khZeV4IePjH4RCTgVsRFoxmUkjV_7tpXurle-b5_TI_mqPTVRwEjb1jtW2xsjdxRb-IHW-OCU86ts6J5FWSiERTPt5tHtr6W",
+          "summary": []
+        },
+        {
+          "id": "ws_074e4a391ceec509006b1af95821f087d0b48792e88e13f4e0",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:specsavers.co.uk eye test price 2026 £25 book London",
+              "site:bootsopticians.com eye test price from 2026 Boots Opticians",
+              "site:visionexpress.com eye test price London 2026 eye test"
+            ],
+            "query": "site:specsavers.co.uk eye test price 2026 £25 book London",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/help/faqs/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test?wb48617274=A556F0A7"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/help-and-faqs/how-much-is-an-eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/help/terms-and-conditions/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/essential/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-health/advice/your-eye-test-explained/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/contact-lens-free-trial/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/combined-eye-test/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/ultimate/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/specsavers_corporate_eyecare_brochure_uk.pdf#page=11"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/Corporate-Eyecare-Brochure-UK.pdf#page=16"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/Corporate-Eyecare-Brochure-UK.pdf?srsltid=AfmBOooHN8jySg9HDnSouFFbH752mdzvWWcP4SitvSgNVo0oOkWYj889#page=16"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/23908p_healthcall_care_brochure.pdf#page=12"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/specsavers_corporate_eyecare_brochure_uk_2020.pdf?srsltid=AfmBOoo0aiq6akKABSfRk6EjYT9k0AC98aRw6yYvcfAQyfx0TbM9v_S5#page=11"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/23908p_healthcall_care_brochure.pdf?srsltid=AfmBOoqPlgazp32wz835nEmVuT_TQGkwixYBQ903LhQazoohrTCxkbLA#page=12"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_074e4a391ceec509006b1af95aadcc87d09f046ec50cdd783c",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvlgoNm2Rfp1nVNh9PP4xZvudysAE9MfajPZey3ivkTt-fyWw121zdOZDchxDlt7I6K8h7XLM1rI_FdlGed5vbRA2WIi8u4wgJoz0f0qxL9aWJnMwlAKaACM8LuSBhyceMyUR2SMpZ4kaakNt3-X4fDWr2arnYl9y2oz-8B8qKID9dWPsBEcsxdAqv8-QwexcUc5l2c_bbjgD3aVl6WTGWsEKVqS1aTOa7yAtk4oqlvUC4Kr6GjFEujPXKh2-1u9iq3-1DqQzcFyVnb77lGH7FDFpH3igp7ivsSmTE7944aXjGPK2iFHtVEzzJHzFDS_proeGYRBusNwz-dZT6otN-jVbiuLM6nOGHIbz9pKBISB5hQlA0FY66hTv8HpFXvIJgQBLRPCH67ifIs62MAmVJSgrbR5-ixrrvX7zAo9KzxDX7Ckm_OMO_DmPkrVRoMNuhKjlOVXouzZkssO8TrPK3sLIcbDdV238Cp82zGN8AtTIe4MJL1nVtoLBg__ffWwtUAejg-_g7BkNzboM3K5MfrFI06AHFuXiggVagIjzLGDvmDnbtYMUUnDc4j4NTDhFRAUdI37CvfSYFl3kR5zl127S_SJKf44FAKg6hCIMu7BLgXGzI49b4HUR3dL5SWKGb40BooFhSjluhBQo8s5hQ7UKi8tmE7COdkW5wntIr4jm31b3gNZ0QNwPdVB65TC190JCNIQCF9Lel1p9hGO7HFVjxBE5MnHEW5g5mfsgRBCZAMD38kE74VLxVVQt2TQ2V_WFUW9rjqYEf_T7w-H2lnlRsX1-ZoFEfCWqBp64yLgTHltiTtt2ZQwaAO1WbzABSEK2XWcret8iR3Fc9cVslJGn7zC3gRJpRVtzyYcsnNqGRGSbeJ2PUJrzTZ6jBQcVgLcG8I-KX_S3vpNbfd_dGpCyHECHBXH8vjsKysTar2vyQxEA2KqEXpGOXRVJKFe4rPx2G0VCK8APuN8WhwEI63cy1HGx2yBkPojcFvqthuJjjJS-3KPd3Tf1UvTNYj9s64iKiJd5dOvuBrXJ_yecuFzrdoE8RPLaxohT3LArLO_3NZn-NgFCvhpbEEazVh_2MxSqHLd9z8H0JMrN3teAbB_rRAyLU_MpRqy5_LlEHrwCxEfJ5oI1PIIUM0n5wyVp1EVcG19B_aDgxViSrwUBIC1xxbQ398Lkhc99IwhylgGY8vIXDzYPrNoFUtvkkuuxAn_D3rW4-xJjoWatUvtLstEAtPhp1ynf75z0ybs1SMp8MMIT4hX7Tg1oS3UqjXgO0JiqVuUN2jodtLEuE8uiqtN9q-cuE-domvlTLrnscUWUKEENzbzVGs9E360lYSOBfFB8y9jxWtAsvhfCAd-pf1O-fy5xnaS1qTmeQND-SXxNUHszH1KTxPz9ZnzZ7bXpC0FcpIrxH0R7USTJW38mkYDTuPStB2mjH_XKXczU5o97v5zw93AuOlifebdGLHJeu8sMmKkrJ2M4wHxK3g1LqUlwQJRCEffsAxsc1D3YFwg7Yo4kPs3KQtkBZ8mV2cHz25sShQwdwuu8lEuyxF92_m5Ua6OhKHPz9_9Zc4Zw2SjYPcyBpZZqmDBSwnyA0p4FI86JpmI8xBtySMhQ5noQHvEOWM4NNld1E-AdlHHfCA8reyGtbc3RR72AR1_dSFUchrrilujwqVXw784KLgknSJZePFvByZSkGoQ4fFnlqKq32wnziNOaRwaoiw1AV1mAUWePhha94LoqitXwuNtA23mSLFExDdS0d1fWaeMFqjvaVQ57prl04QPi-kfs3DC9AmWtQbAkc1ly0ZsoHym7p7jXkS-7cqOox5lCG_lWdMeabEho4M6i3T4bQ3QNBI8423qoA1OXq9_fY68Fhl_zy38GNpDlQXFKm4ax0ODYJ9YFPnWCvZa7F-pO9qPzE-MJBAdJgk2vijiMub4oC5YPyp_l361tdiTOVlP_nHxeku5CDkc7tmLeXzb-_FeAt5l7MyYbymIdhGub2tlekxXLJbvNM5cnnD30DyksKeORbr6YpCmPb9hD40MBT_Nx0zuRG5fINV6dPx7xx_Dw2oZaFO1Xhsxq8c5iHSfLQcC_YvM_qaFTGE9yk8kGeXDXQKL5l3ZebwFW5F0VJlgSlMPG3HmUwW7j5sDGJg0R2gtWhs7l_SFnoNQkvVKPDKGQXzqi7dxgCNS81GwCn5ludbaHvpk270-5mGgQT_7QYUzDpjxoUXLEu9qts_3-VDmcH9kDpKbrjf3jJQB2Tt3oQTur-9W8-99H__O2fO3AsbLaZZizY3gjO1heSFW9m-9BcdGlLHII3vaYpBu9iNyAPr26jW6Ptif64JNCcZbG6rYMKiJmi035hgQxnamRHSPP4s02th6y24nOi_ePwhp9r_2d4dUWkwa17WWd7D2O1e4AjNfA4j9VRPdhFpuJJKdmIxfVT3hBjij63mTZM3gzkdwPxP6UqkS4ejjH65biAHXFdRQIUsJ0l-KPPtmgwy6iR1t8wDkeOHP7URf1OE8p4qhx8cU5HFCjFgihCxwOW2GneDMAB4IQG-dJ5sIRmWDjw1K4796IWdbpw5UanzYGWMhOu5BVCF1G8qU1NRaRX5YUxUmZvaM1PhWuadqAZqh0pUNTTW3Ft4XKa2Wf8wpG1wLFQEkE23p7BCI-V23YsnBV39tCyOmTs5qNZ9ie2uEXS0E9ZcqkDSWT-FuEjj9h1lZhQfdj_gZ676BCOg3yvNHzvg0ISHK8nLwktXEJJF7kjq23EYFM6C-jsZhENemM-3AvknthDQRl2ECrhV6ZsciF5DAtcj1tnBBuIcdyoNM4I359BFNoWG_cZ0144OepEihOOAUJNJ6vcja20NyT2yxrJrwyGPg2Q5ZfSwjt2qaZ42LQ9yVXbbHIswFXud3e1SkitGjsptu0_DOprXYfoX7a07L3iW-QQyT4K6L-QKRDjwgKjnRx0w909fyOJNf-1CNa0NfOEp9eMTnB2SZCRwk7ncfQTDA6TVjjNELgT2Ad6NppuNm3738b7hvjRxqRewlcOpuiVDdtx8VosObTDSiDQZXui9kIHvEwlZZb03z7Ff6d71onpvbrbc1xopk_XMB32jbpluzVGIeMb4npthCMXIYm-SfkvlZYDEx59kT584Zs3-AuVYFBQKFSnzfab_1r2sUcsO2bzpkSJwiO_3R4sz7rIyclSK5CfHVA4zFF4sS24KFggTKkBg7peOxnHqFLqC9XT6ZHvie5lC0s9HE0Y_M2JenvOvP--NoMctTF4JcJehC_o7fhJb1x1i165UZ_3L9bmFC1MBb3tsNAwIWaxirsC52TUtsbgiH43mAecEOZhTIpfbLf2X-Udvu5wVdPi-eRgkhj-XBxCv4faBQGOUMfrDcElrpBiXYOut06E4-s5Fn4cCBzFWAKCE13NIGz9mzuKssRRIRVBZnWwTsj5t4Mc3YFVyTM6jcQCn5q6T9y4w3lBkyKqFXJ36mhAr4Xo6TQNwPLDgwen3XTOFsTS0JCTYxMIMbX2zw7ArIGTUpY59xcPvkE4JIHlqIDVkWvRC6FICm8YMiZ6XTlYvnYzaniRAzTXAbhVxvccE_Dewc5BZyFKSUYZCHlZA96PiuXJ_C8Ts3octGV4TtyYMitv_zSWSCaabSRXFgJFhFtgQHrEC67WV2vHewoqEZxKtrv3WE---9dIhWmANpzTKWFK0eHc1TKlezMcDz53AwhfnUJVCW-jylXb5La9kSoneA1bNeNtHU3DTlKdRPgtpDY8-cBiLx-IfU1iXSrPyBah8vi-TT0xBQPvqvQJyHRbUFZg25GtinODhOYNXKUEKhb7yRzgNJyniULIvvoFXKZj2EtLZQazV1qdMLXi3yuQSSfg07DCkUKl9EW2x4rfJy2oUmpkseE4_v2QWsNT2pvFH1mYdw6J3WNcSMjKjhiwYaJXq4-z1AMhfwW_zrfnLR_xkwtEdNZo8Ir1jZxSIcjg7wXqF0f_faFCd5Oo8TdG-RCD5cDhLDG6eqRVHPGVV0mB-QMDR2LPMQWIR25PMrAGeVLl7fCjB2GQ_914IhXi2L9cdGQuJP2lGHo9hEuuKj8xRF3PheodZTKSdiOZcI1uo8TdCN-0Qqut_5SWhTnwih-9gC2rGinzcDcN10Mho0vVISiD3cY-bfxjPU7-WTWbgDMjdVbPakU2Rw43y5Z76EX1SOK-e7fkjenxO-2qGfA1hBWjTk0fDnwCW7bVZF0ETv6Ci6xWLwa7QD1crRnQJ5YFC1KtO3wIHPcB9oyOwPeRTxynrHVUjt1v98yc1LlGuts4QTXeqIhi4ECSCrfHPKf9t6ejaM5SpsUyw5HoB7YiZxMhB8NiLZUlgoakVLgFMHJFNtFthZiPZEGyRotn_A6jra63SLtO1gcpIDxHcZDwlVTN9BhnNknUUxFmh-h_7wutwqUc9z-46YhwffzXuMt7t5F8R0hp6vHbF0-Ah7cF0DnvsMIO2Dh7S95kmC4y0uEYgYzx2tdpU3tCEgQ2mnPlrhhAMnFE8phwr1xk6laZzBV1AL7FtvL2Tly5NSXzYcMq7WfGm0flAZhaWpmOFLhsELA_AMINvCWII7mSNulIqy6ouOClV5RzYRhWO22XxCbPlUrffuxomj6z6Le71nK-Yx1UqNxWV-uCmcI7Ia37dHAyDzcB6GumUXa38X9ySGcGRO-xLvF7wvzdePcVnM12MEQATtEaDFljzqGsimzIT4Adc3NZEvGVW2QGrRLz4vzNXxVZhpKO-DfONV6bQyptvVneZMwtQS_EjZjrIzDkNYNVQTwQ7HxULRo8Tkj0szUDt_Mo433BqDHdA1rvqqOpQFqZJ-2_DmlSNY_lYEcosO1BJftyBpV1MSbOfiNS5Iy9xvN8JnBNUVc_a32ctCJ1mz50X3c_2bi5pVjNMdhtCUNIb-wfQiF0Hp3Ni5dLcWnvQRCjNoRxrPQaGA2dp4AJ0ClzNSc1WGENMUOx5kCfQovACTNkvBLIFbLqFUQzp4tVATIlEGUcNHZypfXRpJ7Orz9G5ySeQ6TEbR50NjbHxMgvkWONchV7GQCVDeBe7f4HvlKeJljTU9GMKOpEJTCvId-L2s0W8JAM4BKhbLQu5KH0VnIC7ZcLdCE8g3v-g65j22aZEekxnfGrMmneAslEw5kEVLgOIMvRmROZxHAr2sbLmmxrci3_A2MRHCcYLHd_dmMsB69SCjxRXEG9TPy56enhA-HzzT5Qf2lopm-pDl7m8BzrdFDd6ubFCAUcYThAmhflHwwKr9KduF436tULi04FB6xGyt3CW-rRv2Q6NtUM9jAyxdMZRtwU26LEKBYJHZ2sSBirjBAZA5018ie6SDbDlpEnbTidsj-2j6r7XEcn2cdmrXkqG-bPuRTHIfGw_SF_NwQu8Dt8MHgBwySwzw-GRzAJK1VaHgm0qlkMEVk_AwRLLEfX-MRmPUqVfXV6WAGMZ393y0czwICyeEIP34_tkpkKr1rT6E8OWow8KSD-ZztSmlzpa6jT42CeJeLkTAYGqWz3uf9DmJANhZmEZpNvb2pof28Nxl1DGy6uvzsY2EMtTksWtjuWrKBUb5JFdLFn1UjQhPGVq1o-OVxJsgUnJk8ScIla9M6ffnGXdMU5MO-JNZgKDmb6xyfHHyl7WBd-IWxNXqlSdFc9xanuMRsU3wTiHjQJeivN9_ZGLVQ9ul1eZjyBknEOtxQ9WW3DAjFQHfa0auTTTlCRJfSRkDHmkzOTA-myWxpnBLTv9A9_pdC20-PtJQVJLxHQ4P9Re6lSaQi6O1Cg0_c_q2atr_KHQ_eRxt71Cd-G3A-K74JnM5g4BGgr-KobJhcELu3fTDYIWKV8P98vO6ZsW4-39UOAGompXxKQ5gUFgyOIKK_983EPekhoFTaMIVdP3m32_LgTC1cmTWiypNXljWK5UoamcBwq4-ZbTb3neYed_ziz_RnCcMYcsdfbDdTIIKg4MTSdOmjQi2DqUxqL3ExO_ysy8g_2PNRfD1AcwygCbMG7U5eztEdGJNtGGPGfy3sWs1TCJbue0lVYpI54jGMogpUtEEaw_7vHhSLO-tozTMjCFm-avXd4DYnB5YOEzTBczOXpu_jJDONLks31MVNmZFNYasZ64j6XHLHOg18G0IP8hj9v9NPtSTz6CR1TM_0fVUaH82H_mPWfaSpCiFeBiI4Ra_DUFaEYHpbKU2WOFeWRbt_Bath7et_GNP008MlFG7k9iaQjfnAoVvpEaWbu60WfzKu2ZbV_ililB3eoSvy-4rxvDamBYjmHVErKWd2TYovjP-abZbeBAUSLibMoTF7D7kCpwQ5CI3-JqeI6eM5QeUvKQD-99_uzwRa0yY3R4WXTuXL4IbcbRZAnnPTPJNmtYZEaxnZPvymq1i-S42bp9e62VGS2-glZZz0ZqOxdQBTYhQIOM8wFTLeUR2_j1xufv2NeuYIyfdgFtGewKCu4CFnvZ6b0I5JjT9JaJeojznmQukvbEjBmGK66L0r5WUIQuHAqpvn_vw3ptN6VlYi5J4sPKMiVFgoL3Gd95aMk3TQaiU1XUIc1HfxY0lW5VxKEC2xIEuJ92l_ZvfW5YmPY5ZSvQu_7RhYS-yWSLLoBbIe1Jg9LpPcEVM5AQ4MSNQXKpbrMrqjN3DN3TpzKpS0fQ8o71tqNp_uTTX8O7F25jrAbas2fvUKErhP8UexAPVLMTdmnUJHz5xzyZqOIxYtMlSRynB1j45rsZY7rGpf-1pk0Pk9cQLn4HJzmLr3Q3f7eZ4cgj7V0aYuKwbNIZfBJ13obxjgVrfs1KZhkZyVW-LMfqhW9cXD0lirhEd9CcZcnoe1pa6LlGr_iBZ6OjJYOUWEr0b_VQYHI9qlUAsvMJiTHubdYo2c3DaNk_4MbyeyOtDtOORAwUbrdTWNbyBBRdag1WiBHB-r9cxg5Dn1Y2nTJUhRKBmamx6EzW5j0jBb8IKnhlcgzcu922ZJV2bFvXUKBmbgdVU7ZHFMODW6RDSszZrhpR3lN-eUfIp3DthkMIa_E53CwyWLjLkQc-bS_YFOt_QuMhY1D5TKQza7s8sWqrw7ovNviGzqlt58RoBvAQNJyglsk8IAey8SZc2j9cox_JMBKDKw-4UeMmZcAnKMpVixq4bJza104aUmmMDR9PuRGBSvyHv9Y0ycA8gpJG8uv6eYWUReukwZr3yG6C-DNxDSsZTyZ7c7u2OgifrKd2yh23d-jGyzyqYn0zGyJ984FrT8Kva_t6hwSgkw_xUhOJtAosotkmxMc6lnJZj4KeD1zhJwahHXokXdg8KiqIfHNygw3nyaQ9fRM0rLOoM4fw4mr43kGVSl9l_SO9AVAB5NGomehzgJZIapeUUi5xC1TIC_nwGKsiR3ewtUH6IAXbaF91b-bCW5RcsQDgmXc1bm-ocz4TJuegL6zvG6lulGXPfqFEdPjn_5s3_byQj-wX5AHvC06eSzdfnTmnSojOyG-ZTtEwfVoTBr0De3Pas0LsjU8cQ2YbPUMh-CKukKVEwXIiWjy2Aa3q0IRISrZu0B94oTnqwbGvbSP04YcZPKyhp4Sgzn6eDo31XpTpboSJpcdckb6eI4hx_92NMjOr27i5MKZujYDP2Q1_0SL7PV_NFodVfMVygAXGNWYWXq1SH53ghZk_eZ_NIaCtNHMbyxck8na11rRlpNTPji0notpAdVGkj9xhxpWQRzD4LIbRImwpXBQVpEBbb4JXnZFUtlfFqX7T0QVnnM3CRy9heVhQeLgyWLRKC4wekSUbdU64WVHtlTnO6kta492U83R7TTIBDiTrUR4ytZDaphXW0uOF13BbxwPl31jIwXy6RA91Zv0IJyT_jk93nzYMhkren5Pf3PHTmGeIftS2xIm-0iCEDmD06YA5OXXmM1ahgNKbvVwhLOPZBvIKp6Ab_TBuCcO7T-fdYVzsCks8JH-cGu-kpICrTPxv3EBXdFko9WZCpAsaTMX06t8PdYCC0Yiq7zwQAFDjOTVV8PA0aKRhGWkIlOopSP2bkPBADrdJzqrfQ7LfJLbG9wDBH0hLdS4Aq5Ub15c67zRDK_EaO6zZ-ymGb6J8Onz4HuL2aUPYEspzdY7UKG10P9R4BN5hy5PA2CryuF098p_QAewu8fdZ1irGGL6MXZOSykKccbH9t",
+          "summary": []
+        },
+        {
+          "id": "msg_074e4a391ceec509006b1af95da6c087d0a904b9057dfccb80",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 371,
+                  "start_index": 294,
+                  "title": "Book an eye test at your local store | Specsavers UK",
+                  "url": "https://www.specsavers.co.uk/eye-test?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 611,
+                  "start_index": 528,
+                  "title": "Eye Tests | Book an Eye Test Online | Boots Opticians",
+                  "url": "https://www.bootsopticians.com/eye-tests/?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "For a **routine eye test**, I’d pick **Specsavers** if one is convenient and has a slot that suits you. Its standard test is listed at **£25**, and you can choose a branch and appointment time online. That’s a straightforward value pick—not a claim that it’s clinically better than the others. ([specsavers.co.uk](https://www.specsavers.co.uk/eye-test?utm_source=openai))\n\nI’d choose **Boots** instead if it’s nearer or easier to get to; its standard test is listed from **£29.95** and includes a dry-eye evaluation for adults. ([bootsopticians.com](https://www.bootsopticians.com/eye-tests/?utm_source=openai)) Or pick **Vision Express** if its available time works better for you; some appointments include an OCT scan. \n\n**My rule of thumb:** prioritise a convenient branch and a good appointment time; if you’re eligible for an NHS-funded test, ask the branch to book that. If you tell me your London area or postcode, I can help compare nearby options."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_074e4a391ceec509006b1af94cd89487d0b5861976ad50cf09",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 19566,
+        "input_tokens_details": {
+          "cache_write_tokens": 8959,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8959
+          },
+          "cached_tokens": 4469
+        },
+        "output_tokens": 802,
+        "output_tokens_details": {
+          "reasoning_tokens": 572
+        },
+        "total_tokens": 20368
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "For a **routine eye test**, I’d pick **Specsavers** if one is convenient and has a slot that suits you. Its standard test is listed at **£25**, and you can choose a branch and appointment time online. That’s a straightforward value pick—not a claim that it’s clinically better than the others. ([specsavers.co.uk](https://www.specsavers.co.uk/eye-test?utm_source=openai))\n\nI’d choose **Boots** instead if it’s nearer or easier to get to; its standard test is listed from **£29.95** and includes a dry-eye evaluation for adults. ([bootsopticians.com](https://www.bootsopticians.com/eye-tests/?utm_source=openai)) Or pick **Vision Express** if its available time works better for you; some appointments include an OCT scan. \n\n**My rule of thumb:** prioritise a convenient branch and a good appointment time; if you’re eligible for an NHS-funded test, ask the branch to book that. If you tell me your London area or postcode, I can help compare nearby options."
+    }
+  }
+}

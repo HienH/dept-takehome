@@ -1,0 +1,312 @@
+{
+  "answerId": "free-eye-test--chatgpt--run2",
+  "questionId": "free-eye-test",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:09:25+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "I’d pick **the nearest one that can confirm an NHS appointment soonest**—the listings show all three offer NHS sight tests, but don’t give enough information to rank their quality.\n\n- **Central London:** City Opticians, Chancery Lane — 020 7405 4875. ([nhs.uk](https://www.nhs.uk/services/service-directory/city-opticians/N11004054?utm_source=openai))  \n- **East London:** Eyes London, Roman Road — 020 8980 3872. ([nhs.uk](https://www.nhs.uk/services/service-directory/eyes-london/N11004759?utm_source=openai))  \n- **South-east London:** The Sight Centre, Deptford — 020 8691 5500. ([nhs.uk](https://www.nhs.uk/services/service-directory/the-sight-centre/N11007870?utm_source=openai))  \n\nWhen you call, ask: **“Do you have an NHS sight-test appointment, and what should I bring to prove I’m eligible?”** If you tell me your area or postcode, I can suggest which is most convenient.",
+    "citations": [
+      {
+        "url": "https://www.nhs.uk/services/service-directory/city-opticians/N11004054?utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Overview - City Opticians - NHS",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/services/service-directory/eyes-london/N11004759?utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Overview - Eyes London - NHS",
+        "resolved": true
+      },
+      {
+        "url": "https://www.nhs.uk/services/service-directory/the-sight-centre/N11007870?utm_source=openai",
+        "domain": "nhs.uk",
+        "title": "Overview - The Sight Centre - NHS",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "site:nhs.uk/services/service-directory \"City Opticians\" \"NHS sight tests\" Chancery Lane",
+      "site:nhs.uk/services/service-directory \"Eyes London\" Roman Road NHS sight tests",
+      "site:nhs.uk/services/service-directory \"The Sight Centre\" Deptford NHS sight tests"
+    ],
+    "usage": {
+      "inputTokens": 29231,
+      "outputTokens": 627,
+      "reasoningTokens": 424,
+      "searchCalls": 1,
+      "costUsd": 0.01329228,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0073362e9b467501006b1af8dccbb887d0bc9fdc566e4ee5e6"
+    },
+    "raw": {
+      "id": "resp_0073362e9b467501006b1af8dccbb887d0bc9fdc566e4ee5e6",
+      "object": "response",
+      "created_at": 1796929757,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929764,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0073362e9b467501006b1af8de0d7c87d08910a9bfe0003767",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvjlmaEORFhWAJzJoz9tifTUBGrgcvNTR2T3TQdJLB1yxjw9cIlsLA_erKTT0xDuJQWzhOIwDgpOfwYbMxuVHIHE7YpAMJZtfBWiWQDG4YQAPwdy3ZYDG3fAFNgl0WaDH3gBz94aIt4VycIN4OhWjimcT99Am7nxirSp9jdeaM81KbovnPDdwQU5ekgmZ0MrSqvMik3HOh-jJIQY42jIA957CZ_UCYTXojERdhri_7yDppQWO_XYI0j6tvKnuQvkSQVTjW4xoERcWvsJxM2pLajvwyBb3LOOtRPB7aecFyEt5Eb_tnhQmKijY_QungIb1hCCFmAZyLNEE36W_JwxiNeXBVKBue1fVg8DE17JGIoTrXVO81qe0U7UK9t4G4eNJWdQYYsMidh0Mas5bA_VusQn7pkm2qewmxn6i27qs_o1NdN0N_fk9S3fD09-9pBVVCemkXCEVf0A5P-auVLHqY_1KCGAp-9hpkCSPI5BqJHXpJIDa6XNMS5sTJiwbb_yddRGbyJcsxlgapYPiM9EZQM2byVSwtewOmSv7yZ3qzgpgx7yKAQl2afNKfFGcygXWEhop6g0vVJ7pP_zhznGS7Bg8dm4iJLLizpvaQkyeFbmyYMId2NAogcRZd-D4QfPA7WRywRzmv73A0oUuM6hm01kMMN8MufHqqTokX26d3U5GkwbhWmaZw9LOUN-Yr19cTpj4AHQKpc6pUswTR-DzpgWkVQvZgT3P55ohNGQeP00ddqdtaoQKzidvVWgxD6R-ATqePlFVv7n7iKqs7krrgPfE5AfPT5pm77mwKWFG94SsIBK4sdxz2aaX4QNg1r0s9zeZouC_O5m8XWrgvBqep3Rx_n_UYpq-dR93FO3wi3WrMwGDiY384W0LcWrPCjNm0QrvokknltWcCmULxhQBQnWhVgBgDGvO_0cNoCAAA1Hf8tWYwAOrE-IDOCckKIyJKkshb9JHenL4eLJiD0AgZRM7JnWeOh69fxoYXnMXoUocCYPgde4WnErvYejT2fdYPS_rj9HRGk_c6wzWjtlRPLvgf3iUiQmGXSeLU6ANqt9QXLoqKa3UcQditniOKuORyG56Zq3vooYPeRwRm0rjCLmfsE5Xy1r9zFt46cyNQJK1n-_UgeIqYd2LQt2N-8itULhgM5XtCdnEve1He31iPceSBt5rKkpUedS5tINiLVh0GXGwl6ESZRmErL29DQtyUw3IqsEBGbmXG31_OWAjS3WlcqtSVxgYp3d5rvuiAPtVVp4eqOFvFubCVmurzwxnl5rjrHlWwisW7I4CImsmZ2kLHCpN3XBPH_pMcEUCb7pC6TsIzQrluRKUAUpeNO_OuXzjsIpPImFHtuIqbZ1cuoNGZPjur5xrFdXaZe5OFdN5FLao1ViMlaxnvBVp1vWCMj2t-PIcCmOPQNqNrLVuCDSgOn_0LhR4y8lRopUYNYjNzYlh3A0F7rCPxG4BWfA-3s4-UZA5TFkjJgdVvDIHA33XddRtRVZ3ikhgbm2-NRZh5IIq89sKXI7dl-np7Ja1NzfTWFd1jE8mwmq1v558fVW9z0ZQackZSR_LU7uR5ivaSsZzhZX9fZ5NWteneSgN1sPEhsMnIdjjf210YzxZtZL5jsbrsbKjTcmDIxVkp1AA7-JqM48trupRn7f3jmbApLuZexXoVCLDgNCPIsaQTyPhaLH3w7CFqf9pXkxBJZB6keSWV8I8jb19ayirX5Jvw13ymxCydv17EACYJEoEo2F32umhKcHZRfXlFo4WZHrqXCA1n5_LTfOR46_jA5xSFiNf8UtlFDfz9aoxWk4R_Z2x9N20BUjRhJue3_7Sx89XPuimRN0ifOi8yKMQlCzdjlJiqRHNRBXNWOtfU0tEyttN8h6lk5b4qba1BHp8i7Nga7S9BYJyeGNvELF-9PkEJa_BfG-qBXxAYO0axt0dnyONbceZKx1SISk9hPpxYWZXVu49VWPXBtH03ms_zoerPChl1CAEJlFfbnmPN5s2gX738UF7LSXhk3zB1FKzGTTUwHcbQK2-8hI3VU3eBuY-sxsLTm7bkaHYLRFjNq11W1ZU4SNJOIAnVtNy0meDzZ5f0ynbPiL4hxO_jWzewvpBB7n8xnpjIyV0o4_ekVrhdJimq-46SguJuf2Zv6dyXv_99TQI_p326a7CslH86UL_YS04R39e1ibzIMVJvNv6OKtu_VIIX7GAOpnpQ7AFOkimgEsRUGCOkPR3GGq20aBM1ZDziK1ZhCvE-SJb_UPP4l0JJhWGIHHMAAcD0p8Zj-x7f2r-eWbW0zLbI4FP9ir-fO_RyygEmDfDyTWS2CnV_NRUpzhu7999a7l4s2D48wUK6Dtu83aFX6z3vYa7qr6F9evgXVp8smQZ-_oWtFMQ4ysrRNXqAu2xVgAYBCmMz4lGLauRcFnJb8zcucJKLkhgrAIR7the8hiENCIabNfm6xxTvn0oTSkJiFt8vfqr0RVRTy5-ojkDH1YhxSAack5Zrp-ZtbEH1i7tL6f2Fth_YiN8_hXE1YyKWHFM2pCJS80TglRnrwZVMge0bjbIaX1NqnmD3inSa5IxrYjmh1XNvPenmnKK2yQn8f_bTS3SvoKY-AEbwZPv3FZRcznrzaGzps-ZJ1ByVL9FqPoeKBc1EF9VheA8ZCHVRs-VXaRuyDUMbumcc7coeDItlaF_b7Zi6pRP13QCtYh_JWdsLqUNx9nNzPPiNXRYlZy0hldUruAtl1IXHGeyU6VyY3PETenw62146U26_m7qhipmv5b_lISzFPoXxkAb4QPmu5w6UoBXQB5f9hVs0KtwX5ZKy8g9t2ZLgO_XhlrzQ2wSvSpkxmZuLHTchbWvZgQHahmeGjh4rVqxkC18RxhfUAWWz9t0tUh0lxheswtY7uvlDokFvxxvf72lNj092oD8f-sQ7g0l6G47GT_uv8QhSJt8I6xSbRtozY25nQoU2gUZlC-rkZ3if_-ws_ZeNWO3tSrIp3bnrhTP-8w9qKEnDElO6yS3sLIMB4ftcACYbV8v5tq0EbKhi9MkOibJ-7iQ4EDJf9RZEHwJbuMBjWczcOAjvjANQzJUHjDV94rPOq-uik3AQRKc9emSn86bHEi9dmXU8JKKswDxctlfnBnkm9ZTkyBC8xzzg0CnF-7HIevNhzLqLXAvQGw5BIPnw6PpyHXLoPMsGMrLAaPIiOF7NAAcKl_v7AHW7hfZDfnxuFjeF6B9PPyB6zCHJp5Eu2rrRteXclcbJCAIkYJdKBdqSOSaGY9Xk15tcbNQJwWrPhV8E1TvcGa1M7W5musNGgSyvNud660S4nTY9p6Wgf1JNMsGTOqAAQCESfgbIURy-aIADg92N1APoX3q5O9zvqHqGSRbPvyusN04DZAHzhsSk0kRDC9qNYunSbaLDJ2i23zn2pQTMl4FrIdWXnwlBcVteiV3i3X19wdXHC_dubaEI3WQbWBMcwrf0HQn6bjMyJ6Y4cuLi3QiS7XD1k6cv7r16JT6jngUCgk0_SFnf7n2qh4fO-UyGswmBWY6V-AQbtRJl8XMM7gscwwLKKk0Xc2PVpwvDNCq1AKFpI2jOhOXyP7rKQdxxkDVDOcL9P20Tbz6ifj4jqa8SDfJQ9N5heX7BR_5ARd-sk3qrZtfzi66bKeHoHKiFpllwnmmrGLziXVB1-FtCOj7sEdSAAEaCvZmNO8Odez6GiVInS42FFRMkPtaHzJOK6P3VC9v64iiWHTI1Tcf-w5HUXJRvuv1W-oGUFWDYxlNfV7feBVMhkNHUdqTpAv4yMHGMcXW4I8UXAPRmSnQepJH_cva6-e70TWhtJAcCbcRJQyhxdF64FFf7nUtAA6OCEdV5JJTXX-DxBqsEegcLrLsJUSWjpAOrJlYRBW2La4ArL4vwNDW35Nw2LlHADfTnjm4Z-iPJ27PdBeMBmavCs_TE1sHWQfzSvIL90JOYCV8My6rYCFQxIFPyG1tgHnG0U_TN7QM33UOfht2EuS6uSkPbaTcz3O2QYtIGF9hSWoxo7h0AdJZO4e6bifJP1Q_HEG5l9TNTy-0VQ53PJmuu1lkRQK4lKsRS5ZpAiwZIbEFtojRRlfP7DEzQqfXKeJXIluV9kT25Jxj5ev3jG_ZJvBkUOPonZ1iYPH3mS83vjPwtY868VYxdcZhIjwBoqOT9tp-F2U7lD5BrGZmdABT90MKBUX6eNzs72J3HPNcZwGoxTeXPdn9L7U0hoJwlG--ArTyKcAK8WeDFODrJtwTsN8d-_vvrr4QPHUAhFKtzGtOj6A7-U7hZNged3crX7V6x0sM_WslqXri_UjjInt4iEotkV1HTSV_lHrwbpjCdADkME5UESwZMmH9HEel-fUqZPCqNdfk8LebY6fhVcozR4qK_6TEXAyMVaCdgYIlnYkVwlucv8ACvKQedEf5vfwT7lpTXsWAk-BrtLeVWJRtNkLRqJAH9_1Ph34qXeknBXENmGFIyU7s-FDKySElhMIiHynrmPAvD54kVBgL7OEjHHEp7ufNWtU1Tp0ukfhA9vhP72t-LPZBGdzRGhlTKCyt7J3Tu-UarGovxJnvEKNbJigsZ6GxQ7J_YYw2CgmaGtb-aYYYG3OTU3CZp8t7QrvOfedaaFVPwHB5-M82m4x0WRbgUlvbwLsVPa1bBNzr204I8fEtsik8DeGnqRhzrec8NqqdCX849ypT2V4rvJS-1uL-eoo4uSYwC_P1DC4U7Wk5fL7YOSnqMcEOaiakgGbG2hgDU0Lh15kZMj0DQ3wRo4bghIRrSir53-6C4A8l9a_T4nq_1ZERNTHlrW1Gz7Q_2RLhatsGoX2ARk4dkBICTsXI_-RMoDMx-AXSzEoCXe9vgcBhGlPH9QqqmgxWZwvlNFFqVYuGmMKyloFXJ8v-XcTIRHGqjC-UTcF6BwnUImDFWJV3pd1pla4S4FmKhiMWxCE43XrzSeigF1PvTm1qRe2zTHHVMtU2Dh_zGa7soQxCYcOISXNBy55epC-pXk2-AgkIsBg7LzNUO38vvGn-eKjgSraNYYSnKAuj_8aBU7X2fQQdGKdyEXWp0gpISN-C9IZoa75oPDTS5i2uwYu6egmDcz_x6MmqIvAcX5IC61h5252RnZ7Y_SDAWoWSSWqEI4NLAzpPnhTyDo1s6jBTWTQESOVrsqNQ1ANchhKCxpS3EvBrVXxtgVgs8Gwys0i1Tz67ah1btVaNENxP1ZUkQbnWoQeToHrEQQ-iZ8s348lI_qwXfCphnIfJwto8hk8c4jopDor0jK2ZBuTyxzRpOpVn8_DCaipCdJlpTFvHP9FpbhmvkVKitosUPY0jLI2L1ijacbISykqyvdPJeUY-3M6lKaioQxdfQ_NDQuF7Iox8gqsvSPRMyaKaXt1CtNWSZba8tM2jc5wpbAQC1RLN-ETEDyppczLuKcvXvVzbKY4MLeciFHkA-rFKK_yZ62MoQlwnDwmNIJMQ8evDz51Q4tNGUNBLoIEuUOOYK4p6hkEhqlqnzvI2TSF1Z3xnjbXhkqeOdZmSoqI3KLC-CTCGmhJnjW_Ia-1h0XfUgmIjTlfxhXkQXZzdS-A5wml0J9n9-KZ0v19pFSI4nuKQjPLsr4887Cf9LWltYuh0FRy-_tutIG145nSliRscc27gowITb92elYgLI0xrENQ8Be5N3IuQkOjx67IpnMVP54IzvaWS1LHYu5EAiyUa3efnHfQKcWY4_Go4ABRPu5ZoS3-Cie8uj8sc91YvYDSmP6oM9pLGGhiavRY1w5xeXQHxuDLxLDQ9OMe24OK0LXhD-TcBVOda0o6fYHcoUhw22HIUXmYk473Z9185Xsf33HTBSWtkkJT3rOT2gBBq_Cl3doI11KQRRSLnGk0ONCW91UQusEVffn7Wka8nvzmuBnK3llvHdsOfKpTc2KdtI4fwcYH-0ipNBCOvUBkqgT37T-znqYMz2PmrpipCYZ4z6xKbL7q97QuzRZgInsal-sp1a0qNTAe9hii8MdEba38wMgkceEMdds=",
+          "summary": []
+        },
+        {
+          "id": "ws_0073362e9b467501006b1af8df86d087d09404e0021f496f70",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "site:nhs.uk/services/service-directory \"City Opticians\" \"NHS sight tests\" Chancery Lane",
+              "site:nhs.uk/services/service-directory \"Eyes London\" Roman Road NHS sight tests",
+              "site:nhs.uk/services/service-directory \"The Sight Centre\" Deptford NHS sight tests"
+            ],
+            "query": "site:nhs.uk/services/service-directory \"City Opticians\" \"NHS sight tests\" Chancery Lane",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/city-opticians/N11004054"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/eyes-london/N11004759"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/city-opticians/N11004054?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/the-sight-centre/N11007870"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/the-sight-centre/N11007862"
+              },
+              {
+                "type": "url",
+                "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/community-eye-care-service"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/isightcornwall/N10999206"
+              },
+              {
+                "type": "url",
+                "url": "https://www.whittington.nhs.uk/document.ashx?id=494#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.royalfree.nhs.uk/patients-and-visitors/patient-information-leaflets/post-operative-care-for-eyelid-surgery/submit/43795"
+              },
+              {
+                "type": "url",
+                "url": "https://www.qvh.nhs.uk/wp-content/uploads/2022/08/Declarations-of-interest-2021-22.pdf#page=7"
+              },
+              {
+                "type": "url",
+                "url": "https://www.uhsussex.nhs.uk/services/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.esht.nhs.uk/wp-content/uploads/2024/03/Staff-Declarations-of-Interest.pdf#page=5"
+              },
+              {
+                "type": "url",
+                "url": "https://www.qvh.nhs.uk/wp-content/uploads/2017/09/DOI-published-register-2020-21-30-November-2020.pdf#page=3"
+              },
+              {
+                "type": "url",
+                "url": "https://notts.icb.nhs.uk/primary-care-strategy/"
+              },
+              {
+                "type": "url",
+                "url": "https://swlondon-healthiertogether.nhs.uk/resources/glossary-terms-and-abbreviations/support-if-youre-new-uk"
+              },
+              {
+                "type": "url",
+                "url": "https://www.qvh.nhs.uk/wp-content/uploads/2023/04/Declarations-of-interest-register-2022-23-Final.pdf#page=7"
+              },
+              {
+                "type": "url",
+                "url": "https://www.salisbury.nhs.uk/wards-departments/departments/radio-odstock/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/city-opticians/N11004054?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/eyes-london/N11004759?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/the-sight-centre/N11007870?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0073362e9b467501006b1af8e1d1b087d0aa5d13878f822142",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvjl2FVTPVYfeZkquYuepNkm5oI7KEz2wJvSi1keoMcTgSRr-LRh8cr3KteRa5iGtHrcGoPzcfyMu-9w3YK0Lq4jgFb3sgx8HNMh7952T0zLQjEtwuSuMemjDC5dp0DLLoccG-JdNXVta5zBhXDZH9EPohpr4FUIEHb1nIL9F_-TMM7tMI3aysHvA0-A6y4VWO0xAr816NVjanJjDfj4iSij6DCIf1Gu2UMP6ksaFxFom-DzAusro1y7c43swzEugduGtNwPQ_YjASazuf4IZ1f9KHLmHjV8PXhtPQ-UNGXRqC7v8GaEhER1BlreYBSeUgINNrzeZHmNFDEpOatFqr8BPUCBPJ4XEIbn7iuEad9zKn5dRKr3Pilqx10I9MinMMopv_O2fv7EOpeNjKFNwyDe7LKkdEYcOZwCzpu0eiDMnSQ4yEdFRVJcYJHKOBANKLsEAl72kZ0XL2U_xvdKqUqukd8Oq9GkTg-MyTzM9ATPMx6zT_8yUqfxh7jsYeDBq-wFehLKbOFeipzzo55CCCixe35azQH9Gt3oDGOHLBeIQ8KtXyFfO_g6iBpFMoUZp1rfnmbjMsiYJMq6txI35CCMWHxH6wiiA5BqSsq2KIfv-5PFg5XyuiY2g9I3UiqkCbXNWGTdL8tEyWthckmH2WQTEM05GzbEzWZBM4qi3l51mEXEQQELN0z-TtDJK6fuVPiZ0eORSyo0k_PAPIv9GM-aAWOXVr_5NFyp0fPISJWsKX1iIzNJy9dVd-wzVkyMxoIdDPQRyf2U8P5eKN0ZmKuOJ6sIojmmT8Ui_EixdzaBvcAvUNVEwHqKoFh9ilTyRm8LtXvkVxksUK-BBvNGZfXxvEy94jdVMwUyDwF3XdnA3elsgAOupqHOnZ4EuTaJirRuwPlf1gN-dFEgl5_GT1F2YXP6Ms7x1m74MGeUu0luXnRTYkpH1Leu6zm2ba_gi6NzZ6dfK5A0qdSeMu2CLkv8FvT-mjk3PzbcPVMsdSYKfbfKtE-wum6utdrofKpKz09cljfNQpOgIRf6-w2rDV_bLnitDdCD9entbbk3SmdLEkDUd78pR47O5oAPhT4akcI3CEYqPxQ3z-qzFWUG_lvY5c0AvXKP9_K529PhNmGybzHXqkWHJLVZYMmvZAADisXwTY1PGT6VMUu68L52dFevh89i0mmTk3p4SHqXe8f9M_3-y87j9HD8Nz6-kPUYSDSfffsC9fUjr8afmk0xalLp5X8TKYLXZ1qY-NkjPGpsvtIYYLsmYO-Uhr5iOBj47rwVgXDbprLMDvQ317l1EiHSKBVm3AD7mhR1LFVndaT8zjCQVinIjgb1Da7_vk6YRtbT4stvakVIUNlvibgTCZcqvAO-oxxJa3Z3crGSlOfSNmYyrAziRsB2SZAcHCgfeav_UWGmle9L42Nfdv8QQsNVdthj0q-bo-J81abYLV1kPwU55KudeXZ_pJ-kMATymAcInOyPdTNa4We_9YBy4em7txtCpSfZkPlemgi6CYTC9TiBAGXAvr0eBy1WPkM0jg1milD2cCJyhBE4pi8rl5IPnaOLRb-h7CGTCv87tQZS83ElHeHLe1VVMBAY71UpojObE2ORee5l3YQeWGHBAVVFie3aNCRof3n_2WhpFfcPNhQJoRGeBl3lfbA_weS-sg_67cGtCSUeryG7MrN-Ca1HHDXBxO_y-YM4uTdenjwyJB_5ezSlb90tkonrG7LgvsbqkEL8BIyLKh4mt3__se44cUWA18r3zp6y764ccE87jaPwzfvC-egFk8HMFDP5Mg9f9D-gVSSTebyjcYi0CSv6AMrGD8lM0Rqy_uSB9XmKVEFWPQ-WgTizgF6931nzzbdBYv9oFWJiX5W-zzBjHQCpW1LnyQ5zZfXgQYddDhjHMl01MzQ5nqF4TN_EDX5cRBeZ_09YRG0yGAKXyx48QEPy1qwAwN0rlxuhR5YEic5FG7wJ2u9x0k33glCB22xc-DWi8WHI-I7v9tCN6QOH5ajnFkWjUB6LNs1YdI5uiAUGm-XW3EdKCxJ9BrEesJk4ZOP-sTOHTMO9afadIE3ZxfA-IV6v_NJccikUvLyGjhiGNVnCQ3HIj-LchP2XtysueJCIw-fkQGqyGKPCYeU-B8eiWAqtRfGkIaH_VRC3ZHUtRnP1e36vWcuNOVyOvdTTiyThuuVNwKeVcWVYUkPOeiPpqTYbhvSj7r0nxDWR4qvZPKBOcRPRwC2ufTZPE90MMETyu5BYshuWg-nDSStjhG0zp8e65C9ca4vQzG4Q2zCCAnfFjzBE_6zIEwjTinF6f3kD_Y5iqV8xokD804RX-ZKkE1ZQvuuSYfb8tGN5VrYjiThWSG2qqzzYQKQX3uWGwAN21XK7hTVjGsGFtqc3VrTnsRuUdi7zevTqd0h2wUKl9i7Kl7rMG_rJ9d6pv8Va4bFJfjzBtsfG6rjqY1eiu4jXend4laJGYhpC8eZcVpKN6fnwnhe-0xLlmLlCDHg4ciK-E5iSWD3qB_pTBi8igdbNc7_CgSUgTp5gOlURn9wAIbhjhS9XjqcKN3sFIj58AUN6ZJsz6RsiOY5knBDFd59GNcuHXTWKRg9dkISGmEnxN2AzaNuStsDHACmJXI6wXv94yTzl8_3Y9NZb7yy90yGJAzvApKj4gsQx5WlSONscFlRfTUJ5xxvgFSBt_pMyc5V_QjCIyVLyDVa6rfutVjr7iBAe2VNjPRCvnotDZ8JwnKZAB6mgzTMNowqo1PCmTLJlnpN4AcoGbt4DJgyXr3LuK98ESw5kC5bdlwX2UMxeZHzl6XcQ-DUWh5ImLv-RfZZUOXxDM4PEbQ3QnSGVl7-7SWmvEIRguiiwp-e4Ys_K0xCjm8i3AHHp4kcpTHF2arfplAOmyV3iJ3J3kosTyXH2pdI7yiU7uh-HgOW9g5R4uc9GtYqyduP_gAPgjrKwi-FP0NiWVQ2wR7Qbo-0MSZYcLhGUtE9hAIkva3snggGJpBhKObLiNVFPrxZS4Wqbp9hCX5e6VwilQ6vJTZGBy5vBpS_Z6n310K8l2zKf_2fgUDz9euSAieIROkliRbppUJfCpCdQPq3BEep60aQKoOnohro1abwOWbv95ZfTXoTTaxwkwDNC2c6HOopt2p1AQUvNTJ4Mu5tUubF6b76iOz7SB6XuA5ZRbky8LlPWRI-bavmdiZl_OVPSb4OIIo8dBqchvHkkO9Z-sfmD3cGWe8r9mjBc25j0TiQofmDiy1GkDI8fATV9AwlJBrvKEXVKG6akpKN7xXGwfXuP0p8tEyg_8b3rmXsr7OUxYRQwOHtrqG-mYgELNNzasuEgU_DyAE-wNL75bu86nUgcSftsN-TSzODnr8jEDRx7VqYCD_aVpEkb_JjTjIBxsPAuoohJCiBgOJ3p8MBHUHkY8Jv_vhSjJvaQOHWe_iYFsgu9XCQKdCRjzzAKWbw_ZqVA79XmmaaB2M6YVu3TVPHcB92QCKdPfw8vKKrhS1dk2TCDjHUFevfCI-bXpSJ0pBYsBe_qbeqhwVtmdTSR9WqsADTsdqqQctlEcCblg2iOUlYZwcAXoumRc4DfjDcjQSbw1fpb2nbuWvtVzp8J7PtIUwtUKnstmOrOYkVqGdhG7pvQjIgkaWjjwwqJqKke7aUO96rhY4phF-0-ftY79jiW8SCdYPx0mDSdgl7stycm0rk4T27W6Hnaw6fhS5LOox6FaJEi28o_C4wqcqZsmAK8rHZb_96aMCHhjgUpF6vFvqNlmCnNkKakBPVu5WJthqn97sPE_Oewoiz60L7mWMmKdwHcDqAdtRZCa-Gd05ntW42EGLf2i4BH2aWE1OyCKbqkEsFv4gfeXvY7oiX-XuxnsMTzi9CV-DDeH1XvrbUI4VFCQCNVh7EscUIcz81BytRotG40d9mj4LQKPFBBQL00_QEQX3aJPvZxyQMBEv0tpLde-Y_HxH5XPZtU6Q91zb-Moy4XS4EpqCsnaYyhfY5mDnBkxvERSivk1mYgYyS11YOV44ziOKkce763izOROOhpZ_A_Mme3652vf8wE42dBS-M1Ff26qLGaF5hUYtapc0OHJh2yTN9_6JNdFSv-fkUw9j4QF6SKHrA4vcNn4ogODiMKAqResoWMzClHKSshtzv4NSbwUABxRq0c1G0Mm4YoFW3xQvWT9iofInta1N539JWh3x5ziCkkOg71GAiSrUFEhPKI8zZcg9taUJo9r6JHQ6lrJzkEXxkO_PMn3PORE-7hq3iIvVPP8DSGNY06GjpnO15pefvP1TVnR08L0QvuCFvqpl0HbTKxBD5IfeESrdXQGX7FR0f58QCAKj9E9oPvKUsaQgeCSIOneiDEJLzXmBRdiuNUzXRNMG1V8TAIivHxKmIZqGuNbK2jxHbCKFNYiJZa3K3b7wNFVq6-2x81TY0F75W47T3l9kTD-OtZWxlDXlrob4D0MpCdclijQ7p4mbJTdy8Yo3i0NuI0Mlkwfl_39DtjnoUiZ1kKqCpQ4jN6hesDdxSvf5B2mKC5shn0cUns9UyNEmG48euF7Ax2MnCdzzrTQyEN4bm2vs24d-gOI0L7adRw9bO2-qgD-rk9uItFTOxLgJiHbggB2bC5pOxhQUHp4jZpNhG417nK1uRBKRI1xsUislc7wP1hvZXBLoSGGG-a2XIWU7u_cDjunxmO00siZxQdeaiVCV3JUFrU8T40tRHJqol10yzSM77BNQtefUs4Kf-8NdsxTilja5IuaL9HZ0U6RjRtxrC9xjnYJgSqYhoXKsAL1itzHy99hvwX-eQYMQ7IpK8m3BfJkqQXgCvvKlMK9EjdcTY8D-QO9C6iRMz4TrSXv_RiYnsivZ_atIk=",
+          "summary": []
+        },
+        {
+          "id": "msg_0073362e9b467501006b1af8e287dc87d0b1515d47a540de60",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 351,
+                  "start_index": 251,
+                  "title": "Overview - City Opticians - NHS",
+                  "url": "https://www.nhs.uk/services/service-directory/city-opticians/N11004054?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 511,
+                  "start_index": 414,
+                  "title": "Overview - Eyes London - NHS",
+                  "url": "https://www.nhs.uk/services/service-directory/eyes-london/N11004759?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 685,
+                  "start_index": 583,
+                  "title": "Overview - The Sight Centre - NHS",
+                  "url": "https://www.nhs.uk/services/service-directory/the-sight-centre/N11007870?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "I’d pick **the nearest one that can confirm an NHS appointment soonest**—the listings show all three offer NHS sight tests, but don’t give enough information to rank their quality.\n\n- **Central London:** City Opticians, Chancery Lane — 020 7405 4875. ([nhs.uk](https://www.nhs.uk/services/service-directory/city-opticians/N11004054?utm_source=openai))  \n- **East London:** Eyes London, Roman Road — 020 8980 3872. ([nhs.uk](https://www.nhs.uk/services/service-directory/eyes-london/N11004759?utm_source=openai))  \n- **South-east London:** The Sight Centre, Deptford — 020 8691 5500. ([nhs.uk](https://www.nhs.uk/services/service-directory/the-sight-centre/N11007870?utm_source=openai))  \n\nWhen you call, ask: **“Do you have an NHS sight-test appointment, and what should I bring to prove I’m eligible?”** If you tell me your area or postcode, I can suggest which is most convenient."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0073362e9b467501006b1af8cbc30087d08b838e6bff207770",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 29231,
+        "input_tokens_details": {
+          "cache_write_tokens": 18312,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 18312
+          },
+          "cached_tokens": 4468
+        },
+        "output_tokens": 627,
+        "output_tokens_details": {
+          "reasoning_tokens": 424
+        },
+        "total_tokens": 29858
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "I’d pick **the nearest one that can confirm an NHS appointment soonest**—the listings show all three offer NHS sight tests, but don’t give enough information to rank their quality.\n\n- **Central London:** City Opticians, Chancery Lane — 020 7405 4875. ([nhs.uk](https://www.nhs.uk/services/service-directory/city-opticians/N11004054?utm_source=openai))  \n- **East London:** Eyes London, Roman Road — 020 8980 3872. ([nhs.uk](https://www.nhs.uk/services/service-directory/eyes-london/N11004759?utm_source=openai))  \n- **South-east London:** The Sight Centre, Deptford — 020 8691 5500. ([nhs.uk](https://www.nhs.uk/services/service-directory/the-sight-centre/N11007870?utm_source=openai))  \n\nWhen you call, ask: **“Do you have an NHS sight-test appointment, and what should I bring to prove I’m eligible?”** If you tell me your area or postcode, I can suggest which is most convenient."
+    }
+  }
+}

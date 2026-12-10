@@ -1,0 +1,89 @@
+{
+  "answerId": "eye-test-sunday--chatgpt--run1",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:46+00:00",
+  "usage": {
+    "inputTokens": 1695,
+    "outputTokens": 489,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.00828,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": false,
+      "brandNamedAi": false,
+      "brandCitedCode": false,
+      "needsHandCheck": false,
+      "businesses": [
+        "Boots Opticians, Sedley Place, Oxford Street",
+        "Boots Opticians, Wigmore Street",
+        "Camden Opticians",
+        "Vision Express, Canary Wharf"
+      ],
+      "bookabilityFromUrls": 0,
+      "claims": [
+        {
+          "text": "Sundays 12–6pm",
+          "kind": "hours",
+          "business": "Boots Opticians, Sedley Place, Oxford Street",
+          "aboutBrand": false
+        },
+        {
+          "text": "eye tests can be booked through its store page",
+          "kind": "service",
+          "business": "Boots Opticians, Sedley Place, Oxford Street",
+          "aboutBrand": false
+        },
+        {
+          "text": "Sundays 11am–5pm",
+          "kind": "hours",
+          "business": "Boots Opticians, Wigmore Street",
+          "aboutBrand": false
+        },
+        {
+          "text": "book an eye test via the store page",
+          "kind": "service",
+          "business": "Boots Opticians, Wigmore Street",
+          "aboutBrand": false
+        },
+        {
+          "text": "Sundays 10am–4pm",
+          "kind": "hours",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "call 020 7383 3838 to arrange a test",
+          "kind": "service",
+          "business": "Camden Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Sundays 12–6pm",
+          "kind": "hours",
+          "business": "Vision Express, Canary Wharf",
+          "aboutBrand": false
+        },
+        {
+          "text": "appointments can be booked online",
+          "kind": "service",
+          "business": "Vision Express, Canary Wharf",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Camden Opticians",
+      "pickIsBrand": false,
+      "reasons": [
+        "opens at 10am on Sundays, earlier than the central Boots options",
+        "can book online or by calling",
+        "offers NHS sight tests if eligible"
+      ]
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "answerId": "contact-lens-check--gemini--run3",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:15+00:00",
+  "usage": {
+    "inputTokens": 3403,
+    "outputTokens": 2603,
+    "reasoningTokens": 1141,
+    "searchCalls": 0,
+    "costUsd": 0.032836,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Vision Express",
+        "Lenstore",
+        "David Clulow",
+        "John Lewis",
+        "Boots Opticians",
+        "Asda Opticians",
+        "CitySight (City St George's, University of London)",
+        "OPTIX Opticians",
+        "Whitby & Co.",
+        "Eye Contact Opticians",
+        "Moorfields Private",
+        "Zacks Eye Clinic",
+        "Barnard Levit Optometrists",
+        "Moorfields Eye Hospital"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Standalone contact lens check-ups typically cost up to £30 (varies slightly by store), or are included free if you subscribe to their monthly lens plan.",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "A standalone check-up is £35. It is free if you are on their Complete Contact Care subscription, and existing Lenstore customers can also book a free eye test and contact lens check-up at Vision Express.",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers a 30-minute contact lens check-up for £30, or free for their \"Contacts by Mail\" customers.",
+          "kind": "price",
+          "business": "David Clulow",
+          "aboutBrand": false
+        },
+        {
+          "text": "Standalone contact lens check-ups are around £50, or free if you are on the Boots Contact Lens Reward Plan.",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Provides one free contact lens aftercare appointment within 12 months if you purchase your lenses from them.",
+          "kind": "price",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Offers free contact lens aftercare and assessments performed by final-year optometry students under the close supervision of registered optometrists.",
+          "kind": "service",
+          "business": "CitySight (City St George's, University of London)",
+          "aboutBrand": false
+        },
+        {
+          "text": "Appointments are available Monday–Friday (9am–5pm) during academic term time (roughly October to April).",
+          "kind": "hours",
+          "business": "CitySight (City St George's, University of London)",
+          "aboutBrand": false
+        },
+        {
+          "text": "independent practices—such as OPTIX Opticians (The City), Whitby & Co. (Fleet Street), or Eye Contact Opticians (Liverpool Street/Moorgate)—offer routine aftercare appointments.",
+          "kind": "service",
+          "business": "OPTIX Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "independent practices—such as OPTIX Opticians (The City), Whitby & Co. (Fleet Street), or Eye Contact Opticians (Liverpool Street/Moorgate)—offer routine aftercare appointments.",
+          "kind": "service",
+          "business": "Whitby & Co.",
+          "aboutBrand": false
+        },
+        {
+          "text": "independent practices—such as OPTIX Opticians (The City), Whitby & Co. (Fleet Street), or Eye Contact Opticians (Liverpool Street/Moorgate)—offer routine aftercare appointments.",
+          "kind": "service",
+          "business": "Eye Contact Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Clinics like Moorfields Private (City Road, EC1V), Zacks Eye Clinic (Central London), and Barnard Levit Optometrists (Golders Green, NW11) specialise in complex fits.",
+          "kind": "service",
+          "business": "Moorfields Private",
+          "aboutBrand": false
+        },
+        {
+          "text": "Clinics like Moorfields Private (City Road, EC1V), Zacks Eye Clinic (Central London), and Barnard Levit Optometrists (Golders Green, NW11) specialise in complex fits.",
+          "kind": "service",
+          "business": "Zacks Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Clinics like Moorfields Private (City Road, EC1V), Zacks Eye Clinic (Central London), and Barnard Levit Optometrists (Golders Green, NW11) specialise in complex fits.",
+          "kind": "service",
+          "business": "Barnard Levit Optometrists",
+          "aboutBrand": false
+        },
+        {
+          "text": "The NHS contact lens clinic at Moorfields Eye Hospital only treats patients with a medical need and requires a GP or ophthalmologist referral.",
+          "kind": "service",
+          "business": "Moorfields Eye Hospital",
+          "aboutBrand": false
+        },
+        {
+          "text": "a sight test typically adds £24–£45 unless you qualify for a free NHS test",
+          "kind": "price",
+          "business": "none",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "cheapest and most convenient high-street option for a straightforward check-up",
+        "no need to sign up for a plan",
+        "standalone contact lens checks up to £30",
+        "don't have to buy your lenses from them",
+        "branches across almost every London neighbourhood, easy to book at short notice"
+      ]
+    }
+  }
+}

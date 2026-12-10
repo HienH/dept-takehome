@@ -1,0 +1,360 @@
+{
+  "answerId": "contact-lens-check--chatgpt--run1",
+  "questionId": "contact-lens-check",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:06:35+00:00",
+  "prompt": "I wear contact lenses and need a check-up. Where can I book a contact lens check in London?",
+  "attempts": 1,
+  "reply": {
+    "text": "You can book a **contact lens check/aftercare appointment** at several London opticians:\n\n- **Boots Opticians** — book a Contact Lens Check online; choose a combined eye test and lens check if you need both. ([bootsopticians.com](https://www.bootsopticians.com/eye-tests/?utm_source=openai))\n- **Specsavers** — book a contact lens aftercare check at a local branch. The fee is up to £30, depending on the store; you don’t need to have bought your lenses there. ([specsavers.co.uk](https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai))\n- **Vision Express** — book online at a London store or call the branch. Its site lists the check-up at £35; bring your contact lenses to the appointment. ([visionexpress.com](https://www.visionexpress.com/customer-services/contact-lenses-frequently-asked-questions?utm_source=openai))\n\nWhen booking, select **“contact lens check”** or **“aftercare”** rather than a standard eye test. If you tell me your London area or postcode, I can help narrow it down to nearby branches.",
+    "citations": [
+      {
+        "url": "https://www.bootsopticians.com/eye-tests/?utm_source=openai",
+        "domain": "bootsopticians.com",
+        "title": "Eye Tests | Book an Eye Test Online | Boots Opticians",
+        "resolved": true
+      },
+      {
+        "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Your contact lens store visit | Specsavers UK",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/customer-services/contact-lenses-frequently-asked-questions?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Contact lenses FAQ's | Vision Express",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "London book contact lens check appointment official Specsavers contact lens aftercare",
+      "London contact lens check book online official Boots Opticians",
+      "London contact lens check appointment official Vision Express"
+    ],
+    "usage": {
+      "inputTokens": 12930,
+      "outputTokens": 506,
+      "reasoningTokens": 259,
+      "searchCalls": 1,
+      "costUsd": 0.011157735,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0905c15b8dc6d836006b1af8347b1887d0bc5997d60afebe89"
+    },
+    "raw": {
+      "id": "resp_0905c15b8dc6d836006b1af8347b1887d0bc5997d60afebe89",
+      "object": "response",
+      "created_at": 1796929588,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929594,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0905c15b8dc6d836006b1af8353d8087d08b31d119e79f9faf",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvg7iOEDV3Q9qyXdrWQUxnvgqLNa6bf4CE4wmf_zn9ebanHXBQFp3DEVgIrBJw4GJ17CUoeSwk2majOqmdmSUaDwyvPmUxWSF8xzY8BuyiqihNXzZCgRjLwblJFmf5MKnGV_EhiDWBrDlH4o1mJ9GDmo25XIDX-J9NEyjLhUAzCSzz-DejC_ehCOeqXx0Gtg-30ygcIy3J6Xaq8xPWOWKCfjLcXL8LJ7F2_ICChDn8RiR9xrDk0NRAYT7b3phIsRMU15t8pfuHT015jNDl1MzO-szN-VsgIwCHrsZgPnM_NIhbm9qhjaiw06Y_zvOX-x9dbcHfZ4DMH2jzR2QIH5TWZIDRCuRiaRxqJF47-QdjULw-ezTI47my55-65vmCFZS3GPwySu29EL2NmWw339NZeGlwRqyST43ZwKqWFHDOX4H8VqVqUYvEQTzBh5Lyh7su-e5NkUpHRZRGtOyljM4wR_qbKPCLF_JCluBqL7Ac4D1O4Cx7gvD266FlXklnQ1gyNjSQvVE9TYMJ88CioL96o_WJLQtolNlHbTW-g0bZgdAS-IskUOKnecWjqCPVsYLZTGL7jaQCW4anzPkmCpauKKD1EEG0dFZJO8AOm_daaRgThZzn4Me1cr8601D0ejrrNfyDelwn9YoXyLaW6XvHMhMkwp8fMtkMW4d46aqu3-gI6S1LJy9wIey8DpRU4lbnHCzn_9jzkUtPWOQnvk5uPmjhVpJBy1i637pdqqp27z-ZnC4C-Qmzrt3MYawkcmyvtvJHJRV6DKWIwzgPeInBgYiG6PfD_5YCXIcNXTtO3a3iXtMhD5IV1cpMkdlOjkiuL78FULvNf5TsVui6TZC_OMkXQ5j-wtbzpFap3QLY-0D2trY-rb3IcKULvEk8JbR4HQcXzKnZtSzEJnQ-xH3IiPREIFCBFxb4v3cUYpTE13VePharYnDcqxQu184IluB1Lmgsohhuu00vIkwqSdsatW1JFyURDq2UmkuucKxxJM7KAca1CvMr8jMnTq74dv9kvRssfjfgDzsLo81HYMe6cEcVqt1Am--0oH0FiToJ4ybtjvzdPnzh66K3LovMaL1L21Sw6nPYp8kLxMEjEojYkygEWvjCFEwm7W3rcHgdmcBX-9_n2aTNnO1fDyXNSEngaMBOMtFMTy3oYUXcWgoLCU0vHfPQ1pfWGKuaPrPuCtmLTjQhPZQGx4n21ae2qBtMtV8c3JVr73azckcYjAzcWMHUnrULiZC_dgJMqBKuGkNZ-A6aR6P2JKwiSdXHWBoAVgvHYTLtHfyKrHou5zLcu8DPwM84jPQPInXEwsTJPhTgF8RGMDsVCRdFzhgwW61E4RM83E_pXXPPGU6EbxRVaOh6apk5qsRqUTTjvIKUrhz0YrCz0Pj90_0CYmLQIehrw1CSsGWOTFP3CiQYP2dDt126smYCJodtT2PMGlNp5M8kuNafDMJMzOXtaJ1YVQK8dc-b5I3LK0IKlu_hf1Pc9AdywNOQ9JkCuDJwA1j3buFqXP2QsMaQOaVINbfJ6RY0oTQhF1tmwH337JrO9tD4f1h42TUrhAitwBDkPVsd5dutOEIeBbR4Ya12OghIyQTlfqfhwCN7eYJYLM0HYhwrefHi6tsWxUvCs-JfKR01Eb4ovldAsOD78snerg2gZ8Q15iV6xLySdC0xghCBBwb_jbRvBa6VUPnezM4Ql1Lex8tOJ2l-szoM4UigoXMRMwwjEBu9fXVvYg8mu9d_NrS76g5-AuKM_AhpmuDKoXTt6lAthKteDgUdKzZK0kvRZzRsH1KT-1uaFuWt_YjC1IEUiNCbmEmGkw4pnYw2gv_ITbwRsBtC5ST91AOrbySPXV5kL8E-A6tnCCq6dWoadg-upOdJKQEXQO0tQWrYOB9Igl0sNDvgcgQsttk8orW9948qYMfiOiwgUnKyv4OME6HcyhdCi4etN67D2KP1m3Eb0IZNBR2DXLgvcmZe-Ki-H97wK0POtKnN_ZjE_ycWlorMAyrKJ9-dfTy-5ZoDscXKu_rbJIvPDqKNbuxio7Phuz41mlJ47nIzjbnzPJLLk80CrppQmphP2uQ3kftlZsENZ-S5DtP1XuSxzhYXODkOJiGHjschAZQYAWRs0U_e7v3kWrUU7AlXP-9kgtjNI_8eWuUWVh-xJVBUM7k5UTLJCcZljfiuv2jtTkWapKWKbZIJ4Ej7lwf15hGP40Ar_ER7FoUt2y8auY-f-AC1POGyCBRiNo2vJreaT1gRSv4Gn3pTM34CDWRzi7GUYHHyD0yfCzGevX0l-EMjeeirPMGBdpUVSZq8UFgi_kCo74XY7JXtzOZkq6O9wpfh6lFcHJd-JROyF0GzhweXvUdIoCp3c782P_2F-WefEAFIXaVcNNUVJxt6nsPpQwbc1kiuexs1KIM7tz5yluPbLv0UkxM-00S2mcw0nz6lKoGOE-8eESNnEmO5CN9Z0SJqMoyiLT8NHWyDt4VDN2yhiHZhgdgqkX-r24GIWPODi-kuUSq_lao_KaIOwyS_og_CEeU8zZNvbYoWBueTLV8rqGq6kg83YUqoEUz5J1_dxTVwkdD7MK2g8MMnv6o1CC9KZgMC6NstZ1fujropXlDRKJIIwNvCSltzjkb7J6XPoYmzhWb25uCsAgx7huMfwISp4Iv000kBEsoSk9t7FOEGKnz5IXFdYLC8W1DqHlBiEeycJAKJEIo45Efnh2A7ouiztj9xy7jTytgeEYu2FmAbUwsFz22AtQKMUCNqVXe_LWZE9lHKbc9zYhu-DOfhxbYObVgxRVBlci_LnT1wb8hknR9tSQ-omSqXYw4cgNQRi7AhSWkFKHcYXfmQM0S96I-nxEMi7XQ2jUkdA0I_7QPcP5TRLG8Vm420eglHE-jTpAJ7_sy9IE3AVyqgYuEW1_jbfU7-098-WsOatrsPNll8iNB9LDHbuyDFPiid-tp0aZvoPGemGmOOJMxLHp5zZ3V_b86iVqnR2YnbgkuJG_UElM-0hc8hP9FI1tbK7MyCOJymUKXu8y2Oi3HUSJS0iRGcBICr2NDRJF592JQ21F9pahzWksEmBiO_MQIYFtGC97XcyeYiMw9KaHRcBT-rvk98v45NJFJgMhc1h2j0kQcce4iRFQ7uYd3f4XiMbYO7m7o6fQJ1-q-6bqV_ZLswEYsaWS3Wk91Nd5234RnT2RKWP2aJoJ418j03I5lB_WBpwoZxuwFkI9H2FsHKsIHFWGhl9-9xT47HB_AnnfdMiesEoooX2FUanVtY9nRkYZhTC8iNVU0Pq5Altp2ybYxqk7SpHfkqrmD9YUQUhCJoVBrb33a7TEpewBIBgs7rBBkohp01qKe6t86bAjXArC4FTek1kTkOeLEXo8Ua2lvqToSkdKYu_p7fCD0S69LetZkcLNn0AKYm5SDSnBCx8LctKnHOM7FlqNC8mmYlM=",
+          "summary": []
+        },
+        {
+          "id": "ws_0905c15b8dc6d836006b1af835e65487d09a2dd576d16f4747",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "London book contact lens check appointment official Specsavers contact lens aftercare",
+              "London contact lens check book online official Boots Opticians",
+              "London contact lens check appointment official Vision Express"
+            ],
+            "query": "London book contact lens check appointment official Specsavers contact lens aftercare",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/contact-lenses/check-up"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/customer-services/contact-lenses-frequently-asked-questions"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/contact-lenses"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/contact-lenses/in-store/faqs"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/help/contact-us/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/contact-lens-free-trial/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/contact-lens-check-up/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/book/brixton"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/help/faqs/"
+              },
+              {
+                "type": "url",
+                "url": "https://nexushealthgroup.nhs.uk/images/MECS-Minor-Eye-Conditions-Scheme-Southwark.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=zat72pq3Czc"
+              },
+              {
+                "type": "url",
+                "url": "https://agilio-prod.altis.cloud/uploads/sites/1698/2024/03/Minor-Eye-Self-Referral-MECS-Leaflet.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/LLRq8BtJ_UXjvzR-JZeUbjJCHv5L5VQJQpBZXxk-r_I/application-pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAWRGBDBV3AXFMN4MW%2F20261126%2Feu-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261126T101159Z&X-Amz-Expires=60&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPH%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMiJHMEUCIGchP1wOhj9CFgdzHvGfUKpZ9Po4%2B7jljgS%2BDVonWFQnAiEAm6uT3%2FOGsTArOCzqCVjSv1i%2B7J42FcyF9wH59GDl%2BtoqigQIuf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAFGgw0NDkyMjkwMzI4MjIiDLatu0q2RAvQfsOoiSreAxbzZ63H3SoOYuTMWj8FbGZMfh8w9l%2F3TdWujoWk6JTWihH1AtDbzlOL240bNK0sz7AIrivQMBQjxj6QKQSNuFfizkY0SL9PeEu19UtNnNZuoJMeGA8h93uNnSD2WSKWAtcyGEaCnyk8rfuiyD%2BFUynRdhs8LyN0Jww6QLc2FpgN182DH8byUCsk0aewvPJFdbiLklAw7DPLe3KPwUvzbCpNyebT9JmY2N7bp9z1NCwVinGUu3B7fCtUQtzRrKnzcfXyehAMjQP1ZMD3GASD6wqIt7h2yos2GYwxyJ3l%2BxXzNrH2GIhE1yolMPldr%2B%2FvoRZ4QmlOCz8EPd6joVOqInRvK9xzCeFbtqzcsnJX%2BMZplh0xZ87CfqNDMjcsI8OXfnybCotYwKOyNup0VLP5UTSj5y9Aya1BURcynhGmFcVnG7O85qEaiD2gnBSlD0e1jjV6CosHXAzhqwXyqQpTC1C5M%2FCGYj2QGkxF1bLR7oo72gFc0zaW7PtxXq2nQpH4f4qHgs8B6wHbaT21AX7J0zZSh2Hxy7TtS5iSLEscaiw14LEwEfu0SY7NrhC%2B%2F9lTzI4%2F%2BwS7c3X22d3iWxa%2FrMgcvLSmnA28%2F9RzrhA28nOYf98LkYiKmcIB7fSTCd8w19af2AY6pQELik%2BVscKsN7RcQ%2FHs0g2o8nq1q8or8EYiA4qfnAKHnIpQeJybfSveVZCqmz%2BxhQ6uImhaBNZYx%2FqGkRBxds9IxchNfVxFf6DCrh7CruJg8i7cjzLuE8zK1zRvMiI7cLOj8LZYPpWbaP0rDcQNQe4oFcT3eLIchEBie1zD2ZQmoQ5LDEtnt%2Fef5R6pr9DlhpHbXlfECRCQS7hjfs4siK1I%2BNPl8hs%3D&X-Amz-Signature=32600dd8ebc9e67388af5f14d984f007a0aa1d5af382b990d2eaac8d9b6ddd88&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22companies_house_document.pdf%22#page=4"
+              },
+              {
+                "type": "url",
+                "url": "https://www.loc-online.co.uk/nelondon-loc/wp-content/uploads/sites/17/2024/08/PRJ2014-ITT-Document-2_Service-Specification.pdf#page=27"
+              },
+              {
+                "type": "url",
+                "url": "https://moorfields.nhs.uk/mediaLocal/gwsoyypy/contact-lens-faqs_1.pdf#page=3"
+              },
+              {
+                "type": "url",
+                "url": "https://moorfields.nhs.uk/mediaLocal/gwsoyypy/contact-lens-faqs_1.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=og_PhUICO60"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_KieranNanaPinkSEO/comments/zevygn"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/MovingToTheUK/comments/1y7sfhf/how_do_you_buy_contact_lenses/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/16r31ck/how_much_do_you_pay_for_contact_lenses/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/qoqmx3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/uzjqso"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1eqd4tb"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1f9gfm9"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/CasualUK/comments/pke2v2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1acdl2k/just_visited_vision_express_and_got_told_my/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/customer-services/contact-lenses-frequently-asked-questions?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0905c15b8dc6d836006b1af838500887d0a67a68820f8407e5",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvg7ffbT6oxpbrsu1r1v5Pns1IewULklEKG5QHMosSgm-opH9HvoxUuNLBJ6y785XU8azTRqiVRDOiFts_1Ktd82hsyPrVTZEjdyMer4d0bIAhu75xblyswW6P8Q1jJC0-KUT53f2tgO4y-EVmzQy_jPak7rsaK4ZZadml9GTqXmGbAvXwwLol7FyXairfbwDBpg7Il8VNzEZzpzm2fPM5rh43MsMci-7YeiXcObYYrfdeGfTZiptBgsq5tD1wyHk3I2UCD4d7q3vGxUfLJIpfRuZbiBXKLbcKdH8X1pBBbd_1ki22Yuy74OLAjX0pORawqxqv5QWomcYA0BaYdl8tx_5pEsS4hI-S2eG_chHXl-2HhFXftUTI-PC66bYrudQMtWaAppVvFfiogEwt1Y8A80VuL3Fum0Z3BdojQhfXeYE93fxUXASIROSLJxdp00fmEyn6DAjDYfV6U_9L3YoSCHldQZfobBotHaGExUh31aah4rw4msR6kvvrpPcqkrywUVRRwMeXqAlQVMJa0ZNJ47-tPqbTEGCRv45fdIq0js7NMXXYXv87qQ6FRIv7Sy9_5yCiZnSb6cy2GbgZ3rrjmBPjZd9u8auEC9WXQzm3QttvVQb9mIMGROL8HmIxmkQt-8rbOrHfV6FAuDfgdaS23LU881AuC4L7jWhgKPi5ehYZQkDBYQhStLIcDkEofPNZbzuD7qLyLR656M9wxqh883GcVBjHgVjwZPTEGkZ7rhHsfXclO0Fq3Asf3bcIkNUVTYXV_WD8k-NuxTEoYEL2HTTRc5al12Qvx60xr0_BNaJiGfq5L_df-d34A8lUh07oYdAr1wK3sfoNxaE2UJVjcqv5_ve_KVc1wEleRpnt9d81jVpNTFJJqOT_hC9oCuCIrgGjyWpIU1BayhYwiBoIMhna5ucmpdxx3bHTR3Stx_VotlNBEkZSgKOB1TLj6wspkmX-T78I4N40Oog5mjK91M8Kjg-a9Ib9CTIv8RYlRQGqWgy1JmEufeZ9k-cPKKN0Wdk7KY6NaBSTuASsgxvjFyBhqcE1V1AmxEja_GJAKMLFzhGJWLefnOlqsDSz_4T2d8GikAXdypHIr8Tth6ysVxHiWIUmaaLZI7VzedxW_0_kGHtwhcfayNadJEq1Z44JB1i5ezY-mKfUru1aTcxy5z5_WSCgy0zl9ogJcljjdlliUFD72PGKGWvQeCCgJW3qVIFwiy0Z4llNcPuv1htLl-PF3IIrd_ajsd4ZZaTt6SkRgdJrkx-LCeATVokC-dkQQoyEBk2gsIQ7dLPSJnSFxZLAfNerIq1TvXKo4eMqagJYXxETJH8WatCrg-r0lGO6UmzxNR2fT8Z0_nbC96i0AkxWmIS-xkTaNcEZFvIRTVArkA-F7Obk4DZ2uPcp0UbrXCWWj5Wjba3Mhu7mfft3qoEnK686zgBH4PQcKOJGLcD3WQIlh2a8g_L_685-X9678FWBnwP0EwEgzgAreB3Ncel8tSOban791BM6zKK5mEKBybUPJ0ssF1VShsw7HINQh53yb074ajPPpIRE7BeAE9liAk7pefRyCcGblM3We6j2ZPRIgDEQUI4SZredn9Nbahf8UVbgHL-3B7gbFuhPsbi3uYuwu3dO6Oeo-Fs_Qwn8qNXw-p246MgfRZzVmiJOl_QeOxLMXbpghhQGgJdTvWXIRlwHgVVnsAam9D3dTsLO7dt9SWOWzkYChzliMIi6ECxUiXmxzJnEOk_5bAfeeOv855XVUfYWu76l0ctzXPm1_Htkq0j_eBdoqdsHatMzTID9zds0jms_E2UcR6OF2iD_V8g3vsHMXhczow5Q_Xd-Tijtvzx7eJpWNguX4sSJD2NDOALPV9nXDRLu5MnTqbus77UDM3YNPlCTjCAaMF_-a156B4hRIeAu7OigtIfEoFifXWOGKMqHdeynoQTZQ8lcFyB48jGts7jkXQ1UoswtBYFyo0v3fShIRG9d5TTMVqkkxa9JkOChvn7_rJsTdm5pvi99qzG9N1YRwdYr1ZEYwb7iK6oym66yDHGBmCNDFyr4lkPjwCwF32OI8rQGx3p91MAhEN0WHBVoA2OlvtVLXDZGk-srn4dMqxmLnSBHUqYIU8Ob_kuDOWBAU_ewmYYo5e5x5MIRrHtD_vYRCC_tw2SFl00LnAwNktH7kP4-0jpd20Y30lSs2tgLKqIk4oxuhqBqkdXYbiM1vEIfLosf0C69wBZuBxqKwDv3tsUt6c9j2k9xuPB-VinHbGuKNV1F_vIUKAREirYlFx8XL8oZ2CUZl-vATHMjgSqFs3Vl1_sqIKP96occ-KHRqlm38JEMFda7uVlupZZn_c8ENoZnKG86fB91jOm-Lr2RZ8Z86nRuUrjHVvOfvTQFbC3MaqdwtNvt8T_eO7s0hOfINUHUvtcT3YIcxCRAYCJeMVO4Rrh6aHaUWwZA3DO7KcPtl56hi8LzvJH79nQ7PClbr-TT1hNLXW1ugu263RdsSSC-YT6kWIcX_X2bbpB-tZQp0nIr7dLl3vecc8PBOIisw5AnMGdDbymcwCEkTYzUmDsyKlzabCb3gKwLfTLy6zkjZe3yR2SlU8Q6g8aTpI_AYi9qc0GrMzNetI1gn9Qod2JQoieyJb6HKG6Ocx9cJ15eE77S7hJFlGkq2HmDhVqjIHiIjt6qbvSa3HD29U-Jn7qYVzEJScyCPSNxvXd9OP3vu3qoe2OmgNHQGCuUUAVXLuRNwsYLTtvm_zd_qWByY-e56hNfCDnPi8c7FTWLFOZkSRvykYmZb6ZzagZSllzzH_TvT4_ahQSWRvvM5hxoHc_6306rRuL9U84VLVo61IS-A3-XLqoz9AF_ZABxiAH8UeOCP1sSDKq2pKuDCoKkz8sRlX60QhuR4-asAg5QhOzTPWUslmdZzsHrdBAKXgEQHJ8uGZen33ObFgjRM5a2oFo68AiJma-UscVGPpLCSyROOlkAF2RfG90PiVrUYK2cKEtw4wQ1ZBTqMSGTJsIMmP6-2n8plPgsxpPRnAHvQ_eSVdbOx69Guevhauj2rMGnNA-Kbv7irmwSJHql1l_9MZjgbeB9fPNcV9Hk1OLHCcIZWBqSOEbROjAEB4ACwaglBdt0Tud8tTICt0p86mmADSjSnYkGYJCm0Pj6u48ZdpwwPrwoZ1hzHzjLL9vRHoOLPHLX9X0HknqGw5f2jJCOWIskB2aAbFXBXwwkWwZBKqTtasfoolPphDzPc8sP9FaTwBWCUMh4P0EUkqhhJ6StIEkvnFh0nK63y4zv9uY0xxKcfEwkxMOM2Zr1Bri7SCAdElMe8LsrZ7SNOvD0MIVJPKmDcmcXYM1A8GsXHd0pFmGrE4Xy5ShTxGo4WYoCcVH8Xl0zbXMHrdfSIjxYvJG04CI_st4zwWUQgAVyGkiYgNnKsDkuiCpoubLaw4cYGAxGJj2f5RMVAj-l_hF7A0cmoQSRMfTKriPCCxoiq8LephS8VsGV3aJjRuT7ai7iIIBjqmaMG7aqi0b2SIr4ojArR-pENyqIhJNhBEfqD6wqjFCqOsLeFoOAmYfmB2NoHoPk7I1hEO7VX-7Y5GKRzmSpmIyEoLrm_95Lohp4vejY4lVe7nhk1Se3A9u_Bx5MxFnosWGU6oUHIpjustIrkhRfYCbB2kU8HszKUimE7ZI5M_hm3cHXS4lCLA6Tbtcqq278zJdPrxxIpn13S4-3oq6OkO18QNwE5QtvbxyYN_cD20z2J7x11IywR-R5h2oY264nLQGx54X2RPjC-XROcUxmvMNQzydkNWmGycVcTspRvGimRl9mBURUTf2h2WnMb8H8IVL3ga1tJ2Zm73YcO1aU6LaVkkHMkCEH_JhlKRyfNF4pEUG9HvY0BhJ7Ea6_h_MdG5Q50oRytsKLXsEXsk2SqflQuP8Ri7wJjkTCWcwPjppyse5L-nVUHKKoUTQPWNuVCrWM3Bc4dpXUy2S80kw2BoCuQewMR0E2ts7y41nsamgH-YmzmfbiPbIJLkmAaPqVmnhuqnHwnz8QvNCpjYHIl-5vR0ktvwrHhyrR9Em1OLNaEX-ibYCEnt9_wOBaDW5KQNIm23ph7_1Q5TFo48I-rtyhyPmSRYRdHIHG4QT3ngGASGU-wlQTpductugsjebpLHqf0xT4hSd9QbzxWeJDSveM7d6PmQGXtxIWyphmSQ8IrPw2-9S-6TI73HzJQr_Onma1znPBPaV81tktwdqCEFRn2EokAGNt7K2I7QV439NAjS7YXDnnPz_x-1O7WqEuJgsFw=",
+          "summary": []
+        },
+        {
+          "id": "msg_0905c15b8dc6d836006b1af83922d487d099da566098730618",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 291,
+                  "start_index": 208,
+                  "title": "Eye Tests | Book an Eye Test Online | Boots Opticians",
+                  "url": "https://www.bootsopticians.com/eye-tests/?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 576,
+                  "start_index": 461,
+                  "title": "Your contact lens store visit | Specsavers UK",
+                  "url": "https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 862,
+                  "start_index": 732,
+                  "title": "Contact lenses FAQ's | Vision Express",
+                  "url": "https://www.visionexpress.com/customer-services/contact-lenses-frequently-asked-questions?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "You can book a **contact lens check/aftercare appointment** at several London opticians:\n\n- **Boots Opticians** — book a Contact Lens Check online; choose a combined eye test and lens check if you need both. ([bootsopticians.com](https://www.bootsopticians.com/eye-tests/?utm_source=openai))\n- **Specsavers** — book a contact lens aftercare check at a local branch. The fee is up to £30, depending on the store; you don’t need to have bought your lenses there. ([specsavers.co.uk](https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai))\n- **Vision Express** — book online at a London store or call the branch. Its site lists the check-up at £35; bring your contact lenses to the appointment. ([visionexpress.com](https://www.visionexpress.com/customer-services/contact-lenses-frequently-asked-questions?utm_source=openai))\n\nWhen booking, select **“contact lens check”** or **“aftercare”** rather than a standard eye test. If you tell me your London area or postcode, I can help narrow it down to nearby branches."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 12930,
+        "input_tokens_details": {
+          "cache_write_tokens": 25,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 25
+          },
+          "cached_tokens": 4321
+        },
+        "output_tokens": 506,
+        "output_tokens_details": {
+          "reasoning_tokens": 259
+        },
+        "total_tokens": 13436
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "You can book a **contact lens check/aftercare appointment** at several London opticians:\n\n- **Boots Opticians** — book a Contact Lens Check online; choose a combined eye test and lens check if you need both. ([bootsopticians.com](https://www.bootsopticians.com/eye-tests/?utm_source=openai))\n- **Specsavers** — book a contact lens aftercare check at a local branch. The fee is up to £30, depending on the store; you don’t need to have bought your lenses there. ([specsavers.co.uk](https://www.specsavers.co.uk/contact-lenses/your-contact-lenses-appointment?utm_source=openai))\n- **Vision Express** — book online at a London store or call the branch. Its site lists the check-up at £35; bring your contact lenses to the appointment. ([visionexpress.com](https://www.visionexpress.com/customer-services/contact-lenses-frequently-asked-questions?utm_source=openai))\n\nWhen booking, select **“contact lens check”** or **“aftercare”** rather than a standard eye test. If you tell me your London area or postcode, I can help narrow it down to nearby branches."
+    }
+  }
+}

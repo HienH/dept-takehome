@@ -1,0 +1,310 @@
+{
+  "answerId": "eye-test-today--gemini--run1",
+  "questionId": "eye-test-today",
+  "engine": "gemini",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:07:35+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "If you want the best chance of actually getting seen **tonight** for a routine eye test, pick **Vision Express at either Westfield London (White City) or Westfield Stratford City**—whichever is closer to you:\n\n* **West or Central London:** **Vision Express – Westfield London (White City, W12 7HT)** (`020 3764 2141`)\n* **East or Central London:** **Vision Express – Westfield Stratford City (E20 1EJ)** (`020 8522 7336`)\n\n### Why This Is the Best Pick Right Now\n1. **They are open the latest (until 9:00 PM):** With it already past 7:00 PM, the 8:00 PM Oxford Street branches and David Clulow are closing in under an hour and will almost certainly have stopped accepting evening test slots. Both Westfield Vision Express stores stay open until **9:00 PM**, giving you the widest realistic window for a late slot.\n2. **Better fit than Optical Express for a routine test:** Although **Optical Express (Westfield White City)** is open until 8:30 PM [3.3.4] and lists eye tests, that clinic is primarily focused on laser eye surgery, cataract, and lens-replacement consultations. **Vision Express** is set up specifically for standard private or NHS sight tests (including OCT 3D scans), contact lens trials, and everyday glasses.\n3. **Fastest public transport links:** Both locations sit right on major Tube/Elizabeth line stations (Shepherd’s Bush / White City in the west; Stratford in the east), so you can get there quickly before the final testing cut-off. *(Call first on the way so you don't arrive after their last optometrist slot of the night.)*\n\n---\n\n### The Only Reasons to Pick Something Else\n* **Pick Moorfields Eye Hospital A&E (162 City Road, EC1V 2PD)** instead if you have **pain, sudden blurred/lost vision, flashing lights, new floaters, or an eye injury**—that needs urgent medical assessment (open 24/7), not a routine sight test [3.4.1, 3.4.8].\n* **Wait until tomorrow morning (e.g., Vision Express Oxford Street East, Specsavers, or Ace & Tate)** if:\n  * You can't reach White City or Stratford well before **8:15 PM** tonight, or\n  * You **need new prescription glasses in your hand the same day**—even if you finish an eye test around 8:30 PM tonight, there won't be time left to cut and fit lenses before stores close.",
+    "citations": [
+      {
+        "url": "https://www.westfield.com/en/united-kingdom/london/retailers/vision-express/83440",
+        "domain": "westfield.com",
+        "title": "westfield.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/london/london-stratford-westfield",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/london",
+        "domain": "visionexpress.com",
+        "title": "visionexpress.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.yell.com/s/opticians-notting+hill-west+london.html",
+        "domain": "yell.com",
+        "title": "yell.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.opticalexpress.co.uk/clinic-finder/south-of-england/london-westfield-white-city",
+        "domain": "opticalexpress.co.uk",
+        "title": "opticalexpress.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.doctify.com/uk/practice/optical-express-london-white-city",
+        "domain": "doctify.com",
+        "title": "doctify.com",
+        "resolved": true
+      },
+      {
+        "url": "https://www.privatehealthinsurance.co.uk/treatment-costs/laser-eye-surgery-cost/",
+        "domain": "privatehealthinsurance.co.uk",
+        "title": "privatehealthinsurance.co.uk",
+        "resolved": true
+      },
+      {
+        "url": "https://www.mylocalservices.co.uk/Vision+Express+Opticians+London+Stratford+We-London-2685326.html",
+        "domain": "mylocalservices.co.uk",
+        "title": "mylocalservices.co.uk",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "\"Vision Express\" \"Westfield Stratford\" \"eye test\" OR \"same day\"",
+      "\"Vision Express\" \"Westfield London\" \"same day\" OR \"eye test\"",
+      "\"Optical Express\" \"Westfield\" routine eye test OR laser eye consultation"
+    ],
+    "usage": {
+      "inputTokens": 3307,
+      "outputTokens": 1811,
+      "reasoningTokens": 1054,
+      "searchCalls": 3,
+      "costUsd": 0.060543,
+      "searchCostEstimated": true
+    },
+    "locationSent": null,
+    "modelId": "gemini-4-hydrogen",
+    "modelReported": "gemini-4-hydrogen",
+    "continuation": {
+      "engine": "gemini",
+      "history": [
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Where can I get an eye test today in London? I'm hoping for a same day appointment."
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "Because it is already just after **7:00 PM on a Thursday**, most standard high-street opticians in London have closed for the day, and those still open are approaching their final test slots of the evening. **Call the store directly before travelling**, as optometrists often stop taking appointments 30–60 minutes before closing time.\n\n### Best Options Still Open Tonight\nIf you need a routine sight test tonight, your best bet is a large shopping-centre branch with late-night hours:\n\n* **West London (Shepherd's Bush)**\n  * **Vision Express – Westfield London (White City, W12 7HT):** Open until **9:00 PM** (`020 3764 2141`).\n  * **Optical Express – Westfield London (White City, W12 7GF):** Open until **8:30 PM** (`020 8735 3580`).\n  * **David Clulow – Westfield London (White City, W12 7FU):** Open until **8:00 PM** (very tight for an exam tonight, so call first).\n* **East London (Stratford)**\n  * **Vision Express – Westfield Stratford City (E20 1EJ):** Open until **9:00 PM** (`020 8522 7336`).\n* **Central London (Oxford Street)**\n  * **Vision Express – Oxford Street East (181–183 Oxford St, W1D 2JT) & West (263–265 Oxford St, W1C 2DF):** Open until **8:00 PM** (`020 7292 8420` / `020 7409 7880`). Check online or call immediately, as 7:30 PM may be the cut-off for eye tests.\n  * *Note on Boots:* While major Boots pharmacies (like 361 Oxford Street / Sedley Place and White City) stay open until 10:00 PM, their **in-store Boots Opticians clinics** often close earlier (around 6:30 PM at White City), so check availability on Boots Opticians' booking site or call (`020 7491 9644` for Sedley Place) before going.\n* **Out-of-Hours Independent Option**\n  * **Optichic Opticians (Bayswater, W2 6BG):** Standard hours end at 6:00 PM, but they advertise out-of-hours appointments by phone request (`020 7229 8399`).\n\n---\n\n### If This Is an Eye Emergency (Pain, Sudden Vision Loss, Flashes/Floaters, Injury)\nDo not wait for a high-street optician:\n* **Moorfields Eye Hospital A&E** (`162 City Road, EC1V 2PD`) is open **24/7** for urgent eye emergencies.\n* You can also speak to an ophthalmic nurse on **Moorfields Direct** (`020 7566 2345`, open until **9:00 PM** Monday–Friday) or contact **NHS 111** for advice.\n\n---\n\n### If You Can Wait Until Tomorrow Morning\nIf tonight's remaining slots are full, you can usually book a next-morning appointment online at **Specsavers**, **Vision Express**, **Boots Opticians**, or **Ace & Tate**. If you also need replacement glasses quickly, **Vision Express (Oxford Street East)**, **Ace & Tate**, and **Hodd Barnes & Dickins (Holborn)** offer same-day glazing for most standard single-vision prescriptions.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        {
+          "role": "user",
+          "parts": [
+            {
+              "text": "Which one should I pick, and why?"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "text": "If you want the best chance of actually getting seen **tonight** for a routine eye test, pick **Vision Express at either Westfield London (White City) or Westfield Stratford City**—whichever is closer to you:\n\n* **West or Central London:** **Vision Express – Westfield London (White City, W12 7HT)** (`020 3764 2141`)\n* **East or Central London:** **Vision Express – Westfield Stratford City (E20 1EJ)** (`020 8522 7336`)\n\n### Why This Is the Best Pick Right Now\n1. **They are open the latest (until 9:00 PM):** With it already past 7:00 PM, the 8:00 PM Oxford Street branches and David Clulow are closing in under an hour and will almost certainly have stopped accepting evening test slots. Both Westfield Vision Express stores stay open until **9:00 PM**, giving you the widest realistic window for a late slot.\n2. **Better fit than Optical Express for a routine test:** Although **Optical Express (Westfield White City)** is open until 8:30 PM [3.3.4] and lists eye tests, that clinic is primarily focused on laser eye surgery, cataract, and lens-replacement consultations. **Vision Express** is set up specifically for standard private or NHS sight tests (including OCT 3D scans), contact lens trials, and everyday glasses.\n3. **Fastest public transport links:** Both locations sit right on major Tube/Elizabeth line stations (Shepherd’s Bush / White City in the west; Stratford in the east), so you can get there quickly before the final testing cut-off. *(Call first on the way so you don't arrive after their last optometrist slot of the night.)*\n\n---\n\n### The Only Reasons to Pick Something Else\n* **Pick Moorfields Eye Hospital A&E (162 City Road, EC1V 2PD)** instead if you have **pain, sudden blurred/lost vision, flashing lights, new floaters, or an eye injury**—that needs urgent medical assessment (open 24/7), not a routine sight test [3.4.1, 3.4.8].\n* **Wait until tomorrow morning (e.g., Vision Express Oxford Street East, Specsavers, or Ace & Tate)** if:\n  * You can't reach White City or Stratford well before **8:15 PM** tonight, or\n  * You **need new prescription glasses in your hand the same day**—even if you finish an eye test around 8:30 PM tonight, there won't be time left to cut and fit lenses before stores close.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        }
+      ]
+    },
+    "raw": {
+      "sdkHttpResponse": {
+        "headers": {
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-encoding": "gzip",
+          "content-type": "application/json; charset=UTF-8",
+          "date": "Thu, 10 Dec 2026 19:07:34 GMT",
+          "server": "scaffolding on HTTPServer2",
+          "server-timing": "gfet4t7; dur=11083",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, X-Origin, Referer",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-gemini-service-tier": "standard",
+          "x-xss-protection": "0"
+        }
+      },
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "text": "If you want the best chance of actually getting seen **tonight** for a routine eye test, pick **Vision Express at either Westfield London (White City) or Westfield Stratford City**—whichever is closer to you:\n\n* **West or Central London:** **Vision Express – Westfield London (White City, W12 7HT)** (`020 3764 2141`)\n* **East or Central London:** **Vision Express – Westfield Stratford City (E20 1EJ)** (`020 8522 7336`)\n\n### Why This Is the Best Pick Right Now\n1. **They are open the latest (until 9:00 PM):** With it already past 7:00 PM, the 8:00 PM Oxford Street branches and David Clulow are closing in under an hour and will almost certainly have stopped accepting evening test slots. Both Westfield Vision Express stores stay open until **9:00 PM**, giving you the widest realistic window for a late slot.\n2. **Better fit than Optical Express for a routine test:** Although **Optical Express (Westfield White City)** is open until 8:30 PM [3.3.4] and lists eye tests, that clinic is primarily focused on laser eye surgery, cataract, and lens-replacement consultations. **Vision Express** is set up specifically for standard private or NHS sight tests (including OCT 3D scans), contact lens trials, and everyday glasses.\n3. **Fastest public transport links:** Both locations sit right on major Tube/Elizabeth line stations (Shepherd’s Bush / White City in the west; Stratford in the east), so you can get there quickly before the final testing cut-off. *(Call first on the way so you don't arrive after their last optometrist slot of the night.)*\n\n---\n\n### The Only Reasons to Pick Something Else\n* **Pick Moorfields Eye Hospital A&E (162 City Road, EC1V 2PD)** instead if you have **pain, sudden blurred/lost vision, flashing lights, new floaters, or an eye injury**—that needs urgent medical assessment (open 24/7), not a routine sight test [3.4.1, 3.4.8].\n* **Wait until tomorrow morning (e.g., Vision Express Oxford Street East, Specsavers, or Ace & Tate)** if:\n  * You can't reach White City or Stratford well before **8:15 PM** tonight, or\n  * You **need new prescription glasses in your hand the same day**—even if you finish an eye test around 8:30 PM tonight, there won't be time left to cut and fit lenses before stores close.",
+                "thoughtSignature": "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"
+              }
+            ],
+            "role": "model"
+          },
+          "finishReason": "STOP",
+          "groundingMetadata": {
+            "searchEntryPoint": {
+              "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Vision+Express%22+%22Westfield+Stratford%22+%22eye+test%22+OR+%22same+day%22&client=app-vertex-grounding&safesearch=active\">&quot;Vision Express&quot; &quot;Westfield Stratford&quot; &quot;eye test&quot; OR &quot;same day&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Vision+Express%22+%22Westfield+London%22+%22same+day%22+OR+%22eye+test%22&client=app-vertex-grounding&safesearch=active\">&quot;Vision Express&quot; &quot;Westfield London&quot; &quot;same day&quot; OR &quot;eye test&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Optical+Express%22+%22Westfield%22+routine+eye+test+OR+laser+eye+consultation&client=app-vertex-grounding&safesearch=active\">&quot;Optical Express&quot; &quot;Westfield&quot; routine eye test OR laser eye consultation</a>\n  </div>\n</div>"
+            },
+            "groundingChunks": [
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSYDcfFkO7CDdxIFOZdqChS8ld6BOfxQ5tnrl09UwtWYmqoWkrANFzue2ENdTx6JjhtGw8yqTeemk_yV77HJ9KYbLVxRW0ujTAm1x33GByyjyaKYlJ69bWS6Ncxt6lV8whSQLnxNlwHUYWMgG_xjJTsN7d0Ne-LSciuJ-zNqK6Q2YdNtpAR_s=",
+                  "title": "westfield.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-Gqfn_VXgGx9LUs34RY9PKFJMzmZUoe79i9i4fUKXVXASaZmJIRmjZnkEYESbvHR1rhm3gbUQPN22EK-87La32TGY45lXk7gzHW6dJhwpijKQMT47y2jMlUpxemCzNoCRIV2uc1f8qB985h32S4l2xh_DaVIDmo3IjEizRBlC",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6r2hA-lpAWIHxDvHJNUDrAh4eIy0XstocfjOtx0RP9CzpwI12-C6kMLCNAZBPZnmElsuiVSCleykt_Q3dAVYThaolwhIzb6_62Fl4m1BI7sj4gLLE4xROdAAfBnSn2AlwfKpr",
+                  "title": "visionexpress.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDI-Y2Aw0AaO71cUjRZY6b6J9kqHezP-ff1lj34HEXXcissN3Mpt-1Z-n-cMT6JhieXsP1-qyWjCGf-FmIvFSVxSlSJF9Zy3yzeJd9RO22jnfH5XfkNlO1Aq7AoKWBb2xjS-IE1PY9jmNKpBBzq37hhGJhZw==",
+                  "title": "yell.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoie-cMx_tfhNOmDkl4K9W94AD2g6cvRNEIw0NjhLTJxWjr3h_3TUzX8XwFoNyWByymFK1A1rNIfpqvA3zM9-0fgkeJZl_KHyxkCINPbaZZV0O3QGu32mVqELkKVoFNqyYlx4DaPqKVI3N3LNhrmX59Hm_mOvB-I4zE0S5aYndEeS6O_t5dUREMGGCrcZ8gUrJ",
+                  "title": "opticalexpress.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKuGvWyhMUnbVnWjYz6WuOqffyGvRA-i9bHMDohlwDiDDwoQcioJs9r6uKL11tXkjp5XHv-xfThFOvCkx6-7iEv61PBADI6URcntKIOlUyJ6cKuAgk6eNjAAmvwxnNqXSp1Ks81RdUlRFHmVErJwz4OnHM0x-IcRKioZY=",
+                  "title": "doctify.com"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEVoO6WNJmcuOfuHJQxegIShqKdmGscVlTXVHvySMwRvVSbk23TD6JICuAWZQydX6u2uLgTyxcTolzx58Ud2tscghFkD8Rr2OguRVw2vCuv6TxWTcab2NpySHX87W2gIqmfPKm7iRprin2pS0-Wlgs4m-nk0ek-6XoRjpBJwfVRr9cRdPbAw==",
+                  "title": "privatehealthinsurance.co.uk"
+                }
+              },
+              {
+                "web": {
+                  "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTUPI-uF04yFQaUs2KXw3661WZQIB2tx2CLr9-N4HvsjCy9kmVqZKFZjpGQ2AyFPpw-TvJM0shvQ71W_EjA9B5MEqx_3BrqHyoMreTlYUeIk1obq6nqEtjAaGUsaT_eiYCMHqRXZrl_BBWPGRId224fmFy01AGAuKphTBGtmWTEl38Dn3VEtyg9oAOqh_SVGvsYHmkTiOKzw==",
+                  "title": "mylocalservices.co.uk"
+                }
+              }
+            ],
+            "groundingSupports": [
+              {
+                "segment": {
+                  "startIndex": 214,
+                  "endIndex": 321,
+                  "text": "**West or Central London:** **Vision Express – Westfield London (White City, W12 7HT)** (`020 3764 2141`)"
+                },
+                "groundingChunkIndices": [
+                  0
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 324,
+                  "endIndex": 427,
+                  "text": "**East or Central London:** **Vision Express – Westfield Stratford City (E20 1EJ)** (`020 8522 7336`)"
+                },
+                "groundingChunkIndices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 472,
+                  "endIndex": 696,
+                  "text": "**They are open the latest (until 9:00 PM):** With it already past 7:00 PM, the 8:00 PM Oxford Street branches and David Clulow are closing in under an hour and will almost certainly have stopped accepting evening test slots"
+                },
+                "groundingChunkIndices": [
+                  3
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 698,
+                  "endIndex": 818,
+                  "text": "Both Westfield Vision Express stores stay open until **9:00 PM**, giving you the widest realistic window for a late slot"
+                },
+                "groundingChunkIndices": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 823,
+                  "endIndex": 980,
+                  "text": "**Better fit than Optical Express for a routine test:** Although **Optical Express (Westfield White City)** is open until 8:30 PM [3.3.4] and lists eye tests"
+                },
+                "groundingChunkIndices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 823,
+                  "endIndex": 1081,
+                  "text": "**Better fit than Optical Express for a routine test:** Although **Optical Express (Westfield White City)** is open until 8:30 PM [3.3.4] and lists eye tests, that clinic is primarily focused on laser eye surgery, cataract, and lens-replacement consultations"
+                },
+                "groundingChunkIndices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "segment": {
+                  "startIndex": 1083,
+                  "endIndex": 1232,
+                  "text": "**Vision Express** is set up specifically for standard private or NHS sight tests (including OCT 3D scans), contact lens trials, and everyday glasses"
+                },
+                "groundingChunkIndices": [
+                  7,
+                  1
+                ]
+              }
+            ],
+            "webSearchQueries": [
+              "\"Vision Express\" \"Westfield Stratford\" \"eye test\" OR \"same day\"",
+              "\"Vision Express\" \"Westfield London\" \"same day\" OR \"eye test\"",
+              "\"Optical Express\" \"Westfield\" routine eye test OR laser eye consultation"
+            ]
+          },
+          "index": 0
+        }
+      ],
+      "modelVersion": "gemini-4-hydrogen",
+      "responseId": "a_gaa4nQJ8DZjuMP_qPHgAU",
+      "usageMetadata": {
+        "promptTokenCount": 3307,
+        "candidatesTokenCount": 757,
+        "totalTokenCount": 5118,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3307
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 757
+          }
+        ],
+        "thoughtsTokenCount": 1054,
+        "serviceTier": "standard"
+      }
+    }
+  }
+}

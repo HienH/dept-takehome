@@ -1,0 +1,358 @@
+{
+  "answerId": "eye-test-sunday--chatgpt--run3",
+  "questionId": "eye-test-sunday",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:13:25+00:00",
+  "prompt": "Is there anywhere in London I can book an eye test on a Sunday?",
+  "attempts": 1,
+  "reply": {
+    "text": "Yes. A few London options that are open on Sundays:\n\n- **Vision Express, Oxford Street East** — 181–183 Oxford Street, W1D 2JT; open **11am–6pm**. Call **020 7292 8420** or book online. ([visionexpress.com](https://www.visionexpress.com/opticians/london/london-oxford-street-east?cid=yext_GMB_website_london_120&y_source=1_MTA4MTk3NDg1My03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D&utm_source=openai))\n- **Camden Opticians** — open **10am–4pm** on Sundays; call **020 7383 3838** to arrange an appointment. ([camdenopticians.co.uk](https://camdenopticians.co.uk/eye-tests/?utm_source=openai))\n- **Vision Express, Canary Wharf** — Canada Square, E14 5AH; open **12pm–6pm**. Call **020 7513 2408** or book online. ([visionexpress.com](https://www.visionexpress.com/opticians/london/london-canary-wharf?utm_source=openai))\n- **Boots Opticians, Islington High Street** — open **11am–5pm**; online booking is available. ([bootsopticians.com](https://www.bootsopticians.com/stores/london-islington-high-street-n1-9lh-3933?utm_source=openai))\n\nSunday hours don’t necessarily mean there’ll be an eye-test slot available, so it’s worth checking the booking calendar or calling before you go.",
+    "citations": [
+      {
+        "url": "https://www.visionexpress.com/opticians/london/london-oxford-street-east?cid=yext_GMB_website_london_120&y_source=1_MTA4MTk3NDg1My03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D&utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Vision Express Opticians - London - Oxford Street East | Vision Express",
+        "resolved": true
+      },
+      {
+        "url": "https://camdenopticians.co.uk/eye-tests/?utm_source=openai",
+        "domain": "camdenopticians.co.uk",
+        "title": "Book An Eye Test At Camden Opticians. Free NHS Eye Examinations.",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/opticians/london/london-canary-wharf?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Vision Express Opticians - London - Canary Wharf | Vision Express",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/london-islington-high-street-n1-9lh-3933?utm_source=openai",
+        "domain": "bootsopticians.com",
+        "title": "Boots Opticians London Islington High Street",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "London book eye test Sunday opticians Sunday opening hours",
+      "site:boots.com opticians London Sunday eye test book",
+      "site:visionexpress.com London Sunday eye test"
+    ],
+    "usage": {
+      "inputTokens": 12407,
+      "outputTokens": 464,
+      "reasoningTokens": 204,
+      "searchCalls": 1,
+      "costUsd": 0.011082100000000001,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0b4ab6f106db696b006b1af9cc61dc87d0aa84c19f945cecb4"
+    },
+    "raw": {
+      "id": "resp_0b4ab6f106db696b006b1af9cc61dc87d0aa84c19f945cecb4",
+      "object": "response",
+      "created_at": 1796929996,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796930004,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "ws_0b4ab6f106db696b006b1af9cf515487d0b2b682e211389b2e",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "London book eye test Sunday opticians Sunday opening hours",
+              "site:boots.com opticians London Sunday eye test book",
+              "site:visionexpress.com London Sunday eye test"
+            ],
+            "query": "London book eye test Sunday opticians Sunday opening hours",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london"
+              },
+              {
+                "type": "url",
+                "url": "https://camdenopticians.co.uk/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london/london-white-city"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london/london-oxford-street-east?cid=yext_GMB_website_london_120&y_source=1_MTA4MTk3NDg1My03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london/london-canary-wharf"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-brent-cross-shopping-centre-nw4-3fb-3361"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london/london-ealing"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-islington-high-street-n1-9lh-3933"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london/london-oxford-street-east"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-woolwich-se18-6hz-3173"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-white-city-westfield-centre-w12-7gf-3306"
+              },
+              {
+                "type": "url",
+                "url": "https://springhillpractice.nhs.uk/wp-content/uploads/2024/12/City_Hackney_MECS_Leaflet-v7-Dec-2022-2.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.harleygrove.nhs.uk/wp-content/uploads/2024/08/TH_Minor_Eye_Conditions_Service_Leaflet.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://practice365.co.uk/uploads/sites/1077/2025/04/City_Hackney_MECS_Leaflet-v3-2.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.heronpractice.co.uk/wp-content/uploads/2024/09/City_Hackney_MECS_Leaflet-v6-June-2022-2.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://elcloc.org/wp-content/uploads/sites/23/2021/08/Islington-MECS-Leaflet-Aug18.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://themuswellhillpractice.co.uk/_common/getdocument?id=91965#page=3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=EXrjadmRNJs"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=uLGNfzvWmkY"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1rwyrc4/anyone_know_of_optometrists_that_are/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_Hilliersvision/comments/fct4lf"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_edouardarchipel/comments/1x5m9sx/wheres_a_good_place_to_get_an_eye_test_in_london/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/qoqmx3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_KieranNanaPinkSEO/comments/zevygn"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1ggd898"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london/london-oxford-street-east?cid=yext_GMB_website_london_120&y_source=1_MTA4MTk3NDg1My03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D&utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://camdenopticians.co.uk/eye-tests/?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london/london-canary-wharf?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-islington-high-street-n1-9lh-3933?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0b4ab6f106db696b006b1af9d1a41487d0a4de6ec237cbcd1c",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvnVTx99z6Du8079f__7QxtjFQVsXOC5ukz3aRderSfL1xlVqVWeXNI9aZsYfKPYRfwojfN4xqc7msQTkFYRiO4AQ8NCF6bff8T05j_35JpZGZJ8y7VYqok7IdGixDCMSc2vz4haRMYiQ-ril2GkKSM6gO_k375pSqgdA_cJ2Y5dtuqZqbsd_hib9roIpPz_EksWwKFkoC_xwtYF7k0rQ5Ygojeke8KOUOY-MhQcuo-J_J9oDA3KR0L-6bYgJydNvKL9DMHHAm80tJaScwJXyCon3VdsAE7j401z88PQdPBkSGDC9fc-D3FNJeqf4rbFIAERU2KtUvBczU_BZPllQfLVxsb3Yo26riNUXALeTf1hy5BBSBwgy6aENtR2_zsfPE4vd7isqoDoePj6xGNbsGR5f7lEJ5k1D0DUT-_OM2X_vlQ9bauMCvwpMzZpIOty8SuMdwyLHuoybJXem5HQBGKzik-k1-J8JmbkYyWSM8ze9ZlyOicc-Vv3M9n2ngfksmw-NzHeMgJlGYGTPZqVV7DXTa1Or7L9MYqIoCrl8xJZIpgAAtv4SrTwoleaF8n8cl0jeA07WlSnel0kFrlan3rZ1Vx5st2lSM4aISqvDa75AYKQL1AYWYQ0rUiSK3SrXRwJiVJ1lPv5hvOnPRntcS5KBZq34ewoaub9UFjwfhWunyaP8KEJnu2lmJwhgFG1I_58lzIBV92bgcrSrpbWDI5t5mWtOdv8FSXlsRVcOD4pCTm6apJjSS99O0hinlS_lSAVEJwQc68qzAEtzWbcPfwVGVfH9v72DRSZ4qvuXxxkdL0cVamF1ougw_ZBh4RD7pJsLZAsFUG2ug7Vze6pF7SCk4yAxVAepZhXSvJF5-pStdt8vBUJLM8u4Lv4m0rJGoaF2MePTBOD-99BvflEDdYFufxl56q1PF-UjqLQno-zAKjEoXsZiQ8b8c6dHUYqUex-ptPrnPF40Voyefbe6HeEYlrptx61JA5euj1m9vqL7Mn8yV9XrWZfDxrR1mHJ_mX58dmX3ozG-x9PIEPw3TGXW8TIrRIH73zh_wD-qrwwlUqEnZ92kCrP3Hizvxi1YYIxnFAKHZTC4UdCJTbqQ1VaECeG98Eps2d3RA6AaQ2RyMsHlU7Ez7z8zlBp0GfGkeq-kZu-NiLrXg7_4fiVsVPRYmroUWGS8OwKa3P_LcNgS2pRgepuoGg9ZE3DjthA23fwbcDkiEFXIjyS9oNFsXLzgUzQVpI56ZOitmo9sdFvAVJCv9I7nOORjJ4AJtV-20E7MdbH3CmWcMrfApmrkOMTbs3n72VhvqU0FiQcc6dpAqfKtHj08dSPD9m6e2BsEtlNMPNfv37GAgAM3fdmF9cW9OndLxz1Lw40IKtJqvfcGTO1PF61JwBObEmyQdY3K3gqPwNxPNd3mgnxboTcORmcKfCc33bRVY9PAI75WY_YpGWQarVt665Wx02l_Npir8Qd4jgegi4jDM80D766lAHCRlg5NT6_1SgYvYoMhKmRLYdQ6f4wzjMnRlXIFMlnOCKXAIWILfoOTKs-0Ew6iRNj32E2_eVYI7-0Yz27GaJvvXl8XM1CWI_yx0dMyEoyL4qofTyuR8hY1vT4RkCI7HM9m6qoZjB-Xpk8vkc1KJEz6MoOEZu35wbXqAK9J7GAtr5NmdE2H4ikfulwx_wf1n86I9MWiIPlB1lND-Ld_G-ccMFl9Y_ySVyThSXUvuC-1joDY093qFk760btN7xiVKaZlE3Wa99kiu9glj5gmPjRGKCwZQsuQJY7Jsd9ENL9Q8_gzalCQEoqf8SxMTuVWEgGObtG670cVo6GcHgjOZxdkNmOaZq2e3DhgFCM5r8CsMxb9DZYALMFlaXDxj9ClXviOYaao-1lj2C16UbhvMSXGkeeg5OM8lDjm16MaevNSN4YnKJdDHHAKQ2KUJ4x8EQUrtLmVzQvGLU5m45ArKrHRR14nKhm62j0gSTuAxe8Po9FwOEMFSvxiPgg_68dgZLttfqVAwfG2PHtehm7DtSwIg-Uafchhj0M9MyK-qn8TXcczEqbqj5VONYaklIZPUjgHFR1BxoXm1UThjaZpoDlTFZMi3eXK4kiTDiY1-Lk8RLZ6WouzYhCWBmr2d-tyT6yydEZ_qVTHRNITMDX9hUvYkicLjf-75oeHb7TwodavyinCArrIs1pq2xJ1PlN49KoxSgmFQ042MOEjlqIUjLhxOjdkrsuzgZHg21ejisXspqglpGrgHcID5hZQu6tjo45nOfeSfOsuzQ3Yh4lVssPjAS2pAUtdiEIY14hAlRiB2aGrRkMWWj2sqVEJ4i1xePdHUDzwb8T1znjV_mXZTXjnDs7QFCTBVBIx0Hu8FNgIWLO2IY2hFiOdn3mmAPDP6X5UFO0QfHfLGgb9Xr5ouMdB28Rolet5OyTmigPgjAiPLro6VWl96KvE4FdidcLIrBFGz-PswKFAE-j0xJ6FajE8Wq8jnpN7wxdQzZL_GARTh_XaQUiynkTlmPXgu0hssWv4WItiYCYa3513eGfL1c6uNr49S5CTkXa4fgxGBVN9CcrorwmkNMJ9bqNSPPm0adKcQnys8e-soG71vPvsmMnNcleqli7AbSyVDrO3rITpImlSzP3VyOt2wjdR2Ge5GmUM0uo0ChmDFkr8eOxyMGxySuWU_eWHPo1-iEskI2ouVW5GFeeT4xVYLWRNT2b-Ue0mknp3GsJWY6YE5ynykdAFnZ8tsytKTYLPgFYt2376OBJruvk8cKm5C4ZiKiU_NFUrNzjOZ917F6remymnUXtyhoHR_ooz7UOWaVN-r3J5ZZmh6xUBzuCQUQzd-IRZHOI7r5dOK5xsdjTnnc81xAwCHzK_LVEZukwd3yEyJ4dlldpGmPqHb_z1PC3Plu0dt8AG6_Mw1nMMZtVJme-eSudMnNVyS_bWPg_vTV6ATFGgQV9yAFIyUWmJmWfjNuNV3RBQYTgJQP3N20k4Q83xwUZtfxSC8SEFQCi7xVWZXY113LkPNOXQb7_mRkJcNf1YomvO4enS24bESLetyAU0sSRQNHs4A0ZPtHb2TbuIMvL7Zhiqq8KDcKFp4Ilhpu0UP7KjVPpOOUg6QHTJzx-9st4aIrj1si-mteZH4Br7jrWkREascnLod2BcFvs_kLWBOr6qr8OF0S57RJFwF4z8IQXyt80prDZ5RGZLzxs9iLOXwUz374u4X25LbuKHixh5I1KCPleQJku2m2oIhFP0w2VC95Ov7uvuNhxDS2xHrG06FNfrc15d3Ksq8PNZck2BnCmT02hmaEIJD42IPy8BhIou4epUS4uavirI5AL3PwoOcbFJUzLYAb8FNj0MnmQCknHCTLVLQYHPoIEeVVrIErtk758Ghw1c9zkIl-PVrZmNWDoEUSjPQ7-4TsxS0VgbEK87uj-C7EphsIjHVdFnRfGeKAfIraWak6OHTnUCRdyf_4Rk_J7TjvjeBcRauDetOFDPY7am2ynn58zcoHK_GDVEhDRL3hlTC_XEkb968cw-cnHObGauO314c_uWTBDtp2SlN1L7eDbWVgeGxAUVKCHzjMFwAB-pYUTOuj5Mshp1kS1NS1Rck053fX_a3e3qnSJaALHFHbpPi9ftAnsLanBmEFUCE4vgu2lFcmao0PoTcZg6qrS9BWuC1J28Ce87NFSKjCd9Cu5Lhb7IEAfA38L-D3aYPrQRY0UYhm3OEiF9ob2mxUNXa9WMQbp2_db0YqDT5DeuV6LrlXSG2umjVF6DANnJBHFV7B6R5XmLyFBekXLw5oAmDIlsm319isrApdOSX0PSqOhsrDlJzWiysyvynbnRtdCRVIndyTvwKwIKWWXcyCP4ivkl_8BlatVAZHIYCTWToqUrTBLPOnzKQd4_v04ZDr4tir2RuFiGtroDCT0aWEP68kT6YUl0e-JaloQrJ2gYVX8oJ1Mc6hu0Spo3c0LTEOKT7kWrS_7upqFuI_DNf_-llqBWqM3akIcDb_vLknFMhGy675u1OEbB-Pa75zC9_HiPZwGQ2WjHI2DOGm0JKb-d6QN93jMbNJGmv7Ea1yY91j-74IUFtehOT6uTeD6HfHedwiYBNbd0gvnJWUqSEEKcJIXxIbHhNuYxWdqyR9JwHsb_n5-NzJTq2fyvOvgoHXpihQj2_apHYxuLHMzolreMpYolnCo_RDFK6x0i7dPT75qeNpbgDbZBm2RGmF14-DU-HD9-TPDDve3rPkMDSf_PShj8hXGHEQn5eq4U9MpsAP-Fbb7FW15Ny25pE9nQR-hwaNl0W2f4peJeQ1dvsIcNeUL_tMlMJBYjsh9OqZTA0C8mTt6NiUJZL2hq2Ur7aq7pRvZ1sP5c6DllkJEYZxwKHX7Hl5sEQ2TGxGBrsLOxgOpL1gTXt8D4R7LOl0wvAF01FgTvO_g4MobMdd2tD_i1UC950JGixQFdtsAKynneOM5cjNVSreGwlFSFSd37no8DP55pXOoLeg3HRGm0kmHoHOeU_QjcEdG1fD7kg==",
+          "summary": []
+        },
+        {
+          "id": "msg_0b4ab6f106db696b006b1af9d2745c87d09dd91499db0c66ac",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 391,
+                  "start_index": 186,
+                  "title": "Vision Express Opticians - London - Oxford Street East | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/london/london-oxford-street-east?cid=yext_GMB_website_london_120&y_source=1_MTA4MTk3NDg1My03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D&utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 582,
+                  "start_index": 497,
+                  "title": "Book An Eye Test At Camden Opticians. Free NHS Eye Examinations.",
+                  "url": "https://camdenopticians.co.uk/eye-tests/?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 809,
+                  "start_index": 702,
+                  "title": "Vision Express Opticians - London - Canary Wharf | Vision Express",
+                  "url": "https://www.visionexpress.com/opticians/london/london-canary-wharf?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 1025,
+                  "start_index": 905,
+                  "title": "Boots Opticians London Islington High Street",
+                  "url": "https://www.bootsopticians.com/stores/london-islington-high-street-n1-9lh-3933?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "Yes. A few London options that are open on Sundays:\n\n- **Vision Express, Oxford Street East** — 181–183 Oxford Street, W1D 2JT; open **11am–6pm**. Call **020 7292 8420** or book online. ([visionexpress.com](https://www.visionexpress.com/opticians/london/london-oxford-street-east?cid=yext_GMB_website_london_120&y_source=1_MTA4MTk3NDg1My03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D&utm_source=openai))\n- **Camden Opticians** — open **10am–4pm** on Sundays; call **020 7383 3838** to arrange an appointment. ([camdenopticians.co.uk](https://camdenopticians.co.uk/eye-tests/?utm_source=openai))\n- **Vision Express, Canary Wharf** — Canada Square, E14 5AH; open **12pm–6pm**. Call **020 7513 2408** or book online. ([visionexpress.com](https://www.visionexpress.com/opticians/london/london-canary-wharf?utm_source=openai))\n- **Boots Opticians, Islington High Street** — open **11am–5pm**; online booking is available. ([bootsopticians.com](https://www.bootsopticians.com/stores/london-islington-high-street-n1-9lh-3933?utm_source=openai))\n\nSunday hours don’t necessarily mean there’ll be an eye-test slot available, so it’s worth checking the booking calendar or calling before you go."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 12407,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4340
+        },
+        "output_tokens": 464,
+        "output_tokens_details": {
+          "reasoning_tokens": 204
+        },
+        "total_tokens": 12871
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "Yes. A few London options that are open on Sundays:\n\n- **Vision Express, Oxford Street East** — 181–183 Oxford Street, W1D 2JT; open **11am–6pm**. Call **020 7292 8420** or book online. ([visionexpress.com](https://www.visionexpress.com/opticians/london/london-oxford-street-east?cid=yext_GMB_website_london_120&y_source=1_MTA4MTk3NDg1My03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D&utm_source=openai))\n- **Camden Opticians** — open **10am–4pm** on Sundays; call **020 7383 3838** to arrange an appointment. ([camdenopticians.co.uk](https://camdenopticians.co.uk/eye-tests/?utm_source=openai))\n- **Vision Express, Canary Wharf** — Canada Square, E14 5AH; open **12pm–6pm**. Call **020 7513 2408** or book online. ([visionexpress.com](https://www.visionexpress.com/opticians/london/london-canary-wharf?utm_source=openai))\n- **Boots Opticians, Islington High Street** — open **11am–5pm**; online booking is available. ([bootsopticians.com](https://www.bootsopticians.com/stores/london-islington-high-street-n1-9lh-3933?utm_source=openai))\n\nSunday hours don’t necessarily mean there’ll be an eye-test slot available, so it’s worth checking the booking calendar or calling before you go."
+    }
+  }
+}

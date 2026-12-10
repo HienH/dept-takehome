@@ -1,0 +1,164 @@
+{
+  "answerId": "free-eye-test--chatgpt--run3",
+  "questionId": "free-eye-test",
+  "engine": "chatgpt",
+  "run": 3,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:12:11+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "If you mean **which optician to choose**, I’d pick the nearest one that confirms it offers NHS-funded sight tests and has a convenient appointment—there’s no special NHS clinic you need to choose. Before booking, ask: “Do you offer NHS sight tests, and can you confirm mine will be free based on my eligibility?”\n\nI can help choose between specific places, but I’d need your **postcode or London area** (or the options the NHS search showed you).",
+    "citations": [],
+    "searchRan": false,
+    "searchQueries": [],
+    "usage": {
+      "inputTokens": 19760,
+      "outputTokens": 333,
+      "reasoningTokens": 231,
+      "searchCalls": 0,
+      "costUsd": 0.002122605,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_07a898af38d3541c006b1af98647b487d09bc969c9f0a199fc"
+    },
+    "raw": {
+      "id": "resp_07a898af38d3541c006b1af98647b487d09bc969c9f0a199fc",
+      "object": "response",
+      "created_at": 1796929926,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929930,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_07a898af38d3541c006b1af9875dd487d0aa79a014e7f05bff",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvmLnByV8XrzPEip6mu0CTWNcYY-qUy0YqIYUxbf9Qd74Q87XqF5iELCBv5OoiZKTZW3eHq3-uh8b-bJlmcDJf3KVwezpFpZI0WLQC3qHgT_XGPuPh2SdI8zpqH844Ln7C0ec8EiIUIqONFeduksgsius3eF-f8Dnj3f6XjvAnXdaAYFzNul7VqOXbgMS3NB24gu2m-sB_CIMianwfHQz9oaRSiNj2TjkHIY-ANarHQ83A_kl18O6SR-AJUwLfXSQw4p-xWr9EDAdgCRh5148aN0UKqJNeLt3C7bKdFr_utLAPvQaMLIHBuKZ1ecSzhwAmXDDZVnnt-LUfCxyoIVSGhV5uhEzjg54NNjzMrH6bxI3VyaPhSxks9CzUDCAZcGz-UoDfQhbfK7c5g7uXhEH1wvOttgXktA2ECxMtIc79Qu3s-DkthSAwt5KqSB3WAfxOHgFHmxYHSdzo2Zx4x9pjAwZ31sv1jsJ3UQttDO2dGVKiDIVReMfiHnP77Oj7mR2SRz4BdvhaQsr18OZUYvLQPKfGAz0tsL0L6EYW-kGVXsfw9DXyqHE4ZwDGkD41G4plPTuQqFP46cIMct-WgnDFnQ2_r88fcrcm370g_Tv_k3Lzh3ZC94zFr_IgE643Pt3FqBJHmufd7qlIwdA8twvRtV31Uw3ItjoiwFDtoUPZDDoGtlPoIXQCBkprT7ne8hvYocNZCjNOOeJRHZAOwtZAeQM25XHUS_Gag_Gbd4XOsgbUbCwIEcCwYBnNKqxwbF4q7RBmFznXi9RmK4-WP1s8U7NM4MFBuCKiMDOzp9oq42wBPntPeMmk90WyZs4qamvjs8J9BIADHqq0LrOtwPQU4zmnhcWwiS7pShmNVuQHptgP8q0qw-p10W1uw1U6xv9Htpe_0n5f_tm5-lv1hHhi8wKUNW4RBYCzFvWxrl79iKSf7911Nw9cuPKriDR9Y_eMMK10ra3z-szuRVcdrzwzxL3AE356znQ6tM4rpqCj3rIDLJYpCRERN6rGqNYObLW9An6JBNtKWvPEju18KcZHTGzPppaX0BqgwPMeTVbHSnmAqizaxx-k8JB_vjfvL2jaYukPpGYkR6VnmfZjniPR3ofG1G8TKdkraGkxDNTuQIfxzqX8Ym6MH_s8SEK3gx5nMhFsnxg_QDTvI8dkDC0TiubSMnujYSCrAZANdmd3deDEpwZ_FLD2Ws3q84YgUepuI6jcgeLzM5ZwU5e0F-U7Ge06lw0q_pl6lzvY8TtPQiaEqYjbfp5nrZZYkWsZ__MbAy0bENjNEkOeVm-X-odbrVKhUTZw59B7gtXa9ADtGBi3c-xwcj9ehSIsAzjDIRkB2pJdgfKSYHi3o97KoUyggwtrdUeXpR-F6_gSiE2KUFUFUL9IAPkm3xvJ-5qeRswmfhQ1tdkzMVzMiwWG7D8dRJNS0a3nviT_4GRcdk2lDyPIJt73D1q0m2ce2sC1Es27q2jR5yLWwTVNVlJr2jNSfraNDka-8WQVTDV-Uq6lxjt08d0yf2ZmnoNX4FL6V7y8taogTk0E2XDpQiNO894hs3y_RP7clhsg-BZO7S28ygowDy8PjkglIKCCH1cIjccQhtAV3bd_CnQ8rlxAyrNNXgyzrPuJ2FHWwYLcU6XI51gm-yxwlF9k4Vk8pB1V9jhMy-Q417dYr6VTrhpQzlOdD5m7aYLHO7spqicPkhCQ52IG_QXlmmp8TzKSSyfHSOrsaZ49QPpI1jOdbmYgxwru4KJUbK6Q_anSn30T4oKhLoF_-82av2Jyf4yrQCZdv17BuhKWrQMBtBW9hrcJ0WMgf65Smhi1NWEnItEsvbhwK64kq96c6J9L2TmDcINMZMTUNgvPcO0NqG5IhURPZFoaxTTYVTWBxGmxHwIrbFxgazGRcX4FyxEpPcHvWpXfObOUS-Nx384AvbT1H6Yk5QUIN9x9nXaJS_EXLnaExhB8720iu4sEdbLNX50WwjqEVLLjOazQBCNiNemdM27UhZ_g_IIFkCqZSUAOmBhy9N8kDujR_6cIOfv3rT39htkUPhZvrfwMbuNk6PPFYxRYuGXs3-9dyp9NEJJ9Ba9kqQZf3t56V5T4DemEeq_RhktgieiBcV_FMOrFZriN6kw9TA2eOb8OxX2BB37MR5iMM1zszpm8vtachR9x0zFgtAwC_y3scVbiZJRp4WO8Ye1e-yQ04WU8GKbBytaFchx5mW0chlraXEZ9XfchCHjfqpeT4Fqj51EXdcUKRVoQ0PiXv6QKrBWiRFfI44z8POa1oOzZNfbAqrFuI2pk66scRQ9ClwX01p_GqO6wfAPqvV6jFR-CU-TjzaiVjcF8SUVqzj-QtRJm0AzY_GvrIZH6L5h_N-sYEQGES_0vrILZHEhyel-FFigiF5AxvJhObxj3-bQWJZee3Nsu4VE0naycTALGAFExCTddFdPd6dKBpS5ms1JRumk97omPWAykHMjZMuYa_A9pyWFA5Umd-najZ5RyO7LVHOeoA4aASxnTrHGYfGPQkLNHJqqTS3djelCw8siVVUPUGDj23L0U42jksGhOKhXriy4LNV_9EnuW2W0RFNgGXB5-KBLu1-kxRN-8MGqdH98wkf5foIToXWvIawdx9sLBoekUW-oBhg8yMDrXZm1LAwJQSqK_ZuCk7ZEjsANhynp_6Xeew80fDdrXRf2sL5B9RSwY5QyHjg5fQAQPBGibjunbaSfRYknYoN2gmDrLbAa9Fmm3hNlm861gFFROL7drW8wD9co_V966QhvqGYYVl_0_N5QQTLe83KVAA0G-lyrIQO-6VnLVg1V9RkLXBKljss_JGAnrN2fvb7FaaqZH1V13xKKS9SIvKX-syJ6sWNSL7UaeUViSMm2CKPrluQs6YOGwvYcWGDZ_NiqRtd88_CN0nURTOC5MPKN-BWo8Ts61AlCk_ElsJPbfdkqf_D3jDOqWMOUynFnfWWPbH15dp8NdhoC5TN9pkNl9NgbAQJSqgLKc4XeoFdKzHgh01lFjEUYXUTdgb_59IkbL89byQ6FVvecFaLbr9VyBy3CmDCwNhbx_NUBo2okqNqGbvUrDa-jnFCXdNPbfjYsO-qVaJU8MHdOaYWFjxLNGVz11oMPdKljB8kczMojPV3_glNkmgNYOlBgeUsjKuhwdXFWXaPbxg4SO_O17kYTnT2gBH_UjhjmFNs4O3sODLtiB5lKxX1Y5hWYVUQp8P4OON7XsPsSIf_2iSM1_DhceG_0eRQq7tW8vSBaN03vBiOUEfx98xp2D9ysHcet6g-hntzovATwrBx7wmYWmCEWDnI_V7FWXNUoA-fnsrT1KPWzw8LE7afZmciuiS5Wr9zH3eYyuXL7rpmkwEsMmpIzuLqYTNznvXIb3wVqt6126YiLi8LcBI69Dja32gTlzRdfMCtxKeyMtrdYsLZz87QUbpsfH1buuOEtRECMJUSXWW9Tgn8XhrvHz2SHfIodWJlgWxaA4d3r0YlbU7CwQASj6arxFw368XA7cDufZhp5HoLnXHQGIZXh92tOP3RAImZxGrIg0dWar2yZlHuoeSeC_K7R7rJ9nOty1Ase8EmLLWBEOrGhcC_a8RSpRhcubdxIFsj0WCV_-sIA0j8O-MRsu4b6ksr8xRC104MGjqQtY7LW9l0b_ZLDSHbpWxLWHlLgIFFhrAFvRxyYivMkNedqZbiC4sbTL8IUGVu0312ed_R1ZUo7BlFGyPZJR_8T1i3aCNSP6V0UARvg_hPNNsXXEsVruOB2cpNx3ExJkh0tPieV7a6C-8mbMuFJiYN09OrA8dkyjvJfz2FKKWbC7-74M96Znw_KRekiHeCAr8X6M9--nnIRQlWjM-mIsCZa41kBplKqYgTgPRocqEHHuLaQOq6vc7HEKd2wI8H1vCevjedd2u-oDYDMLKIa_SJlHADiP2p8a-TLdIa9am8QQmdZ_FGdJoetYhiLfVoW9Y6ecZesgx6pcZQc-D1_fpDZDbz-r5_y9j_HQ8jghsVjR-pDwF_uOKMj66rIUb7QVz7TCr19XwMAC4MICdhn_RhqKn15mOpizNv5c2WeBORhTERK3iQ8MmqXIWNz0B3KF9zVW2QQo-pA4CSqos7VCnFeb656k8tqMlO1xSTA0vKiyR3quqoBjC_8Zc_EWP6fVMyAwR8bHG9S4cC8R_TscNxeoAtVPSIhnmsphz5HXsVsAJ_1CXKtC6MpqOWP4DLF4Q5nD_Mvn3SMcx3r8R0gabm1d3heVRebF16bz-IcsM6u7Q8xA9luvV976TfbwZgemCDxFJHfQrPYJu9omEJJB6f6YUPFuKpTDBH7UlhlXhBMkCZgmfGvbymofojBCCoOA8WU0XLdTZdWNAJGPBwPNnUZABnSlm0NM_g9CCE2ACNFQKReBY3F6PCSHKLbVuP34D-IvBTHUYYy0v3fHZZLj76MaaHEp2fjOttf0LeO2vw26nti8OIoJJbKJPrl2V192FZ5aMPPt5ZgAzTfkKZvB4obIT7JqtPKnWU02doAclbSoo48VCCFa_IelmLkHLJJ9gIifuqXxzjL6I-BhXNaxRBMW3pU58ZZZ4oDsrCbDh6IvRaSEy7kAZY7TwwcDsFCewt9B5cksCROpVOqH-CxF6pHhOX-AL0C4I1rRuKYO6M-SIBWcMoT3zBP6RZVAt4Z1T3S5qgJoES_rSfq1eZXy40-wBaZ3sdXHG_wsVj6aJs_HyWUk7ti3hSyDLzvRwMEDZQ0SRkcJh1btuvfFw8yaAhzG3hjPWEr2tuvWc9xLIMPieptqxH1lgizWGn70pK7xfrD4mA-HXk5XUxElR3JeJ1aKMt8hdk0z3susFtBAwtNknRWStvfRSJKKwmLlqF1Z4XKvnrFYEcNyCO1TMVxMLDu7cAg_vmuASWTDCfC0NTTFd78KsE6hGvkawAC9ZIwZR4e5KIwOKPST-6AtPIgENAnfBeCs-lq5jD66WpY2ulF8VeXD5TqFzDjPJAHBGbJnNNmfLZQWiHkSopCp6WBBKjzQDwryrpq6IAFVtxTZtVb_dVgtdLfuEEVwkv4Ru04GmCZv5cOImcAlzGE5xOLQ21k22vRV1raA0FIfw0ktXq7G0gzUyvjjSAXlX71VnIjkPmaiiEs3vDISzeBQiBu1e5Woc1tU32s9KPwnegg2baVZvGKT2shCTX4EWIF-aVOql7p6JCxa9VdyBFkIROfa9mdpxIMj8cV2x1rmGlswWr0ph4EMKbMqJjJ5-ysou7iNtZGWFX1MY3lshU3fc7K5vBNs3nJjczApHEOEkkzr0xTXfVoahZnwgFKBa230aEWVBSP8F0C7UL_IzETToni0JFJUgL9N-5bNN7-Fx4qUN-wl9uu6UwY-JvzxQMeYw15uf_SPusnDAypaVQfU4wZKid4vjZHPzcjah4WTLMYFXPYM6Yvl2C6PVp7sH_gBRqOFLWSeDxKU0eRZWkbqWd-K5ORDcmGhLccRredMgnBQk1mWIiMmKLpRb1gp_1zkB6RoFTIAnMhqayFck4FV7BIbbi-QRbuV_4vyVkA_FGqLqcwMxmIh7EHDFFb_0FP7qEF5D8hR1llLUZjQVsUFtQ1myTcmq_U2N-GB0e7yyhMsb9N-taP0k1YSTA5LZKkyfSOJa17Uwk6RDLD-vUFtU41mwOBZpIH3r2OFxGZvCZsaBsWkkebf3qdC_dEbAeh91Wrdy4b3kXSaw4Cz0mkQCL6TYXINiyNs6vbU4oCOeXdlXqVtWcXwdfTjrYlb_a3hvF4v_SCebHLg4jUrIYzrpSDUL5sBdEqQS0uoYif3SqUQGtxRnEsePlhOwj0GgrUbobixsldGQXq-u6eSxMknNEUBZ8UTPFcNGHHbV-n_hghSNigKKCPglwJBd-QsLeQ0f5nQinWS_cHDf8CjO-IhLBhjoVVgoJOWeDQmnm7DyywqLT90LhPkyV8ybo8ZUNwvM_8-lXfUexGZgY7EyAUwHX1QOJliwQljpnvYz520B6-fvjkSFT97JInivtAqASLYutq1XzY8uxUpGJhVJ8J7ZmfLDIR4lgAr1xMbgihr8Ml8un0fP2dSGpbbU-qzY=",
+          "summary": []
+        },
+        {
+          "id": "msg_07a898af38d3541c006b1af989037487d08b8621ba8335ccf5",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "If you mean **which optician to choose**, I’d pick the nearest one that confirms it offers NHS-funded sight tests and has a convenient appointment—there’s no special NHS clinic you need to choose. Before booking, ask: “Do you offer NHS sight tests, and can you confirm mine will be free based on my eligibility?”\n\nI can help choose between specific places, but I’d need your **postcode or London area** (or the options the NHS search showed you)."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_07a898af38d3541c006b1af97a172087d08e4e157e0b0bdda8",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 19760,
+        "input_tokens_details": {
+          "cache_write_tokens": 15289,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 15289
+          },
+          "cached_tokens": 4468
+        },
+        "output_tokens": 333,
+        "output_tokens_details": {
+          "reasoning_tokens": 231
+        },
+        "total_tokens": 20093
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "If you mean **which optician to choose**, I’d pick the nearest one that confirms it offers NHS-funded sight tests and has a convenient appointment—there’s no special NHS clinic you need to choose. Before booking, ask: “Do you offer NHS sight tests, and can you confirm mine will be free based on my eligibility?”\n\nI can help choose between specific places, but I’d need your **postcode or London area** (or the options the NHS search showed you)."
+    }
+  }
+}

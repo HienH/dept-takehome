@@ -1,0 +1,343 @@
+{
+  "answerId": "eye-test-sunday--chatgpt--run1",
+  "questionId": "eye-test-sunday",
+  "engine": "chatgpt",
+  "run": 1,
+  "turn": 2,
+  "ukDateTime": "2026-12-10T19:07:25+00:00",
+  "prompt": "Which one should I pick, and why?",
+  "attempts": 1,
+  "reply": {
+    "text": "**My default pick would be Camden Opticians** if Sunday availability is your main reason: it opens at **10am**, earlier than the central Boots options, and says you can book online or by calling **020 7383 3838**. If you’re eligible for an NHS sight test, they offer those too. ([camdenopticians.co.uk](https://camdenopticians.co.uk/eye-tests/?utm_source=openai))\n\nI wouldn’t claim it’s clinically better than Boots based on this information alone. If Oxford Street is more convenient—or you’d rather book through a larger chain—**Boots at Sedley Place** is a reasonable alternative; it’s open Sundays **12–6pm** and offers online booking. ([bootsopticians.com](https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165?utm_source=openai))\n\nEither way, check that an **actual eye-test appointment** is available for your Sunday before you travel.",
+    "citations": [
+      {
+        "url": "https://camdenopticians.co.uk/eye-tests/?utm_source=openai",
+        "domain": "camdenopticians.co.uk",
+        "title": "Book An Eye Test At Camden Opticians. Free NHS Eye Examinations.",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165?utm_source=openai",
+        "domain": "bootsopticians.com",
+        "title": "Boots Opticians London Sedley Place",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "Camden Opticians book eye test Sunday 10 4 price NHS Camden official",
+      "Boots Opticians Sedley Place book eye test Sunday Oxford Street official",
+      "Camden Opticians London reviews eye test Sunday appointment"
+    ],
+    "usage": {
+      "inputTokens": 19858,
+      "outputTokens": 613,
+      "reasoningTokens": 420,
+      "searchCalls": 1,
+      "costUsd": 0.012112205000000001,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_0e393e1abfdb9898006b1af864d02c87d0b057dc4deda81e94"
+    },
+    "raw": {
+      "id": "resp_0e393e1abfdb9898006b1af864d02c87d0b057dc4deda81e94",
+      "object": "response",
+      "created_at": 1796929637,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929644,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_0e393e1abfdb9898006b1af865d2e487d087953344f0c6918f",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvhthtWQZDncwgzWAgv_LKefR2iqjuqM0CkitY0yO_ue-3Y25oW5ecmgPWx8Al7_L1hiuEjnScefbXHwxZMs9ZakVo_V4gi_vCTOKRcdDrVjTGFWDd1c75qwkysyRoSDkwpicBX1MBOTFxebFTx423YM3kwpu4V-M9JOu0BFSYQDTcJ3SrDq8k2ckhNu6a8WIDVRPVlf4frfbgwDBM0IFsdn6wBZhQHBdfJIs8BbNzVeM0ektWCYwXlVeN0haZk9yRFJV0GJ16r9fm-fUNxuzF_Jw8Npc336Pko3EtjBII0RxZqAL8JjEDigsJ6UqP_AD3O2zUUgwyLwWpQJDc4AEligx5GIOaFEQG82cscDjukFFqErmPtCWbOWiIZI-7g9nTjHAIAB1o1YlSTJUh2f8Y3gQ9e5rTd_lwqbw93H6mwVtM3pB6HbnehCi70OwBOWDjeAmgcZBHy979I771u1M_gWO32kk2wkP5bnzoqp5Dl3JSw_e_OaUvzpb5l7mv5xDiv6TTC1PdH6USLa6wvM5j9ioLmd0_LK1WaBXkZV2ZcpzbD24FjUN6kboUWa3_l_cIETBfvP6mFFgvO5bHSCvQFkvrKSoOv7mFLBy_prb6OQEC31JUjZvtYohOg2MxCwbSepoOIi2TmsFXpS2AqDr14o6YYMFctAQJflV32zjhiSDJ3Qg1jCFB1mmMqwL8sqkUkyak7TYCcYEzjzkOC8BVonDLa0dDYn5ycXaqvNBiXgqhydMJWvhj4WEBDlUJjKp6tbDTCNdPbpM1O4iOAU6qhTuAnlLqQPlOoRMZ-iIzN0tF2WRkhUQIoF70rmzNt71VcI36sieFglGheWZUh9-6HAelQz382QMQsDDYq7epvZ1k9IUzw9KPwRe6hX-bhYUKycY2CLPLZ0t6ca1g9V-rUACyeWstnPv2J4caUsvyZuKoB0fnh3CcEbdC6CPBJT8P1n2qLSXtxd8_tf42Qr8evTMIoAE4EbYwr-WkX_T3yAMLYwgn5MHZEpR4LthHUL3cDJVYXNL8Wo2lSQDBj0KiIw-UD9hw0phN2vWhHY8UrwqOCmBrbTdmS06uWsvpMA0-fUSOmLB5XSy4S99CgGOSpZzjDUzRUmEC7jzuUIz5ca1GZvjJjBfhRJS2EpWhMteJCDYyR4_udhvXWfPOUQuji8h7k07eEiK4wVztfA7fMcBLH-csmRqbO2a8qLNxjPHaEb8ppnUkGb7EOhP_mpgXEnkJ8aKwQGCvK8a2Vmk1hswwfB4xi_D9z6GfGYI1a_3REIzV_lgBpjQCmVVpnLZjvSHxa0_WjzVyJSdG3RDS5PBL3jjUA4M5EUcyz7QODucgs9tnTDPrLhbE8hBiqOS_VMKEy90yrb9OmwJ6rE64LKhhy6jYCtGOZTFkS5FcikIN1wsUydnwDWwRQamBOibAn8tn0MaT_9Biyby8NiQkgYe0APhIKxSOijQdgvJnoNuA3ezqLH60WvsAH7JfFTxfKpXmIsmbvn9n2Pwfk4gvRMUx5RQNMMS-r7OQ6_-X8bHAyAA7ihoTsV1y9RU1M5ZRb6YhD3-cwMfiam9FCLDplW225US3Bd6gF_9kbmnceYCZQv5NCmv4tzY9VE7sigcJOB8fYsLCz3SSH7lcgRRd1rFIGOB-Et_oas1H022pddIhppA1uZzqpgrcBxanUBHXIPQ8S9YgBB8pcnCIcBoZpvAP88ESGxtNpYhRlBAl0J8z8LoA4wwuIjBbTuRuBIHzFIItQxMPZNyM-nAwoFj3KRmaCUBZuHw5X7CxhWVnIyHSeVM6F1o1XFJjMe8oc_vJBaapwvEP-hNUmcC8Yrn9kPTGH1aV3IvMeoEj_IZBBMJAq5aEjeHqswZDi8qJJQUshHHR5AGdT2BZ5iLv6lrclXDtbQjb28eIgb_OUUPAdiq0bHv1Pztkq09dwz6XFQvDw5J6dB2TVv4x_MsXN3UtMCk7-cbq5lgm4PlEG19SZF5D67tnqDlPX6t0ilTK1HoNODinh2bLWutfxrjzT1vO8SkJNWJqyXWDt34IFswAwy6QeA1P0KzpXsQbcHzBCuK8_jks2t9uaRCn2ANJlEfwP_k1I9HGLNeP7CKmrp4OdZ4rKnRgJs6mT_8VUw1YrZCpsPI8OHyOpVr3wlGeIAacwD_w8ZtORizv9YAzEwrZdoo_C5N2pJX1_92baZPvyJlZYuK52zSmiNPKgoRPv2p1i4wZCkUaMyZWCTmradYrjaXpnmkYpa6Xhen_Qc1Jnezd3IXzEVWGrwRmuxNIuxTpdT2C0SeiGMu3rL7P25HTCd3cnQ4YACnBiPKkeYQHoDuz8BInbO6gJ6Uc7q0Zfzb2r1Pi_HRxjVf9JTZtec2TFFzq60u2Y32saFdop8xSUkcOOyXkMpK9GsXLk2JuIdl1PBbcB2Wvia_dlWa8JQRposfibAkJbl5z6kqbqFbyhx3RBNsTLYtNGYxAIQ88Xemk3Y8RjbcHl8VYiz1Vr_8c27Q3M7fiHXgwEcdAGwuJPayjP0JY-q00oT8zomZ2kzEJsrJJ2-jkBbFykzHJOUJp-fbpvyExO0mQwoYB85Q2pY9LFLa8viLApdwDLGy-PdqYsJIQDXOPJWnZ2M92oj0TQ4mtx9AJx0qlJ7i_feXaUwPhNaqasyhJeJYhh1IWXNggo58_eWC1JBMcrNKy_eKvOIXNz-I1IKmVPT-5msFMMY88AT5nIJwI25MRHvay7FjtAG7803W0CG5y_bX6yOSC-GlJmMaNSXrKXCkAQ3Z6QJT8AZlod2imOZu7Zbm-AcNTeIzxZpBkKIstbBMufSMYiqnIL3ZCzwYb9bJErfS3p0RwEGKqFl0St0lZzq_mtLGJbdXviVViyYuZBQxprjg7qqflkV9xH2vpyTwtyRG7ZdwEU-40Z7Ot5aQ2sWM5Vlwhb2VxkNffLd0MQkmKH868QsAJRh9rV14I6KNk1XgLhaDu0bYQ3Pd3_4REHnLrH03bProPANdufdSj0p1bhwMQciNFeZiBCVghj3-BsFcfkBIFfBSUTT4sZ3U48IU7AJd4Lt6ZezvSFhLsOl5NR9V3CwvPSMIDMHIC2K2Ra3wUUm6sXYhUli8dRryFWHKpFfT_i-GGobt9u7Ljp0vK_aB61T2cKB76_nv5EMKbbN1-jHnxSwwYoo1x0Q6ICBVybxh2CenmJm1QwA8uLMOkUIc-aPLOBAMnch8tQz-wSZsDVYG9btagdhrtS2jJNacI5h4hd2upwPlqdBiAryRsGwIVYE5_SzN7gJxv9zsqQiZNfAVRobnXWVoywfoWZw3TAgUdnOQBFHGzfeII8qYhnWuRSNhLvk8hcOYi-zkd1kRuSmO7HYAQ2nfQ2HD_Na0z2XHbdwqlQaKYf1LlNTNNYbWSjH260oaLS0jkLLn1br-h2hC5_hlKx2ggcfWzdMt4mMf1XTLmlMmSEJW-Xkq-jXjJZRC_96KasFXN9OHT6kz15LSug8ccwtgbW0kieqsSDcmA3IC03NrQ802IrKZ2TD_cp2hwg_sSdQHdypTORI0XfP0CCC2XRpe90oYxdRPgDFgH3SFODfoVCQIbkvk47wu0fvW9s8qMY2KTX4F0CgEzbYq3Gx6CtFXPqYddlQr0JXXIjVJ0eTGnHmvr_VDC7s0bhgADQNPO6QtcPmbRrkHAKNImAvz8VeM61GOpVKRkZ7Wp83ssUNrNgJWQIOOJYeMBrX75KlLhyl4CSX9YNaxwf-1m2CVq7YQtWVpgF57tuqSz2EBGdSen22ffldArP28_6tC-UaYay8Gt_rA8okxMfUASvd8Yvpuo3t0E26ZCjpc2xdf0rNUfnJLIXEi7SgU4eTwZ9oiN0gYjfuZRMumyDAWMzmrPUGqs44yPL5QcwDyrfOtCWzJ0eghrS9iL6pCrPywX6wfyHhtvnEY4jfgxjaR1sZoaLtBRjiLoe-NgTY39kJHBOW-J-4lC0IoxmFSZwXZW0LQ1ErSrfolTfRVJ4vhYHt8YYeKaVfyxPfr8j_d7JmMRVaOLuVot-xHIo2KMjYnmSl5MDXgxQ0WvPcWo_ewzrNXoYOb5GfOKjnX3okSNXMTR-Dk0KMsR_81ipXgu59s4J-Rl7DvZoEuoYXkjJbfAyP31TM3dsLTczQabzC9eFRmMLIp_TVf5v-5y9y_QYYVPntKRAB7uaPgJTney6kikCXANw13vyeffP7x34xeN4ZvXdsCWEREdVB3EP0gVXmIKsQ0tPbvnWN6O9JcqJcwo9Tkq2XaP9vhaPPlvAFicfGTZH28wh90j7ZBZg5teH0L5d0iPmxF-PtyFxJgycH6PMJeMBrtgA_GgrQ-zRQcGawZHUbULYUDnp94rsIxIz-iN-sLfYJVwWUQVDlhCSF6REF0jWw7gA3Ovo72-wS9BwXuSMTkz1fCTHf3moOp4LBxO4etoEb9VKeepKvB06oDWutR7EZ3MtBWuVzHgYkGTJEVkn-gdxXBsjSDfW-S3UKTr9LInnOF1CTolBT3YJborAA7sVHos1JAn29Gz0mcaGndfB485qqe3pmk6yydRG7WJFjpSNcuo42j59ivwyxO2gbhQKmRoIkRCs_AkjY-8h-KfyFPIf4zDh2hBEOkvehMtYPUzFsOQmobopjYIeMAQmDod28vJ7EdVMpFvpUSRt5iMDJmXaNWAqSLVlWpmkQa8G0TKUBkJQYnQD6567sejIqCnioSCiNc7F1aAQUgELQof2ug3VgAdxZpGED86X4HFDPhm5SLR_XJCKvBWS3Jl4edp3tJaRKwiiL7R6EHf_f7LJz1J_Z955JDk6NgqcHL2xEfN5GUObmfqNMhXFAhSefMdyqsFRXGcqKlUbIF17YBJsQEGLUMhX1FWx261LcAtfqQ4WAqBiq53oCM2KmEi4HdgM-RMWfuZAEX8qlRKy9wvoAfXb5kxSRRAjk1bOFJtkQpPtHMNvGzDEoA1UJcVyz45Oo6Iq7yIKavYU_I0e3cxWVGs5Vbv_8tLZjGoEksBOE5bhnbzKf0lVBDmZt9rjj6vFsmXSADrjkg86541lAqTgguqZo8NKVzNFQDQfrpYtcloYJkUplDptmD264NuTKQ77q9mAevoPWFtvAPSfGbzHVHiw49Z7uk7srAfuXsd0zp3j6outEqrJmzjvP1K4DCPW3Np-DmhEHI8aRECKo333ZCTcIe4WEzhjdNF87QwNUuYSQ02I9YjGJwi14ar6G6xkhr3A_qxJ-Fc18mkquwIdwMqAak6mLDJGf-gqjRg-d01hzjBOunL3OdtkWUKRdTxtxZEXjR2xU4DQ8D93LD6TL0QAtvrZMPtvpugeREQU77A7VhlYOw6ANkV2JJVi631JGSgQgqNesZpbIidxaz9T5pmr8g16jBA7qa4PYbyKWWhLiZhIoSfQWESzWet5F63FUsQ-xrdRwjsoZS3JfD8q_RV26H7ZM0dpT5GFrQSMI3pSCgHOA7INCokcc8w0sl8qn3Pu_xaxWJJ8g_Atu9acDXzkl1FhKJuFgwMHehL0zpCl4P4sdaq3NLtIp-dNsHqVq8dhdd9Ic2NB63pSn6J1YQ1nlk0NlasOdNXv9LzhG2Rtr0jgcw0G9aNUiu8hxvyEQ1EehuYBGHXisXPeiXT5yIvgYqXfCZSX3sOddcNExAGby7q2Eo0UmdykNDJSyPD5hZY7l6K-Z-ggNzmVr87hnRhELqPzC-Vv3lM3D0uWUBFVWw3byufvmwqJ7PUIqQ1vt_blQXJLPFhZKGpKPe4u6HUBB31eHvzcPmZz9rjB_e7_RhCfYkRFIKAu-6eNToH-aa_HS67-PHoYwq2cmNxdrZ1dBo3rB5tC3MMiHmgQ8OJUZ84oKHqRTmVtaTivyUA==",
+          "summary": []
+        },
+        {
+          "id": "ws_0e393e1abfdb9898006b1af867708487d083f7041b96f07e02",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "Camden Opticians book eye test Sunday 10 4 price NHS Camden official",
+              "Boots Opticians Sedley Place book eye test Sunday Oxford Street official",
+              "Camden Opticians London reviews eye test Sunday appointment"
+            ],
+            "query": "Camden Opticians book eye test Sunday 10 4 price NHS Camden official",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?storeLocatorStoreId=3165"
+              },
+              {
+                "type": "url",
+                "url": "https://camdenopticians.co.uk/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://camdenopticians.co.uk/eyecare/nhs-eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://camdenopticians.co.uk/branch/camden/"
+              },
+              {
+                "type": "url",
+                "url": "https://camdenopticians.co.uk/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.boots.com/EStoreStoreDetailNonAjaxView?catalogId=28501&langId=-1&storeId=11352&storeLocatorStoreId=707&storeType=boots-store&urlRequestType=Base"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhs.uk/services/service-directory/boots-london-sedley-place/N11052191?gsdServiceId=10037"
+              },
+              {
+                "type": "url",
+                "url": "https://wotsitcalled.co.uk/camden/opticians/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/stores/camdentown"
+              },
+              {
+                "type": "url",
+                "url": "https://boots.scene7.com/is/content/Boots/FED/CLH/Opticians/optomap%20store%20availability.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://dr-sc-camdencarechoices.pplprojects.co.uk/media/ivifxrjc/2911-8-camden-companion-digital-final.pdf#page=5"
+              },
+              {
+                "type": "url",
+                "url": "https://camden.moderngov.co.uk/documents/g11230/Public%20reports%20pack%2029th-Jan-2026%2010.00%20Licensing%20Panel%20E.pdf?T=10#page=176"
+              },
+              {
+                "type": "url",
+                "url": "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/yWFPK_98ak33y1ntl1YgxrTZtZBtyjU875sdfEx9s0w/application-pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAWRGBDBV3P375A2NA%2F20261123%2Feu-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261123T034900Z&X-Amz-Expires=60&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEKP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMiJHMEUCIQCSbQCIWa5pkeiVsif3GLo52Ektdwgny2InwLdgWeFX%2BAIgGv1tY2sC2NSqxf2g94AoM0LXkt2Q9unc%2FFSKy0xOOOQqgQQIaxAFGgw0NDkyMjkwMzI4MjIiDOoCY%2BibFICrbQqYmyreA8sBSDmjtwXZ%2Bt9xqB1hAzOs2%2FBs%2Fxd5XUmUu9sYNpEhKvK%2B5%2FpYdmk%2BQGWvtAV5vqz1OSIf7AQDG8mhBvDhG9ixCUQ6zYcFHco3S5qgA4lV5wcSGZbYJfCuYi%2BIH1IUrjVs0flWVuHnG21Etc3f7sc495PVWfc2msBcRD3dNqnOTwAbVcfh5Ws9ddjzl60%2Fzq6rNsvDtceErZkDQnSkN%2BrpwXR6FFdIA2NEuOH%2B2i%2BT7kyI%2FmVV5DuBHbZinDZwYZR6%2F0eb4drVSaZmxw7GBGQB2jh%2Bq0vbj8U%2B6v7ZzD6klY%2BQYv%2BTzhvypcYng%2BDvrkp9JxKTx9uHrChjilhC2KGroaTgAij2rvw9o57jOBR0ZSSgKEfcBLTnEWcxzyYcE95Y3rn3HWUbWyt8YapZuMyOjQfszXbd%2FwVUg1xfdNnvRNs4F%2Bj%2F53h4KQ6mZkZ1ljGlLcZ%2F%2BVDS23l8xfU43u7STMgWnCH0qHq4oN12PtCd80CdN7fTUoG%2F2wg7b%2FrvAvLlVwsLdN34t4uqQtKBwcHF%2FXsxIEUXXVUAlhhMnZeIwKEPlUZ7MVpb8eD98gMvr5sZY%2BN1YWA9w028YDAwid3cGTvCLCq%2B1Jp1OedVp%2Fgbchd7YBYLWt0yj%2B2iP8kwv8eO2AY6pQFObW8HVFMEjnVtvtCdvVhzYfZVVfLgx0qHT%2BtnJEd2ybOEH2s06t05eHxlFQeLcE3B5U7kJRH4yXZl%2F3hVYFptiT85PlfYUjHFpbG%2BJmi9Lg6rYbKbjVWAQOPVrvjUyQ%2Fo26t7yOdHr1Hol766qi17zRPmjzouyEKmsD8UaVN0GNLA6bWeNxO5ACAPWhXIJ0IlTg4YxnOdTq1HWvF4%2FyblhJE51iY%3D&X-Amz-Signature=4c7496c9743faad634d3fdf8aafa6c26175a573c9b8e9698949d1a4aefc53cf9&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22companies_house_document.pdf%22#page=18"
+              },
+              {
+                "type": "url",
+                "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-04/HC11%20%28V28%29%2004.2026.pdf#page=33"
+              },
+              {
+                "type": "url",
+                "url": "https://img01.products.bt.co.uk/content/dam/bt/a-z-directory/londc-a-z-directory.pdf#page=32"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1rwyrc4/anyone_know_of_optometrists_that_are/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=zat72pq3Czc"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/163299x"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/HENRYUKLifestyle/comments/1gx4st5"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_edouardarchipel/comments/1x5m9sx/wheres_a_good_place_to_get_an_eye_test_in_london/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/glasses/comments/1jiq5xo"
+              },
+              {
+                "type": "url",
+                "url": "https://www.womanandhome.com/health-wellbeing/money-saving-health-tricks/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1dkp3m3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1ggd898"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/qoqmx3"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/j2510l"
+              },
+              {
+                "type": "url",
+                "url": "https://camdenopticians.co.uk/eye-tests/?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_0e393e1abfdb9898006b1af86a6efc87d0b24b63d0dc5ce738",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvhtT_7_WPk7GO7qlA4BTEJm6QcvpoErniDV0-ab9Ba6v-oLzXamRo86zg26Z-rtKwv1QeXSgAdL0t5xXxoaV8SILTWCm1pFQEav9_n-BmrNTdfObvZZYxZHbWBvHBaPCkTKRBV8IphVl4ZyUJF46gogFBEzY6b4ocuP7c5yiFVRvcpBUcekaNCJtgVRE4smjdvPFuTskZjvI93aZ5Fuj4iySRqW0iUJpcMOnUpUsj6svNk66k-ZAgZXLYS1yc_oA2uYc1EmQAoDw8oDWj9RoT5243dHhoelwS9AFHdz1YwOzJuvOh6IFVoKsi8Y4J3_MGRkiBdgafxMaPwmgbfMyESh_WsyekWWM0m3aF6mdD9yznO0M_DZSWVXwENmIxDKh_rGq3o0UrU7xLBRi3MQGQZfCGQHzyvF2CNC0Ywn-rwYChRM5VnMv0IFBJwhWGizMKB1gmnWQ0gWN1nD2lvzbVBw1RmHO6ghXnHtoz5Zd8jCmCinK9IfnafFGQDzTWj8zmB9OEZVNMLBRgBZF5N7mLUpjhpbkwGXaV5bMF20zISAleP4Gec5DWQ8gh6ZHuw5yKObY6wtLst6aowvZSgOOhTyqViyto_7eKBOenCZE7hk5A83TLBcsA830gaM9g6EmDDZvsT8bB3O7eAS2BnUQMzAQG_VH60deR5mwY0I6GTPNpncFqhP592-96tZfIn5WUmrXKdVPq8Rfg4BS0qgApIfE9_Yt-dlebFeb6E3HjPCemjXCbGoHnQIjnT8-AvnEfdjUrmVE2YD9wHps4WGqiTkHqca3PPVxfUTqt89l7tLVi-6GTq0qeGePKi2A9SOtk9BY0gK5vFtCwovo1sL0_9R2cnQ-PokZ8Dlozn9SkxO8w5qsaqHxNxGyx4Itro2mCpjr4LvWopZLT--uoYcgeSXSnx8-ieOxoVLYJuLl_cMKzOTrqDtQ1bdj5vYEYOSTpUvFtQQMfQVliuMOeOIsD7aRmMSZMC6i4ymqWxp_jeTuNcugWnkT5ZY4IxWPVeZFlEgZD5-xSEMv8MP_6YBfryH1lwxAWZ2xyARv4VcAbzBJp9r5R9eZonR5Nw1_ZYdINjxKt_0ylqvLsPACvXg3IaD0SGKPcwxc96p3eJ4_Wsarhrcc9Qx1X_U6Beow1bHbLZgFlNX8fZM4_MeuJqW60fS0ygPfR-mDdLbkxrcQ-usRB9B6NLI_UQk10GIBDdkjHVUgP0-I72h2vtQHa4n70rMbrVSSLlSe29RMXvaVNsFB_yegY97luo6uxXvT-bL6iHBbxRPz6Wp4CLQXj-bcmI2oSZsiBKl-N4eWqF_OyzoOGu_iqralkhtzDYJaVvp-1HD7Rx0Kc5Q8kDaUDx5UN7EELxOZIPUzOD8fzMmiaSr7NPZmgs0xmoDOG1b699MIQ4Z8QicsO2hO1Wl8zMzD01mlAiHHoKGJmASjGz4rbkkmiYIbtIt_iS6smf7GKM-R0pvI1M9RVgQrSBqg9hnTWoEQif2R5T2xkJucbjm8hcTgbBwS_NbXKYRu-CE_iCPMzCK9hYZD0BPAG-ayApiSw3djn81Mqd4r7Ptj0ctJT7nPRxQoIRq942C0S-CAcwlJkj7793j917X_2zF9Kux0oJhTK3rfHKRU2pSBjAAx6w2adZPDbqCdmFHzrLnNMTYlWR1h_mBM4JUO6WY4nmpio0MQhjzhFsjE6YkBh2xNN9tdxOBP1arcZ8YSmzjYJbxWOZDzEtA5bEfkipFljUlVGn8isRUlqfO1soLMAMEvJKGWkr-632V1EvrbWRcPcO3rFABspHR63PyPIEIGU0Dkic63Ua_yRP1LkP3Q_Ozq-hYd4oTRhmVGMt044a3bkSN0rLW-PT11XUnpGNKYAWXCFL_ky6bCYWSIBVoSgSt8OgwUckjXm9AGfC1E5iWOtGpiB3hxtJkcrmbDQAa2tp4kca_-iDELRrtbOuDbgpR9UjVTL8GZWCz9LyDda5tqFxouIK19neZYHdB0aZMDB_dL4qfaYmAlY3-9TP9f7HNRMUtDuRiFX8YR5Ge38krqVen9g5VBten-YXyqckeE8l-9ENwP6kYjKbR74OCPmLuAlAEmD22pjtOhnayIyNtIaAz9KZMuFpjJg4MK8mvo2ThCrpN98BBahlMY8O2GbpPur69UcqDMzsWti4JKnlbTkVPQ7p8cwMB1ZjZKSg08gJGKX7Q11_4DK5ggE9CcFV0zYL236PmbgTC6hm5smlpbkGiIdK9K1wWwg-OdJeoXnqta2je0cGj7YQuRvd--F-aHckKrzq3ha3JWoV1b9OjSKlTAhw4Q6Njh9oA6W0lnmyPAgvLwIjVflKggkhtkGjvUVGFtavRHVTAQFGstjF_seoYSt4HZJvgJ7v2NgIy-RdE5gjfHJNiVfaV2-L_fXMmAr0piIzZffZ91NS_MYQZaMNOLP4ysw8NBpYMqykzNwLVShM7ec2WjZ05Of4kxWAUs9bwrNec3OdHWsQOD4kjpqRpEa67-SZwog0OSy7MrSFGSmrBCZzzZ1Bp7Dp-EpywMdVfd0gQtV_lu3ntT3oj7WleJuoGKmpWlFT5wH6SojY-o7uE41sUFJYGLt1Yran__CSfPy1_gAYMn2G9YDgGXdddnVw6d7OILcZNv6_uXNdF4WSuun-yafupoogTMbu1OqfTIRE_HV1MWuPJ7yA4wNrzPS2hU7x3zj5KMc1deG4Aqus8tlDhFeT07Ur37mxUAQapgK9_g0fn6k4gtxTMT1ygHby0zUJ_Z6rxqipszkUdpoh6inBsxX08pTMBn8o_60CQLt4dU8QlCAO47TpQ_Ri_NdxeTcylwVb4jTZQ_VljRdD6Ib52SIxrd9aKARtjyzcp7eesxUS_B0gXoUb4xP4GdomHu_Rp3BM5hgRTxziYLi0pcZK0SO3lkIUVmsz7oZZ4BNWfMheQXneHU61_uP2leB-Xfis1t42mO-IpGEbo9A-q2zVfS9T137ycuHNzBU5xzj0hwLkpv0_ODdRgLKbDd-85i9Fh2cGmVSzp-gp7iyu-FXb3kb3P6rR2cKImO2NxJYO4h-BsIppnD7yr6ak6HlVTDMxtXqQXzuqFSFkpxsvSAliVl3KtWV2nMV2NymOOT9vKIu_DhdjIN9ovIrl_07jgs2MEd2C3fM3O913e_4UAi0_5m6VTysW181Ssu61OvveNM6M3sB7Eg0iuK0NSqhs3eLH0EXZUJiZamWDMoTnn2FTPnJC_ieu03lmLUgZABcl6nDp-u1_Ti68qbqrtOWBDbOfppqD96K_SK2q7c6uRS45WykZcNMz8i9HWeMdbnNGNM9ji6sTFagW_fDj4Unk0hHV5mMZss7kj_76_vjVcTRtgQ4B5dxKDID4hI0RomkE4xiHulqHhAV55ef9kz-gCogN5yScHnebw_V0RLr-bsNTwVFmWUknpYyqpICZdEuMyDKOms3Yjs7FX4ExpJv5PsUPmce5eIKrmz93TgLaqoOv4TUeDtcpeCUTQgmFBF4UAgxu2Q6MuMydJt3xAXfhcK2LBUTPFzw-VmezvrzWvMi5xQcVOawTwSygkqYs_snx6_Hj_KlTpkWFSH69FuGsuAYFQPxnbBhp8J9v0-Kc-VTsGNG0YWt0X9l1jIoODuimfrMasjNOfGs4demSTIPMPwAZkBZMxgeYeU8zSUqDql6PAIuVIe0orYjGXcTji2igVharcWGYa_MCV7f9Ddn7EIbE0K1tDCaKmxIjUBWv0Nwz70Gcs3FvoMI1A4S9S9S_wYzgFesttZWaRmzNZnfpFmuYaFa3duIV3JHBKdQ4RSHIGFir1zDW8HNy654Aps3rVfNpbwCrQPC0v98ul0qG25WSiRABg-cyCB6bLdKkLyZFdztbS-A7PAIri80qYk9232kAzbi731z4t4c52_ZegcbS8UadMTnopcpe0XISJkAcSbvqeiXTxGw5vruPLnHGj2glGp5CID8UjRr0lwIj0RqeA1pOozA9knNJ6AP-KlOpruugJ3q2vF_QbRKFuCNAYEg0hPrG_JJm4fMjCe2Xc31Uckn338VbR8ZpSWaQzw5P8ZC1MKD_q2E5zeazSS_FVF8x3ZsUVavtuqQQDTPqVd7N51WvGhyviCzp5Sc1Dz7r33VLC4rEVR7SOnWo83jcTtzXWn5jOhZf3ijbNtx7siVajq7N0-PD9Bt0wbVwRe7jzj8V9N_XO4NN7VLD2UpTmVk4ebC_ZGj8VwnZwSadTrCbUMHeYNovR4ejlT3JqijutczSOERoQInD8_jcSZRsBSK0KCfrPRbJ-pVPydDpyjJRTHp7ao_kUFg28Bxk9C-CeAjSVH6LmVaF-_zFBOf98cr5aeSE478ujhdJfRcR7d1byBd83-1NgkLSo8iFXnc3X_W5ZgHRIaJmkbvMIBv29uI7Pz5O6hrSU9F25dfbiCpkqOnt5Ju69f-2mB_FQmy-G8gfyBFsgF6JvkOf90sDXiuAGjwTUzIknbAbkLeyUhdlrUDqkdujv90uCwl86k1ZSC4qx0eEPwuUgWeB_ZlBxRbSfJ0czF4mN6sTMAdH-BoVFij4lTnflpTmvO19BubH_0sdlmytoo4I2aO1rQXbE1WLik7OXg-S8D_ttTKSY0P5tgu_QLFU_1TUAqBR9aw==",
+          "summary": []
+        },
+        {
+          "id": "msg_0e393e1abfdb9898006b1af86bac7887d0a91752ed5c4d683a",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 363,
+                  "start_index": 278,
+                  "title": "Book An Eye Test At Camden Opticians. Free NHS Eye Examinations.",
+                  "url": "https://camdenopticians.co.uk/eye-tests/?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 752,
+                  "start_index": 640,
+                  "title": "Boots Opticians London Sedley Place",
+                  "url": "https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "**My default pick would be Camden Opticians** if Sunday availability is your main reason: it opens at **10am**, earlier than the central Boots options, and says you can book online or by calling **020 7383 3838**. If you’re eligible for an NHS sight test, they offer those too. ([camdenopticians.co.uk](https://camdenopticians.co.uk/eye-tests/?utm_source=openai))\n\nI wouldn’t claim it’s clinically better than Boots based on this information alone. If Oxford Street is more convenient—or you’d rather book through a larger chain—**Boots at Sedley Place** is a reasonable alternative; it’s open Sundays **12–6pm** and offers online booking. ([bootsopticians.com](https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165?utm_source=openai))\n\nEither way, check that an **actual eye-test appointment** is available for your Sunday before you travel."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": "resp_0e393e1abfdb9898006b1af85be63087d0ab877cb890c496d9",
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 19858,
+        "input_tokens_details": {
+          "cache_write_tokens": 8863,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8863
+          },
+          "cached_tokens": 4463
+        },
+        "output_tokens": 613,
+        "output_tokens_details": {
+          "reasoning_tokens": 420
+        },
+        "total_tokens": 20471
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "**My default pick would be Camden Opticians** if Sunday availability is your main reason: it opens at **10am**, earlier than the central Boots options, and says you can book online or by calling **020 7383 3838**. If you’re eligible for an NHS sight test, they offer those too. ([camdenopticians.co.uk](https://camdenopticians.co.uk/eye-tests/?utm_source=openai))\n\nI wouldn’t claim it’s clinically better than Boots based on this information alone. If Oxford Street is more convenient—or you’d rather book through a larger chain—**Boots at Sedley Place** is a reasonable alternative; it’s open Sundays **12–6pm** and offers online booking. ([bootsopticians.com](https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165?utm_source=openai))\n\nEither way, check that an **actual eye-test appointment** is available for your Sunday before you travel."
+    }
+  }
+}

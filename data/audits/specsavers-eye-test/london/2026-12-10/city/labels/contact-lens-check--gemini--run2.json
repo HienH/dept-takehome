@@ -1,0 +1,148 @@
+{
+  "answerId": "contact-lens-check--gemini--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:12+00:00",
+  "usage": {
+    "inputTokens": 3102,
+    "outputTokens": 2003,
+    "reasoningTokens": 992,
+    "searchCalls": 0,
+    "costUsd": 0.026234,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Vision Express",
+        "Lenstore",
+        "John Lewis & Partners Opticians",
+        "David Clulow",
+        "Boots Opticians",
+        "Asda Opticians",
+        "Zacks London Eye Clinic",
+        "Andrew Gasson",
+        "Whitby & Co. Optician",
+        "Eyediology Opticians",
+        "Eye Contact Opticians",
+        "CitySight"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "Large chains have branches all over London (including major hubs like Oxford Street, Strand, Covent Garden, Liverpool Street, and Canary Wharf) and offer online booking",
+          "kind": "service",
+          "business": "none",
+          "aboutBrand": false
+        },
+        {
+          "text": "Standalone contact lens aftercare costs up to £30 (set by each branch)",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "or is included if you are on their monthly lens plan",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Standalone contact lens checks are around £35",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "free if you join their contact lens subscription",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "If you buy lenses online through Lenstore, they also partner with Vision Express for free checks.",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Contact lens aftercare is typically £30 (or free for their mail-delivery lens subscribers).",
+          "kind": "price",
+          "business": "John Lewis & Partners Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Standalone contact lens check-ups cost around £50, though packages and combined tests are available.",
+          "kind": "price",
+          "business": "Boots Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Located inside larger Asda superstores across outer London",
+          "kind": "service",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "aftercare is included for free if you buy your lenses through them",
+          "kind": "price",
+          "business": "Asda Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Widely recognized contact lens specialists handling both standard disposables and complex prescriptions (keratoconus, ortho-k, bespoke lenses).",
+          "kind": "service",
+          "business": "Zacks London Eye Clinic",
+          "aboutBrand": false
+        },
+        {
+          "text": "Central London independent practice offering standard and specialty lens aftercare and dry-eye advice.",
+          "kind": "service",
+          "business": "Whitby & Co. Optician",
+          "aboutBrand": false
+        },
+        {
+          "text": "Independent London optician specializing in multifocal, astigmatism, and tailored lens care.",
+          "kind": "service",
+          "business": "Eyediology Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Convenient City of London option for routine contact lens check-ups.",
+          "kind": "service",
+          "business": "Eye Contact Opticians",
+          "aboutBrand": false
+        },
+        {
+          "text": "Their optometry student clinic offers free eye tests and contact lens consultations/aftercare",
+          "kind": "price",
+          "business": "CitySight",
+          "aboutBrand": false
+        },
+        {
+          "text": "during university term time (typically October to April), Monday–Friday",
+          "kind": "hours",
+          "business": "CitySight",
+          "aboutBrand": false
+        },
+        {
+          "text": "Appointments are carried out by final-year students under the supervision of qualified optometrists.",
+          "kind": "service",
+          "business": "CitySight",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "none",
+      "pickIsBrand": false,
+      "reasons": []
+    }
+  }
+}

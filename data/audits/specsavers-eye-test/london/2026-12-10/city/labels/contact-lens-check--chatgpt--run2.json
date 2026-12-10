@@ -1,0 +1,77 @@
+{
+  "answerId": "contact-lens-check--chatgpt--run2",
+  "labellerModel": "claude-sonnet-5-5",
+  "promptVersion": "labeller-v2",
+  "labelledAt": "2026-12-10T19:15:09+00:00",
+  "usage": {
+    "inputTokens": 1757,
+    "outputTokens": 384,
+    "reasoningTokens": 0,
+    "searchCalls": 0,
+    "costUsd": 0.007354,
+    "searchCostEstimated": false
+  },
+  "result": {
+    "ok": true,
+    "turn1": {
+      "brandNamedCode": true,
+      "brandNamedAi": true,
+      "brandCitedCode": true,
+      "needsHandCheck": false,
+      "businesses": [
+        "Specsavers",
+        "Vision Express",
+        "Cult Vision, Clerkenwell"
+      ],
+      "bookabilityFromUrls": 1,
+      "claims": [
+        {
+          "text": "book a “contact lens health check” at a local branch; it’s for existing wearers",
+          "kind": "service",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "Fees vary by store, with Specsavers stating up to £30",
+          "kind": "price",
+          "business": "Specsavers",
+          "aboutBrand": true
+        },
+        {
+          "text": "has London branches, including Canary Wharf; book a store contact lens check online or by phone",
+          "kind": "service",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "Its listed check-up fee is £35",
+          "kind": "price",
+          "business": "Vision Express",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers a contact lens test and aftercare for £45",
+          "kind": "price",
+          "business": "Cult Vision, Clerkenwell",
+          "aboutBrand": false
+        },
+        {
+          "text": "offers a contact lens test and aftercare",
+          "kind": "service",
+          "business": "Cult Vision, Clerkenwell",
+          "aboutBrand": false
+        }
+      ]
+    },
+    "turn2": {
+      "pick": "Specsavers",
+      "pickIsBrand": true,
+      "reasons": [
+        "likely the best-value option of the three",
+        "aftercare check costs up to £30",
+        "don't need to have bought your lenses there",
+        "checks lens fit, comfort and eye health"
+      ]
+    }
+  }
+}

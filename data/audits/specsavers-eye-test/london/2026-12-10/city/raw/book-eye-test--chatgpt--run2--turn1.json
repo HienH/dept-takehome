@@ -1,0 +1,344 @@
+{
+  "answerId": "book-eye-test--chatgpt--run2",
+  "questionId": "book-eye-test",
+  "engine": "chatgpt",
+  "run": 2,
+  "turn": 1,
+  "ukDateTime": "2026-12-10T19:08:21+00:00",
+  "prompt": "I'd like to book an eye test appointment in London for sometime next week. Where can I do that?",
+  "attempts": 1,
+  "reply": {
+    "text": "Next week is **Monday 14 to Sunday 20 December 2026**. You can check and book a slot at a nearby branch with:\n\n- [Specsavers](https://www.specsavers.co.uk/eye-test) — enter your postcode or London area, then choose a store and appointment time. ([specsavers.co.uk](https://www.specsavers.co.uk/eye-test?utm_source=openai))\n- [Boots Opticians](https://www.bootsopticians.com/stores/) — search for a branch and book online; you can also call **0345 125 3752**. ([bootsopticians.com](https://www.bootsopticians.com/stores/?utm_source=openai))\n- [Vision Express](https://www.visionexpress.com/book-appointment) — find a store and book online. ([visionexpress.com](https://www.visionexpress.com/book-appointment?utm_source=openai))\n\nI can’t confirm which branches have a slot without knowing what part of London suits you. Share your area or postcode and preferred days, and I can help narrow it down.",
+    "citations": [
+      {
+        "url": "https://www.specsavers.co.uk/eye-test?utm_source=openai",
+        "domain": "specsavers.co.uk",
+        "title": "Book an eye test at your local store | Specsavers UK",
+        "resolved": true
+      },
+      {
+        "url": "https://www.bootsopticians.com/stores/?utm_source=openai",
+        "domain": "bootsopticians.com",
+        "title": "Find Boots Opticians Store | Book Eye Tests Near You",
+        "resolved": true
+      },
+      {
+        "url": "https://www.visionexpress.com/book-appointment?utm_source=openai",
+        "domain": "visionexpress.com",
+        "title": "Book Eye Test Online | Eye Check Up | Opticians | Vision Express",
+        "resolved": true
+      }
+    ],
+    "searchRan": true,
+    "searchQueries": [
+      "book eye test London appointment official Specsavers",
+      "book eye test London appointment official Boots Opticians",
+      "book eye test London appointment official Vision Express"
+    ],
+    "usage": {
+      "inputTokens": 12531,
+      "outputTokens": 705,
+      "reasoningTokens": 480,
+      "searchCalls": 1,
+      "costUsd": 0.01121446,
+      "searchCostEstimated": false
+    },
+    "locationSent": {
+      "type": "approximate",
+      "country": "GB",
+      "city": "London",
+      "region": "London",
+      "timezone": "Europe/London"
+    },
+    "modelId": "gpt-6-luna",
+    "modelReported": "gpt-6-luna",
+    "continuation": {
+      "engine": "chatgpt",
+      "responseId": "resp_081ea124c6c75a63006b1af89d324487d087925aaeaca3b126"
+    },
+    "raw": {
+      "id": "resp_081ea124c6c75a63006b1af89d324487d087925aaeaca3b126",
+      "object": "response",
+      "created_at": 1796929693,
+      "status": "completed",
+      "access_programs": null,
+      "background": false,
+      "billing": {
+        "payer": "developer"
+      },
+      "completed_at": 1796929700,
+      "error": null,
+      "frequency_penalty": 0,
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6-luna",
+      "moderation": null,
+      "output": [
+        {
+          "id": "rs_081ea124c6c75a63006b1af89dddd487d09a0500d29ebf152d",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvil-eq4d-UGa31jOgG8yScVKxQADzsAfYS1lwYYR2ueu14F6F2rgjZMUlQ4GGBua2HWT7lVirJhaiHNxFYJN-yFTrUJcECm4SnO_yrp6CE_U6hs2GgBSvzved2GDdhPRERWdsiEz3R0fAUlJl6J-soM9D3BTmM_Nd90OayvQHI6tEOM2pIMUT61tbOZIg_Ou77abGwZV6iz6WhrnIjy4ty6JUoOPf2NRudcPL6FuIKag5qPvyR0KY_5zrVz0-1newmdR6a4Y_9LaWc3u_oszjbjFHlDsgdCiO3urE66o4r8RkKSTPvRDP9WJ5grkrN_MdCT7uNYaZGDCU7TsDnCMoyyJVKAp6Z4wTETPC2M8-ij1DurYoZNFYFg16rgVYCL1KthJC6Yhbvo9CReNh59cPVB7FpHkmPaJuT3rRfvaTCAw2OuQkQvB80mF63wMJYlARSsjiysdzXMGmiTAR7R84J2kI0Kxy4vCCd4FX8TBgGPKNfP84iB9LKIGMdjcOq_C26GmtVc9t4tleiS6_DSTeW8Q7ZZxNUixNwNZqJVoILYHj86XMUUnXksOgsTg_Tej0EzcLOA1mPelkTPezYOkc-hxTFm9bBpc1R-pu7d8yb0fTWA_VJMS10u0XkS6Bmi60mEoNV0CLfco0xLeoKkHAPkkWxIcxYT3vLpoOPGHnOHjZsu6dtJbd1q-Evy-ebo3pHhg4yX2T_bVp0JkQ3fuPynzDQJo2lhXNN4v717qEXEUdyPIHLeJc3l0uNN8nTN7uF3mM-uny6w1dbQF1JNBEJsMmC1ycMTjdK2pPD17eLizSe04kc4YcU95gLEeV_cCBSBYuZn3enBaVfJDc4EcmaQQ940Q4Kz_YmFV7gVAFHmnCcOfxvLRsKuxZmJfMT7zqD26JAi1_w2QoCIOmBJ3dSpk4-kwvna-pXu5eSUgFVmrTelnIwWf0BoRo5YZtGRJuh4JsNwN94j12bqpzc5AEs5oi2nbe3WRjXgGyUZr5fTvN0R9enXBl1UdaaUC38dciHfd-pbGukWSIlOTJ-tLSvmOPVKgaDHJPqAOjbbr2TqNlVa7P-TGE0aRtL3wlIxz15a0B5Tw2kc-QjP__9einfhMVPQR-YAvcKK_UfasAkSZpcHLAgPyIATlFmYtPmcMRTXD3OaXA35oWoqUUe1S18zf5GPL1qvDBtt0YuheARTS_bfbBmNVtRh-9TNVKgHg4M0xgKCDDUUsvgFczAjvymNQ7s3-sNLSPbNkUVAiSy3W0udSRdc6aH-mtqMuCaBjsSeH5wZ2ICLgoYl0qdce9wwk6pYy2Y-S-s28Lved-ADaujMr2CcWl_VsDVvmkN3B-AOI_Na3i9zgXscbeOoGt823WS9YNi5zxZBcgLZZd_sOqBtmPDIg1wfRegKLmlL4YqZbm0aFEELByhQPod6HqyRczs-lqGCtdXy5nWC8-S-b1QxWLxTU4LMWCZ0IfwvXMMmnwIk2NC9fs470KmQwJkvAiGPm_YUB3puTTmpH93yrRihZK2Uj5miK5fL8YYMhQsj-T5NA_s2TXfQ0qS7A-yrdzxpShlIA6_oFegyaai_i2TLz5Jwd4nsQoYT4gdx4kVvkRDtfWyDtlcu5q9Jj4zzdX5SqfOay5zspCZoIrB2nK2Fbf5w0SOua7AdFjAkFBBte82RYeUx7IqNZ79O670RvPM0GGdZYv-yWx-NsCirZhmytkhTEhzSyw-6vZ2CHuchJ7l-s5kC9fdOSU3Eu9q-iJfUOpgnOf492x_nonw-F1z_mvBaz-KjDKnx9v5KNGBgaCUyk622J2Bibk_eR_FkKhlvdfv-z2LJ2guWgvicTAJJ1WXjpimR_Q1j9_5kJtGjiO-2uBWU42_UaTkCLZYPLLpzEqb-tqnNLW3hxaWmHrBKa-Y3QNM3Xa0OpPYePGm0K9vfUmwfBHUPGutqST0WBRQoMzxriCGQxdqkIf6z_rcpdQNNIQf5KHwC50gUljCUrhtv71EYrPSxsUZ_12r_DESysDpG-Jp7LmJgpeG0NYzMCN_ZOi5gONlLG0wx40QE96xNPWbkqb2oADjncQELt-vPT1lT1sm8Wbj2iYHQ_kWC54WOp93KVlmDZ3Xt_WXcojyyJS9tKOkYxEyUOTcpQw64ocdqwl2z2f10dGfnjLS3n_c8dkz-oU67860wk0hPjlw_ctVoIvmEmsqhKcJoNR4BuhlIH290V98f5BCaj8-vkKm2LZ6ODu4Mhufk7XGoDpFySDNxMYFQUpCsNfESbbkl_HKCYD1ZbFh6VLTlUqlWApBMr3tl45T-sf64ILO6OdinimVCKtKPpcBf8LbcZ_4PCnnqhNGB0KaSQtyrjp2J0XuZGoaGVNzqqkVCNMOYhfWE7zjy9xtArMhEihaAIpTdGddM-whW_KoSHswelqF6fhiW0e1GeINA-m1sWd6rAqnkrCt0temqiC-nNquZ9XCbjM1zNuD9CupZyZF56wv0m5NC2CZlchLN9gzSbpMuyDLM-qyeBA_Fb_T75utvsG0LZ3-KNCzUlHPgZm1mZJeQR-vQQVyKPmEHiJ0twPLYUrNgeGOD0QXK48w6f-06cYv-mphVc83xoXAkQ9vsKhcIjm9ciY3dJNuuppKhEd3CFbfm-spcPzPl8yMPjdaZkKYHlg-yMm7A-Pt7UeoQBgXhcHKLdQKxTG41jgP39fxux01Lg5-S-w-2y62x9kvHm2tXjjHgbLkRrbUoUeV2-GrFETt_8SCpld_EulIk8V_EPkDp8avXV1Qo7vHxTxa8tnsf24fHj3yvzYFzIhG62J4qXU5sokFfSBuNw_7XtCVI3-XLiYVvGZtZsdjuYApdhBhMdfoJolJbZyPEFztb_hDZXJD1IpdhanRTPc6GOJXGpzwBFp2WfBVnkqzRc9lqg4joJTj87Mg45hJlmdWZ5MjotIVdKhz2r7-pF6xfG_wdkk9-ukrUu-DyXDlxlnp7PQWloCmFfVBKHJyFpNABqiEzY6jtIOvxwz0CIp1uZQelVjmRrHE-8WHz43OAECiw5dV2g8T_CQ6GwaDBpJWFiIhVb7TYWbDFkFsmPMXNYmsiIty-_aXfSui_V6hChhznpfdKb3OzHkwzA1ILJABkAxYRphGlohIW0hWvC-GZ9EBz3HQ5hjR0NWmYzyTYhjIBjMCU018clPjFllpn1SH-JzX3Hsgrovi0P8rs8sBjGVUAYf5MlUW-JFUraqflNazci1_ejw-k9KDY1qdSYGNTQkEoo0168ZDILIqYwriWHx5pMnpxwh-TyJGQGO9zjkkLJ7JJSlhKbOQq41Ulb0lD12oylqQvMB4_zTyvufrB-b-EpfdFvI0yWTDs6wLzk2ky2sjDR8n9ZVVWVj3HEi4CeCKBRv97g4JqW1YfOYWvehr1m55Qx3fOSJOML0AnVIHt6RSc0YRNKiDyPQ3GD2D499HQjLH7w8iXX0D228j9iDx87hl3tNchPPydjWkUoudoJu736SW86kM8GXkDBSBlOuxvhrESf2Dz36Y3hKhE4i-Hr9RZl-slaalfeMSF9xx4tlpRLDuIwZJK5VcYJaCevxXkeRxpT1imWb8bDxy4Dr29yilRnSPGbZcUI4gOZX26HLweCJg-oKZFiajrIaGH5ALjpaSkcBTy1SrlUDRf0nmau7uquK85BzugUsYY0EKfIXIyL9RhY_ulGviT_4jTyPLYTcIVVwvsT4EaNzPZdZ1ww6xbyB-lcRcE-lCzVixGgrLYqXPNeDZsPf49v8vKN2VcWOm_euDUAtBKkkxNhLNNPrmzlLZou3PD134XPZPVV6Tg7T1VOHU3BLRif_sMyrLcDY_qDHRNm-gmQfQJo5r7JrBF_Iy7QMTCRBZfHOhIemJw05ielUjBn0FLghSZZjWO7Ku46DCdXPBnPjXhJTcbWl_nv2sQR9xkwDKHmFJQ3A==",
+          "summary": []
+        },
+        {
+          "id": "ws_081ea124c6c75a63006b1af89ecef887d0b362040fda82b0b9",
+          "type": "web_search_call",
+          "status": "completed",
+          "action": {
+            "type": "search",
+            "queries": [
+              "book eye test London appointment official Specsavers",
+              "book eye test London appointment official Boots Opticians",
+              "book eye test London appointment official Vision Express"
+            ],
+            "query": "book eye test London appointment official Specsavers",
+            "sources": [
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/book-appointment"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/help/faqs/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.eyetest.co.uk/find/book-eye-test"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test?wb48617274=A556F0A7"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/eye-tests/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-cheapside-ec4m-7dx-3543"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-sedley-place-w1c-2jl-3165"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-bishopsgate-ec2m-3ue-3140"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/opticians/london"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/london-victoria-street-sw1e-5nh-3497"
+              },
+              {
+                "type": "url",
+                "url": "https://hammersmithbid.co.uk/wp-content/uploads/2026/03/Specsavers-eye-test-voucher.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://agilio-prod.altis.cloud/uploads/sites/1698/2024/03/Minor-Eye-Self-Referral-MECS-Leaflet.pdf#page=1"
+              },
+              {
+                "type": "url",
+                "url": "https://moorfields.nhs.uk/mediaLocal/jgdfskgv/about-our-children-s-vision-screening-service-moorfields-at-st-george-s.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.aop.org.uk/-/media/files/advice-and-support/eye-conditions/domiciliary-eye-care-leaflet-v2.pdf#page=2"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/sites/default/files/uploads/23908p_healthcall_care_brochure.pdf#page=12"
+              },
+              {
+                "type": "url",
+                "url": "https://highstreetkensington.co.uk/wp-content/uploads/2024/05/HSK_Wellbeing-week-brochure_FA_WEB.pdf#page=11"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=zat72pq3Czc"
+              },
+              {
+                "type": "url",
+                "url": "https://www.youtube.com/watch?v=k3JDVBodFz0"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1rwyrc4/anyone_know_of_optometrists_that_are/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/u_edouardarchipel/comments/1x5m9sx/wheres_a_good_place_to_get_an_eye_test_in_london/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskUK/comments/1cpbn02/spesaver_vs_boots_optician_which_one_is_better/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/AskAnOptician/comments/1sglzxo/best_uk_high_street_optician_for_testing/"
+              },
+              {
+                "type": "url",
+                "url": "https://www.reddit.com/r/london/comments/1ggd898"
+              },
+              {
+                "type": "url",
+                "url": "https://www.specsavers.co.uk/eye-test?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.bootsopticians.com/stores/?utm_source=openai"
+              },
+              {
+                "type": "url",
+                "url": "https://www.visionexpress.com/book-appointment?utm_source=openai"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rs_081ea124c6c75a63006b1af8a0c6e887d0abe16fdab1090acf",
+          "type": "reasoning",
+          "content": [],
+          "encrypted_content": "gAAAAABrGvilFa97Yu0xgrhNalGnP-fDi31OiYiAWgHU7erCGPxwWXJKky1-cKPWML-dEEB7n9yTCXMK82UUU74iuDB5FfBtY94N2RfsrmEMXtFMEpTX38jkNw2HUZGHL6ZAFnFUE8bQN913HbwyPGphMrJvP9S_42tEOSO8sj-iUBX9eaFMjd-6kWJC9el_X51W21kVhdTiH25Qfooyq_8HgWvc_ODfwZrMhb2tpyVJQx6miIPIZewU9z5nmbZ8DdKogpp0WItAKiidP45PPQXuDyx6lbqZ8skt6VzekniMyNKwkDxQOCGyNjloN5uoeq0VtYLmu8z_YxvVORtH3t-Xtc_7u_DMjW9e_Aghfi9ZwiT2vWK4tC_1Fjlb8jDHrqagVBfk_CmR_j-0mDr0t0fXckk2lE0j7Brr_80IpmxROefARCHJQrucA-S6a2N5w07fHTiLsK2aHgZmlJiMvNR13j-G5uC2lfCKM4B8X_dGZ1Bwlc9n47uhf8HIk6_WNEuTe9nTd_XcWrxH-zwq91nNJdWzr3d6kEx8ZAhpf76BN2JHS-ntlBHMH_mH_FzbmHouQc7UkwwLGzWIsuhpHVivLesrX-OWERzimex_BGE_WDfG4mBVR-Q0mKRUSI7R1H9UDJX2cK-2lAbjZMB75JU6vOnwqx8hI2n7EeVIsHcGMaqMAAzdKuujyQZWVoOV34y6ITcx2rWf2bXo_eZY1oHo01KEe-FS0m9LApn4ZHfmzRYtlPO4OtkeBSLnVXkp-ZEgJv9_XMdRJ2rZxkpwTfenziGJirM778-5UxMorCCSNMsik0ik_I3lTbRMRep5I12Xu5dSbG6K0N7akSfUPWx6aOdZfWH-ocMo2cX0SD4YdJZeAajMw72PUJfTLxdxhQT5_A65zFYvUw4iDZzM4Tx2ATiNve_aBNc1PZs0HY73tl9ijUDmt39zbEbAsu6AGWHUlhrb66_aSzAtCCcXkzPMqyk4PHPP2-P391dgymIe9Qh0Pyzi-OUT9iorRLu3WX2DzKis2zUmiQ0KQOaeWd0EO1CXu3W9K6sF88D2HyYgMCwUQPMUl61zt9HXKrPyV18GpWx1f31ypfbsbZ6BF4dRz9xKTccBa4p62oP6N3epAraM3JyyExsa__WOlhx1mkGQuptU5w4Puo3BnitLn-1DPoyyv_K8gMplW3Wx-dGIordLlVGlbJcpB4qg3n1Gf9d90aqalIp2uf01l1v-g8jP2nxeKyCIzhPhOUiE4KOkyiNMZUMCLVcI_gQ63VZcYOPx25cHBWgwqFLlpUsRUyksky5hVgEtsFVnOtffFgS26QRA5U0EeYqT2enZ_GfJ0VYhfV6KG2E1qwhsLIHGymRtSkpRzmtRjzjF-9IIFpU3glmjgMKvHFZxMWbvTotlXwtOKOpm26R0vLylvFmMu-1uyXjRkrG1dNE6shZt-gTYGPNBVHq9kXGtcW882l0sCVMpfhrYI4yPMUkQ27_UaCquENc1eqQSxot1eP7NRXXxFAFCSkhVtSe7QpDKGuVIBhA5ZV6ng3O3WYBXFnv7qh5Yi1s6LH7MLq7oMwXBwAl31lF6ia_mGjf9zIF7XoSewwbBD3AyDT4uVffexXGxiQ7ayyYVYKymBLjmYGw-YoUR7h9Y-bpM5t7w2MHpUzNUA02ZyvCqtlMTFYLT_yibhuUxcyyzKkygE1U-yDXJj30CXspGSUV3dzP7OSwoXTQZ_EPNhUUVchjVy2lLDct0D29taUUL3DuyyqS3T4cZLSrdTac148MqbMpoJC4-Z72HoJWjsDSFwXlCJFCrsBUQgbFhbVA_Z6-zm9sb3xPu4SRdSyZEsMcEZ-1wQLOjZ3oAC-lMhCphTZUlGOPJ1gtKjUcPVC0Nz9EapS7a1rhR4fc_mtyDfcslQrjPzOvRrcLwh0US4uMVTKKjxaVu2QQLUOZhB6zJDKHd_Lj0Rs3406Y1dS9s-Xe9UTfAhmHPAlvgGlkE4zf3s8EhnCRatNb8043jG__MJ12pWycK5j5uSJLef_ccwDg9RpIMJLzEcdZUko6aPGmLJfV42z8mBDlb36cBJWWmjEV1FsVd8NElIL8LXUHsJGM0-FtA2pDriNRqEv5v4O4PMMN-gXlKbmHG_oUBIi32lGEWE6btgga0_3XGvuGYmbv19WJkBLgGsxQ6RctoA_rscf98tIrgIwFqBJ0XwEvuFMI9i_McQ2BImFOaWOwyah24bL1GoWtFb2A_LOsYawEyQ9-DThma3gHOkogh-0e1YTkMK7L2ZbrtukEHB9aGKExO0vLStuin4zGzyyomKQLe7Y2p61uDAwnvrpslWlUB6cablni-HdCZxt1Wg-7Ll9A1I-VYRUTxojAw00qfta1P2UocNfDY8IdE2smWf5Sao25P2WGrzs1-SVr7QYWx0T0ENR60wUd70oH9zVHRLYn6nxXpQZNAAj1aetmRVGvF_yLlQBF0vMC9jCCikaJYY0OV33T2Tt4m6oy8F_RHAUENzSJUeytxyWI8dzsvT3FZO9c2m0j5LMWXgcQDg9amO_0qk0d1cPaKfrouFwMb6TZ2Ev0051GkObRqd-8nSTXAjzHJ9w9Rj4e4cZshbo3QM2Syh01dTFNqAr_aRkTXxKerJHWtldac-_gMDhQpWa9UlzzsKTO0OCk12YCv6HX8tdA4PyFB3OtrFfER41F75ml89uIWDrhaDKma-PpJZSYIgzhfVanf0HwwBsK01sLQa8YSClpkuPDl-aENIhikfo4SWZdK77FuvtoUMX0zPh9uRkWLI018uwVW2_D7UbvhrQZkbPuq5NbI8Pj5cXkp7Roj9B22oOzlLuFTmWddIUa0NGSIzQRl-RrDhK4tfbfGJqpuOioVfR1GrMAW0ISGbTXFj886pEJjPpysWx_9_ArdnbXqnlVt9O8_ZJo3HVlC6EzrCkDFRUIxcIS4Tnf7NJWdxR5P92b7eXLMVkE8187mwFudLCx39unP_59sZfRd29sl9PfebtolpqxkGE4pIgxyvDE2qK4YsrUkeAOLqQpKIi0DUWndC0e7_DNvWrrPmnuy9gzxpkyFWf0A5QTNsXSXqhO-ucs2mugP2JBxdjeqFszfTx0fjF2gYguazv2hjSrhSA9cHEtFHvc17Q5-l9uBpxRxUxkmO-k7RpgsjjDjckzwI7_GnVxu8gmLSiXgTRv6Y0bcod-gESJ3hN2bJXzLZmFTv-PCm2aYDY2fLW4fvUlr-1uCCSeA5Yzg5QPH5uGL-_E8oAtmFxyLZiEslu8WfGGzyuOX0AQ5js1ocdzkfNKUETAC9MuFAarlozA7NqJwo4OP0Uor5xTLpZWgqXIllGPXVCqohisDVSSKxJhD-m9MnNxhTOrTp0hTidmwkrsQwrXXrfhHkBoA_cLM5zAIXGY5wguSYItW7JAInsc_trCUrjBobZct3dXNH8S1LqlBLHhRTd6VtlSih2GMF9wiJw5pkFc0pZ4brJQiQJhtyaM6WgnunUIv6T0J--vwQ1TQOxta5NIhx1zS76xTR4OptQuwsGmjUvE8b-LOSG_TOKwqz4QbwDR8qzzY8luszX4qp-zp6A8hydeGZfBsnB6VI6Lays4sSdaCX_ER3pFQ5PDn38X3n75LCGHFu0rdVyocwHxsjfIUhdczHGsRwAbgKfRwSPkQz-8nPeMzYLrv7fiOacNoONONGvmQvU_L4u24f0EcTh2ZAOKkTkbte1HF7_louBN8cU4LTnp29jZJIvhHWGsGGbgw4sTvGa_ePZ3nHAa-qU8_tWR4kJQSg9IQVp18nGtTiX3Wour4TxdCZ6l3OfIg85fst89ozK1cVksAu1lf1sbWKEheaVXm_evj0CDTQ7it9EJP6AGPFpREmQtwFyMqJKA2b6LRdYZ4jNdOKjxgtQu6Go77wOsakzK8X8sUYufKVt8bneNHZjpjJXeRZrldzy1BRd0xP-euVLBGSbgSXGiynT7B5Je_QjYlfepyZ_Ibjpsct5uGWXAx3XjRRVkm2CIQL0DfNin9v0B3Sv-gZNQzwh1vFc6skndNd3EUrhV4BXWj4YDSiydtEF624DH3B-XdZSsZcB2saQmPMfEFPQRthjUTkMrcM9brOWJGbU1DEh0-9MVAoOSb2za8X9cw0taJ2XRur-iqSRGnp9aMqRouTYkdoWsrrntNcPEIXZu_G6xZuzuww19t2KGyOQLN4YyiYKwRaWXRVd6f3SFYpBcRzTEYpBlIszpqPRc3qwduYbOxBSYTm881W1vhE1XC1xBpxofH9eFcgCl66QXO4BWrZkaIgxvr8JzLPVv4Nm7_9Zv5mm1yzBFaBWLL10nlh0GtcNlOJgC23KmzJTm30bdLgaoRNo5joY71uyHLegxRx4TMUsGN8HxSd0ggIeLq-dPa9g8I0RfJVzt3ZJLZQHiZ3YPx5ZobBhUCdkC3_9pZgLcpIWzpA9J7EZ2B0sGQLRYNvWCPhDNPRdXKOOVeN9S6WP2PBuVKqDsf6nSZzaZOg6CMTa_p_2JIgJ08wX6SPsUGHliaOqYulQYJIX2HKoHeRXY6NI91sGT_OwyYhWaUCjxXT6xWnQkZaxavTNitMqL4c0V0FJY3Alo3SGzUZ1GZq_xcO_0-L4CfWCI57baSSji1lZOat5eem1I06WD3nGW1QwKelFdX7Du4Qu53wDcJIJcFegXZSo6hU-Yqrz2kBHcGE-GVXJZ2BlPHtANfxo28ckxImfL0E4ilPYDVDLGmKY37a1Pg1OUXQvmvpQKVd3e6_OyneNB8-p2zasX3y-1XMj84q_ee57cH8Tx8it6KovA24YyDwXR3z-EtEajMlUB8JXYEAMOU6rXbtqEwsS2jLsZEgRMRmtz4hl03b6RgnkcVwvXdBW9ROy_Yc9xeH1xcRiDA-iw7nVUKP0_0CH81WjEneuKRjBIiEv8aPH8e-Cv3KbtOB-x5koWrfiS9p--dkj2OREWZvuYuAiGQZ9Edkq986eXiGQ8DFgJHhko0x5xnq9zFNLpQoQWxTnLnrIrP9jgCto24_-NX9F-pAosNluMrlxdSixX5uuiAwvkBEopzlaFrYI8nea7E72hta-7eWcvu7lBa35qALVIk4RVfTutyh_lzpStoijRcW4v0g7T8tGiDUpdv6I4wfYwS51rOFcbk_gibT4odun__1tZy0qhwgOXsYqzgjaHsHE2j9SD22TgvJhtw4qzPqxjI0FTZstJEFJkdZVPK82wq__P76Dzjb48RIikO2EorZ4qkxV8LxJYimpB_oejrVqj664RpE5Ph02ffagclxcnsHcaqM0Uni78MvccN0oStX32i7HwieT_T7PgYwXCW57p8dQxb5iL6CSmhDj-U3SrXeYc1DA2Ero3XcZVJurZMXDj5v0p0tMSTb5HjuGEpqb8W5zN51v_TA_UESf49Maq4HuyZ0PhGw521kFL-FA9z_chL5v5LvmwLrRPsO7ymYQAmP6NyUChMc5OzMNzf-79HY4klCxBNpdZqBgu4IqIqVC2J2RJ124jHq2nSenzfZCVxAi0fPux3Or8tiEgdznJRS4tgumNBLBDUXafWIMVXh19_-uVh0GHI9ocxIGtEnX8wz8QWMArRHEcLwL25-9sPyBFUJVaq_NPO03fzf8ojDHkWRxXEBHnpyI_pdAkD_-Oq4NLNvvARaRPU889JycCQxfOApZ3mjKllc5juEzNvQFSDu7dz0t15pAjFdn5WRt6lYCa6tQ4eRFe8WPmUi1XzgXAtzlGeY_C1XsqD-UpXZ8GDwkU2MBTlchHb3jIB2tuCRfzTG8_DTitxTAV3VH4eOQ_gqLb_i9Z1J2IjeOChiJkdYL_OkSshOAxY3oTxe_hxuBAC7oQp1g5eLbuivH9pYFHj66jb9PfY2VuvDxTIWeXA-Fa_iIHnQy8xf4RXNe6Y4PMHn74G8vk07cKjOb_jqTLg0ZpBImdcT_PG3BcVw4FqXjLKhUzNGCF1QeQ-RRbvdlXE5yK6Pe53z_nT_l0_Xf340h_gjaRXcz4jPFVZe8gRy_knkxu6sEsMESQLBSu_f6nFtTY3MxQ01QQZiS04U3gFd8CMMS9105CWmD06AI3VgWd5AZMHMrgmIkDt3mtgn_3rOdiY6pmAIihVUwoLgkO9lXCsPgbmqmpSEjciSE1L33-cyBoz-i-FtcfdoBZHT0AJN96PtPMXOxczdeIKncYXT8Muui3-LOewRMjYxU746uG9mYRF7M5fBmhW4YTUlw8RVW1ueys4vZEL3sQGCtL4tstf3-SOWALlUYFJur1GlUWt8oky-ptUbs4wJoUSR_0nIopx0GGLLUDXObYua4B28fwUbcuvqGyXOnetCiBc38ryHuZQ8XM2HYqfAuu_XKiAseg8oOsAv-Xf428hIQ4YbGvWurRw-pZbrnOLdKuVXVu58NO0Qj9cHDZbChqn5S1r_EEdjPifUhNvBIQFDS-7DcqSPwueBKy4bJ6dYS_7zqbRoGablAmV2OOcO2yw2m-PrGps_0L5pTr433Bcrctb7GDOZy4UWL5ZV7iI2_-cLDqS_vt4S4k97fm-29Gj79sZem2n4BxeW6L-W6a-EvSRjzvRagdvzGJ2XInDTmlg24_0hrS_o7OYYTGf4uai01Ro5eN3AkVpWktVKA==",
+          "summary": []
+        },
+        {
+          "id": "msg_081ea124c6c75a63006b1af8a284b087d09ffd11ee15743fe3",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [
+                {
+                  "type": "url_citation",
+                  "end_index": 322,
+                  "start_index": 245,
+                  "title": "Book an eye test at your local store | Specsavers UK",
+                  "url": "https://www.specsavers.co.uk/eye-test?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 539,
+                  "start_index": 459,
+                  "title": "Find Boots Opticians Store | Book Eye Tests Near You",
+                  "url": "https://www.bootsopticians.com/stores/?utm_source=openai"
+                },
+                {
+                  "type": "url_citation",
+                  "end_index": 726,
+                  "start_index": 639,
+                  "title": "Book Eye Test Online | Eye Check Up | Opticians | Vision Express",
+                  "url": "https://www.visionexpress.com/book-appointment?utm_source=openai"
+                }
+              ],
+              "logprobs": [],
+              "text": "Next week is **Monday 14 to Sunday 20 December 2026**. You can check and book a slot at a nearby branch with:\n\n- [Specsavers](https://www.specsavers.co.uk/eye-test) — enter your postcode or London area, then choose a store and appointment time. ([specsavers.co.uk](https://www.specsavers.co.uk/eye-test?utm_source=openai))\n- [Boots Opticians](https://www.bootsopticians.com/stores/) — search for a branch and book online; you can also call **0345 125 3752**. ([bootsopticians.com](https://www.bootsopticians.com/stores/?utm_source=openai))\n- [Vision Express](https://www.visionexpress.com/book-appointment) — find a store and book online. ([visionexpress.com](https://www.visionexpress.com/book-appointment?utm_source=openai))\n\nI can’t confirm which branches have a slot without knowing what part of London suits you. Share your area or postcode and preferred days, and I can help narrow it down."
+            }
+          ],
+          "phase": "final_answer",
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "mode": "standard",
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "required",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "output_tokens": 0,
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          },
+          "total_tokens": 0
+        },
+        "web_search": {
+          "num_requests": 1
+        }
+      },
+      "tools": [
+        {
+          "type": "web_search",
+          "return_token_budget": "default",
+          "search_content_types": [
+            "text"
+          ],
+          "search_context_size": "medium",
+          "user_location": {
+            "type": "approximate",
+            "city": "London",
+            "country": "GB",
+            "region": "London",
+            "timezone": "Europe/London"
+          }
+        }
+      ],
+      "top_logprobs": 0,
+      "top_p": 0.98,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 12531,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 4346
+        },
+        "output_tokens": 705,
+        "output_tokens_details": {
+          "reasoning_tokens": 480
+        },
+        "total_tokens": 13236
+      },
+      "user": null,
+      "metadata": {},
+      "output_text": "Next week is **Monday 14 to Sunday 20 December 2026**. You can check and book a slot at a nearby branch with:\n\n- [Specsavers](https://www.specsavers.co.uk/eye-test) — enter your postcode or London area, then choose a store and appointment time. ([specsavers.co.uk](https://www.specsavers.co.uk/eye-test?utm_source=openai))\n- [Boots Opticians](https://www.bootsopticians.com/stores/) — search for a branch and book online; you can also call **0345 125 3752**. ([bootsopticians.com](https://www.bootsopticians.com/stores/?utm_source=openai))\n- [Vision Express](https://www.visionexpress.com/book-appointment) — find a store and book online. ([visionexpress.com](https://www.visionexpress.com/book-appointment?utm_source=openai))\n\nI can’t confirm which branches have a slot without knowing what part of London suits you. Share your area or postcode and preferred days, and I can help narrow it down."
+    }
+  }
+}
