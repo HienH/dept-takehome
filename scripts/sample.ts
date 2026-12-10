@@ -49,7 +49,8 @@ await main(async () => {
 
   await runKeywordsStage({
     audit,
-    ref: sampleCityRef,
+    // The sample set arrives with the sample rewrite; until then the next stage finds no keywords.
+    ref: { ...sampleCityRef, setId: "sample" },
     source: createDataForSeoSaved(savedKeywords),
     fx: savedFxRate(),
   })

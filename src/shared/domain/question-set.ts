@@ -6,7 +6,11 @@ import { KeywordMetricSchema, type KeywordsFile } from "./keywords"
 // Type-only: questions.ts imports QuestionSetRefSchema from here.
 import type { Question } from "./questions"
 import { citesBrandDomain, mentionsBrand } from "./rules/brand-match"
-import { findBusinessNames, namesToKeepOut } from "./rules/business-name-check"
+import {
+  findBusinessNames,
+  namesBusinessReason,
+  namesToKeepOut,
+} from "./rules/business-name-check"
 import { roleFor } from "./rules/question-role"
 
 /**
@@ -114,15 +118,17 @@ export function renderQuestionText(text: string, cityName: string): string {
 
 /**
  * The audit settings for one city run with a set: ready groups are asked,
- * wider groups are asked as separate, left-out groups are listed with their reason.
+ * wider groups are asked as separate, left-out groups are listed with their
+ * reason. A group with flagged business names is left out whatever its role,
+ * so a search that names a business never counts.
  */
 export function auditForCity(
   brand: BrandSettings,
   city: City,
   set: QuestionSetFile,
 ): AuditConfig {
-  const asked = set.groups.filter((group) => group.role !== "leave-out")
-  const leftOut = set.groups.filter((group) => group.role === "leave-out")
+  const leftOut = set.groups.filter(isLeftOut)
+  const asked = set.groups.filter((group) => !isLeftOut(group))
   return {
     ...brand,
     city,
@@ -142,7 +148,14 @@ export function auditForCity(
   }
 }
 
+function isLeftOut(group: SetGroup): boolean {
+  return group.role === "leave-out" || group.flaggedNames.length > 0
+}
+
 function leaveOutReasonOf(group: SetGroup): string {
+  if (group.flaggedNames.length > 0) {
+    return namesBusinessReason(group.flaggedNames)
+  }
   if (group.leaveOutReason === null) {
     throw new Error(`Left-out group "${group.id}" has no reason`)
   }
