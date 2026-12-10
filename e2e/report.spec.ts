@@ -34,13 +34,9 @@ async function openQuestionsTab(page: Page) {
   await expect(page).toHaveURL(/\/questions$/)
 }
 
-/** Opens the sample report from the home page, as a reader would. */
+/** Opens the sample report by its address; the home page lists only real reports. */
 async function openSampleReport(page: Page) {
-  await page.goto("/")
-  await page
-    .getByRole("link", { name: "Sample report (fictional data)" })
-    .click()
-  await expect(page).toHaveURL(/\/reports\//)
+  await page.goto("/reports/clearsight-opticians-eye-test/london/2026-12-10")
   await expect(
     page.getByRole("heading", { level: 1, name: /Clearsight Opticians/ }),
   ).toBeVisible()
@@ -50,7 +46,7 @@ for (const width of widths) {
   test.describe(`at ${width}px`, () => {
     test.use({ viewport: { width, height: 900 } })
 
-    test("the home page explains the audit, links the sample report and passes axe", async ({
+    test("the home page explains the audit, links a report and passes axe", async ({
       page,
     }) => {
       await page.goto("/")
@@ -63,8 +59,11 @@ for (const width of widths) {
       await page.getByText("How it works").click()
       await expect(steps).toHaveCount(4)
       await expect(
-        page.getByRole("link", { name: "Sample report (fictional data)" }),
+        page.getByRole("link", { name: /^View report/ }).first(),
       ).toBeVisible()
+      await expect(
+        page.getByRole("link", { name: "Sample report (fictional data)" }),
+      ).toHaveCount(0)
       await expectNoAxeViolations(page)
       await expectNoHorizontalScroll(page)
     })
