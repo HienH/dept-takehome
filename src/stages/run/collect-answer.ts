@@ -16,7 +16,7 @@ import {
 } from "../../shared/domain"
 import { CallCapReached, type CallBudget } from "../../shared/lib/call-budget"
 import { withRetry } from "../../shared/lib/retry"
-import { ukNow } from "../../shared/lib/run-window"
+import { ukNow } from "../../shared/lib/uk-time"
 import { writeOnce } from "../../shared/store/json-file"
 import { runPaths } from "../../shared/store/paths"
 import { needsTurnThree, type AnswerJob } from "./answer-jobs"

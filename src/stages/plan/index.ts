@@ -15,7 +15,7 @@ import type {
   TurnUsage,
 } from "../../shared/domain"
 import { withRetry } from "../../shared/lib/retry"
-import { ukNow } from "../../shared/lib/run-window"
+import { ukNow } from "../../shared/lib/uk-time"
 import { listRawTurns } from "../../shared/store/audit-store"
 import { readJson, readJsonOr, writeJson } from "../../shared/store/json-file"
 import { runPaths } from "../../shared/store/paths"

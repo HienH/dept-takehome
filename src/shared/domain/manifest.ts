@@ -6,7 +6,9 @@ import { FxRateSchema } from "./keywords"
 /** `report.json`: what was scanned, when, how, and what it cost. */
 export const RunManifestSchema = z.object({
   runRef: RunRefSchema,
-  runWindow: z.object({ firstUk: z.string(), lastUk: z.string() }).nullable(),
+  answeredBetween: z
+    .object({ firstUk: z.string(), lastUk: z.string() })
+    .nullable(),
   engines: z.array(
     z.object({
       engine: EngineIdSchema,

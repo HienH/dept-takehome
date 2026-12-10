@@ -8,7 +8,7 @@ import {
   type FxRateSource,
   type RunRef,
 } from "../src/shared/domain"
-import { ukNow } from "../src/shared/lib/run-window"
+import { ukNow } from "../src/shared/lib/uk-time"
 import { readJson, writeJson } from "../src/shared/store/json-file"
 import { cityPaths, runPaths } from "../src/shared/store/paths"
 import { runCompetitorsStage } from "../src/stages/competitors"
@@ -64,7 +64,6 @@ await main(async () => {
     engines: [createSampleEngine("chatgpt"), createSampleEngine("gemini")],
     cityName: audit.city.name,
     sample: true,
-    confirmOutsideWindow: () => Promise.resolve(true),
   })
   await runLabelStage({ audit, ref, labeller: sampleLabeller })
   writeJson(paths.handChecks, HandChecksFileSchema, sampleHandChecks)

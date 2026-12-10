@@ -1,7 +1,7 @@
-import { runWindow } from "../config"
+import { ukTimeZone } from "../config"
 
 /** Every date-time in a run is shown in the run's own timezone (UK time). */
-const timeZone = runWindow.timezone
+const timeZone = ukTimeZone
 
 const dayFormat = new Intl.DateTimeFormat("en-GB", {
   timeZone,
