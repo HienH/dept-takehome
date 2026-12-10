@@ -29,7 +29,7 @@ export function flags<T extends ParseArgsOptionsConfig>(options: T) {
 }
 
 /** The city folder named by `--city <slug>`. */
-export function cityFlag(city: string | undefined): CityRef {
+function cityFlag(city: string | undefined): CityRef {
   if (city === undefined) throw new Error("Pass the city: --city <slug>")
   return { auditSlug, city }
 }
@@ -89,12 +89,12 @@ export function keys<N extends string>(names: N[]): Record<N, string> {
 }
 
 /** True when a person can answer a question on stdin. */
-export function isInteractive(): boolean {
+function isInteractive(): boolean {
   return process.stdin.isTTY === true
 }
 
 /** Asks on stdin; anything but "y" is a no. */
-export async function confirm(question: string): Promise<boolean> {
+async function confirm(question: string): Promise<boolean> {
   const rl = createInterface({ input: process.stdin, output: process.stdout })
   try {
     const answer = await rl.question(`${question} (y/N) `)

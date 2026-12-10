@@ -18,7 +18,7 @@ npm run city-add -- --set <id> --location <code>          # the city's volumes a
 npm run audit-run -- --set <id> --city <slug>             # run, label, competitors, count, plan, eval
 ```
 
-Every paid step asks first; pass `--yes` to skip the question. `audit-run` writes `progress.json` in the run folder after each stage. `--date YYYY-MM-DD` resumes a run folder; the run stage redoes only failed or missing turns. Each stage also has its own script (`run`, `label`, `competitors`, `count`, `plan`, `eval`), taking `--city` and `--date`.
+Every paid step asks first; pass `--yes` to skip the question. `audit-run` writes `progress.json` in the run folder after each stage. `--date YYYY-MM-DD` resumes a run folder: stages already done are skipped, the run stage redoes only failed or missing turns, and label only missing, failed or outdated labels. Each stage also has its own script (`run`, `label`, `competitors`, `count`, `plan`, `eval`), taking `--city` and `--date`.
 
 ## See the report
 

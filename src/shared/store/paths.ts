@@ -37,7 +37,8 @@ export interface CitySetPaths {
 /**
  * <city folder>/<date>/
  *   questions.json, keywords.json, run-settings.json (frozen at run start),
- *   progress.json, run.log (the detached run script's output)
+ *   progress.json, run.log (the detached run script's output),
+ *   run.lock (held while the run script runs)
  *   city/  raw/  labels/  metrics.json
  *   failures/, competitors.json, app-check.json, plan.json, plan-failure.json,
  *   report.json, hand-checks.json, answer-key.json, eval.json
@@ -51,6 +52,8 @@ export interface RunPaths {
   progress: string
   /** The detached run script's stdout and stderr, appended. */
   runLog: string
+  /** The run script's process id, created exclusively, so only one start runs at a time. */
+  runLock: string
   rawDir: string
   labelsDir: string
   failuresDir: string
@@ -111,6 +114,7 @@ export function runPaths(ref: RunRef): RunPaths {
     runSettings: join(runDir, "run-settings.json"),
     progress: join(runDir, "progress.json"),
     runLog: join(runDir, "run.log"),
+    runLock: join(runDir, "run.lock"),
     rawDir: join(resultsDir, "raw"),
     labelsDir: join(resultsDir, "labels"),
     metrics: join(resultsDir, "metrics.json"),

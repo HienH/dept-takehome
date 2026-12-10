@@ -50,6 +50,9 @@ export async function runStep({
   })
 
   const saved = listRawTurns(ref)
+  if (saved.length === 0) {
+    throw new Error("0 answers collected; see failures/ in the run folder.")
+  }
   const costUsd = saved.reduce((sum, raw) => sum + raw.reply.usage.costUsd, 0)
   const estimated = saved.some((raw) => raw.reply.usage.searchCostEstimated)
   console.log(
@@ -81,7 +84,7 @@ export async function labelStep(ref: RunRef): Promise<void> {
   console.log(
     [
       `Labelled ${labels.length} answers: ${failed} failed, ${handChecks} need a hand check`,
-      `  ${usageLine("Labeller", usage)}`,
+      `  ${usageLine("Labeller, every label in the folder", usage)}`,
     ].join("\n"),
   )
 }
