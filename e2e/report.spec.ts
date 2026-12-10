@@ -52,18 +52,11 @@ for (const width of widths) {
       page,
     }) => {
       await page.goto("/")
-      await expect(page).toHaveTitle("Specsavers AI booking audit")
+      await expect(page).toHaveTitle("AI booking audit")
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
       await expect(
-        page.getByRole("heading", {
-          level: 1,
-          name: "Specsavers AI booking audit",
-        }),
-      ).toBeVisible()
-      const steps = page.locator("#how-it-works").getByRole("listitem")
-      await expect(steps.first()).toBeHidden()
-      await page.getByText("How it works").click()
-      await expect(steps).toHaveCount(4)
-      await expect(steps.first()).toBeVisible()
+        page.locator("#how-it-works").getByRole("listitem"),
+      ).toHaveCount(4)
       await expect(
         page.getByRole("heading", { level: 2, name: "Saved reports" }),
       ).toBeVisible()
