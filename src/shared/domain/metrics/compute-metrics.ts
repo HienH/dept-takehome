@@ -86,6 +86,7 @@ export function computeMetrics(input: ComputeMetricsInput): MetricsFile {
     mustWinMisses: scored
       .filter((run) => run.question.mustWin && !run.named)
       .map((run) => run.answerId),
+    mustWinByEngine: mustWinByEngine(input.questions, scored),
     collected: collectedCounts(runs),
     excluded: countExclusions(runs),
     labelAgreement: labelAgreement(input.labels),
@@ -149,4 +150,25 @@ function labelAgreement(labels: LabelFile[]): MetricsFile["labelAgreement"] {
     (turn1) => turn1.brandNamedCode === turn1.brandNamedAi,
   ).length
   return rate(agreed, turn1Labels.length)
+}
+
+/** For each must-win question and model: of its counted answers, how many left the brand out. */
+function mustWinByEngine(
+  questions: Question[],
+  scored: ScoredRun[],
+): MetricsFile["mustWinByEngine"] {
+  return questions
+    .filter((question) => question.mustWin)
+    .flatMap((question) =>
+      EngineIdSchema.options.map((engine) => {
+        const runs = scored.filter(
+          (run) => run.question.id === question.id && run.engine === engine,
+        )
+        return {
+          questionId: question.id,
+          engine,
+          leftOut: rate(runs.filter((run) => !run.named).length, runs.length),
+        }
+      }),
+    )
 }

@@ -27,6 +27,7 @@ export async function ScanPage({ params }: ReportRouteProps) {
             ({ whyNotNamed }) => whyNotNamed !== null,
           )}
           excluded={report.metrics.excluded}
+          cost={report.metrics.cost}
         />
       </section>
       {report.questionSet && <SameSetReports reports={report.sameSetReports} />}

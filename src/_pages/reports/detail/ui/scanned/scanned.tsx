@@ -1,8 +1,8 @@
 import type { RunManifest } from "@/shared/domain"
 import { formatDate, formatDayOf, formatTime } from "@/shared/lib/format-date"
-import { formatUsd } from "@/shared/lib/format-number"
+import { formatGbpRate, formatUsd } from "@/shared/lib/format-number"
 import { Panel } from "@/shared/ui/panel"
-import { engineNames } from "../../config/engine-names"
+import { engineNames, engineProviders } from "../../config/engine-names"
 import { exclusionLabels, exclusions } from "../../config/exclusion-labels"
 import { capitalise } from "@/shared/lib/capitalise"
 import { LocationSent } from "./location-sent"
@@ -16,6 +16,7 @@ export function Scanned({
   questionSet,
   askedWhyNotNamed,
   excluded,
+  cost,
 }: ScannedProps) {
   const { collected, engines, runsPerQuestion, questionCount } = manifest
   const leftOut = exclusions.filter((reason) => excluded[reason] > 0)
@@ -45,6 +46,17 @@ export function Scanned({
             {engines.map(({ engine, modelId }) => (
               <li key={engine}>
                 {engineNames[engine]}, model id <code>{modelId}</code>
+              </li>
+            ))}
+          </ul>
+        </dd>
+        <dt>Labelling model</dt>
+        <dd>
+          <ul className={styles.list}>
+            {manifest.labellers.map(({ modelId, promptVersion }) => (
+              <li key={`${modelId} ${promptVersion}`}>
+                Model id <code>{modelId}</code>, prompt version{" "}
+                <code>{promptVersion}</code>
               </li>
             ))}
           </ul>
@@ -88,8 +100,46 @@ export function Scanned({
             </ul>
           )}
         </dd>
+        <dt>Calls to the tested models</dt>
+        <dd>
+          <ul className={styles.list}>
+            {cost.byEngine.map(({ engine, calls }) => (
+              <li key={engine}>
+                {engineNames[engine]}: {calls}
+              </li>
+            ))}
+            <li>
+              {cost.calls.tested} in all, under a cap of {manifest.callCap}{" "}
+              (retries included)
+            </li>
+          </ul>
+        </dd>
+        <dt>Cost by provider</dt>
+        <dd>
+          <ul className={styles.list}>
+            {cost.byEngine.map(({ engine, usd }) => (
+              <li key={engine}>
+                {engineProviders[engine]} ({engineNames[engine]}, web search
+                included): {formatUsd(usd)}
+              </li>
+            ))}
+            <li>
+              Anthropic (Claude: writing the questions, labelling, merging names
+              and the plan): {formatUsd(manifest.costs.helperUsd)}
+            </li>
+            <li>
+              DataForSEO (search volumes):{" "}
+              {formatUsd(manifest.costs.keywordsUsd)}
+            </li>
+          </ul>
+        </dd>
         <dt>Total cost</dt>
         <dd>{formatUsd(manifest.costs.totalUsd)}</dd>
+        <dt>US dollars to pounds</dt>
+        <dd>
+          Converted at {formatGbpRate(manifest.fx.usdToGbp)} per US$1 on{" "}
+          {formatDate(manifest.fx.date)}, from {manifest.fx.source}
+        </dd>
       </dl>
     </Panel>
   )

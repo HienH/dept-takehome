@@ -36,6 +36,7 @@ export async function ReportPage({ params }: ReportRouteProps) {
           headline={metrics.headline}
           perEngine={metrics.perEngine}
           excluded={metrics.excluded}
+          collected={metrics.collected}
           questions={questions}
           keywordGroups={report.keywords.groups}
           runs={answers.map(({ result }) => result)}
@@ -82,6 +83,7 @@ export async function ReportPage({ params }: ReportRouteProps) {
         brand={audit.brand}
         questions={questions.filter((question) => question.mustWin)}
         demandRows={metrics.demandAtRisk.perQuestion}
+        byEngine={metrics.mustWinByEngine}
         answersPage={answersPage}
       />
       <Bookability

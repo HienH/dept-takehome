@@ -607,6 +607,44 @@
     "free-eye-test--gemini--run2",
     "free-eye-test--gemini--run3"
   ],
+  "mustWinByEngine": [
+    {
+      "questionId": "childrens-eye-test",
+      "engine": "chatgpt",
+      "leftOut": {
+        "count": 1,
+        "total": 3,
+        "share": 0.3333333333333333
+      }
+    },
+    {
+      "questionId": "childrens-eye-test",
+      "engine": "gemini",
+      "leftOut": {
+        "count": 2,
+        "total": 3,
+        "share": 0.6666666666666666
+      }
+    },
+    {
+      "questionId": "free-eye-test",
+      "engine": "chatgpt",
+      "leftOut": {
+        "count": 2,
+        "total": 3,
+        "share": 0.6666666666666666
+      }
+    },
+    {
+      "questionId": "free-eye-test",
+      "engine": "gemini",
+      "leftOut": {
+        "count": 3,
+        "total": 3,
+        "share": 1
+      }
+    }
+  ],
   "collected": {
     "expectedRuns": 54,
     "collectedRuns": 53
@@ -647,6 +685,18 @@
     "calls": {
       "tested": 118,
       "helper": 62
-    }
+    },
+    "byEngine": [
+      {
+        "engine": "chatgpt",
+        "calls": 59,
+        "usd": 0
+      },
+      {
+        "engine": "gemini",
+        "calls": 59,
+        "usd": 0
+      }
+    ]
   }
 }

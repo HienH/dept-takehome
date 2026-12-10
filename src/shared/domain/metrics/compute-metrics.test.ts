@@ -566,6 +566,21 @@ describe("computeMetrics demand at risk and must-win misses", () => {
   it("lists every must-win answer that left the brand out", () => {
     expect(metrics.mustWinMisses).toEqual([answerId("free", "gemini", 1)])
   })
+
+  it("counts each must-win question's answers that left the brand out, by model", () => {
+    expect(metrics.mustWinByEngine).toEqual([
+      {
+        questionId: "free",
+        engine: "chatgpt",
+        leftOut: { count: 0, total: 1, share: 0 },
+      },
+      {
+        questionId: "free",
+        engine: "gemini",
+        leftOut: { count: 1, total: 1, share: 1 },
+      },
+    ])
+  })
 })
 
 describe("computeMetrics checks and cost", () => {
@@ -632,5 +647,13 @@ describe("computeMetrics checks and cost", () => {
       tested: 4 + 2 + 2 + 3,
       helper: 3 + 1 + 20 + 3,
     })
+  })
+
+  it("splits tested calls and cost by model, failed turns included", () => {
+    const [chatgpt, gemini] = metrics.cost.byEngine
+    expect(chatgpt).toMatchObject({ engine: "chatgpt", calls: 4 + 2 })
+    expect(chatgpt?.usd).toBeCloseTo(1.5)
+    expect(gemini).toMatchObject({ engine: "gemini", calls: 2 + 3 })
+    expect(gemini?.usd).toBeCloseTo(0.5)
   })
 })

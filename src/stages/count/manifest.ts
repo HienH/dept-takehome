@@ -1,6 +1,8 @@
+import { run as runConfig } from "../../shared/config"
 import { EngineIdSchema } from "../../shared/domain"
 import type {
   KeywordsFile,
+  LabelFile,
   MetricsFile,
   RawTurnFile,
   RunManifest,
@@ -11,6 +13,7 @@ import type {
 export function buildManifest(input: {
   ref: RunRef
   raws: RawTurnFile[]
+  labels: LabelFile[]
   runsPerQuestion: number
   questionCount: number
   keywords: KeywordsFile
@@ -25,6 +28,8 @@ export function buildManifest(input: {
     runsPerQuestion: input.runsPerQuestion,
     questionCount: input.questionCount,
     fx: input.keywords.fx,
+    callCap: runConfig.callCap,
+    labellers: labellers(input.labels),
     collected,
     costs: {
       keywordsUsd,
@@ -61,4 +66,16 @@ function engines(raws: RawTurnFile[]): RunManifest["engines"] {
       },
     ]
   })
+}
+
+/** Each labelling model and prompt version on the run's labels, once. */
+function labellers(labels: LabelFile[]): RunManifest["labellers"] {
+  const seen = new Map<string, RunManifest["labellers"][number]>()
+  for (const { labellerModel, promptVersion } of labels) {
+    seen.set(`${labellerModel} ${promptVersion}`, {
+      modelId: labellerModel,
+      promptVersion,
+    })
+  }
+  return [...seen.values()]
 }

@@ -7,7 +7,7 @@ export type Exclusion = keyof MetricsFile["excluded"]
  * count ("1 that failed") or "an answer" ("an answer that failed").
  */
 export const exclusionLabels: Record<Exclusion, string> = {
-  separate: "on a question reported on its own",
+  separate: "on a lower-intent question, reported on its own",
   noSearch: "where the AI didn't search the web",
   failed: "that failed",
   notCollected: "not collected",

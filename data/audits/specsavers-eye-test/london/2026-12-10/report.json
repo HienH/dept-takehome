@@ -33,6 +33,13 @@
     "date": "2026-12-10",
     "source": "Frankfurter (ECB)"
   },
+  "callCap": 300,
+  "labellers": [
+    {
+      "modelId": "claude-sonnet-5-5",
+      "promptVersion": "labeller-v2"
+    }
+  ],
   "collected": {
     "expectedRuns": 54,
     "collectedRuns": 54

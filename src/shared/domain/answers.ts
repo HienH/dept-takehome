@@ -78,6 +78,11 @@ export function answerId(questionId: string, engine: EngineId, run: number) {
   return `${questionId}--${engine}--run${run}`
 }
 
+/** The engine an answer id names: "free-eye-test--chatgpt--run1" is chatgpt. */
+export function engineOfAnswer(id: string): EngineId {
+  return EngineIdSchema.parse(id.split("--").at(-2))
+}
+
 export function rawFileName(
   questionId: string,
   engine: EngineId,

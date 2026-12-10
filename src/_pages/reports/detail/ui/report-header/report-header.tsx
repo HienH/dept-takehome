@@ -1,6 +1,8 @@
 import { reportTitle } from "@/entities/report"
 import type { ReportData } from "@/entities/report"
 import { routes } from "@/shared/config/routes"
+import { isLocalAudits } from "@/shared/local"
+import { ButtonLink } from "@/shared/ui/button"
 import { engineNames } from "../../config/engine-names"
 import { SampleBanner } from "../sample-banner"
 import styles from "./report-header.module.css"
@@ -8,7 +10,11 @@ import type { ReportHeaderProps } from "./report-header.types"
 
 const list = new Intl.ListFormat("en-GB", { type: "conjunction" })
 
-/** The sample banner, title, one-line scan summary and the tabs, on every tab of a report's pages. */
+/**
+ * The sample banner, title, one-line scan summary and the tabs, on every tab
+ * of a report's pages. Locally, "View questions" opens the question set the
+ * run asked; the hosted site has no set pages.
+ */
 export function ReportHeader({ report, current }: ReportHeaderProps) {
   const tabs = [
     { key: "audit", label: "Audit", href: routes.report(report.ref) },
@@ -32,6 +38,13 @@ export function ReportHeader({ report, current }: ReportHeaderProps) {
       <header className={styles.header}>
         <h1>{reportTitle(report.audit)}</h1>
         <p className={styles.summary}>{scanSummary(report)}</p>
+        {report.questionSet && isLocalAudits() && (
+          <p>
+            <ButtonLink href={routes.set(report.questionSet.id)}>
+              View questions
+            </ButtonLink>
+          </p>
+        )}
       </header>
       <nav aria-label="Report views">
         <ul className={styles.tabs}>
