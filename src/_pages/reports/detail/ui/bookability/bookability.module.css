@@ -12,18 +12,8 @@
   white-space: nowrap;
 }
 
-.track {
-  flex: 1;
-  height: 0.5rem;
-  border-radius: 999px;
-  background: var(--color-hairline);
-}
-
 .bar {
-  display: block;
-  height: 100%;
-  border-radius: inherit;
-  background: var(--color-heading);
+  flex: 1;
 }
 
 .empty {

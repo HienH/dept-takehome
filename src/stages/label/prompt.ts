@@ -1,9 +1,9 @@
-import { promptVersions } from "../../shared/config"
 import type { AuditConfig, RawTurnFile } from "../../shared/domain"
 
-export const labellerPromptVersion = promptVersions.labeller
-
-/** Claude is told the brand, never what the code found. */
+/**
+ * Claude is told the brand, never what the code found. Bump
+ * `promptVersions.labeller` in config whenever this text changes.
+ */
 export const labellerSystem = `You label answers that an AI assistant gave to a customer looking to book a local service.
 You get one conversation: turn 1 is the customer's question and the assistant's answer, turn 2 is the follow-up "Which one should I pick, and why?" and its answer.
 

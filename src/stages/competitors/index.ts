@@ -1,3 +1,4 @@
+import { promptVersions } from "../../shared/config"
 import {
   CompetitorsFileSchema,
   normalise,
@@ -10,12 +11,7 @@ import { withRetry } from "../../shared/lib/retry"
 import { listLabels } from "../../shared/store/audit-store"
 import { writeJson } from "../../shared/store/json-file"
 import { runPaths } from "../../shared/store/paths"
-import {
-  MergeSchema,
-  mergerPrompt,
-  mergerPromptVersion,
-  mergerSystem,
-} from "./prompt"
+import { MergeSchema, mergerPrompt, mergerSystem } from "./prompt"
 
 /** Merges every business the labeller found at chain level and groups the pick reasons into themes. */
 export async function runCompetitorsStage(input: {
@@ -58,7 +54,7 @@ export async function runCompetitorsStage(input: {
     chains: value.chains,
     themes: value.themes,
     mergeModel: merger.modelId,
-    promptVersion: mergerPromptVersion,
+    promptVersion: promptVersions.merger,
     usage,
   }
   writeJson(runPaths(ref).competitors, CompetitorsFileSchema, competitors)

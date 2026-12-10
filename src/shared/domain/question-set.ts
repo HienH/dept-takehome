@@ -59,7 +59,6 @@ export const SetApprovalSchema = z.object({
   changeNote: z.string().nullable(),
   operatorNote: z.string().nullable(),
 })
-export type SetApproval = z.infer<typeof SetApprovalSchema>
 
 /** `sets/<id>.json`: one question set of the brand, shared by every city run with it. */
 export const QuestionSetFileSchema = z.object({
@@ -105,7 +104,6 @@ export const SetSuggestFailureFileSchema = z.object({
   /** Summed over every failed grouping attempt, reruns included. */
   helper: TurnUsageSchema,
 })
-export type SetSuggestFailureFile = z.infer<typeof SetSuggestFailureFileSchema>
 
 /** Sets are named by UK date: a set approved late on 11 Dec UK time is still 11 Dec. */
 const ukShortDate = new Intl.DateTimeFormat("en-GB", {

@@ -1,0 +1,14 @@
+.track {
+  display: block;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--color-hairline);
+}
+
+/* A parent can set --share-bar-colour, e.g. to pick out the brand. */
+.bar {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--share-bar-colour, var(--color-heading));
+}

@@ -1,5 +1,5 @@
 import { existsSync } from "node:fs"
-import { run } from "../../shared/config"
+import { promptVersions, run } from "../../shared/config"
 import {
   addUsage,
   AnswerKeyFileSchema,
@@ -25,7 +25,6 @@ import { readJson, writeJson } from "../../shared/store/json-file"
 import { runPaths } from "../../shared/store/paths"
 import { groupAnswers } from "./answers"
 import { labelAnswer } from "./label-answer"
-import { labellerPromptVersion } from "./prompt"
 
 type KeyEntry = AnswerKeyFile[number]
 type Chains = CompetitorsFile["chains"]
@@ -78,7 +77,7 @@ export async function runEvalStage(input: {
     pick: rate(count(pickMatches), scored.length),
     bookability: rate(count(bookabilityMatches), scored.length),
     labellerModel: labeller.modelId,
-    promptVersion: labellerPromptVersion,
+    promptVersion: promptVersions.labeller,
     ranAt: ukNow().iso,
     usage: scored.map(({ label }) => label.usage).reduce(addUsage, noUsage),
   }

@@ -1,3 +1,4 @@
+import { promptVersions } from "../../shared/config"
 import {
   AiLabelSchema,
   citesBrandDomain,
@@ -15,7 +16,7 @@ import {
 } from "../../shared/domain"
 import { withRetry } from "../../shared/lib/retry"
 import { ukNow } from "../../shared/lib/uk-time"
-import { labellerPrompt, labellerPromptVersion, labellerSystem } from "./prompt"
+import { labellerPrompt, labellerSystem } from "./prompt"
 
 /** Labels one answer with code and Claude, each blind to the other. */
 export async function labelAnswer(input: {
@@ -28,7 +29,7 @@ export async function labelAnswer(input: {
   const file = {
     answerId: turn1.answerId,
     labellerModel: labeller.modelId,
-    promptVersion: labellerPromptVersion,
+    promptVersion: promptVersions.labeller,
     labelledAt: ukNow().iso,
   }
 

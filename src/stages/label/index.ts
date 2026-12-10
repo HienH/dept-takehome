@@ -1,5 +1,5 @@
 import { join } from "node:path"
-import { run } from "../../shared/config"
+import { promptVersions, run } from "../../shared/config"
 import {
   LabelFileSchema,
   type AuditConfig,
@@ -13,7 +13,6 @@ import { readJsonOr, writeJson } from "../../shared/store/json-file"
 import { runPaths } from "../../shared/store/paths"
 import { groupAnswers, type Answer } from "./answers"
 import { labelAnswer } from "./label-answer"
-import { labellerPromptVersion } from "./prompt"
 
 export { runEvalStage } from "./eval"
 
@@ -59,7 +58,7 @@ function isCurrent(
   return (
     label.result.ok &&
     label.labellerModel === labeller.modelId &&
-    label.promptVersion === labellerPromptVersion &&
+    label.promptVersion === promptVersions.labeller &&
     (label.result.turn2 !== null) === (answer.turn2 !== null)
   )
 }

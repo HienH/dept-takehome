@@ -1,10 +1,10 @@
 import { z } from "zod"
-import { promptVersions } from "../../shared/config"
 import { CompetitorsFileSchema } from "../../shared/domain"
 
-export const mergerPromptVersion = promptVersions.merger
-
-/** What Claude returns: the chains and themes of `competitors.json`. */
+/**
+ * What Claude returns: the chains and themes of `competitors.json`. Bump
+ * `promptVersions.merger` in config whenever the prompt changes.
+ */
 export const MergeSchema = z.object({
   chains: CompetitorsFileSchema.shape.chains,
   themes: CompetitorsFileSchema.shape.themes,
