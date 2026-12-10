@@ -19,7 +19,6 @@ Do not add anything that is not in this spec. If something seems missing, ask fi
    - New set from scratch (only when there is no set to start from): the operator picks the first city from DataForSEO's locations; DataForSEO suggests related searches with monthly volume and CPC (one paid call, only with the operator's OK; verify the exact keyword ideas endpoint and price before building); AI groups searches that mean the same thing, suggests a role (ready to book, wider local demand, leave out), flags searches that name a business and suggests must-win candidates. Checkpoint 1: the operator confirms groups, roles and must win with its why. AI drafts one question per group. Checkpoint 2: the operator edits and approves.
    - Add city: pick the city from DataForSEO's locations; DataForSEO fetches that city's volumes for the set's searches (saved per city, reused unless refreshed); weights and roles by the 50-a-month rule follow that city's volumes; no new questions. Then run.
    - Run screen: key check (preflight), estimated cost, the UK run window, start, progress by stage, then a link to the report.
-   - App check screen: per app, shows available times yes/no, books inside the assistant yes/no, recording link and date; fills the report's "In the real apps".
    - The report list page gains a question set filter.
    Local only: it makes paid calls with the operator's keys. The hosted site stays read-only. Plan it with /slice-plan before building.
 5. README: what it does, how to run it, the method, the limits, the cost.
@@ -117,7 +116,7 @@ Save the labeller model id and prompt version with the labels.
 Competitors: never ask me for a list. After the run, take every business the labeller found, merge spellings of the same business at chain level (every Boots branch is "Boots"), dedupe, and save the list in the audit. Claude does the merge. "Who won instead" reads from that list.
 
 ## Bookability levels 3 and 4 (app check)
-The API cannot show level 3 (availability shown) or level 4 (booking inside the assistant). Those are checked by hand in the real apps. No browser automation. The report reads an `app-check.json` that I fill in: app, level 3 pass or fail, level 4 pass or fail, date, link to the recording. The 0 to 2 score is labelled "what the API answer showed".
+The API cannot show level 3 (availability shown) or level 4 (booking inside the assistant). Those are checked by hand in the real apps. No browser automation. The report reads an `app-check.json` that I fill in: app, level 3 pass or fail, level 4 pass or fail, date, link to the recording. The 0 to 2 score is labelled "what the API answer showed". Decided 2026-12-10: the app check is not done for this take-home; without `app-check.json` the report says the real apps were not checked. The Specsavers booking link pattern (`specsavers.co.uk/book`) was checked by hand the same day.
 
 ## Numbers (pure functions, unit tested)
 - Two headline numbers, side by side, each with counts:
