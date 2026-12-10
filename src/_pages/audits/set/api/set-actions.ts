@@ -90,7 +90,6 @@ export async function saveQuestionsAction(
     return saved(setId, "Questions saved.")
   }
   try {
-    const note = form.get(fieldName.note)
     writeSet(
       auditSlug,
       approveSet({
@@ -99,8 +98,7 @@ export async function saveQuestionsAction(
         brand: specsaversEyeTest,
         limits: questionLimits,
         now: new Date().toISOString(),
-        operatorNote:
-          typeof note === "string" && note.trim() !== "" ? note.trim() : null,
+        operatorNote: null,
       }),
     )
   } catch (error) {

@@ -10,6 +10,5 @@ export const fieldName = {
   mustWinWhy: (groupId: string) => `why:${groupId}`,
   searchQuestion: (groupId: string) => `search:${groupId}`,
   ownQuestion: (questionId: string) => `${ownPrefix}${questionId}`,
-  note: "note",
   intent: "intent",
 }
