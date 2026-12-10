@@ -1,3 +1,4 @@
+import { Disclosure } from "../disclosure"
 import styles from "./section.module.css"
 import type { SectionProps } from "./section.types"
 
@@ -20,10 +21,9 @@ export function Section({
   return (
     <section id={id} aria-labelledby={headingId} className={styles.section}>
       {collapsible ? (
-        <details className={styles.disclosure}>
-          <summary className={styles.summary}>{heading}</summary>
+        <Disclosure summary={heading} className={styles.disclosure}>
           {children}
-        </details>
+        </Disclosure>
       ) : (
         <>
           {heading}

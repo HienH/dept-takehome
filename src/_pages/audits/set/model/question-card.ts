@@ -5,8 +5,10 @@ export interface QuestionCard {
   groupId: string
   /** The group's name in sentence case: "Book eye test". */
   title: string
-  /** "From searches: “book eye test”, “eye test appointment” · 930 a month in London". */
-  searches: string
+  /** The group's searches: "book eye test", "eye test appointment". */
+  searches: string[]
+  /** "930 a month in London · wider demand", or "" when neither applies. */
+  facts: string
   mustWin: boolean
   /** The saved question, or "" while none is written. */
   question: string

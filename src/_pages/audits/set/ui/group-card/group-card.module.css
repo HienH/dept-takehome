@@ -17,3 +17,13 @@
 .end {
   white-space: nowrap;
 }
+
+.searches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  max-width: none;
+  padding: 0;
+  color: var(--color-muted);
+  list-style: none;
+}

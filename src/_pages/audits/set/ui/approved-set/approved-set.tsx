@@ -30,6 +30,7 @@ export function ApprovedSet({ set, cards, own, leftOut }: StepProps) {
               key={card.groupId}
               title={card.title}
               searches={card.searches}
+              facts={card.facts}
               mustWin={
                 card.mustWin && (
                   <strong className={styles.mustWin}>Must win</strong>

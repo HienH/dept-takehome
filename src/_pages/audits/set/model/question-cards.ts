@@ -23,19 +23,19 @@ export function questionCards(
     .map((group) => ({
       groupId: group.id,
       title: capitalise(group.label),
-      searches: searchLine(group, volumes, city),
+      searches: group.searches,
+      facts: factsLine(group, volumes, city),
       mustWin: group.mustWin,
       question: searchQuestionOf(set, group.id)?.text ?? "",
     }))
 }
 
-/** "From searches: “book eye test” · 930 a month in London · wider demand". */
-function searchLine(
+/** "930 a month in London · wider demand". */
+function factsLine(
   group: SetGroup,
   volumes: KeywordsFile | null,
   city: string | null,
 ): string {
-  const searches = group.searches.map((search) => `\u201c${search}\u201d`)
   const volume = volumes === null ? null : searchVolume(group.searches, volumes)
   const facts = [
     volume !== null && city !== null
@@ -45,7 +45,7 @@ function searchLine(
   ]
     .filter((fact) => fact !== null)
     .map(keepTogether)
-  return [`From searches: ${searches.join(", ")}`, ...facts].join(" · ")
+  return facts.join(" · ")
 }
 
 /** Non-breaking spaces, so "930 a month in London" never splits across lines. */
