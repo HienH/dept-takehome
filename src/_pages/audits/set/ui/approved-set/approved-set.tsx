@@ -1,28 +1,13 @@
-import { formatDayOf } from "@/shared/lib/format-date"
-import { Panel } from "@/shared/ui/panel"
 import { Section } from "@/shared/ui/section"
-import { copyAsNewSetAction } from "../../api/set-actions"
-import { CopySet } from "../copy-set"
 import { GroupCard } from "../group-card"
 import { LeftOut } from "../left-out"
 import type { StepProps } from "../step.types"
 import styles from "./approved-set.module.css"
 
-/** An approved set, read-only, with its approval and the way to change it. */
-export function ApprovedSet({ set, cards, own, leftOut }: StepProps) {
-  const approval = set.approval
+/** An approved set, read-only: every city runs exactly these questions. */
+export function ApprovedSet({ cards, own, leftOut }: StepProps) {
   return (
     <>
-      {approval && (
-        <Panel>
-          <dl className={styles.facts}>
-            <dt>Approved</dt>
-            <dd>{formatDayOf(approval.approvedAt)}</dd>
-            <dt>Changes</dt>
-            <dd>{approval.changeNote ?? "The first set"}</dd>
-          </dl>
-        </Panel>
-      )}
       <Section id="questions" title="Questions" level={2}>
         <ul className={styles.cards}>
           {cards.map((card) => (
@@ -61,7 +46,6 @@ export function ApprovedSet({ set, cards, own, leftOut }: StepProps) {
           </section>
         )}
       </Section>
-      <CopySet action={copyAsNewSetAction.bind(null, set.id)} />
     </>
   )
 }
