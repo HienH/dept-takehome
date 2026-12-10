@@ -50,7 +50,7 @@ for (const width of widths) {
       page,
     }) => {
       await page.goto("/")
-      await expect(page).toHaveTitle("AI booking audit")
+      await expect(page).toHaveTitle("Specsavers AI booking audit")
       await expect(
         page.getByRole("heading", { level: 1, name: "Specsavers eye test" }),
       ).toBeVisible()
