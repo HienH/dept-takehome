@@ -49,7 +49,8 @@ await main(async () => {
 
   await runKeywordsStage({
     audit,
-    ref: sampleCityRef,
+    // The sample set arrives with the sample rewrite; until then the next stage finds no keywords.
+    ref: { ...sampleCityRef, setId: "sample" },
     source: createDataForSeoSaved(savedKeywords),
     fx: savedFxRate(),
   })
@@ -58,12 +59,10 @@ await main(async () => {
 
   await runAnswersStage({
     ref,
+    setRef: { ...sampleCityRef, setId: "sample" },
+    brand: audit,
     engines: [createSampleEngine("chatgpt"), createSampleEngine("gemini")],
-    audit: {
-      brand: audit.brand,
-      service: audit.service,
-      city: audit.city.name,
-    },
+    cityName: audit.city.name,
     sample: true,
     confirmOutsideWindow: () => Promise.resolve(true),
   })

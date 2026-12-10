@@ -7,7 +7,6 @@ export function PageHeader({ title, lead, back }: PageHeaderProps) {
   return (
     <header className={styles.header}>
       <Link href={back.href} className={styles.back}>
-        <span aria-hidden="true">&larr;</span>
         {back.label}
       </Link>
       <h1 className={styles.title}>{title}</h1>

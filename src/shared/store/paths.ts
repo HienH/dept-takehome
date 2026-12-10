@@ -2,12 +2,14 @@ import { join } from "node:path"
 import { paths } from "../config"
 import type { CityRef, CitySetRef, RunRef } from "../domain"
 
-/** data/audits/<brand>-<service>/sets/: <id>.json, and raw/<id>.ideas.json */
+/** data/audits/<brand>-<service>/sets/: <id>.json, raw/<id>.ideas.json, raw/<id>.failure.json */
 export interface SetPaths {
   setsDir: string
   setFile: (id: string) => string
   /** The keyword ideas reply as received, saved before it is mapped. */
   ideasRaw: (id: string) => string
+  /** Written when grouping those suggestions fails; a rerun reuses them from here. */
+  suggestFailure: (id: string) => string
 }
 
 /**
@@ -74,6 +76,7 @@ export function setPaths(auditSlug: string): SetPaths {
     setsDir,
     setFile: (id) => join(setsDir, `${id}.json`),
     ideasRaw: (id) => join(setsDir, "raw", `${id}.ideas.json`),
+    suggestFailure: (id) => join(setsDir, "raw", `${id}.failure.json`),
   }
 }
 

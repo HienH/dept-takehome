@@ -1,7 +1,7 @@
+import { runWindow } from "@/shared/config"
 import type { RunManifest } from "@/shared/domain"
 import { formatDate, formatDayOf, formatTime } from "@/shared/lib/format-date"
 import { formatUsd } from "@/shared/lib/format-number"
-import { runWindowHours } from "@/shared/lib/run-window"
 import { Panel } from "@/shared/ui/panel"
 import { engineNames } from "../../config/engine-names"
 import { exclusionLabels, exclusions } from "../../config/exclusion-labels"
@@ -11,7 +11,14 @@ import styles from "./scanned.module.css"
 import type { ScannedProps } from "./scanned.types"
 
 /** The scan's facts: what was asked, where, when, on which models, and at what cost. */
-export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
+export function Scanned({
+  audit,
+  sample,
+  manifest,
+  questionSet,
+  askedWhyNotNamed,
+  excluded,
+}: ScannedProps) {
   const { collected, engines, runsPerQuestion, questionCount } = manifest
   const leftOut = exclusions.filter((reason) => excluded[reason] > 0)
 
@@ -24,13 +31,19 @@ export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
         <dd>{capitalise(audit.service)}</dd>
         <dt>City</dt>
         <dd>{audit.city}</dd>
+        {questionSet && (
+          <>
+            <dt>Question set</dt>
+            <dd>{questionSet.name}</dd>
+          </>
+        )}
         <dt>Run date</dt>
         <dd>{formatDate(manifest.runRef.date)}</dd>
         <dt>Run window</dt>
         <dd>
           {formatRunWindow(manifest.runWindow)}
           {sample &&
-            `, built offline, not inside the ${runWindowHours()} scan window`}
+            `, built offline, not inside the ${formatScanWindow()} scan window`}
         </dd>
         <dt>Models</dt>
         <dd>
@@ -56,6 +69,8 @@ export function Scanned({ audit, sample, manifest, excluded }: ScannedProps) {
         <dt>Runs</dt>
         <dd>
           {runsPerQuestion} of each question on each model, two turns each
+          {askedWhyNotNamed &&
+            `, and a third on must-win answers that left ${audit.brand} out`}
         </dd>
         <dt>Sample size</dt>
         <dd>
@@ -99,4 +114,10 @@ function formatRunWindow(window: RunManifest["runWindow"]): string {
   const range =
     at(firstUk) === at(lastUk) ? at(firstUk) : `${at(firstUk)} to ${at(lastUk)}`
   return `${range} UK time`
+}
+
+/** The weekday scan window from config, "10:00 to 16:00". */
+function formatScanWindow(): string {
+  const hour = (value: number) => `${String(value).padStart(2, "0")}:00`
+  return `${hour(runWindow.startHour)} to ${hour(runWindow.endHour)}`
 }

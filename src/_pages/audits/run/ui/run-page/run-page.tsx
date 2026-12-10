@@ -9,7 +9,7 @@ import { routes } from "@/shared/config/routes"
 import { slugify } from "@/shared/domain"
 import { formatTime } from "@/shared/lib/format-date"
 import { formatUsd, formatWhole } from "@/shared/lib/format-number"
-import { runWindowHours, ukNow } from "@/shared/lib/run-window"
+import { ukNow } from "@/shared/lib/run-window"
 import { searchParam } from "@/shared/lib/search-param"
 import { isRunning, requireLocal } from "@/shared/local"
 import { Facts } from "@/shared/ui/facts"
@@ -17,6 +17,7 @@ import { PageHeader } from "@/shared/ui/page-header"
 import { Panel } from "@/shared/ui/panel"
 import { Section } from "@/shared/ui/section"
 import { runLogTail } from "../../api/run-log.server"
+import { windowHours } from "../../lib/window-hours"
 import { runEstimate } from "../../model/run-estimate"
 import { runPhase } from "../../model/run-phase"
 import { ProgressPoller } from "../progress-poller"
@@ -116,7 +117,7 @@ export async function RunPage({ params, searchParams }: RunPageProps) {
                 },
                 {
                   term: "Run window",
-                  detail: `It is ${formatTime(now.iso)} UK time: ${now.inWindow ? "inside" : "outside"} the run window (${runWindowHours()} UK time, Monday to Friday).`,
+                  detail: `It is ${formatTime(now.iso)} UK time: ${now.inWindow ? "inside" : "outside"} the run window (${windowHours()} UK time, Monday to Friday).`,
                 },
               ]}
             />

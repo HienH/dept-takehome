@@ -95,7 +95,7 @@ Done when:
 Area: entities/report, _pages/reports
 Goal: reports name their set, link the other cities run with it, show must-win turn 3 hints, and the list filters by set.
 Owns: `src/entities/report/**`, `src/_pages/reports/**`
-Gives back: `ReportSummary.questionSet: QuestionSetRef | null`; `ReportData.questionSet`, `ReportData.sameSetReports: ReportSummary[]`; `ReportAnswer.whyNotNamed: string | null` (turn 3 reply; a turn 3 failure shows there, not as a turn 1 or 2 failure).
+Gives back: `ReportSummary.questionSet: QuestionSetRef | null`; `ReportData.questionSet`, `ReportData.sameSetReports: ReportSummary[]` (same audit and set id; other dates of the same city included); `ReportAnswer.whyNotNamed: WhyNotNamed | null` with `WhyNotNamed = { kind: "reply"; turn: ReportTurn } | { kind: "failed"; failure: FailedTurnFile }` (the turn 3 reply, else its latest failure; turn 3 failures are not in `failures`, so they never show as a turn 1 or 2 failure).
 Detail: the scan line and scan tab name the set; the scan tab links the other cities with the same set; the actions tab's must-win line lists turn 3 replies as "a hint, not proof"; turn 3 is never counted or shown as a labelled turn; the list page gains a client question set filter on `FilterPanel` and `SelectField` ("All question sets", each set name, and "No question set" only when some report has none).
 Depends on: S0a, S0b
 Tests: none (pages); e2e in S11.
