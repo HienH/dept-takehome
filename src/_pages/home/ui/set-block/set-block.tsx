@@ -86,7 +86,7 @@ export function SetBlock({ block, local }: SetBlockProps) {
         {canAddCity && (
           <p>
             <ButtonLink href={routes.addCity(set.id)} variant="primary">
-              <span aria-hidden="true">+&nbsp;</span>Add city
+              <span aria-hidden="true">+&nbsp;</span>Add another city to compare
               <VisuallyHidden>: {name}</VisuallyHidden>
             </ButtonLink>
           </p>
