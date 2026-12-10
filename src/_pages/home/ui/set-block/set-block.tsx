@@ -15,12 +15,12 @@ import styles from "./set-block.module.css"
 import type { SetBlockProps } from "./set-block.types"
 
 /**
- * One question set: its name, and every city run with it. Hosted, only the
+ * One question set: its title and origin, and every city run with it. Hosted, only the
  * runs with a report; locally also the runs in progress or stopped, the
  * set's questions and "Add city".
  */
 export function SetBlock({ block, local }: SetBlockProps) {
-  const { set, name } = block
+  const { set, name, heading } = block
   const approved = set.status === "approved"
   const rows = local
     ? block.rows
@@ -35,8 +35,9 @@ export function SetBlock({ block, local }: SetBlockProps) {
         <div className={styles.head}>
           <div className={styles.name}>
             <h2 id={headingId} className={styles.title}>
-              {name}
+              {heading.title}
             </h2>
+            <p className={styles.note}>{heading.origin}</p>
             {step && <p className={styles.note}>{step}</p>}
           </div>
           {local && (

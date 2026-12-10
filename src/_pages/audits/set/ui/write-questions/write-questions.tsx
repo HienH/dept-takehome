@@ -35,9 +35,8 @@ export function WriteQuestions({
         <Panel>
           <div className={styles.box}>
             <p>
-              AI writes one question per asked group, with{" "}
-              <code>{"{city}"}</code> where the city goes. You then check and
-              edit them. Or skip this and write them yourself below.
+              AI drafts the questions for you to check and edit. Or skip this
+              and write them yourself below.
             </p>
             <FormActions>
               <Button

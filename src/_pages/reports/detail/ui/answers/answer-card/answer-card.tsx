@@ -1,7 +1,7 @@
 import type { ReportAnswer } from "@/entities/report"
 import { engineNames } from "../../../config/engine-names"
 import { answerAnchorId, runNumbers } from "../../../lib/answer-anchor"
-import { capitalise } from "../../../lib/capitalise"
+import { capitalise } from "@/shared/lib/capitalise"
 import styles from "./answer-card.module.css"
 import type { AnswerCardProps } from "./answer-card.types"
 import { AnswerLabels } from "./answer-labels"

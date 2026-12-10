@@ -17,14 +17,15 @@ export function SetLead({ set, original }: SetLeadProps) {
       return (
         <p>
           Checkpoint 1 of 2: confirm each group&rsquo;s role, and which groups
-          are must win and why. The questions come next.
+          are must win. The questions come next.
         </p>
       )
     case "groups-confirmed":
       return (
         <p>
-          Checkpoint 2 of 2: write and approve one question per group. Approving
-          locks the set; only an approved set can run.{copied}
+          Checkpoint 2 of 2: write the questions, tick the must-win groups and
+          approve. Approving locks the set; only an approved set can run.
+          {copied}
         </p>
       )
     case "approved":

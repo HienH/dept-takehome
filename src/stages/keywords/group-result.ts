@@ -1,5 +1,6 @@
 import {
   isLowConfidence,
+  sumVolume,
   type FxRate,
   type KeywordGroup,
   type KeywordGroupResult,
@@ -12,7 +13,7 @@ export function toGroupResult(
   keywords: KeywordMetric[],
   fx: FxRate,
 ): KeywordGroupResult {
-  const volume = sumVolume(keywords)
+  const volume = sumVolume(keywords.map((k) => k.volume))
   // No data is not 0, so a sum that skipped a keyword is not fully measured.
   const someNoData = keywords.some((k) => k.volume === null)
   const cpcUsd = weightedCpc(keywords)
@@ -25,12 +26,6 @@ export function toGroupResult(
     cpcGbp: cpcUsd === null ? null : roundMoney(cpcUsd * fx.usdToGbp),
     lowConfidence: isLowConfidence(volume) || someNoData,
   }
-}
-
-/** The sum of the known volumes; null ("no data") only when none is known. */
-function sumVolume(keywords: KeywordMetric[]): number | null {
-  const known = keywords.flatMap((k) => (k.volume === null ? [] : [k.volume]))
-  return known.length === 0 ? null : known.reduce((a, b) => a + b, 0)
 }
 
 /** CPC averaged by volume over keywords that have both; null when none does. */

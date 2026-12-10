@@ -1,0 +1,65 @@
+.disclosure {
+  max-width: var(--measure);
+}
+
+/* The summary is the whole clickable row: text left, chevron far right. */
+.summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 2.75rem;
+  padding-inline-end: var(--space-2);
+  color: var(--color-heading);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.summary::after {
+  content: "";
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-block-end: 2px solid currentcolor;
+  border-inline-end: 2px solid currentcolor;
+  transform: translateY(-25%) rotate(45deg);
+  transition: transform 150ms ease;
+}
+
+.disclosure[open] > .summary::after {
+  transform: translateY(25%) rotate(-135deg);
+}
+
+.list {
+  max-width: none;
+  padding: 0;
+  list-style: none;
+  border-block-start: 1px solid var(--color-hairline);
+}
+
+/* Search and reason stack on a phone and share a row when there is room. */
+.search {
+  display: grid;
+  gap: var(--space-1) var(--space-5);
+  padding-block: var(--space-2);
+  border-block-end: 1px solid var(--color-hairline);
+}
+
+@media (min-width: 48rem) {
+  .search {
+    grid-template-columns: 16rem minmax(0, 1fr);
+  }
+}
+
+.keyword {
+  color: var(--color-heading);
+}
+
+.reason {
+  color: var(--color-muted);
+}

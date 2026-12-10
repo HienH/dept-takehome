@@ -13,8 +13,10 @@ import {
   draftSetName,
   fingerprintSet,
   isSetUnchanged,
+  leftOutSearches,
   newSetId,
   renderQuestionText,
+  setDate,
   setDraftQuestions,
   setName,
   setQuestionProblem,
@@ -115,6 +117,32 @@ describe("setName", () => {
     expect(setName("2026-06-30T23:30:00+00:00")).toBe(
       "Questions approved 1 Jul 2026",
     )
+  })
+})
+
+describe("setDate", () => {
+  it("is the UK day of a date-time", () => {
+    expect(setDate("2026-06-30T23:30:00+00:00")).toBe("1 Jul 2026")
+  })
+})
+
+describe("leftOutSearches", () => {
+  it("lists each left-out search with its group's reason", () => {
+    const groups = [
+      group({ id: "asked" }),
+      group({
+        id: "cost",
+        searches: ["eye test cost", "nhs eye test"],
+        role: "leave-out",
+        leaveOutReason: "price research",
+      }),
+      group({ id: "boots", flaggedNames: ["Boots"] }),
+    ]
+    expect(leftOutSearches(set(groups))).toEqual([
+      { keyword: "eye test cost", reason: "price research" },
+      { keyword: "nhs eye test", reason: "price research" },
+      { keyword: "boots", reason: "contains a business name: Boots" },
+    ])
   })
 })
 
@@ -476,6 +504,11 @@ describe("confirmGroups", () => {
       status: "groups-confirmed",
       groups,
     })
+  })
+
+  it("accepts must win without a why", () => {
+    const groups = [group({ id: "a", mustWin: true, mustWinWhy: null })]
+    expect(confirmGroups(draft, groups).groups).toEqual(groups)
   })
 
   it("refuses an approved set", () => {

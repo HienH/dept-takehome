@@ -1,4 +1,5 @@
 import { useId } from "react"
+import { VisuallyHidden } from "../visually-hidden"
 import { describedByIds } from "./described-by"
 import styles from "./form-field.module.css"
 import type { TextFieldProps } from "./form-field.types"
@@ -6,6 +7,7 @@ import type { TextFieldProps } from "./form-field.types"
 /** A labelled text input, or a textarea when given `rows`, for a plain form post. */
 export function TextField({
   label,
+  labelHidden,
   name,
   hint,
   describedBy,
@@ -25,11 +27,18 @@ export function TextField({
     className: styles.control,
     "aria-describedby": describing,
   }
+  const labelElement = (
+    <label htmlFor={id} className={styles.label}>
+      {label}
+    </label>
+  )
   return (
     <div className={styles.field}>
-      <label htmlFor={id} className={styles.label}>
-        {label}
-      </label>
+      {labelHidden ? (
+        <VisuallyHidden>{labelElement}</VisuallyHidden>
+      ) : (
+        labelElement
+      )}
       {hint && (
         <span id={hintId} className={styles.hint}>
           {hint}

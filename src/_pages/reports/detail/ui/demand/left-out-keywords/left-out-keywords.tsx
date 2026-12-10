@@ -1,6 +1,6 @@
 import { formatWhole } from "@/shared/lib/format-number"
 import { DataTable } from "@/shared/ui/data-table"
-import { capitalise } from "../../../lib/capitalise"
+import { capitalise } from "@/shared/lib/capitalise"
 import styles from "./left-out-keywords.module.css"
 import type { LeftOutKeywordsProps } from "./left-out-keywords.types"
 

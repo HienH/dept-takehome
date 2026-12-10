@@ -1,5 +1,5 @@
 import { bookabilityLabels } from "../../../../config/bookability-labels"
-import { capitalise } from "../../../../lib/capitalise"
+import { capitalise } from "@/shared/lib/capitalise"
 import styles from "./answer-labels.module.css"
 import type { AnswerLabelsProps } from "./answer-labels.types"
 

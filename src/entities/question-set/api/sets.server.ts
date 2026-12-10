@@ -5,9 +5,11 @@ import { setPaths } from "@/shared/store/paths"
 import { listRunRefs } from "@/shared/store/runs"
 import { listSets, readCity, readSet } from "@/shared/store/sets"
 import type { HomeBlock } from "../model/city-run"
+import { setHeading, type SetHeading } from "../model/set-heading"
 import { newestRunFirst, runSetId } from "./run-set.server"
 import { cityRun } from "./runs.server"
 import { auditSlug } from "./audit-slug"
+import { loadFirstCity } from "./cities.server"
 
 /** Every question set, newest first, each with the city runs that used it. */
 export function loadHome(): HomeBlock[] {
@@ -17,6 +19,7 @@ export function loadHome(): HomeBlock[] {
   return listSets(auditSlug).map((set) => ({
     set,
     name: set.approval?.name ?? draftSetName(set.createdAt),
+    heading: loadSetHeading(set),
     rows: runs
       .filter((run) => run.setId === set.id)
       .map(({ ref }) => ({ city: readCity(ref), run: cityRun(ref) })),
@@ -29,4 +32,9 @@ export function loadSet(id: string): QuestionSetFile | null {
   if (slugify(id) !== id) return null
   if (!existsSync(setPaths(auditSlug).setFile(id))) return null
   return readSet(auditSlug, id)
+}
+
+/** The set's title and origin line, named after its first city. */
+export function loadSetHeading(set: QuestionSetFile): SetHeading {
+  return setHeading(set, loadFirstCity(set)?.name ?? null)
 }

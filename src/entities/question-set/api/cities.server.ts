@@ -8,11 +8,12 @@ import {
   type City,
   type DataForSeoLocation,
   type KeywordsFile,
+  type QuestionSetFile,
 } from "@/shared/domain"
 import { readJsonOr } from "@/shared/store/json-file"
 import { readLocations } from "@/shared/store/locations"
-import { citySetPaths } from "@/shared/store/paths"
-import { listCities } from "@/shared/store/sets"
+import { cityPaths, citySetPaths } from "@/shared/store/paths"
+import { listCities, readCity } from "@/shared/store/sets"
 import { auditSlug } from "./audit-slug"
 
 /** Every city added to the audit, by name. */
@@ -54,5 +55,30 @@ export function loadCityVolumes(
     citySetPaths({ auditSlug, city, setId }).keywords,
     KeywordsFileSchema,
     null,
+  )
+}
+
+/** The city whose searches the set's groups were built from, or null when none is saved. */
+export function loadFirstCity(set: QuestionSetFile): City | null {
+  if (set.firstCity === null) return null
+  return readCity({ auditSlug, city: set.firstCity })
+}
+
+/**
+ * The volumes of the set's searches in its first city: the city's saved
+ * volumes for the set, else the city's volumes from before question sets,
+ * else null.
+ */
+export function loadFirstCityVolumes(
+  set: QuestionSetFile,
+): KeywordsFile | null {
+  if (set.firstCity === null) return null
+  return (
+    loadCityVolumes(set.id, set.firstCity) ??
+    readJsonOr(
+      cityPaths({ auditSlug, city: set.firstCity }).keywords,
+      KeywordsFileSchema,
+      null,
+    )
   )
 }

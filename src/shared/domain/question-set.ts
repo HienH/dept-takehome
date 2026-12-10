@@ -112,9 +112,14 @@ const ukShortDate = new Intl.DateTimeFormat("en-GB", {
   year: "numeric",
 })
 
+/** "12 Dec 2026": the UK day a set was started or approved. */
+export function setDate(dateTime: string): string {
+  return ukShortDate.format(new Date(dateTime))
+}
+
 /** "Questions approved 12 Dec 2026". */
 export function setName(approvedAt: string): string {
-  return `Questions approved ${ukShortDate.format(new Date(approvedAt))}`
+  return `Questions approved ${setDate(approvedAt)}`
 }
 
 /** "10 Dec": the UK day a set was approved, for its change note. */
@@ -126,7 +131,7 @@ const ukDayMonth = new Intl.DateTimeFormat("en-GB", {
 
 /** "Draft question set, started 10 Dec 2026". */
 export function draftSetName(createdAt: string): string {
-  return `Draft question set, started ${ukShortDate.format(new Date(createdAt))}`
+  return `Draft question set, started ${setDate(createdAt)}`
 }
 
 /** Puts the city's name in place of every "{city}". */
@@ -145,7 +150,6 @@ export function auditForCity(
   city: City,
   set: QuestionSetFile,
 ): AuditConfig {
-  const leftOut = set.groups.filter(isLeftOut)
   const asked = set.groups.filter((group) => !isLeftOut(group))
   return {
     ...brand,
@@ -157,13 +161,20 @@ export function auditForCity(
       ...(group.role === "wider" && { role: "separate" as const }),
       mustWin: group.mustWin,
     })),
-    leftOutKeywords: leftOut.flatMap((group) =>
-      group.searches.map((keyword) => ({
-        keyword,
-        reason: leaveOutReasonOf(group),
-      })),
-    ),
+    leftOutKeywords: leftOutSearches(set),
   }
+}
+
+/** Every search the set never asks about, with the reason its group is left out. */
+export function leftOutSearches(
+  set: QuestionSetFile,
+): { keyword: string; reason: string }[] {
+  return set.groups.filter(isLeftOut).flatMap((group) =>
+    group.searches.map((keyword) => ({
+      keyword,
+      reason: leaveOutReasonOf(group),
+    })),
+  )
 }
 
 function isLeftOut(group: SetGroup): boolean {
