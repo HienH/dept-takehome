@@ -23,7 +23,7 @@ export function OwnQuestions({
   const [questions, setQuestions] = useState(saved)
   const list = useRef<HTMLOListElement>(null)
   const addButton = useRef<HTMLButtonElement>(null)
-  const headingId = useId()
+  const hintId = useId()
 
   function add() {
     const id = freshOwnId([...takenIds, ...questions.map((q) => q.id)])
@@ -42,14 +42,7 @@ export function OwnQuestions({
   }
 
   return (
-    <section aria-labelledby={headingId} className={styles.own}>
-      <h3 id={headingId} className={styles.title}>
-        Your own questions (optional)
-      </h3>
-      <p className={styles.hint}>
-        No search data behind them, so they count in the plain numbers only. Up
-        to {max}.
-      </p>
+    <section aria-label="Your own questions" className={styles.own}>
       {questions.length > 0 && (
         <ol ref={list} className={styles.list}>
           {questions.map((question, index) => (
@@ -70,11 +63,19 @@ export function OwnQuestions({
       )}
       {questions.length < max && (
         <p>
-          <Button ref={addButton} variant="secondary" onClick={add}>
+          <Button
+            ref={addButton}
+            variant="secondary"
+            onClick={add}
+            aria-describedby={hintId}
+          >
             <span aria-hidden="true">+&nbsp;</span>Add your own question
           </Button>
         </p>
       )}
+      <p id={hintId} className={styles.hint}>
+        No search data behind them, so they count in the plain numbers only
+      </p>
     </section>
   )
 }
