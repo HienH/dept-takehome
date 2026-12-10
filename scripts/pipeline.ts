@@ -20,33 +20,20 @@ import { runCountStage } from "../src/stages/count"
 import { runEvalStage, runLabelStage } from "../src/stages/label"
 import { runPlanStage } from "../src/stages/plan"
 import { runAnswersStage } from "../src/stages/run"
-import { brand, confirm, isInteractive, keys, usageLine, usd } from "./cli"
+import { brand, keys, usageLine, usd } from "./cli"
 
 /*
  * One function per stage of an audit run: picks the adapters, runs the stage
  * and prints what it did. Each stage's own script and `audit-run` call these.
  */
 
-/**
- * The answer to "start outside the run window?": yes with
- * `--outside-window-ok`, else asked at the terminal, else a refusal.
- */
-export function outsideWindowAnswer(ok: boolean): () => Promise<boolean> {
-  return async () => {
-    if (ok) return true
-    if (isInteractive()) return confirm("Start the run anyway?")
-    throw new Error(
-      "Outside the UK run window. Pass --outside-window-ok to start anyway.",
-    )
-  }
-}
-
-export async function runStep(input: {
+export async function runStep({
+  ref,
+  setId,
+}: {
   ref: RunRef
   setId: string
-  confirmOutsideWindow: () => Promise<boolean>
 }): Promise<void> {
-  const { ref, setId, confirmOutsideWindow } = input
   const env = keys(["OPENAI_API_KEY", "GEMINI_API_KEY"])
   const city = readCity(ref)
 
@@ -60,7 +47,6 @@ export async function runStep(input: {
     ],
     cityName: city.name,
     sample: false,
-    confirmOutsideWindow,
   })
 
   const saved = listRawTurns(ref)

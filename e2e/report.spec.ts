@@ -54,9 +54,10 @@ for (const width of widths) {
       await page.goto("/")
       await expect(page).toHaveTitle("AI booking audit")
       await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
-      await expect(
-        page.locator("#how-it-works").getByRole("listitem"),
-      ).toHaveCount(3)
+      const steps = page.locator("#how-it-works").getByRole("listitem")
+      await expect(steps.first()).toBeHidden()
+      await page.getByText("How it works").click()
+      await expect(steps).toHaveCount(4)
       await expect(
         page.getByRole("heading", { level: 2, name: "Saved reports" }),
       ).toBeVisible()

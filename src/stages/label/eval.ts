@@ -19,7 +19,7 @@ import {
   type StructuredModel,
 } from "../../shared/domain"
 import { runPool } from "../../shared/lib/pool"
-import { ukNow } from "../../shared/lib/run-window"
+import { ukNow } from "../../shared/lib/uk-time"
 import { listRawTurns } from "../../shared/store/audit-store"
 import { readJson, writeJson } from "../../shared/store/json-file"
 import { runPaths } from "../../shared/store/paths"

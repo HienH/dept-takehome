@@ -70,7 +70,7 @@ export interface ReportData {
   questionSet: QuestionSetRef | null
   /** Every other saved report that asked the same set, newest first. */
   sameSetReports: ReportSummary[]
-  /** report.json: run window, engines and locations sent, fx, collected, costs. */
+  /** report.json: when the answers were collected, engines and locations sent, fx, collected, costs. */
   manifest: RunManifest
   /** metrics.json: every number in SPEC "Numbers". */
   metrics: MetricsFile

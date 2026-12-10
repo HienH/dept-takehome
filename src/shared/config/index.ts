@@ -91,13 +91,8 @@ export const run = {
 
 export const retry = { tries: 3, waitMs: 2_000 }
 
-/** 10:00 to 16:00 UK time, Monday (1) to Friday (5). Checked once, at start. */
-export const runWindow = {
-  timezone: "Europe/London",
-  startHour: 10,
-  endHour: 16,
-  days: [1, 2, 3, 4, 5],
-}
+/** Every saved date-time is UK time. */
+export const ukTimeZone = "Europe/London"
 
 export const questionLimits = {
   maxFromSearch: 10,

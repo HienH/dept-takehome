@@ -2,7 +2,7 @@ import { createClaudeStructured } from "../src/providers/claude"
 import { createDataForSeoIdeas } from "../src/providers/dataforseo"
 import { dataForSeo, models } from "../src/shared/config"
 import { estimateHelperUsd } from "../src/shared/config/pricing"
-import { ukNow } from "../src/shared/lib/run-window"
+import { ukNow } from "../src/shared/lib/uk-time"
 import { ensureCity } from "../src/shared/store/sets"
 import { runSuggestStage } from "../src/stages/sets"
 import {

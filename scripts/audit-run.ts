@@ -8,7 +8,7 @@ import {
   type QuestionSetFile,
   type RunRef,
 } from "../src/shared/domain"
-import { ukNow } from "../src/shared/lib/run-window"
+import { ukNow } from "../src/shared/lib/uk-time"
 import { isRunning } from "../src/shared/local/process"
 import { readJsonOr, writeJson } from "../src/shared/store/json-file"
 import { citySetPaths, runPaths } from "../src/shared/store/paths"
@@ -26,7 +26,6 @@ import {
   countStep,
   evalStep,
   labelStep,
-  outsideWindowAnswer,
   planStep,
   runStep,
 } from "./pipeline"
@@ -44,7 +43,6 @@ await main(async () => {
     set: { type: "string" },
     city: { type: "string" },
     date: { type: "string" },
-    "outside-window-ok": { type: "boolean", default: false },
   })
   const set = setFlag(options.set)
   const ref = runRef(options.city, options.date ?? ukNow().date)
@@ -61,12 +59,7 @@ await main(async () => {
 
   const paths = runPaths(ref)
   const steps: Record<PipelineStage, () => Promise<void> | void> = {
-    run: () =>
-      runStep({
-        ref,
-        setId: set.id,
-        confirmOutsideWindow: outsideWindowAnswer(options["outside-window-ok"]),
-      }),
+    run: () => runStep({ ref, setId: set.id }),
     label: () => labelStep(ref),
     competitors: () => competitorsStep(ref),
     count: () => countStep(ref),
