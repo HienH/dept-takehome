@@ -1,10 +1,6 @@
-import type { CityChoice } from "../../model/city-choices"
+import type { CityChoice } from "@/entities/question-set"
 
 export interface AddCityFormProps {
   setId: string
   cities: CityChoice[]
-  /** Location codes whose volumes cost nothing: saved, or in a saved reply. */
-  freeVolumeCodes: string[]
-  /** One DataForSEO volume call, for any other city. */
-  volumeUsd: number
 }

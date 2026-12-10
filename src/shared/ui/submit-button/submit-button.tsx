@@ -2,12 +2,12 @@
 
 import { useFormStatus } from "react-dom"
 import { Button } from "../button"
-import { VisuallyHidden } from "../visually-hidden"
+import { LoadingOverlay } from "../loading-overlay"
 import type { SubmitButtonProps } from "./submit-button.types"
 
 /**
- * A form's submit button that says what is happening while the action runs.
- * It is disabled meanwhile, so the live region tells screen readers too.
+ * A form's submit button. While the action runs it is disabled and the page
+ * loader shows what is happening.
  */
 export function SubmitButton({
   children,
@@ -28,9 +28,9 @@ export function SubmitButton({
         value={value}
         disabled={pending}
       >
-        {busy ? pendingLabel : children}
+        {children}
       </Button>
-      <VisuallyHidden role="status">{busy ? pendingLabel : ""}</VisuallyHidden>
+      {busy && <LoadingOverlay message={pendingLabel} />}
     </>
   )
 }

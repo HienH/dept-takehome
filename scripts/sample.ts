@@ -71,7 +71,10 @@ await main(async () => {
     reuse: null,
   })
   // Checkpoint 1: the operator keeps the groups as suggested.
-  writeSet(auditSlug, confirmGroups(suggested, suggested.groups))
+  writeSet(
+    auditSlug,
+    confirmGroups(suggested, suggested.groups, questionLimits.maxFromSearch),
+  )
   const drafted = await runDraftSetStage({
     brand,
     auditSlug,

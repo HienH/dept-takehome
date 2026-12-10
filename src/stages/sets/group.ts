@@ -30,7 +30,26 @@ export async function groupSearches(input: {
     prompt: (rejection) => groupPrompt({ service, city, searches, rejection }),
     problem: (reply) => groupingProblem(reply.groups, sent, names),
   })
-  return { groups: value.groups, usage }
+  return { groups: value.groups.flatMap(splitFlagged), usage }
+}
+
+/**
+ * A left-out group that names businesses, one search per group, each with the
+ * names in it: a search that names a business stands alone. Done here, not
+ * asked of the grouper, so it costs no retry.
+ */
+function splitFlagged(group: ReplyGroup): ReplyGroup[] {
+  if (group.flaggedNames.length === 0 || group.searches.length === 1) {
+    return [group]
+  }
+  return group.searches.map((search) => ({
+    ...group,
+    label: search,
+    searches: [search],
+    flaggedNames: group.flaggedNames.filter((name) =>
+      mentionsName(search, [name]),
+    ),
+  }))
 }
 
 /**
@@ -81,9 +100,6 @@ function groupProblem(group: ReplyGroup, names: string[]): string | null {
   if (group.flaggedNames.length === 0) return null
   if (group.role !== "leave-out") {
     return "names a business but is not left out"
-  }
-  if (group.searches.length !== 1) {
-    return "names a business but holds more than one search; give each such search a group of its own"
   }
   const notFound = group.flaggedNames.some(
     (name) => !group.searches.some((s) => mentionsName(s, [name])),

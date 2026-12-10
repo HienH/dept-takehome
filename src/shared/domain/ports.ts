@@ -59,6 +59,22 @@ export interface StructuredModel {
   }): Promise<{ value: T; usage: TurnUsage }>
 }
 
+/**
+ * A paid reply that cannot be used. It keeps the reply's usage, so its cost is
+ * not lost, and says whether asking again can help: a reply cut off at the
+ * length limit is cut off again.
+ */
+export class UnusableReply extends Error {
+  constructor(
+    message: string,
+    readonly usage: TurnUsage,
+    readonly retryable: boolean,
+  ) {
+    super(message)
+    this.name = "UnusableReply"
+  }
+}
+
 export interface FxRateSource {
   usdToGbp(): Promise<FxRate>
 }

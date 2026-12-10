@@ -2,7 +2,11 @@ import { createHash } from "node:crypto"
 import { z } from "zod"
 import { TurnUsageSchema } from "./answers"
 import type { AuditConfig, BrandSettings, City } from "./audit"
-import { KeywordMetricSchema, type KeywordsFile } from "./keywords"
+import {
+  KeywordMetricSchema,
+  type KeywordMetric,
+  type KeywordsFile,
+} from "./keywords"
 // Type-only: questions.ts imports QuestionSetRefSchema from here.
 import type { Question } from "./questions"
 import { citesBrandDomain, mentionsBrand } from "./rules/brand-match"
@@ -322,9 +326,46 @@ export function setQuestionProblem(
 }
 
 /** Checkpoint 1: the operator's groups, roles and must win; the set moves to groups-confirmed. */
+/**
+ * Keeps at most `max` groups asked, since each gets one question: past that,
+ * the asked groups with the fewest monthly searches are left out, must win
+ * last. The operator can still change any of them.
+ */
+export function keepAskedWithinLimit(
+  groups: SetGroup[],
+  suggestions: KeywordMetric[],
+  max: number,
+): SetGroup[] {
+  const volumes = new Map(suggestions.map((s) => [s.keyword, s.volume ?? 0]))
+  const monthly = (group: SetGroup) =>
+    group.searches.reduce((sum, search) => sum + (volumes.get(search) ?? 0), 0)
+  const asked = groups.filter((group) => group.role !== "leave-out")
+  const dropped = new Set(
+    [...asked]
+      .sort(
+        (a, b) =>
+          Number(a.mustWin) - Number(b.mustWin) || monthly(a) - monthly(b),
+      )
+      .slice(0, Math.max(0, asked.length - max))
+      .map((group) => group.id),
+  )
+  return groups.map((group) =>
+    dropped.has(group.id)
+      ? {
+          ...group,
+          role: "leave-out",
+          leaveOutReason: `Over the limit of ${max} questions: fewer searches than the groups kept`,
+          mustWin: false,
+          mustWinWhy: null,
+        }
+      : group,
+  )
+}
+
 export function confirmGroups(
   set: QuestionSetFile,
   groups: SetGroup[],
+  maxFromSearch: number,
 ): QuestionSetFile {
   if (set.status === "approved") {
     throw new Error(`Set ${set.id} is approved; edit it as a new set`)
@@ -334,6 +375,13 @@ export function confirmGroups(
   )
   if (noReason) {
     throw new Error(`Left-out group "${noReason.id}" has no reason`)
+  }
+  // Each kept group gets one question, and a set asks at most this many.
+  const kept = groups.filter((group) => group.role !== "leave-out").length
+  if (kept > maxFromSearch) {
+    throw new Error(
+      `${kept} groups are kept, but at most ${maxFromSearch} can have a question. Leave out ${kept - maxFromSearch} more.`,
+    )
   }
   return { ...set, status: "groups-confirmed", groups }
 }

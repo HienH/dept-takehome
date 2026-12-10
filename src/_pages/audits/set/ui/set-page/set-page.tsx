@@ -14,7 +14,7 @@ import { saveGroupsAction } from "../../api/set-actions"
 import { findSet } from "../../api/set-route"
 import type { SetRouteProps } from "../../api/set-route.types"
 import { ownQuestions, questionCards } from "../../model/question-cards"
-import { searchSummary } from "../../model/search-summary"
+import { readyWeightNote, searchVolumes } from "../../model/search-volumes"
 import { ApprovedSet } from "../approved-set"
 import { GroupsForm } from "../groups-form"
 import { QuestionStep } from "../question-step"
@@ -59,10 +59,11 @@ export async function SetPage({ params }: SetRouteProps) {
           <GroupsForm
             rows={set.groups.map((group) => ({
               group,
-              searches: searchSummary(group, set.suggestions),
+              searches: searchVolumes(group, set.suggestions),
+              readyNote: readyWeightNote(group, set.suggestions),
             }))}
             action={saveGroupsAction.bind(null, set.id)}
-            submitLabel="Confirm groups"
+            submitLabel="Confirm groups and write questions"
           />
         </Section>
       )}

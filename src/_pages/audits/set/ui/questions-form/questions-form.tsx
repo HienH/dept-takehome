@@ -23,7 +23,7 @@ export function QuestionsForm({
   leftOut,
   action,
 }: QuestionsFormProps) {
-  const { state, pending, onSubmit } = useFormAction(action)
+  const { state, pending, submitted, onSubmit } = useFormAction(action)
   const id = useId()
   const cityHint = `${id}-city`
 
@@ -38,8 +38,8 @@ export function QuestionsForm({
           <GroupCard
             key={card.groupId}
             title={card.title}
-            searches={card.searches}
             facts={card.facts}
+            searches={card.searches}
             mustWin={
               <label className={styles.mustWin}>
                 <input
@@ -70,7 +70,13 @@ export function QuestionsForm({
         describedBy={cityHint}
       />
       <ActionResult
-        pendingText={pending ? "Saving..." : null}
+        pendingText={
+          !pending
+            ? null
+            : submitted === "approve"
+              ? "Running the analysis..."
+              : "Saving..."
+        }
         failure={state.failure}
         message={state.message}
       />
@@ -81,7 +87,7 @@ export function QuestionsForm({
           value="approve"
           disabled={pending}
         >
-          Approve questions
+          Approve and start run
         </Button>
         <Button
           type="submit"

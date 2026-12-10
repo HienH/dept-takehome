@@ -2,6 +2,7 @@ import type { z } from "zod"
 import {
   addUsage,
   noUsage,
+  UnusableReply,
   type StructuredModel,
   type TurnUsage,
 } from "../domain"
@@ -34,13 +35,28 @@ export async function retryWithReason<T>(input: {
   let usage = noUsage
   let rejection: string | null = null
   try {
-    const value = await withRetry(async () => {
-      const reply = await model.generate({ ...prompt(rejection), schema, name })
-      usage = addUsage(usage, reply.usage)
-      rejection = problem(reply.value)
-      if (rejection !== null) throw new Error(rejection)
-      return reply.value
-    })
+    const value = await withRetry(
+      async () => {
+        let reply: { value: T; usage: TurnUsage }
+        try {
+          reply = await model.generate({ ...prompt(rejection), schema, name })
+        } catch (error) {
+          // A paid reply that cannot be used still cost money.
+          if (error instanceof UnusableReply) {
+            usage = addUsage(usage, error.usage)
+          }
+          throw error
+        }
+        usage = addUsage(usage, reply.usage)
+        rejection = problem(reply.value)
+        if (rejection !== null) throw new Error(rejection)
+        return reply.value
+      },
+      {
+        retryable: (error) =>
+          !(error instanceof UnusableReply) || error.retryable,
+      },
+    )
     return { value, usage }
   } catch (error) {
     throw new StructuredCallFailed(usage, error)

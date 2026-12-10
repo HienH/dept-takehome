@@ -1,9 +1,10 @@
 import { existsSync } from "node:fs"
 import { z } from "zod"
-import { dataForSeo } from "../../shared/config"
+import { dataForSeo, questionLimits } from "../../shared/config"
 import {
   addUsage,
   findBusinessNames,
+  keepAskedWithinLimit,
   noUsage,
   namesToKeepOut,
   newSetId,
@@ -67,6 +68,8 @@ export async function runSuggestStage(input: {
     const toGroup = checked
       .filter((c) => c.matched.length === 0)
       .map((c) => c.metric)
+      .sort((a, b) => (b.volume ?? 0) - (a.volume ?? 0))
+      .slice(0, dataForSeo.groupMaxSearches)
     const grouped =
       toGroup.length === 0
         ? null
@@ -86,12 +89,16 @@ export async function runSuggestStage(input: {
       firstCity: slugify(city.name),
       basedOn: null,
       suggestions,
-      groups: [
-        ...(grouped?.groups ?? []).map((g) => fromReply(g, ids)),
-        ...checked
-          .filter((c) => c.matched.length > 0)
-          .map((c) => namesBusiness(c.metric.keyword, c.matched, ids)),
-      ],
+      groups: keepAskedWithinLimit(
+        [
+          ...(grouped?.groups ?? []).map((g) => fromReply(g, ids)),
+          ...checked
+            .filter((c) => c.matched.length > 0)
+            .map((c) => namesBusiness(c.metric.keyword, c.matched, ids)),
+        ],
+        suggestions,
+        questionLimits.maxFromSearch,
+      ),
       questions: [],
       approval: null,
       usage: {

@@ -9,6 +9,7 @@ import {
   changeNote,
   cityQuestions,
   confirmGroups,
+  keepAskedWithinLimit,
   copyAsDraft,
   draftSetName,
   fingerprintSet,
@@ -493,6 +494,33 @@ describe("setQuestionProblem", () => {
   })
 })
 
+describe("keepAskedWithinLimit", () => {
+  const suggestions = [
+    { keyword: "big", volume: 900, cpcUsd: null, competition: null },
+    { keyword: "mid", volume: 100, cpcUsd: null, competition: null },
+    { keyword: "small", volume: 10, cpcUsd: null, competition: null },
+  ]
+  const groups = [
+    group({ id: "big", searches: ["big"] }),
+    group({ id: "small", searches: ["small"], mustWin: true }),
+    group({ id: "mid", searches: ["mid"] }),
+  ]
+
+  it("leaves out the asked groups with the fewest searches, must win last", () => {
+    const kept = keepAskedWithinLimit(groups, suggestions, 2)
+    expect(kept.map((g) => [g.id, g.role])).toEqual([
+      ["big", "ready"],
+      ["small", "ready"],
+      ["mid", "leave-out"],
+    ])
+    expect(kept[2]?.leaveOutReason).toContain("Over the limit of 2")
+  })
+
+  it("changes nothing within the limit", () => {
+    expect(keepAskedWithinLimit(groups, suggestions, 3)).toEqual(groups)
+  })
+})
+
 describe("confirmGroups", () => {
   const draft = set([group({ id: "a", searches: ["eye test", "eye exam"] })], {
     status: "draft",
@@ -500,7 +528,7 @@ describe("confirmGroups", () => {
 
   it("saves the groups and moves the set to groups-confirmed", () => {
     const groups = [group({ id: "a", searches: ["eye test"], mustWin: true })]
-    expect(confirmGroups(draft, groups)).toMatchObject({
+    expect(confirmGroups(draft, groups, 10)).toMatchObject({
       status: "groups-confirmed",
       groups,
     })
@@ -508,19 +536,26 @@ describe("confirmGroups", () => {
 
   it("accepts must win without a why", () => {
     const groups = [group({ id: "a", mustWin: true, mustWinWhy: null })]
-    expect(confirmGroups(draft, groups).groups).toEqual(groups)
+    expect(confirmGroups(draft, groups, 10).groups).toEqual(groups)
   })
 
   it("refuses an approved set", () => {
     expect(() =>
-      confirmGroups({ ...draft, status: "approved" }, draft.groups),
+      confirmGroups({ ...draft, status: "approved" }, draft.groups, 10),
     ).toThrow("is approved")
   })
 
   it("refuses a left-out group with no reason", () => {
     expect(() =>
-      confirmGroups(draft, [group({ id: "a", role: "leave-out" })]),
+      confirmGroups(draft, [group({ id: "a", role: "leave-out" })], 10),
     ).toThrow('Left-out group "a" has no reason')
+  })
+
+  it("refuses more kept groups than can have a question", () => {
+    const groups = ["a", "b", "c"].map((id) => group({ id }))
+    expect(() => confirmGroups(draft, groups, 2)).toThrow(
+      "3 groups are kept, but at most 2 can have a question. Leave out 1 more.",
+    )
   })
 })
 

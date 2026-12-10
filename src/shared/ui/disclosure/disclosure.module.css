@@ -36,3 +36,9 @@
 .disclosure[open] > .summary::after {
   transform: translateY(25%) rotate(-135deg);
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .summary::after {
+    transition: none;
+  }
+}

@@ -1,5 +1,5 @@
 import "server-only"
-import { existsSync } from "node:fs"
+import { existsSync, readFileSync } from "node:fs"
 import {
   AppCheckFileSchema,
   ProgressFileSchema,
@@ -16,17 +16,22 @@ import type { CityRun } from "../model/city-run"
 import { newestRunFirst, runSetId } from "./run-set.server"
 import { auditSlug } from "./audit-slug"
 
-/** The run folder's progress, whether its script is alive, and whether it has a report. */
+/**
+ * The run folder's progress, whether its script is alive, and whether it has
+ * a report. Before its first progress write, a live script is known by the
+ * run lock it holds.
+ */
 export function cityRun(ref: RunRef): CityRun {
-  const progress = readJsonOr(runPaths(ref).progress, ProgressFileSchema, null)
+  const paths = runPaths(ref)
+  const progress = readJsonOr(paths.progress, ProgressFileSchema, null)
   return {
     ref,
     status: {
       progress,
       running:
-        progress !== null &&
-        progress.finishedAt === null &&
-        isRunning(progress.pid),
+        progress === null
+          ? lockHolderRunning(paths.runLock)
+          : progress.finishedAt === null && isRunning(progress.pid),
     },
     hasReport: existsSync(runPaths(ref).report),
   }
@@ -88,4 +93,10 @@ function knownRun(ref: RunRef): RunRef | null {
       other.date === run.date,
   )
   return known ? run : null
+}
+
+function lockHolderRunning(runLock: string): boolean {
+  if (!existsSync(runLock)) return false
+  const holder = Number(readFileSync(runLock, "utf8"))
+  return Number.isInteger(holder) && holder > 0 && isRunning(holder)
 }

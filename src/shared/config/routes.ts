@@ -31,6 +31,8 @@ export const routes = {
   // The local screens (LOCAL_AUDITS=1 only).
   set: (id: string) => `/audits/sets/${id}`,
   /** `city`: the city just added, at its volumes and run step. */
+  /** Route 2: a new city, its search data and fresh questions. */
+  newSet: () => "/audits/sets/new",
   addCity: (setId: string, params?: { city?: string }) =>
     withQuery(`/audits/sets/${setId}/cities/new`, params),
   /** `pid`: the run script just started, alive before it writes progress. */

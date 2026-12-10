@@ -16,11 +16,18 @@ export class RetriesExhausted extends Error {
 /**
  * The one retry wrapper for every outside call. Tries up to `tries` times with
  * a short wait, then rethrows the last error with the attempt count.
- * An error thrown by `onAttempt` (such as CallCapReached) is not retried.
+ * An error thrown by `onAttempt` (such as CallCapReached), or one that
+ * `retryable` turns down, is not retried.
  */
 export async function withRetry<T>(
   fn: () => Promise<T>,
-  opts?: { tries?: number; waitMs?: number; onAttempt?: () => void },
+  opts?: {
+    tries?: number
+    waitMs?: number
+    onAttempt?: () => void
+    /** False for an error that asking again cannot fix; it is not retried. */
+    retryable?: (error: unknown) => boolean
+  },
 ): Promise<T> {
   const tries = opts?.tries ?? retry.tries
   const waitMs = opts?.waitMs ?? retry.waitMs
@@ -32,6 +39,9 @@ export async function withRetry<T>(
     try {
       return await fn()
     } catch (error) {
+      if (opts?.retryable?.(error) === false) {
+        throw new RetriesExhausted(attempt, error)
+      }
       lastError = error
     }
   }
