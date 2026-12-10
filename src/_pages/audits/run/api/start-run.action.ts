@@ -52,6 +52,8 @@ export async function startRun(
     "--city",
     city,
     ...(resumeDate ? ["--date", resumeDate] : []),
+    // The screen's confirm button, which names the cost, is the operator's yes.
+    "--yes",
   ]
   let pid: number
   try {
