@@ -1,5 +1,5 @@
 import type { ProgressFile, RunRef } from "@/shared/domain"
-import type { RunPhase } from "../../model/run-phase.types"
+import type { RunPhase } from "@/entities/question-set"
 
 export interface RunProgressProps {
   phase: RunPhase

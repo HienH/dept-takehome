@@ -21,6 +21,7 @@ export interface TextFieldProps extends FieldProps {
 export interface FormSelectProps extends FieldProps {
   options: SelectOption[]
   defaultValue?: string
+  onChange?: (value: string) => void
 }
 
 export interface CheckboxFieldProps {

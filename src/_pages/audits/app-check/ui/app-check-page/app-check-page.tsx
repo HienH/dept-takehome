@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { auditName } from "@/entities/question-set"
 import { loadAppCheck, loadCities } from "@/entities/question-set/index.server"
 import { listReports } from "@/entities/report/index.server"
 import { routes } from "@/shared/config/routes"
@@ -42,7 +43,7 @@ export async function AppCheckPage({
       <PageHeader
         title="App check"
         lead={`${cityName}, run of ${formatDate(date)}. The API cannot show whether an assistant offers available times (level 3) or books inside the chat (level 4). Ask the same questions in the real apps, record the screen, and save what happened here. An app left as "Not checked" shows as not checked in the report.`}
-        back={{ href: routes.audits(), label: "All question sets" }}
+        back={{ href: routes.home(), label: auditName }}
       />
       {justSaved && (
         <p role="status" className={styles.saved}>

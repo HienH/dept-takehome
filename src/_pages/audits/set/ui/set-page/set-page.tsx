@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { routes } from "@/shared/config/routes"
+import { auditName } from "@/entities/question-set"
 import { loadSet } from "@/entities/question-set/index.server"
 import { requireLocal } from "@/shared/local"
 import { Section } from "@/shared/ui/section"
@@ -31,7 +32,7 @@ export async function SetPage({ params }: SetRouteProps) {
     <div className={styles.page}>
       <header className={styles.header}>
         <p>
-          <Link href={routes.audits()}>All question sets</Link>
+          <Link href={routes.home()}>{auditName}</Link>
         </p>
         <h1 className={styles.title}>{setTitle(set)}</h1>
         <SetLead set={set} original={original} />

@@ -14,7 +14,7 @@ export function RootLayout({ children }: RootLayoutProps) {
           Skip to content
         </a>
         <header className={styles.header}>
-          <Link href={routes.reports()} className={styles.home}>
+          <Link href={routes.home()} className={styles.home}>
             {siteName}
           </Link>
         </header>

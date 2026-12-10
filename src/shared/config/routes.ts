@@ -18,7 +18,7 @@ function withQuery(
 
 /** Every link to a page goes through here. */
 export const routes = {
-  reports: () => "/",
+  home: () => "/",
   report: (ref: RunRef) => `/reports/${ref.auditSlug}/${ref.city}/${ref.date}`,
   reportActions: (ref: RunRef) =>
     `/reports/${ref.auditSlug}/${ref.city}/${ref.date}/actions`,
@@ -29,13 +29,8 @@ export const routes = {
   reportScan: (ref: RunRef) =>
     `/reports/${ref.auditSlug}/${ref.city}/${ref.date}/scan`,
   // The local screens (LOCAL_AUDITS=1 only).
-  audits: () => "/audits",
   set: (id: string) => `/audits/sets/${id}`,
-  /** `step: "edit"` reopens the first, free step with these values filled in. */
-  newSet: (params?: { location?: string; seeds?: string; step?: "edit" }) =>
-    withQuery("/audits/sets/new", params),
-  addCity: (setId: string, params?: { location?: string; step?: "edit" }) =>
-    withQuery(`/audits/sets/${setId}/cities/new`, params),
+  addCity: (setId: string) => `/audits/sets/${setId}/cities/new`,
   /** `pid`: the run script just started, alive before it writes progress. */
   runScreen: (setId: string, city: string, params?: { pid?: number }) =>
     withQuery(`/audits/sets/${setId}/cities/${city}/run`, {

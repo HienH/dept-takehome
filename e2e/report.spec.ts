@@ -34,10 +34,12 @@ async function openQuestionsTab(page: Page) {
   await expect(page).toHaveURL(/\/questions$/)
 }
 
-/** Opens the first saved report from the list, as a reader would. */
+/** Opens the sample report from the home page, as a reader would. */
 async function openSampleReport(page: Page) {
   await page.goto("/")
-  await page.getByRole("link", { name: /Clearsight Opticians/ }).click()
+  await page
+    .getByRole("link", { name: "Sample report (fictional data)" })
+    .click()
   await expect(page).toHaveURL(/\/reports\//)
   await expect(
     page.getByRole("heading", { level: 1, name: /Clearsight Opticians/ }),
@@ -48,23 +50,26 @@ for (const width of widths) {
   test.describe(`at ${width}px`, () => {
     test.use({ viewport: { width, height: 900 } })
 
-    test("the home page explains the audit, lists the saved report and passes axe", async ({
+    test("the home page explains the audit, links the sample report and passes axe", async ({
       page,
     }) => {
       await page.goto("/")
       await expect(page).toHaveTitle("AI booking audit")
-      await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
+      await expect(
+        page.getByRole("heading", { level: 1, name: "Specsavers eye test" }),
+      ).toBeVisible()
       const steps = page.locator("#how-it-works").getByRole("listitem")
       await expect(steps.first()).toBeHidden()
       await page.getByText("How it works").click()
       await expect(steps).toHaveCount(4)
       await expect(
-        page.getByRole("heading", { level: 2, name: "Saved reports" }),
+        page.getByRole("link", { name: "Sample report (fictional data)" }),
       ).toBeVisible()
+      // The hosted site is read-only: none of the local audit controls.
+      await expect(page.getByRole("link", { name: /Add city/ })).toHaveCount(0)
       await expect(
-        page.getByRole("link", { name: /Clearsight Opticians/ }),
-      ).toBeVisible()
-      await expect(page.getByText("Sample data")).toBeVisible()
+        page.getByRole("link", { name: /View questions/ }),
+      ).toHaveCount(0)
       await expectNoAxeViolations(page)
       await expectNoHorizontalScroll(page)
     })

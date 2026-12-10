@@ -138,7 +138,6 @@ export const localAudits = {
 export const pipelineScripts = [
   "preflight",
   "locations",
-  "set-suggest",
   "set-draft",
   "city-add",
   "audit-run",

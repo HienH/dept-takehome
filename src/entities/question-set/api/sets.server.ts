@@ -1,11 +1,12 @@
 import "server-only"
 import { existsSync } from "node:fs"
 import { draftSetName, slugify, type QuestionSetFile } from "@/shared/domain"
-import { runPaths, setPaths } from "@/shared/store/paths"
+import { setPaths } from "@/shared/store/paths"
 import { listRunRefs } from "@/shared/store/runs"
 import { listSets, readCity, readSet } from "@/shared/store/sets"
-import type { HomeBlock } from "../model/home-block"
+import type { HomeBlock } from "../model/city-run"
 import { newestRunFirst, runSetId } from "./run-set.server"
+import { cityRun } from "./runs.server"
 import { auditSlug } from "./audit-slug"
 
 /** Every question set, newest first, each with the city runs that used it. */
@@ -18,11 +19,7 @@ export function loadHome(): HomeBlock[] {
     name: set.approval?.name ?? draftSetName(set.createdAt),
     rows: runs
       .filter((run) => run.setId === set.id)
-      .map(({ ref }) => ({
-        city: readCity(ref),
-        ref,
-        hasReport: existsSync(runPaths(ref).report),
-      })),
+      .map(({ ref }) => ({ city: readCity(ref), run: cityRun(ref) })),
   }))
 }
 
