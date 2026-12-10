@@ -23,7 +23,7 @@ export function mentionsBrand(text: string, spellings: string[]): boolean {
 
 /** A brand domain in the citations. Saved and shown, never counted as named. */
 export function citesBrandDomain(
-  citations: Citation[],
+  citations: Pick<Citation, "domain">[],
   domains: string[],
 ): boolean {
   return citations.some((citation) =>
