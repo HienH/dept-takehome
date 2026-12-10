@@ -4,7 +4,7 @@ import type { Page } from "@playwright/test"
 
 /** Checks against the committed sample report, through the built site. */
 
-const widths = [375, 1280]
+const widths = [320, 375, 1280]
 
 async function expectNoAxeViolations(page: Page) {
   const results = await new AxeBuilder({ page })
@@ -38,6 +38,7 @@ for (const width of widths) {
       page,
     }) => {
       await page.goto("/")
+      await expect(page).toHaveTitle("Saved reports - AI booking audit")
       await expect(
         page.getByRole("heading", { level: 1, name: "Saved reports" }),
       ).toBeVisible()
@@ -106,6 +107,17 @@ test("a plan evidence link opens its answer and clears a filter that hid it", as
   await expect(page).toHaveURL(new RegExp(`#${targetId}$`))
   await expect(target).toHaveAttribute("open")
   await expect(target.getByRole("heading", { name: "Turn 2" })).toBeVisible()
+  await expect(target).toBeInViewport()
+  await expect(answers.getByLabel("Engine")).toHaveValue("all")
+
+  // The hash already names the answer, so only the click handler can reveal
+  // it again once the reader closes it and a filter hides it.
+  await target.locator("summary").click()
+  await expect(target).not.toHaveAttribute("open")
+  await answers.getByLabel("Engine").selectOption({ label: "Gemini" })
+  await expect(target).toBeHidden()
+  await link.click()
+  await expect(target).toHaveAttribute("open")
   await expect(target).toBeInViewport()
   await expect(answers.getByLabel("Engine")).toHaveValue("all")
 })
