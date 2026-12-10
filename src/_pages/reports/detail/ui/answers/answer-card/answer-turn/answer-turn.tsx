@@ -1,4 +1,5 @@
 import { formatDateTime } from "@/shared/lib/format-date"
+import { TurnFailure, TurnMissing, TurnPrompt } from "../../../turn-parts"
 import { AnswerText } from "../answer-text"
 import styles from "./answer-turn.module.css"
 import type { AnswerTurnProps } from "./answer-turn.types"
@@ -9,17 +10,11 @@ export function AnswerTurn({ turn, saved, failures }: AnswerTurnProps) {
     <div className={styles.turn}>
       <h5 className={styles.title}>Turn {turn}</h5>
       {failures.map((failure) => (
-        <p key={failure.ukDateTime} className={styles.failure}>
-          Failed on {formatDateTime(failure.ukDateTime)} UK time after{" "}
-          {failure.attempts} tries: {failure.error}
-        </p>
+        <TurnFailure key={failure.ukDateTime} failure={failure} />
       ))}
       {saved ? (
         <>
-          <p className={styles.prompt}>
-            <span className={styles.promptLabel}>Asked</span>
-            {saved.prompt}
-          </p>
+          <TurnPrompt prompt={saved.prompt} />
           <p className={styles.meta}>
             {formatDateTime(saved.ukDateTime)} UK time, model{" "}
             {saved.modelReported}, web search{" "}
@@ -47,9 +42,7 @@ export function AnswerTurn({ turn, saved, failures }: AnswerTurnProps) {
           )}
         </>
       ) : (
-        failures.length === 0 && (
-          <p className={styles.failure}>Not collected.</p>
-        )
+        failures.length === 0 && <TurnMissing />
       )}
     </div>
   )
