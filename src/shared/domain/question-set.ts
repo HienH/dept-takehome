@@ -85,6 +85,24 @@ export const QuestionSetRefSchema = z.object({
 })
 export type QuestionSetRef = z.infer<typeof QuestionSetRefSchema>
 
+/**
+ * `sets/raw/<id>.failure.json`: suggestions whose grouping failed after
+ * retries. The suggestions and every reply were paid for, so they are kept;
+ * a rerun reusing this id groups them again without a new DataForSEO call.
+ */
+export const SetSuggestFailureFileSchema = z.object({
+  error: z.string(),
+  failedAt: z.iso.datetime({ offset: true }),
+  locationCode: z.number().int(),
+  languageCode: z.string(),
+  seeds: z.array(z.string()),
+  suggestions: z.array(KeywordMetricSchema),
+  dataForSeoUsd: z.number(),
+  /** Summed over every failed grouping attempt, reruns included. */
+  helper: TurnUsageSchema,
+})
+export type SetSuggestFailureFile = z.infer<typeof SetSuggestFailureFileSchema>
+
 /** Sets are named by UK date: a set approved late on 11 Dec UK time is still 11 Dec. */
 const ukShortDate = new Intl.DateTimeFormat("en-GB", {
   // Always a UK date by spec (SPEC "Step 4 decisions"); the domain cannot read config.
