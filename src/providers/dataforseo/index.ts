@@ -1,44 +1,28 @@
 import { readFile } from "node:fs/promises"
 import { basename } from "node:path"
 import { savedCheckCovers, type KeywordVolumeSource } from "../../shared/domain"
-import { parseResponse, statusMessageOf, toKeywordMetrics } from "./response"
+import { requestDataForSeo, type DataForSeoCreds } from "./client"
+import { parseResponse, toKeywordMetrics } from "./response"
 
-const ENDPOINT =
-  "https://api.dataforseo.com/v3/keywords_data/google_ads/search_volume/live"
+export { createDataForSeoIdeas } from "./ideas"
+export { createDataForSeoLocations } from "./locations"
+
+const PATH = "keywords_data/google_ads/search_volume/live"
 
 /** Google Ads search volume, live endpoint. One paid call per fetch. */
-export function createDataForSeoLive(creds: {
-  login: string
-  password: string
-}): KeywordVolumeSource {
-  const auth = Buffer.from(`${creds.login}:${creds.password}`).toString(
-    "base64",
-  )
+export function createDataForSeoLive(
+  creds: DataForSeoCreds,
+): KeywordVolumeSource {
   return {
     kind: "live",
     async fetch(keywords, locationCode, languageCode) {
-      const res = await fetch(ENDPOINT, {
-        method: "POST",
-        headers: {
-          Authorization: `Basic ${auth}`,
-          "Content-Type": "application/json",
+      const raw = await requestDataForSeo(creds, PATH, [
+        {
+          location_code: locationCode,
+          language_code: languageCode,
+          keywords,
         },
-        body: JSON.stringify([
-          {
-            location_code: locationCode,
-            language_code: languageCode,
-            keywords,
-          },
-        ]),
-      })
-      if (!res.ok) {
-        // A non-JSON error body falls back to the HTTP status text.
-        const body: unknown = await res.json().catch(() => null)
-        throw new Error(
-          `DataForSEO: HTTP ${res.status} ${statusMessageOf(body) ?? res.statusText}`,
-        )
-      }
-      const raw: unknown = await res.json()
+      ])
       const response = parseResponse(raw)
       return {
         metrics: toKeywordMetrics(response, keywords),
