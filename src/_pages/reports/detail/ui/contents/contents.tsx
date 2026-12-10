@@ -1,7 +1,7 @@
-import { parts, sections } from "../../config/sections"
+import { auditParts, sections } from "../../config/sections"
 import styles from "./contents.module.css"
 
-/** Links to every part and its sections, so the report's shape shows at a glance. */
+/** Links to every part of the audit tab and its sections, so the report's shape shows at a glance. */
 export function Contents() {
   return (
     <nav aria-labelledby="contents-heading" className={styles.contents}>
@@ -9,7 +9,7 @@ export function Contents() {
         On this page
       </h2>
       <ol className={styles.parts}>
-        {parts.map((part) => (
+        {auditParts.map((part) => (
           <li key={part.id} className={styles.part}>
             <a href={`#${part.id}`} className={styles.partLink}>
               {part.title}

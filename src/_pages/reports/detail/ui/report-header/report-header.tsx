@@ -9,10 +9,15 @@ import type { ReportHeaderProps } from "./report-header.types"
 
 const list = new Intl.ListFormat("en-GB", { type: "conjunction" })
 
-/** The sample banner, title, one-line scan summary and the two tabs, on both of a report's pages. */
+/** The sample banner, title, one-line scan summary and the tabs, on every tab of a report's pages. */
 export function ReportHeader({ report, current }: ReportHeaderProps) {
   const tabs = [
-    { key: "report", label: "Report", href: routes.report(report.ref) },
+    { key: "audit", label: "Audit", href: routes.report(report.ref) },
+    {
+      key: "actions",
+      label: "Actions",
+      href: routes.reportActions(report.ref),
+    },
     { key: "scan", label: "Scan details", href: routes.reportScan(report.ref) },
   ] as const
 

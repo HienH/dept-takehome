@@ -87,7 +87,7 @@ test("the raw answer filter narrows the list and clears", async ({ page }) => {
   await expect(status).toHaveText(`Showing ${total} of ${total} results`)
 })
 
-test("a plan evidence link opens its answer and clears a filter that hid it", async ({
+test("a claim link opens its answer and clears a filter that hid it", async ({
   page,
 }) => {
   await openSampleReport(page)
@@ -95,7 +95,7 @@ test("a plan evidence link opens its answer and clears a filter that hid it", as
   await answers.getByLabel("Engine").selectOption({ label: "Gemini" })
 
   const link = page
-    .locator("#plan")
+    .locator("#claims")
     .getByRole("link", { name: /^ChatGPT run/ })
     .first()
   const targetId = (await link.getAttribute("href"))!.slice(1)
@@ -130,6 +130,27 @@ test("an answer named in the URL opens on load", async ({ page }) => {
     .getAttribute("id")
   await page.goto(`${page.url()}#${targetId}`)
   await page.reload()
+  const target = page.locator(`[id="${targetId}"]`)
+  await expect(target).toHaveAttribute("open")
+  await expect(target).toBeInViewport()
+})
+
+test("a plan evidence link on the actions tab opens its answer on the audit tab", async ({
+  page,
+}) => {
+  await openSampleReport(page)
+  await page.getByRole("link", { name: "Actions" }).click()
+  await expect(page).toHaveURL(/\/actions$/)
+  await expect(
+    page.getByRole("heading", { level: 3, name: "Action plan" }),
+  ).toBeVisible()
+  await expectNoAxeViolations(page)
+
+  const link = page.locator("#plan").getByRole("link").first()
+  const href = (await link.getAttribute("href"))!
+  const targetId = href.slice(href.indexOf("#") + 1)
+  await link.click()
+  await expect(page).toHaveURL(new RegExp(`/2026-12-09#${targetId}$`))
   const target = page.locator(`[id="${targetId}"]`)
   await expect(target).toHaveAttribute("open")
   await expect(target).toBeInViewport()
