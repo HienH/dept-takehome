@@ -12,13 +12,12 @@ import type { RunLauncherProps } from "./run-launcher.types"
 
 /**
  * The key check first; the start button, which names the cost, appears only
- * once it passes. Outside the run window a box must be ticked as well.
+ * once it passes.
  */
 export function RunLauncher({
   setId,
   city,
   resumeDate,
-  inWindow,
   estimateUsd,
 }: RunLauncherProps) {
   const [check, checkAction] = useActionState(runPreflight, null)
@@ -57,18 +56,6 @@ export function RunLauncher({
             <input type="hidden" name="setId" value={setId} />
             <input type="hidden" name="city" value={city} />
             <input type="hidden" name="date" value={resumeDate ?? ""} />
-            {!inWindow && (
-              <label className={styles.confirm}>
-                <input
-                  type="checkbox"
-                  name="outsideWindow"
-                  value="yes"
-                  required
-                />
-                Start outside the run window anyway. Answers may differ from
-                those on a weekday daytime run.
-              </label>
-            )}
             <FormActions>
               <SubmitButton pendingLabel="Starting...">
                 {resumeDate ? "Resume the run" : "Start the run"}, at most{" "}

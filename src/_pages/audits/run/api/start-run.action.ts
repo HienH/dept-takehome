@@ -10,7 +10,7 @@ import {
 import { routes } from "@/shared/config/routes"
 import { slugify } from "@/shared/domain"
 import { formText } from "@/shared/lib/form-text"
-import { ukNow } from "@/shared/lib/run-window"
+import { ukNow } from "@/shared/lib/uk-time"
 import { requireLocal, startDetached } from "@/shared/local"
 import { runPaths } from "@/shared/store/paths"
 import type { ActionFailure } from "@/shared/ui/action-error"
@@ -44,12 +44,6 @@ export async function startRun(
   if (resumeDate !== "" && resumeDate !== run?.ref.date) {
     return failure("The page is out of date. Reload it and try again.")
   }
-  const outsideWindowOk = form.get("outsideWindow") === "yes"
-  if (!now.inWindow && !outsideWindowOk) {
-    return failure(
-      "It is outside the run window. Tick the box to start anyway.",
-    )
-  }
 
   const date = resumeDate || now.date
   const args = [
@@ -58,7 +52,6 @@ export async function startRun(
     "--city",
     city,
     ...(resumeDate ? ["--date", resumeDate] : []),
-    ...(outsideWindowOk ? ["--outside-window-ok"] : []),
   ]
   let pid: number
   try {
