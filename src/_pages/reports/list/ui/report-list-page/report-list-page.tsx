@@ -1,7 +1,9 @@
+import type { ReportSummary } from "@/entities/report"
 import { listReports } from "@/entities/report/index.server"
 import { routes } from "@/shared/config/routes"
 import { Panel } from "@/shared/ui/panel"
 import { Section } from "@/shared/ui/section"
+import type { SelectOption } from "@/shared/ui/select-field"
 import { HowItWorks } from "../how-it-works"
 import { ReportCard } from "../report-card"
 import { ReportFilter } from "../report-filter"
@@ -14,6 +16,7 @@ import styles from "./report-list-page.module.css"
  */
 export function ReportListPage() {
   const reports = listReports()
+  const manyAudits = new Set(reports.map(({ ref }) => ref.auditSlug)).size > 1
 
   return (
     <div className={styles.page}>
@@ -33,10 +36,7 @@ export function ReportListPage() {
           <ReportFilter
             entries={reports.map((report) => ({
               key: routes.report(report.ref),
-              questionSet: report.questionSet && {
-                id: report.questionSet.id,
-                name: report.questionSet.name,
-              },
+              questionSet: setOption(report, manyAudits),
               card: <ReportCard report={report} />,
             }))}
           />
@@ -55,4 +55,22 @@ export function ReportListPage() {
       </Section>
     </div>
   )
+}
+
+/**
+ * The report's question set as a filter option, or null when it has none. A
+ * set id is unique only inside one audit, so the value names both; with more
+ * than one audit listed the label names the brand, as set names are dates.
+ */
+function setOption(
+  { ref, audit, questionSet }: ReportSummary,
+  manyAudits: boolean,
+): SelectOption | null {
+  if (!questionSet) return null
+  return {
+    value: `${ref.auditSlug}/${questionSet.id}`,
+    label: manyAudits
+      ? `${audit.brand}: ${questionSet.name}`
+      : questionSet.name,
+  }
 }

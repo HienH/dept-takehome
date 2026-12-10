@@ -75,7 +75,7 @@ export const parts = {
     id: "act",
     title: "What to fix",
     summary:
-      "Fixes ranked from quick wins to long term, each linked to the answers that support it, then the sites to get listed on and the facts to check.",
+      "Fixes ranked from quick wins to long term, each linked to the answers that support it, then what the AI said when asked why it left you out of must-win answers, the sites to get listed on and the facts to check.",
     sections: ["plan", "mustWinHints", "sites", "checkFacts"],
   },
   questions: {

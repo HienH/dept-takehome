@@ -12,27 +12,6 @@
   letter-spacing: 0.06em;
 }
 
-/* The question asked, set off from the engine's answer below it. */
-.prompt {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-  max-width: none;
-  padding: var(--space-3) var(--space-4);
-  border-inline-start: 3px solid var(--color-brand);
-  border-radius: 0 var(--radius) var(--radius) 0;
-  /* Cream on the beige panel, so the question stands apart from the answer. */
-  background: var(--color-cream);
-  font-weight: 600;
-  color: var(--color-heading);
-}
-
-.promptLabel {
-  font-size: var(--text-sm);
-  font-weight: 400;
-  color: var(--color-muted);
-}
-
 .meta,
 .domain,
 .sourcesTitle {
@@ -53,11 +32,4 @@
   flex-direction: column;
   gap: var(--space-1);
   padding-inline-start: var(--space-5);
-}
-
-.failure {
-  padding-inline-start: var(--space-3);
-  border-inline-start: 3px solid var(--color-heading);
-  font-weight: 600;
-  color: var(--color-heading);
 }

@@ -1,11 +1,15 @@
 import type { ReactNode } from "react"
-import type { QuestionSetRef } from "@/shared/domain"
+import type { SelectOption } from "@/shared/ui/select-field"
 
-/** One saved report: the set it filters on and its server-rendered card. */
+/** One saved report: the set option it filters on and its server-rendered card. */
 export interface ReportEntry {
   key: string
-  /** Null for a run from before question sets. */
-  questionSet: Pick<QuestionSetRef, "id" | "name"> | null
+  /**
+   * Its question set as a filter option: the value names the audit and the
+   * set id, since a set id is unique only inside one audit. Null for a run
+   * from before question sets.
+   */
+  questionSet: SelectOption | null
   card: ReactNode
 }
 

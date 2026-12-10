@@ -59,15 +59,15 @@ export function loadReport(ref: RunRef): ReportData {
   }
 }
 
-/** The other saved reports that asked this set, newest first. */
+/**
+ * The other saved reports that asked this set, newest first. A set id is
+ * unique only inside one audit, so the audit must match too.
+ */
 function sameSetReports(ref: RunRef, setId: string): ReportSummary[] {
   return listReports().filter(
     (report) =>
+      report.ref.auditSlug === ref.auditSlug &&
       report.questionSet?.id === setId &&
-      !(
-        report.ref.auditSlug === ref.auditSlug &&
-        report.ref.city === ref.city &&
-        report.ref.date === ref.date
-      ),
+      !(report.ref.city === ref.city && report.ref.date === ref.date),
   )
 }

@@ -1,12 +1,15 @@
-import type { ReportAnswer } from "@/entities/report"
-import { formatDateTime } from "@/shared/lib/format-date"
+import type { ReportAnswer, WhyNotNamed } from "@/entities/report"
 import { Section } from "@/shared/ui/section"
 import { engineNames } from "../../config/engine-names"
 import { sections } from "../../config/sections"
 import { answerAnchorId, groupByQuestion } from "../../lib/answer-anchor"
 import { AnswerText } from "../answers/answer-card/answer-text"
+import { TurnFailure, TurnPrompt } from "../turn-parts"
 import styles from "./must-win-hints.module.css"
 import type { MustWinHintsProps } from "./must-win-hints.types"
+
+/** An answer whose must-win follow-up was asked. */
+type AskedAnswer = ReportAnswer & { whyNotNamed: WhyNotNamed }
 
 /**
  * The replies to the must-win follow-up, asked in the same chat after the two
@@ -18,7 +21,9 @@ export function MustWinHints({
   answers,
   answersPage,
 }: MustWinHintsProps) {
-  const asked = answers.filter(({ whyNotNamed }) => whyNotNamed !== null)
+  const asked = answers.filter(
+    (answer): answer is AskedAnswer => answer.whyNotNamed !== null,
+  )
   if (asked.length === 0) return null
 
   return (
@@ -54,20 +59,18 @@ function Reply({
   answer,
   answersPage,
 }: {
-  answer: ReportAnswer
+  answer: AskedAnswer
   answersPage: string
 }) {
   const { result, run, whyNotNamed } = answer
-  if (!whyNotNamed) return null
   const name = `${engineNames[result.engine]}, run ${run}`
 
   if (whyNotNamed.kind === "failed") {
-    const { ukDateTime, attempts, error } = whyNotNamed.failure
     return (
-      <p className={styles.failure}>
-        {name}: the follow-up failed on {formatDateTime(ukDateTime)} UK time
-        after {attempts} tries: {error}
-      </p>
+      <div className={styles.failed}>
+        <p className={styles.runName}>{name}</p>
+        <TurnFailure failure={whyNotNamed.failure} />
+      </div>
     )
   }
 
@@ -75,10 +78,7 @@ function Reply({
     <details>
       <summary className={styles.summary}>{name}</summary>
       <div className={styles.body}>
-        <p className={styles.prompt}>
-          <span className={styles.promptLabel}>Asked</span>
-          {whyNotNamed.turn.prompt}
-        </p>
+        <TurnPrompt prompt={whyNotNamed.turn.prompt} />
         <AnswerText text={whyNotNamed.turn.text} />
         <a href={`${answersPage}#${answerAnchorId(result)}`}>
           See the measured answer
