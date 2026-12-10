@@ -31,7 +31,7 @@ export function LabelQuality({
         <AnswerLinks answers={waiting} answersPage={answersPage} />
       )}
 
-      {evalScore && (
+      {evalScore ? (
         <>
           <h4>Labeller against an answer key</h4>
           <DataTable caption="Labeller matches with answers labelled by hand">
@@ -63,6 +63,10 @@ export function LabelQuality({
             </tbody>
           </DataTable>
         </>
+      ) : (
+        <p>
+          The labeller has not been scored against answers labelled by hand.
+        </p>
       )}
     </Section>
   )
