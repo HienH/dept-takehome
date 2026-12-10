@@ -48,7 +48,9 @@ export async function AddCityPage({ params, searchParams }: AddCityPageProps) {
   return (
     <div className={styles.page}>
       <PageHeader
-        title={city && volumes ? `Add ${city.name}` : "Add a city"}
+        title={
+          city && volumes ? `Add ${city.name}` : "Add another city to compare"
+        }
         lead={`${set.approval.name}. The city gets its own search volumes, which set how much each question counts there; the questions stay the same.`}
         back={{ href: routes.home(), label: auditName }}
       />
