@@ -47,6 +47,7 @@ const liveChecks: { name: string; request: (env: Keys) => Request }[] = [
   ...[
     ...new Set([
       models.drafter,
+      models.grouper,
       models.labeller,
       models.merger,
       models.planner,
