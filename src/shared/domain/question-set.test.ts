@@ -175,6 +175,24 @@ describe("auditForCity", () => {
     ])
   })
 
+  it("leaves out every search of a flagged group, naming the business", () => {
+    const flagged = group({
+      id: "boots-eye-test",
+      searches: ["boots eye test", "boots opticians"],
+      flaggedNames: ["Boots"],
+    })
+    const audit = auditForCity(brand, london, set([...groups, flagged]))
+    expect(audit.keywordGroups.map((g) => g.id)).not.toContain("boots-eye-test")
+    expect(audit.leftOutKeywords).toContainEqual({
+      keyword: "boots eye test",
+      reason: "contains a business name: Boots",
+    })
+    expect(audit.leftOutKeywords).toContainEqual({
+      keyword: "boots opticians",
+      reason: "contains a business name: Boots",
+    })
+  })
+
   it("keeps the brand settings and the city", () => {
     const audit = auditForCity(brand, london, set(groups))
     expect(audit).toMatchObject({ ...brand, city: london })

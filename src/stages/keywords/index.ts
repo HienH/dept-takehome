@@ -2,6 +2,7 @@ import { z } from "zod"
 import {
   KeywordsFileSchema,
   findBusinessNames,
+  namesBusinessReason,
   namesToKeepOut,
   type AuditConfig,
   type CitySetRef,
@@ -47,7 +48,8 @@ export async function runKeywordsStage(input: {
     for (const keyword of group.keywords) {
       const matched = findBusinessNames(keyword, names)
       if (matched.length === 0) kept.push(metricOf(keyword))
-      else flagged.push(leftOut(metricOf(keyword), namesBusiness(matched)))
+      else
+        flagged.push(leftOut(metricOf(keyword), namesBusinessReason(matched)))
     }
     return kept.length === 0 ? [] : [toGroupResult(group, kept, rate)]
   })
@@ -68,11 +70,6 @@ export async function runKeywordsStage(input: {
   }
   writeJson(paths.keywords, KeywordsFileSchema, file)
   return file
-}
-
-/** The reason saved for a keyword that contains a business name. */
-function namesBusiness(matched: string[]): string {
-  return `contains a business name: ${matched.join(", ")}`
 }
 
 /** Group keywords and left-out keywords, so the report shows both volumes. */
