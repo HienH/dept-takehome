@@ -87,7 +87,6 @@ export async function runSuggestStage(input: {
       status: "draft",
       createdAt: now,
       firstCity: slugify(city.name),
-      basedOn: null,
       suggestions,
       groups: keepAskedWithinLimit(
         [

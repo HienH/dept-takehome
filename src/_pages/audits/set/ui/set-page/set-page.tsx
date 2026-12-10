@@ -4,7 +4,6 @@ import { auditName } from "@/entities/question-set"
 import {
   loadFirstCity,
   loadFirstCityVolumes,
-  loadSet,
   loadSetHeading,
 } from "@/entities/question-set/index.server"
 import { leftOutSearches } from "@/shared/domain"
@@ -28,8 +27,6 @@ import styles from "./set-page.module.css"
 export async function SetPage({ params }: SetRouteProps) {
   requireLocal()
   const set = findSet((await params).setId)
-  // A missing original is reported when the copy is approved.
-  const original = set.basedOn === null ? null : loadSet(set.basedOn)
   const heading = loadSetHeading(set)
   const step = {
     set,
@@ -52,7 +49,7 @@ export async function SetPage({ params }: SetRouteProps) {
           <h1 className={styles.title}>{heading.title}</h1>
           <p className={styles.origin}>{heading.origin}</p>
         </div>
-        <SetLead set={set} original={original} />
+        <SetLead set={set} />
       </header>
       {set.status === "draft" && (
         <Section id="groups" title="Search groups" level={2}>

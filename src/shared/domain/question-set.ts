@@ -55,9 +55,6 @@ export const SetApprovalSchema = z.object({
   fingerprint: z.string(),
   approvedAt: z.iso.datetime({ offset: true }),
   name: z.string(),
-  /** Written by code against the set this one was copied from; null for a first set. */
-  changeNote: z.string().nullable(),
-  operatorNote: z.string().nullable(),
 })
 
 /** `sets/<id>.json`: one question set of the brand, shared by every city run with it. */
@@ -67,8 +64,6 @@ export const QuestionSetFileSchema = z.object({
   createdAt: z.iso.datetime({ offset: true }),
   /** The slug of the city whose searches the groups were built from. */
   firstCity: z.string().nullable(),
-  /** The id of the set this one was copied from. */
-  basedOn: z.string().nullable(),
   suggestions: z.array(KeywordMetricSchema),
   groups: z.array(SetGroupSchema),
   questions: z.array(SetQuestionSchema),
@@ -123,13 +118,6 @@ export function setDate(dateTime: string): string {
 export function setName(approvedAt: string): string {
   return `Questions approved ${setDate(approvedAt)}`
 }
-
-/** "10 Dec": the UK day a set was approved, for its change note. */
-const ukDayMonth = new Intl.DateTimeFormat("en-GB", {
-  timeZone: "Europe/London",
-  day: "numeric",
-  month: "short",
-})
 
 /** "Draft question set, started 10 Dec 2026". */
 export function draftSetName(createdAt: string): string {
@@ -246,68 +234,6 @@ export function approvedSetRef(set: QuestionSetFile): {
   return { ref: { id: set.id, name, fingerprint }, approvedAt }
 }
 
-/**
- * "1 reworded, 1 added since 10 Dec", diffing by group and question id. It
- * names every field the fingerprint covers, so no fingerprint change goes unnoted.
- */
-export function changeNote(
-  previous: QuestionSetFile,
-  next: QuestionSetFile,
-  since: string,
-): string {
-  const questions = diffById(previous.questions, next.questions)
-  const groups = diffById(previous.groups, next.groups)
-  const counts: [number, string][] = [
-    [questions.changed((o, n) => o.text !== n.text), "reworded"],
-    [questions.added, "added"],
-    [questions.removed, "removed"],
-    [
-      questions.changed(
-        (o, n) => o.groupId !== n.groupId || o.source !== n.source,
-      ),
-      "moved",
-    ],
-    [groups.added, groupsWord(groups.added, "added")],
-    [groups.removed, groupsWord(groups.removed, "removed")],
-    [
-      groups.changed(
-        (o, n) =>
-          o.label !== n.label ||
-          o.mustWinWhy !== n.mustWinWhy ||
-          [...o.searches].sort().join("\n") !==
-            [...n.searches].sort().join("\n"),
-      ),
-      "group edited",
-    ],
-    [groups.changed((o, n) => o.role !== n.role), "role changed"],
-    [groups.changed((o, n) => o.mustWin !== n.mustWin), "must win changed"],
-  ]
-  return `${counts
-    .filter(([count]) => count > 0)
-    .map(([count, what]) => `${count} ${what}`)
-    .join(", ")} since ${since}`
-}
-
-function groupsWord(count: number, what: string): string {
-  return `${count === 1 ? "group" : "groups"} ${what}`
-}
-
-/** Added, removed and kept items by id; `changed` counts the kept ones that differ. */
-function diffById<T extends { id: string }>(previous: T[], next: T[]) {
-  const before = new Map(previous.map((item) => [item.id, item]))
-  const after = new Set(next.map((item) => item.id))
-  const kept = next.flatMap((item) => {
-    const old = before.get(item.id)
-    return old ? [[old, item] as const] : []
-  })
-  return {
-    added: next.filter((item) => !before.has(item.id)).length,
-    removed: previous.filter((item) => !after.has(item.id)).length,
-    changed: (differs: (old: T, next: T) => boolean) =>
-      kept.filter(([old, item]) => differs(old, item)).length,
-  }
-}
-
 /** Why a set question cannot be used, or null when it can. */
 export function setQuestionProblem(
   text: string,
@@ -384,23 +310,6 @@ export function confirmGroups(
   return { ...set, status: "groups-confirmed", groups }
 }
 
-/** A copied set keeps the searches of the set it came from: no new ones. */
-function refuseNewSearches(
-  original: SetGroup[],
-  groups: SetGroup[],
-  originalId: string,
-): void {
-  const known = new Set(original.flatMap((group) => group.searches))
-  const added = groups
-    .flatMap((group) => group.searches)
-    .filter((search) => !known.has(search))
-  if (added.length > 0) {
-    throw new Error(
-      `A copy of set ${originalId} cannot add searches: ${added.join(", ")}`,
-    )
-  }
-}
-
 /** Saves drafted or edited questions on a set whose groups are confirmed. */
 export function setDraftQuestions(
   set: QuestionSetFile,
@@ -414,27 +323,19 @@ export function setDraftQuestions(
   return { ...set, questions }
 }
 
-/** Checkpoint 2: checks the set and locks it with its fingerprint, name and change note. */
+/** Checkpoint 2: checks the set and locks it with its fingerprint and name. */
 export function approveSet(input: {
   set: QuestionSetFile
-  previous: QuestionSetFile | null
   brand: BrandSettings
   limits: { maxFromSearch: number; maxOwn: number }
   now: string
-  operatorNote: string | null
 }): QuestionSetFile {
-  const { set, previous, brand, limits, now, operatorNote } = input
+  const { set, brand, limits, now } = input
   if (set.status !== "groups-confirmed") {
     throw new Error(
       `Set ${set.id} is ${set.status}; only a set with confirmed groups can be approved`,
     )
   }
-  if ((previous?.id ?? null) !== set.basedOn) {
-    throw new Error(
-      `Set ${set.id} is based on ${set.basedOn ?? "no set"}, not ${previous?.id ?? "no set"}`,
-    )
-  }
-  if (previous) refuseUnchangedCopy(previous, set)
   refuseBadQuestions(set, brand, limits)
   return {
     ...set,
@@ -443,30 +344,8 @@ export function approveSet(input: {
       fingerprint: fingerprintSet(set),
       approvedAt: now,
       name: setName(now),
-      changeNote: previous
-        ? changeNote(previous, set, approvedDay(previous))
-        : null,
-      operatorNote,
     },
   }
-}
-
-/** A copy must come from an approved set, add no searches and change something. */
-function refuseUnchangedCopy(
-  previous: QuestionSetFile,
-  set: QuestionSetFile,
-): void {
-  const day = approvedDay(previous)
-  refuseNewSearches(previous.groups, set.groups, previous.id)
-  if (fingerprintSet(set) === fingerprintSet(previous)) {
-    throw new Error(`Nothing changed since ${day}; there is nothing to approve`)
-  }
-}
-
-/** "10 Dec", the UK day the set was approved. */
-function approvedDay(set: QuestionSetFile): string {
-  if (set.approval === null) throw new Error(`Set ${set.id} is not approved`)
-  return ukDayMonth.format(new Date(set.approval.approvedAt))
 }
 
 /** One search question per asked group, within the limits, none naming a business. */
@@ -515,27 +394,6 @@ function refuseBadQuestions(
   for (const question of set.questions) {
     const problem = setQuestionProblem(question.text, names)
     if (problem) throw new Error(`Question ${question.id}: ${problem}`)
-  }
-}
-
-/** "Edit as a new set": a copy at the question step, based on `set`. */
-export function copyAsDraft(
-  set: QuestionSetFile,
-  newId: string,
-  now: string,
-): QuestionSetFile {
-  if (set.status !== "approved") {
-    throw new Error(`Set ${set.id} is not approved; edit it in place`)
-  }
-  return {
-    ...set,
-    id: newId,
-    status: "groups-confirmed",
-    createdAt: now,
-    basedOn: set.id,
-    approval: null,
-    // The copy has spent nothing yet; the original keeps its own costs.
-    usage: { dataForSeoUsd: 0, helper: null },
   }
 }
 
