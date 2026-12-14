@@ -1,5 +1,6 @@
 import type { z } from "zod"
 import {
+  AccountRefused,
   addUsage,
   noUsage,
   UnusableReply,
@@ -59,6 +60,8 @@ export async function retryWithReason<T>(input: {
     )
     return { value, usage }
   } catch (error) {
+    // Refused before any reply, so there is no usage to keep.
+    if (error instanceof AccountRefused) throw error
     throw new StructuredCallFailed(usage, error)
   }
 }

@@ -1,6 +1,9 @@
+import { AccountRefused } from "../../shared/domain"
 import { statusMessageOf } from "./response"
 
 const API = "https://api.dataforseo.com/v3/"
+const UNAUTHORIZED = 401
+const PAYMENT_REQUIRED = 402
 
 export interface DataForSeoCreds {
   login: string
@@ -28,6 +31,15 @@ export async function requestDataForSeo(
     },
     body: body === undefined ? undefined : JSON.stringify(body),
   })
+  if (res.status === UNAUTHORIZED) {
+    throw AccountRefused.keyFailed(
+      "DataForSEO",
+      "DATAFORSEO_LOGIN and DATAFORSEO_PASSWORD",
+    )
+  }
+  if (res.status === PAYMENT_REQUIRED) {
+    throw AccountRefused.outOfCredit("DataForSEO", "https://app.dataforseo.com")
+  }
   if (!res.ok) {
     // A non-JSON error body falls back to the HTTP status text.
     const errorBody: unknown = await res.json().catch(() => null)
