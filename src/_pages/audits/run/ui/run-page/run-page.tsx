@@ -4,6 +4,7 @@ import {
   loadCities,
   loadCityRun,
   loadSet,
+  KeysGate,
 } from "@/entities/question-set/index.server"
 import { localAudits, run } from "@/shared/config"
 import { routes } from "@/shared/config/routes"
@@ -51,49 +52,51 @@ export async function RunPage({ params, searchParams }: RunPageProps) {
         lead={`${estimate.questions} questions, each asked ${run.runsPerQuestion} times on ChatGPT and ${run.runsPerQuestion} times on Gemini.`}
         back={{ href: routes.home(), label: auditName }}
       />
-      {live && <ProgressPoller intervalMs={localAudits.progressPollMs} />}
-      {current ? (
-        <Section id="progress" title="Progress" level={2}>
-          <RunProgress
-            phase={phase}
-            progress={current.status.progress}
-            runRef={current.ref}
-            hasReport={current.hasReport}
-            logTail={current.status.progress ? null : runLogTail(current.ref)}
-          />
-        </Section>
-      ) : (
-        <Panel>
-          <p>
-            {city.name} has no run with these questions yet. Add the city from
-            the home page to run it.
-          </p>
-        </Panel>
-      )}
-      {current && phase === "stopped" && (
-        <Section id="resume" title="Resume the run" level={2}>
-          <Panel>
-            <Facts
-              items={[
-                {
-                  term: "Paid calls",
-                  detail: `At most ${formatWhole(estimate.calls.testedCalls)} to ChatGPT and Gemini${mustWinNote(estimate.mustWin)}, ${formatWhole(estimate.calls.labellerCalls)} to the Claude labeller, one to merge competitors and one for the action plan.`,
-                },
-                {
-                  term: "Estimated cost",
-                  detail: `At most ${formatUsd(estimate.usd)}, web search fees included. A resume redoes only what failed or is missing, so it costs less.`,
-                },
-              ]}
+      <KeysGate>
+        {live && <ProgressPoller intervalMs={localAudits.progressPollMs} />}
+        {current ? (
+          <Section id="progress" title="Progress" level={2}>
+            <RunProgress
+              phase={phase}
+              progress={current.status.progress}
+              runRef={current.ref}
+              hasReport={current.hasReport}
+              logTail={current.status.progress ? null : runLogTail(current.ref)}
             />
+          </Section>
+        ) : (
+          <Panel>
+            <p>
+              {city.name} has no run with these questions yet. Add the city from
+              the home page to run it.
+            </p>
           </Panel>
-          <RunLauncher
-            setId={set.id}
-            city={citySlug}
-            date={current.ref.date}
-            estimateUsd={estimate.usd}
-          />
-        </Section>
-      )}
+        )}
+        {current && phase === "stopped" && (
+          <Section id="resume" title="Resume the run" level={2}>
+            <Panel>
+              <Facts
+                items={[
+                  {
+                    term: "Paid calls",
+                    detail: `At most ${formatWhole(estimate.calls.testedCalls)} to ChatGPT and Gemini${mustWinNote(estimate.mustWin)}, ${formatWhole(estimate.calls.labellerCalls)} to the Claude labeller, one to merge competitors and one for the action plan.`,
+                  },
+                  {
+                    term: "Estimated cost",
+                    detail: `At most ${formatUsd(estimate.usd)}, web search fees included. A resume redoes only what failed or is missing, so it costs less.`,
+                  },
+                ]}
+              />
+            </Panel>
+            <RunLauncher
+              setId={set.id}
+              city={citySlug}
+              date={current.ref.date}
+              estimateUsd={estimate.usd}
+            />
+          </Section>
+        )}
+      </KeysGate>
     </div>
   )
 }

@@ -5,6 +5,7 @@ import {
   loadFirstCity,
   loadFirstCityVolumes,
   loadSetHeading,
+  KeysGate,
 } from "@/entities/question-set/index.server"
 import { leftOutSearches } from "@/shared/domain"
 import { requireLocal } from "@/shared/local"
@@ -51,21 +52,23 @@ export async function SetPage({ params }: SetRouteProps) {
         </div>
         <SetLead set={set} />
       </header>
-      {set.status === "draft" && (
-        <Section id="groups" title="Search groups" level={2}>
-          <GroupsForm
-            rows={set.groups.map((group) => ({
-              group,
-              searches: searchVolumes(group, set.suggestions),
-              readyNote: readyWeightNote(group, set.suggestions),
-            }))}
-            action={saveGroupsAction.bind(null, set.id)}
-            submitLabel="Confirm groups and write questions"
-          />
-        </Section>
-      )}
-      {set.status === "groups-confirmed" && <QuestionStep {...step} />}
-      {set.status === "approved" && <ApprovedSet {...step} />}
+      <KeysGate>
+        {set.status === "draft" && (
+          <Section id="groups" title="Search groups" level={2}>
+            <GroupsForm
+              rows={set.groups.map((group) => ({
+                group,
+                searches: searchVolumes(group, set.suggestions),
+                readyNote: readyWeightNote(group, set.suggestions),
+              }))}
+              action={saveGroupsAction.bind(null, set.id)}
+              submitLabel="Confirm groups and write questions"
+            />
+          </Section>
+        )}
+        {set.status === "groups-confirmed" && <QuestionStep {...step} />}
+        {set.status === "approved" && <ApprovedSet {...step} />}
+      </KeysGate>
     </div>
   )
 }

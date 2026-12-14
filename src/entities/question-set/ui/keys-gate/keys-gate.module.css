@@ -1,0 +1,10 @@
+/* A fieldset only to turn its controls off: no box of its own. */
+.off {
+  display: contents;
+}
+
+/* Off controls look off, not only the buttons. */
+.off :is(input, select, textarea, button):disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

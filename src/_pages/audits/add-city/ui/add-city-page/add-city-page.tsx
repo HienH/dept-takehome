@@ -11,6 +11,7 @@ import {
   loadCityVolumes,
   loadLocations,
   loadSet,
+  KeysGate,
 } from "@/entities/question-set/index.server"
 import { run } from "@/shared/config"
 import { routes } from "@/shared/config/routes"
@@ -54,45 +55,47 @@ export async function AddCityPage({ params, searchParams }: AddCityPageProps) {
         lead={`${set.approval.name}. The city gets its own search volumes, which set how much each question counts there; the questions stay the same.`}
         back={{ href: routes.home(), label: auditName }}
       />
-      {city && slug && volumes ? (
-        <>
-          <Section id="volumes" title="Search volumes" level={2}>
-            <CityVolumes cityName={city.name} set={set} volumes={volumes} />
-            <p>
-              <Link href={routes.addCity(set.id)}>Pick another city</Link>
-            </p>
+      <KeysGate>
+        {city && slug && volumes ? (
+          <>
+            <Section id="volumes" title="Search volumes" level={2}>
+              <CityVolumes cityName={city.name} set={set} volumes={volumes} />
+              <p>
+                <Link href={routes.addCity(set.id)}>Pick another city</Link>
+              </p>
+            </Section>
+            <Section id="run" title="Run" level={2}>
+              <Panel>
+                <Facts
+                  items={[
+                    {
+                      term: "Questions",
+                      detail: `${estimate.questions}, each asked ${run.runsPerQuestion} times on ChatGPT and ${run.runsPerQuestion} times on Gemini.`,
+                    },
+                    {
+                      term: "Paid calls",
+                      detail: `At most ${formatWhole(estimate.calls.testedCalls)} to ChatGPT and Gemini, ${formatWhole(estimate.calls.labellerCalls)} to the Claude labeller, one to merge competitors and one for the action plan.`,
+                    },
+                    {
+                      term: "Estimated cost",
+                      detail: `At most ${formatUsd(estimate.usd)}, web search fees included.`,
+                    },
+                  ]}
+                />
+              </Panel>
+              <StartRunForm setId={set.id} city={slug} />
+            </Section>
+          </>
+        ) : (
+          <Section id="city" title="Pick the city" level={2}>
+            {locations === null ? (
+              <LoadCityList />
+            ) : (
+              <AddCityForm setId={set.id} cities={cityChoices(locations)} />
+            )}
           </Section>
-          <Section id="run" title="Run" level={2}>
-            <Panel>
-              <Facts
-                items={[
-                  {
-                    term: "Questions",
-                    detail: `${estimate.questions}, each asked ${run.runsPerQuestion} times on ChatGPT and ${run.runsPerQuestion} times on Gemini.`,
-                  },
-                  {
-                    term: "Paid calls",
-                    detail: `At most ${formatWhole(estimate.calls.testedCalls)} to ChatGPT and Gemini, ${formatWhole(estimate.calls.labellerCalls)} to the Claude labeller, one to merge competitors and one for the action plan.`,
-                  },
-                  {
-                    term: "Estimated cost",
-                    detail: `At most ${formatUsd(estimate.usd)}, web search fees included.`,
-                  },
-                ]}
-              />
-            </Panel>
-            <StartRunForm setId={set.id} city={slug} />
-          </Section>
-        </>
-      ) : (
-        <Section id="city" title="Pick the city" level={2}>
-          {locations === null ? (
-            <LoadCityList />
-          ) : (
-            <AddCityForm setId={set.id} cities={cityChoices(locations)} />
-          )}
-        </Section>
-      )}
+        )}
+      </KeysGate>
     </div>
   )
 }
