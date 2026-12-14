@@ -1,6 +1,7 @@
 import Anthropic from "@anthropic-ai/sdk"
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod"
 import { priceOf, tokenCostUsd } from "../../shared/config/pricing"
+import { refuseOnAuthFailure } from "../../shared/lib/refuse-on-auth-failure"
 import {
   UnusableReply,
   type StructuredModel,
@@ -24,13 +25,18 @@ export function createClaudeStructured(
     modelId,
     async generate({ system, prompt, schema }) {
       // `parse` validates the reply with the zod schema and throws if invalid.
-      const message = await client.messages.parse({
-        model: modelId,
-        max_tokens: maxTokens,
-        system,
-        messages: [{ role: "user", content: prompt }],
-        output_config: { format: zodOutputFormat(schema) },
-      })
+      const message = await refuseOnAuthFailure(
+        "Anthropic",
+        "ANTHROPIC_API_KEY",
+        () =>
+          client.messages.parse({
+            model: modelId,
+            max_tokens: maxTokens,
+            system,
+            messages: [{ role: "user", content: prompt }],
+            output_config: { format: zodOutputFormat(schema) },
+          }),
+      )
       const usage = toTurnUsage(modelId, message.usage)
       if (message.stop_reason === "max_tokens") {
         throw new UnusableReply(

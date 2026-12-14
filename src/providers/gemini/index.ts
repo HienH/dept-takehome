@@ -8,9 +8,21 @@ import {
 import { models, run, searchPrices } from "../../shared/config"
 import { tokenCostUsd } from "../../shared/config/pricing"
 import type { AnswerEngine, EngineTurn, TurnUsage } from "../../shared/domain"
+import {
+  hasAuthStatus,
+  refuseOnAuthFailure,
+} from "../../shared/lib/refuse-on-auth-failure"
 import { resolveCitations } from "./citations"
 
 const modelId = models.engines.gemini
+
+/** Gemini answers a bad key with HTTP 400 and this reason, not 401. */
+function isBadKey(error: unknown): boolean {
+  return (
+    hasAuthStatus(error) ||
+    (error instanceof Error && error.message.includes("API_KEY_INVALID"))
+  )
+}
 
 /** Sent on both turns. Search cannot be forced on this API. */
 const tools = [{ googleSearch: {} }]
@@ -25,11 +37,17 @@ export function createGeminiEngine(apiKey: string): AnswerEngine {
 
   async function send(history: Content[], text: string): Promise<EngineTurn> {
     const contents = [...history, { role: "user", parts: [{ text }] }]
-    const response = await ai.models.generateContent({
-      model: modelId,
-      contents,
-      config: { tools },
-    })
+    const response = await refuseOnAuthFailure(
+      "Gemini",
+      "GEMINI_API_KEY",
+      () =>
+        ai.models.generateContent({
+          model: modelId,
+          contents,
+          config: { tools },
+        }),
+      isBadKey,
+    )
     return toEngineTurn(response, contents)
   }
 

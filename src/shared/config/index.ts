@@ -136,12 +136,13 @@ export const savedKeywordChecks: { locationCode: number; file: string }[] = [
 /** The local screens under /audits exist only when this env flag is "1". */
 export const localAudits = {
   envFlag: "LOCAL_AUDITS",
+  /** Set by `npm run local` when its key check failed: what failed. */
+  keysFailedEnv: "KEYS_FAILED",
   progressPollMs: 3000,
 }
 
 /** The npm scripts a local screen may start. */
 export const pipelineScripts = [
-  "preflight",
   "locations",
   "set-suggest",
   "set-draft",

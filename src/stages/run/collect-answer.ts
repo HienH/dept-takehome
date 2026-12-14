@@ -1,6 +1,7 @@
 import { join } from "node:path"
 import { run as runConfig } from "../../shared/config"
 import {
+  AccountRefused,
   answerId,
   failureFileName,
   FailedTurnFileSchema,
@@ -76,8 +77,8 @@ export async function collectAnswer(
 /**
  * One turn through the retry wrapper; every attempt takes from the call budget.
  * Saves a valid reply to `raw/`. Any other outcome is saved to `failures/` with
- * its attempts and returns null, except a cap hit, which is rethrown to stop
- * the run.
+ * its attempts and returns null, except a cap hit or a refused account,
+ * which is rethrown to stop the run.
  */
 async function collectTurn(
   job: AnswerJob,
@@ -98,6 +99,7 @@ async function collectTurn(
   } catch (error) {
     if (attempts > 0) saveFailure(context.ref, job, turn, attempts, error)
     if (error instanceof CallCapReached) throw error
+    if (error instanceof AccountRefused) throw error
     return null
   }
 }

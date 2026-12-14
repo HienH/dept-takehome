@@ -14,7 +14,7 @@ export type CityRunStart =
 /**
  * Runs an approved set in one city today: the city's volumes for the set
  * first when it has none (free when saved, else one DataForSEO call), then
- * the key check (never `--live`), then the run script, detached.
+ * the run script, detached. The keys were checked when the city was picked.
  */
 export async function startCityRun(
   set: QuestionSetFile,
@@ -41,13 +41,6 @@ export async function startCityRun(
         added.output,
       )
     }
-  }
-  const check = await runScript("preflight", [])
-  if (!check.ok) {
-    return failed(
-      "The key check failed, so the run did not start.",
-      check.output,
-    )
   }
   try {
     return { ok: true, slug, pid: await startAuditRun(set.id, slug, date) }

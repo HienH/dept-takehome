@@ -22,7 +22,7 @@ Needs Node 26 and your own DataForSEO, OpenAI, Gemini and Anthropic accounts; ev
 npm ci
 cp .env.example .env.local      # fill in the keys; they are never printed or committed
 npm run preflight               # checks, tests and every key (--live also tests each key, free)
-npm run local                   # the local screens at http://localhost:3000
+npm run local                   # checks each key (free), then the local screens at http://localhost:3000
 ```
 
 On the local screens there are two ways to run a city:

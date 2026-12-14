@@ -1,5 +1,6 @@
 import { promptVersions } from "../../shared/config"
 import {
+  AccountRefused,
   AiLabelSchema,
   citesBrandDomain,
   extractUrls,
@@ -53,6 +54,8 @@ export async function labelAnswer(input: {
       },
     }
   } catch (error) {
+    // Every other answer would be refused too, so the stage stops.
+    if (error instanceof AccountRefused) throw error
     const message = error instanceof Error ? error.message : String(error)
     return { ...file, usage: noUsage, result: { ok: false, error: message } }
   }

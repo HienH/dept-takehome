@@ -11,6 +11,7 @@ import {
   type EngineTurn,
 } from "../../shared/domain"
 import { chatGptUserLocation, models, searchPrices } from "../../shared/config"
+import { refuseOnAuthFailure } from "../../shared/lib/refuse-on-auth-failure"
 import { createClient } from "./client"
 import { toTurnUsage } from "./usage"
 
@@ -33,17 +34,19 @@ export function createChatGptEngine(apiKey: string, city: City): AnswerEngine {
     input: string,
     previousResponseId: string | null,
   ): Promise<EngineTurn> {
-    const response = await client.responses.create({
-      model: modelId,
-      input,
-      tools,
-      // Turn 1 forces a search; turn 2 lets the model decide, as a user would see.
-      tool_choice: previousResponseId ? "auto" : "required",
-      previous_response_id: previousResponseId,
-      include: ["web_search_call.action.sources"],
-      // Turn 2 continues from the stored turn 1.
-      store: true,
-    })
+    const response = await refuseOnAuthFailure("OpenAI", "OPENAI_API_KEY", () =>
+      client.responses.create({
+        model: modelId,
+        input,
+        tools,
+        // Turn 1 forces a search; turn 2 lets the model decide, as a user would see.
+        tool_choice: previousResponseId ? "auto" : "required",
+        previous_response_id: previousResponseId,
+        include: ["web_search_call.action.sources"],
+        // Turn 2 continues from the stored turn 1.
+        store: true,
+      }),
+    )
     return toEngineTurn(response, userLocation)
   }
 

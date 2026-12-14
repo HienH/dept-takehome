@@ -7,7 +7,7 @@ import { startCityRunAction } from "../../api/start-run.action"
 import styles from "./start-run-form.module.css"
 import type { StartRunFormProps } from "./start-run-form.types"
 
-/** One button that names the cost: the key check, then the run. */
+/** One button that names the cost and starts the run. */
 export function StartRunForm({ setId, city }: StartRunFormProps) {
   const [failure, formAction] = useActionState(startCityRunAction, null)
   return (

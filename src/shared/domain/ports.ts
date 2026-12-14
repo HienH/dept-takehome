@@ -75,6 +75,30 @@ export class UnusableReply extends Error {
   }
 }
 
+/**
+ * A paid service refused the call because of the account: the key was
+ * rejected or the credit ran out. Asking again cannot help, so it is never
+ * retried.
+ */
+export class AccountRefused extends Error {
+  private constructor(message: string) {
+    super(message)
+    this.name = "AccountRefused"
+  }
+
+  static keyFailed(service: string, keyNames: string): AccountRefused {
+    return new AccountRefused(
+      `${service} key failed. Check ${keyNames} in .env.local, then restart npm run local.`,
+    )
+  }
+
+  static outOfCredit(service: string, topUpUrl: string): AccountRefused {
+    return new AccountRefused(
+      `${service} is out of credit. Top up at ${topUpUrl}, then try again.`,
+    )
+  }
+}
+
 export interface FxRateSource {
   usdToGbp(): Promise<FxRate>
 }
